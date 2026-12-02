@@ -1,0 +1,194 @@
+{
+ "name": "Daraxonrasib",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Daraxonrasib",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "2026",
+  "EMA": "2026",
+  "EU_National": "NA",
+  "NMPA": "Stage 2",
+  "PMDA": "Stage 3",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA220910",
+   "brand": "RASONQUE",
+   "ap": "20260826",
+   "status": "Prescription",
+   "ingredient": "DARAXONRASIB",
+   "matched": "daraxonrasib"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Rasonque",
+   "no": "EMEA/H/C/007122",
+   "status": "Authorised",
+   "ec_date": "",
+   "ma_date": "16/11/2026",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rasonque",
+   "opinion": "Positive",
+   "matched": "daraxonrasib"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [],
+ "es": [
+  {
+   "nreg": "1262079001",
+   "name": "RASONQUE 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "2026-11-17",
+   "ema": true,
+   "comerc": false,
+   "matched": "daraxonrasib"
+  },
+  {
+   "nreg": "1262079002",
+   "name": "RASONQUE 150 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA",
+   "aut": "2026-11-17",
+   "ema": true,
+   "comerc": false,
+   "matched": "daraxonrasib"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Daraxonrasib"
+  ],
+  "n_raw": 16,
+  "n_kept": 16,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 13,
+    "top": [
+     {
+      "nct": "NCT06625320",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2024-10-16"
+     },
+     {
+      "nct": "NCT06881784",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2025-05-06"
+     },
+     {
+      "nct": "NCT07252232",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2025-12-15"
+     },
+     {
+      "nct": "NCT07491445",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2026-03-09"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT06625320",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2024-10-16"
+     },
+     {
+      "nct": "NCT06881784",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2025-05-06"
+     },
+     {
+      "nct": "NCT07252232",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2025-12-15"
+     },
+     {
+      "nct": "NCT07491445",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2026-03-09"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT07492680",
+      "phase": "PHASE2",
+      "status": "RECRUITING",
+      "start": "2026-07-27"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT06625320",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2024-10-16"
+     },
+     {
+      "nct": "NCT06881784",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2025-05-06"
+     },
+     {
+      "nct": "NCT07252232",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2025-12-15"
+     },
+     {
+      "nct": "NCT07491445",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2026-03-09"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT07491445",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2026-03-09"
+     }
+    ]
+   }
+  }
+ },
+ "row": 63
+}

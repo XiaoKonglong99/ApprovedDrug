@@ -1,0 +1,60 @@
+{
+ "name": "Melanotan II",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Melanotan II",
+   "table_name"
+  ],
+  [
+   "MT-II",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Stage 2",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Melanotan II",
+   "MT-II"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "NMPA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT07437560",
+      "phase": "PHASE2",
+      "status": "RECRUITING",
+      "start": "2026-02-02"
+     }
+    ]
+   }
+  }
+ },
+ "row": 147
+}

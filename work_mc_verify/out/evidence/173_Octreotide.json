@@ -1,0 +1,1689 @@
+{
+ "name": "Octreotide",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "1980",
+   "name": "octreotide",
+   "fda_date": "1988-10-21",
+   "ema_date": "2022-12-02",
+   "pmda_date": "2020-08-21",
+   "cfda_date": "",
+   "matched": "octreotide"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Octreotide",
+   "table_name"
+  ],
+  [
+   "Bynfezia pen",
+   "mc_rescue"
+  ],
+  [
+   "CAM-2029",
+   "mc_rescue"
+  ],
+  [
+   "CAM2029",
+   "mc_rescue"
+  ],
+  [
+   "Mycapssa",
+   "mc_rescue"
+  ],
+  [
+   "OCTREOTIDE ACETATE",
+   "mc_rescue"
+  ],
+  [
+   "OCTREOTIDE HYDROCHLORIDE",
+   "mc_rescue"
+  ],
+  [
+   "OCTREOTIDE PAMOATE",
+   "mc_rescue"
+  ],
+  [
+   "Octreolin",
+   "mc_rescue"
+  ],
+  [
+   "Octreotida",
+   "mc_rescue"
+  ],
+  [
+   "Octreotide acetate preservative free",
+   "mc_rescue"
+  ],
+  [
+   "Octreotide dihydrochloride",
+   "mc_rescue"
+  ],
+  [
+   "Octreotide embonate",
+   "mc_rescue"
+  ],
+  [
+   "SMS 201-995",
+   "mc_rescue"
+  ],
+  [
+   "SMS 201-995 AC",
+   "mc_rescue"
+  ],
+  [
+   "SMS 201-995 PA",
+   "mc_rescue"
+  ],
+  [
+   "SMS PA",
+   "mc_rescue"
+  ],
+  [
+   "SMS-201995-AC",
+   "mc_rescue"
+  ],
+  [
+   "SMS-995",
+   "mc_rescue"
+  ],
+  [
+   "SMS-995-AAA",
+   "mc_rescue"
+  ],
+  [
+   "SMS995",
+   "mc_rescue"
+  ],
+  [
+   "SMS995-AAA",
+   "mc_rescue"
+  ],
+  [
+   "Sandostatin",
+   "mc_rescue"
+  ],
+  [
+   "Sandostatin lar",
+   "mc_rescue"
+  ],
+  [
+   "sandostatine",
+   "drugcentral"
+  ],
+  [
+   "longastatin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1988",
+  "EMA": "2022",
+  "EU_National": "1989",
+  "NMPA": "Approved",
+  "PMDA": "Approved",
+  "ANVISA": "1995"
+ },
+ "fda": [
+  {
+   "appl": "ANDA076313",
+   "brand": "OCTREOTIDE ACETATE (PRESERVATIVE FREE)",
+   "ap": "20050328",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "NDA213224",
+   "brand": "BYNFEZIA PEN",
+   "ap": "20240927",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA075959",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20051121",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA076330",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20050408",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA090985",
+   "brand": "OCTREOTIDE ACETATE PRESERVATIVE FREE",
+   "ap": "20110511",
+   "status": "Discontinued",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA077457",
+   "brand": "OCTREOTIDE ACETATE (PRESERVATIVE FREE)",
+   "ap": "20060210",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA079198",
+   "brand": "OCTREOTIDE ACETATE (PRESERVATIVE FREE)",
+   "ap": "20110210",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA090834",
+   "brand": "OCTREOTIDE ACETATE (PRESERVATIVE FREE)",
+   "ap": "20131112",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA091041",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20131112",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA216589",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20251212",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "NDA021008",
+   "brand": "SANDOSTATIN LAR",
+   "ap": "19981125",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA075957",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20051003",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA077450",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20060210",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "NDA208232",
+   "brand": "MYCAPSSA",
+   "ap": "20200626",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA210317",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20231205",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA216807",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20230613",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA077372",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20070814",
+   "status": "Discontinued",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA077373",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20070814",
+   "status": "Discontinued",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA090986",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20110511",
+   "status": "Discontinued",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "NDA019667",
+   "brand": "SANDOSTATIN",
+   "ap": "19881021",
+   "status": "Discontinued",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "NDA019667",
+   "brand": "SANDOSTATIN",
+   "ap": "19881021",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA217860",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20240502",
+   "status": "Discontinued",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA077329",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20080304",
+   "status": "Discontinued",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA077330",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20080304",
+   "status": "Discontinued",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA077331",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20080304",
+   "status": "Discontinued",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA203765",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20180907",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA204669",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20181227",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  },
+  {
+   "appl": "ANDA216839",
+   "brand": "OCTREOTIDE ACETATE",
+   "ap": "20230622",
+   "status": "Prescription",
+   "ingredient": "OCTREOTIDE ACETATE",
+   "matched": "octreotide"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Oczyesa",
+   "no": "EMEA/H/C/006322",
+   "status": "Authorised",
+   "ec_date": "23/11/2026",
+   "ma_date": "30/06/2025",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/oczyesa",
+   "opinion": "",
+   "matched": "octreotide"
+  },
+  {
+   "name": "Mycapssa",
+   "no": "EMEA/H/C/005826",
+   "status": "Withdrawn",
+   "ec_date": "02/12/2022",
+   "ma_date": "02/12/2022",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mycapssa",
+   "opinion": "",
+   "matched": "octreotide"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "61426655",
+   "name": "SIROCTID 0,1 mg/ml, solution injectable ou solution à diluer pour perfusion en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "10/08/2009",
+   "matched": "octreotide"
+  },
+  {
+   "cis": "61707595",
+   "name": "SANDOSTATINE 500 microgrammes/1 mL, solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "25/09/1990",
+   "matched": "octreotide"
+  },
+  {
+   "cis": "61881699",
+   "name": "SANDOSTATINE L.P. 30 mg, poudre et solvant pour suspension injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "02/09/2004",
+   "matched": "octreotide"
+  },
+  {
+   "cis": "62287824",
+   "name": "OCTREOTIDE HOSPIRA 50 microgrammes/1 mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "04/05/2009",
+   "matched": "octreotide"
+  },
+  {
+   "cis": "63127541",
+   "name": "OCTREOTIDE HOSPIRA 500 microgrammes/1 mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "04/05/2009",
+   "matched": "octreotide"
+  },
+  {
+   "cis": "64369088",
+   "name": "OCTREOTIDE TEVA LP 30 mg, poudre et solvant pour suspension injectable à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "27/06/2019",
+   "matched": "octreotide"
+  },
+  {
+   "cis": "64494476",
+   "name": "SANDOSTATINE L.P. 10 mg, poudre et solvant pour suspension injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "02/09/2004",
+   "matched": "octreotide"
+  },
+  {
+   "cis": "65245613",
+   "name": "OCTREOTIDE ARROW 100 microgrammes/1 mL, solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "21/10/2011",
+   "matched": "octreotide"
+  },
+  {
+   "cis": "65356777",
+   "name": "OCTREOTIDE TEVA LP 10 mg, poudre et solvant pour suspension injectable à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "27/06/2019",
+   "matched": "octreotide"
+  },
+  {
+   "cis": "65432189",
+   "name": "OCTREOTIDE TEVA LP 20 mg, poudre et solvant pour suspension injectable à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "27/06/2019",
+   "matched": "octreotide"
+  },
+  {
+   "cis": "65490897",
+   "name": "SIROCTID 0,05 mg/ml, solution injectable ou solution à diluer pour perfusion en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "10/08/2009",
+   "matched": "octreotide"
+  },
+  {
+   "cis": "65742661",
+   "name": "OCTREOTIDE ARROW 50 microgrammes/1 mL, solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "21/10/2011",
+   "matched": "octreotide"
+  },
+  {
+   "cis": "66004031",
+   "name": "SANDOSTATINE 100 microgrammes/1 mL, solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "30/03/1989",
+   "matched": "octreotide"
+  },
+  {
+   "cis": "66306542",
+   "name": "OCTREOTIDE ARROW 500 microgrammes/1 mL, solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "21/10/2011",
+   "matched": "octreotide"
+  },
+  {
+   "cis": "66565153",
+   "name": "SIROCTID 0,5 mg/ml, solution injectable ou solution à diluer pour perfusion en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "10/08/2009",
+   "matched": "octreotide"
+  },
+  {
+   "cis": "68949551",
+   "name": "SANDOSTATINE 50 microgrammes/1 mL, solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "30/03/1989",
+   "matched": "octreotide"
+  },
+  {
+   "cis": "69161760",
+   "name": "OCTREOTIDE HOSPIRA 100 microgrammes/1 mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "04/05/2009",
+   "matched": "octreotide"
+  },
+  {
+   "cis": "69869122",
+   "name": "SANDOSTATINE L.P. 20 mg, poudre et solvant pour suspension injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "02/09/2004",
+   "matched": "octreotide"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "69523",
+   "name": "OCTREOTIDA GP-PHARM 0,0 5 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2008-01-17",
+   "ema": false,
+   "comerc": false,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "69524",
+   "name": "OCTREOTIDA GP-PHARM 0,1 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2008-01-21",
+   "ema": false,
+   "comerc": true,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "69526",
+   "name": "OCTREOTIDA GP-PHARM 0,5 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2008-01-21",
+   "ema": false,
+   "comerc": true,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "69525",
+   "name": "OCTREOTIDA GP-PHARM 1 mg /5 ml (0,2 mg/ml) SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2008-01-21",
+   "ema": false,
+   "comerc": true,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "62139",
+   "name": "SANDOSTATIN LAR 10 mg POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE",
+   "aut": "1998-10-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "62140",
+   "name": "SANDOSTATIN LAR 20 mg POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE",
+   "aut": "1998-10-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "62141",
+   "name": "SANDOSTATIN LAR 30 mg POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE",
+   "aut": "1998-10-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "59559",
+   "name": "SANDOSTATIN 100 microgramos/ml SOLUCION INYECTABLE Y PARA PERFUSION",
+   "aut": "1993-03-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "59561",
+   "name": "SANDOSTATIN 50 microgramos/ml SOLUCION INYECTABLE Y PARA PERFUSION",
+   "aut": "1993-03-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "91637",
+   "name": "OCTREOTIDA QILU 10 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG",
+   "aut": "2026-10-02",
+   "ema": false,
+   "comerc": false,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "91638",
+   "name": "OCTREOTIDA QILU 20 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG",
+   "aut": "2026-10-02",
+   "ema": false,
+   "comerc": false,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "91639",
+   "name": "OCTREOTIDA QILU 30 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG",
+   "aut": "2026-10-02",
+   "ema": false,
+   "comerc": false,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "84225",
+   "name": "OCTREOTIDA RATIOPHARM 10 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG",
+   "aut": "2019-06-28",
+   "ema": false,
+   "comerc": false,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "84224",
+   "name": "OCTREOTIDA RATIOPHARM 20 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG",
+   "aut": "2019-06-28",
+   "ema": false,
+   "comerc": false,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "84226",
+   "name": "OCTREOTIDA RATIOPHARM 30 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG",
+   "aut": "2019-06-28",
+   "ema": false,
+   "comerc": false,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "74584",
+   "name": "OCTREOTIDA SUN 100 MICROGRAMOS/ML SOLUCION INYECTABLE EFG",
+   "aut": "2017-10-11",
+   "ema": false,
+   "comerc": true,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "84222",
+   "name": "OCTREOTIDA TEVA 10 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG",
+   "aut": "2019-06-28",
+   "ema": false,
+   "comerc": false,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "84223",
+   "name": "OCTREOTIDA TEVA 20 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG",
+   "aut": "2019-06-28",
+   "ema": false,
+   "comerc": false,
+   "matched": "octreotida"
+  },
+  {
+   "nreg": "84221",
+   "name": "OCTREOTIDA TEVA 30 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG",
+   "aut": "2019-06-28",
+   "ema": false,
+   "comerc": false,
+   "matched": "octreotida"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H20090116",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2015-07-30",
+   "maker": "辽宁诺维诺制药股份有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20100121",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2015-08-27",
+   "maker": "广东星昊药业有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20052374",
+   "zh": "注射用醋酸奥曲肽",
+   "en": "Octreotide Acetate for Injection",
+   "date": "2015-08-27",
+   "maker": "广东星昊药业有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20052375",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2015-08-27",
+   "maker": "广东星昊药业有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20100097",
+   "zh": "醋酸奥曲肽",
+   "en": "Octreotide Acetate",
+   "date": "2015-10-30",
+   "maker": "北京世桥生物制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20100115",
+   "zh": "醋酸奥曲肽",
+   "en": "Octreotide Acetate",
+   "date": "2015-10-30",
+   "maker": "北京双鹭药业股份有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20060177",
+   "zh": "醋酸奥曲肽",
+   "en": "",
+   "date": "2015-11-13",
+   "maker": "上海苏豪逸明制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20040639",
+   "zh": "注射用醋酸奥曲肽",
+   "en": "Octreotide Acetate for Injection",
+   "date": "2015-11-18",
+   "maker": "国药集团成都信立邦生物制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20040638",
+   "zh": "醋酸奥曲肽",
+   "en": "Octreotide Acetate",
+   "date": "2015-11-19",
+   "maker": "成都信立邦生物制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20040406",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2015-12-14",
+   "maker": "北京四环制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20040407",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2015-12-14",
+   "maker": "北京四环制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20052397",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2015-12-14",
+   "maker": "北京四环制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20051570",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2015-12-21",
+   "maker": "锦州奥鸿药业有限责任公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20113103",
+   "zh": "醋酸奥曲肽",
+   "en": "Octreotide Acetate",
+   "date": "2015-12-22",
+   "maker": "苏州天马医药集团天吉生物制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20060171",
+   "zh": "注射用醋酸奥曲肽",
+   "en": "",
+   "date": "2016-01-20",
+   "maker": "上海上药第一生化药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20052373",
+   "zh": "醋酸奥曲肽",
+   "en": "Octreotide Acetate",
+   "date": "2016-02-15",
+   "maker": "北京星昊医药股份有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20060176",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "",
+   "date": "2016-03-02",
+   "maker": "上海上药第一生化药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20041558",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2016-05-05",
+   "maker": "国药一心制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20163213",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2016-07-14",
+   "maker": "悦康药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "H20171261",
+   "zh": "注射用醋酸奥曲肽微球",
+   "en": "Octreotide Acetate Microspheres for Injection",
+   "brand": "SANDOSTATIN LAR",
+   "date": "2017-10-26",
+   "maker": "Novartis Pharma Schweiz AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "octreotide"
+  },
+  {
+   "no": "H20171260",
+   "zh": "注射用醋酸奥曲肽微球",
+   "en": "Octreotide Acetate Microspheres for Injection",
+   "brand": "SANDOSTATIN LAR",
+   "date": "2017-10-26",
+   "maker": "Novartis Pharma Schweiz AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "octreotide"
+  },
+  {
+   "no": "H20171262",
+   "zh": "注射用醋酸奥曲肽微球",
+   "en": "Octreotide Acetate Microspheres for Injection",
+   "brand": "SANDOSTATIN LAR",
+   "date": "2017-10-26",
+   "maker": "Novartis Pharma Schweiz AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20133091",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2018-02-08",
+   "maker": "苏州天马医药集团天吉生物制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20133092",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2018-02-08",
+   "maker": "苏州天马医药集团天吉生物制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20133093",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2018-02-08",
+   "maker": "苏州天马医药集团天吉生物制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20184044",
+   "zh": "注射用醋酸奥曲肽",
+   "en": "Octreotide Acetate for Injection",
+   "date": "2018-03-22",
+   "maker": "广东星昊药业有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20080343",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2018-04-25",
+   "maker": "浙江震元制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20080393",
+   "zh": "注射用醋酸奥曲肽",
+   "en": "Octreotide Acetate for Injection",
+   "date": "2018-05-23",
+   "maker": "辽宁诺维诺制药股份有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20183114",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2018-05-23",
+   "maker": "本溪恒康制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20183116",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2018-05-23",
+   "maker": "本溪恒康制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20183115",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2018-05-23",
+   "maker": "本溪恒康制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20080399",
+   "zh": "醋酸奥曲肽",
+   "en": "Octreotide Acetate",
+   "date": "2018-09-05",
+   "maker": "辽宁诺维诺制药股份有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "H20150364",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "brand": "Sandostatin",
+   "date": "2019-03-29",
+   "maker": "Novartis Pharma Schweiz AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20090277",
+   "zh": "醋酸奥曲肽",
+   "en": "Octreotide acetate",
+   "date": "2019-05-17",
+   "maker": "江苏奥赛康药业有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20090291",
+   "zh": "注射用醋酸奥曲肽",
+   "en": "Octreotide Acetate for Injection",
+   "date": "2019-06-25",
+   "maker": "江苏奥赛康药业有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20090274",
+   "zh": "醋酸奥曲肽",
+   "en": "",
+   "date": "2019-07-16",
+   "maker": "上海丽珠制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "H20140908",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "brand": "Octride",
+   "date": "2019-08-29",
+   "maker": "Sun Pharmaceutical Industries Ltd.",
+   "country": "印度",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20100100",
+   "zh": "注射用醋酸奥曲肽",
+   "en": "Octreotide Acetate for Injection",
+   "date": "2019-10-25",
+   "maker": "武汉人福药业有限责任公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20100101",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2019-10-25",
+   "maker": "武汉人福药业有限责任公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20100099",
+   "zh": "注射用醋酸奥曲肽",
+   "en": "Octreotide Acetate for Injection",
+   "date": "2019-10-25",
+   "maker": "武汉人福药业有限责任公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20090272",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "",
+   "date": "2019-11-20",
+   "maker": "上海丽珠制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20041557",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2020-02-19",
+   "maker": "国药一心制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20041559",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2020-02-19",
+   "maker": "国药一心制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20103239",
+   "zh": "醋酸奥曲肽",
+   "en": "Octreotide Acetate",
+   "date": "2020-03-02",
+   "maker": "海南中和药业股份有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20051565",
+   "zh": "醋酸奥曲肽",
+   "en": "Octreotide Acetate",
+   "date": "2020-03-11",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20103210",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2020-03-16",
+   "maker": "海南中和药业股份有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20103209",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2020-03-16",
+   "maker": "海南中和药业股份有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20103211",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2020-03-16",
+   "maker": "海南中和药业股份有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20031207",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2020-04-24",
+   "maker": "成都天台山制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20031206",
+   "zh": "醋酸奥曲肽",
+   "en": "Octreotide Acetate",
+   "date": "2020-05-29",
+   "maker": "成都天台山制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20100114",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2020-06-22",
+   "maker": "北京双鹭药业股份有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20153160",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2020-07-13",
+   "maker": "成都圣诺生物制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20153159",
+   "zh": "醋酸奥曲肽注射液",
+   "en": "Octreotide Acetate Injection",
+   "date": "2020-07-13",
+   "maker": "成都圣诺生物制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20153158",
+   "zh": "醋酸奥曲肽",
+   "en": "Octreotide Acetate",
+   "date": "2020-07-21",
+   "maker": "成都圣诺生物制药有限公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20051860",
+   "zh": "注射用醋酸奥曲肽",
+   "en": "Octreotide Acetate for Injection",
+   "date": "2020-08-10",
+   "maker": "长春金赛药业有限责任公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  },
+  {
+   "no": "国药准字H20041533",
+   "zh": "注射用醋酸奥曲肽",
+   "en": "Octreotide Acetate for Injection",
+   "date": "2020-08-10",
+   "maker": "长春金赛药业有限责任公司",
+   "type": "domestic",
+   "matched": "octreotide"
+  }
+ ],
+ "nmpa_n": 56,
+ "nmpa_zh": [
+  "醋酸奥曲肽",
+  "醋酸奥曲肽微球"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D02250",
+   "name": "Octreotide acetate (JAN)",
+   "matched": "octreotide"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "100680009",
+   "name": "SANDOSTATIN",
+   "date": "25/08/1995",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "100680009",
+   "name": "SANDOSTATIN",
+   "date": "25/08/1995",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "100680009",
+   "name": "SANDOSTATIN",
+   "date": "25/08/1995",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "100680009",
+   "name": "SANDOSTATIN",
+   "date": "25/08/1995",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "100680009",
+   "name": "SANDOSTATIN",
+   "date": "25/08/1995",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "100680009",
+   "name": "SANDOSTATIN",
+   "date": "25/08/1995",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "100680009",
+   "name": "SANDOSTATIN",
+   "date": "25/08/1995",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "100680009",
+   "name": "SANDOSTATIN",
+   "date": "25/08/1995",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "100680009",
+   "name": "SANDOSTATIN",
+   "date": "25/08/1995",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "100680009",
+   "name": "SANDOSTATIN",
+   "date": "25/08/1995",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "100680009",
+   "name": "SANDOSTATIN",
+   "date": "25/08/1995",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "100680009",
+   "name": "SANDOSTATIN",
+   "date": "25/08/1995",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "100680009",
+   "name": "SANDOSTATIN",
+   "date": "25/08/1995",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "100680009",
+   "name": "SANDOSTATIN",
+   "date": "25/08/1995",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "108580124",
+   "name": "OCTEOTRIL",
+   "date": "07/06/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "51603488000182 - PRODOTTI LABORATÓRIO FARMACÊUTICO LTDA.",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "108580124",
+   "name": "OCTEOTRIL",
+   "date": "07/06/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "51603488000182 - PRODOTTI LABORATÓRIO FARMACÊUTICO LTDA.",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "108580124",
+   "name": "OCTEOTRIL",
+   "date": "07/06/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "51603488000182 - PRODOTTI LABORATÓRIO FARMACÊUTICO LTDA.",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "108580124",
+   "name": "OCTEOTRIL",
+   "date": "07/06/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "51603488000182 - PRODOTTI LABORATÓRIO FARMACÊUTICO LTDA.",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "113980029",
+   "name": "OCTREOSCAN",
+   "date": "10/11/2000",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "30153811000193 - GUERBET IMAGEM DO BRASIL LTDA",
+   "ingredient": "octreotida"
+  },
+  {
+   "reg": "137640085",
+   "name": "INICROW",
+   "date": "11/12/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02433631000120 - ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "154710001",
+   "name": "OCTRIDE",
+   "date": "25/07/2005",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "04853101000166 - SUN FARMACÊUTICA LTDA",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "154710001",
+   "name": "OCTRIDE",
+   "date": "25/07/2005",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "04853101000166 - SUN FARMACÊUTICA LTDA",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "154710001",
+   "name": "OCTRIDE",
+   "date": "25/07/2005",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "04853101000166 - SUN FARMACÊUTICA LTDA",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "154710001",
+   "name": "OCTRIDE",
+   "date": "25/07/2005",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "04853101000166 - SUN FARMACÊUTICA LTDA",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "146820024",
+   "name": "ACETATO DE OCTREOTIDA",
+   "date": "21/03/2011",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "146820024",
+   "name": "ACETATO DE OCTREOTIDA",
+   "date": "21/03/2011",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "146820020",
+   "name": "OCTRIDE",
+   "date": "21/03/2011",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "146820020",
+   "name": "OCTRIDE",
+   "date": "21/03/2011",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "146820024",
+   "name": "ACETATO DE OCTREOTIDA",
+   "date": "21/03/2011",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "146820024",
+   "name": "ACETATO DE OCTREOTIDA",
+   "date": "21/03/2011",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "146820020",
+   "name": "OCTRIDE",
+   "date": "21/03/2011",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "146820020",
+   "name": "OCTRIDE",
+   "date": "21/03/2011",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "102980438",
+   "name": "ACETATO DE OCTREOTIDA",
+   "date": "04/07/2016",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "102980438",
+   "name": "ACETATO DE OCTREOTIDA",
+   "date": "04/07/2016",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "146820064",
+   "name": "ACETATO DE OCTREOTIDA",
+   "date": "06/08/2018",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "acetato de octreotida"
+  },
+  {
+   "reg": "146820064",
+   "name": "ACETATO DE OCTREOTIDA",
+   "date": "06/08/2018",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "acetato de octreotida"
+  }
+ ],
+ "anvisa_n": 36,
+ "trials": {
+  "terms": [
+   "Octreotide",
+   "Bynfezia pen",
+   "CAM-2029",
+   "CAM2029",
+   "Mycapssa",
+   "OCTREOTIDE ACETATE",
+   "OCTREOTIDE HYDROCHLORIDE",
+   "OCTREOTIDE PAMOATE",
+   "Octreolin",
+   "Octreotida",
+   "Octreotide acetate preservative free",
+   "Octreotide dihydrochloride",
+   "Octreotide embonate",
+   "SMS 201-995",
+   "SMS 201-995 AC",
+   "SMS 201-995 PA",
+   "SMS PA",
+   "SMS-201995-AC",
+   "SMS-995",
+   "SMS-995-AAA",
+   "SMS995",
+   "SMS995-AAA",
+   "Sandostatin",
+   "Sandostatin lar",
+   "sandostatine"
+  ],
+  "n_raw": 331,
+  "n_kept": 267,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 101,
+    "top": [
+     {
+      "nct": "NCT00050635",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2002-12"
+     },
+     {
+      "nct": "NCT00068042",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2003-04"
+     },
+     {
+      "nct": "NCT00068029",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2003-10"
+     },
+     {
+      "nct": "NCT00108355",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2003-12"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 80,
+    "top": [
+     {
+      "nct": "NCT00461149",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1995-01"
+     },
+     {
+      "nct": "NCT00521300",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1999-09"
+     },
+     {
+      "nct": "NCT00171886",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2002-07"
+     },
+     {
+      "nct": "NCT00145405",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2002-09"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 18,
+    "top": [
+     {
+      "nct": "NCT02119884",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-02"
+     },
+     {
+      "nct": "NCT04028323",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2019-07-16"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 9,
+    "top": [
+     {
+      "nct": "NCT00068042",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2003-04"
+     },
+     {
+      "nct": "NCT00068029",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2003-10"
+     }
+    ]
+   }
+  }
+ },
+ "row": 173
+}

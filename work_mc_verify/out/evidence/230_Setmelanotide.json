@@ -1,0 +1,169 @@
+{
+ "name": "Setmelanotide",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "5416",
+   "name": "setmelanotide",
+   "fda_date": "2020-11-25",
+   "ema_date": "2018-11-19",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "setmelanotide"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Setmelanotide",
+   "table_name"
+  ],
+  [
+   "BIM-22493",
+   "mc_rescue"
+  ],
+  [
+   "Imcivree",
+   "mc_rescue"
+  ],
+  [
+   "RM-493",
+   "mc_rescue"
+  ],
+  [
+   "RM-493 ACETATE",
+   "mc_rescue"
+  ],
+  [
+   "SETMELANOTIDE ACETATE",
+   "mc_rescue"
+  ],
+  [
+   "Setmelanotida",
+   "mc_rescue"
+  ],
+  [
+   "setmelanotide hydrochloride",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2020",
+  "EMA": "2018",
+  "EU_National": "Approved",
+  "NMPA": "NA",
+  "PMDA": "2026",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA213793",
+   "brand": "IMCIVREE",
+   "ap": "20201125",
+   "status": "Prescription",
+   "ingredient": "SETMELANOTIDE ACETATE",
+   "matched": "setmelanotide"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Imcivree",
+   "no": "EMEA/H/C/005089",
+   "status": "Authorised",
+   "ec_date": "30/04/2026",
+   "ma_date": "16/07/2021",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imcivree",
+   "opinion": "",
+   "matched": "setmelanotide"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "69966525",
+   "name": "IMCIVREE 10 mg/ml, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "16/07/2021",
+   "matched": "setmelanotide"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "1211564001",
+   "name": "IMCIVREE 10 MG/ML SOLUCION INYECTABLE",
+   "aut": "2022-05-19",
+   "ema": true,
+   "comerc": true,
+   "matched": "setmelanotida"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D11928",
+   "name": "Setmelanotide acetate (JAN)",
+   "matched": "setmelanotide"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Setmelanotide",
+   "BIM-22493",
+   "Imcivree",
+   "RM-493",
+   "RM-493 ACETATE",
+   "SETMELANOTIDE ACETATE",
+   "Setmelanotida",
+   "setmelanotide hydrochloride"
+  ],
+  "n_raw": 27,
+  "n_kept": 26,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 21,
+    "top": [
+     {
+      "nct": "NCT05046132",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2021-08-05"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 12,
+    "top": [
+     {
+      "nct": "NCT07674290",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2023-01-01"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT05774756",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2023-04-26"
+     }
+    ]
+   }
+  }
+ },
+ "row": 230
+}

@@ -1,0 +1,1225 @@
+{
+ "name": "Amphotericin B",
+ "chembl": "CHEMBL267345",
+ "dc": [
+  {
+   "id": "197",
+   "name": "amphotericin B",
+   "fda_date": "1964-11-12",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "amphotericin b"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Amphotericin B",
+   "table_name"
+  ],
+  [
+   "Abelcet",
+   "chembl"
+  ],
+  [
+   "Abelcet, liposomal amphotericin b",
+   "chembl"
+  ],
+  [
+   "Ambil",
+   "chembl"
+  ],
+  [
+   "Ambisome",
+   "chembl"
+  ],
+  [
+   "Amfotericina b",
+   "chembl"
+  ],
+  [
+   "Amophotericin b",
+   "chembl"
+  ],
+  [
+   "Ampho-moronal",
+   "chembl"
+  ],
+  [
+   "Amphotec",
+   "chembl"
+  ],
+  [
+   "Amphotercin b",
+   "chembl"
+  ],
+  [
+   "Amphotericin",
+   "chembl"
+  ],
+  [
+   "Amphotericin b deoxycholate",
+   "chembl"
+  ],
+  [
+   "Amphotericin b lipid complex",
+   "chembl"
+  ],
+  [
+   "Amphotericin b liposomal",
+   "chembl"
+  ],
+  [
+   "Amphotericin b liposomal complex",
+   "chembl"
+  ],
+  [
+   "Amphotericin b liposome",
+   "chembl"
+  ],
+  [
+   "Amphotericine b",
+   "chembl"
+  ],
+  [
+   "Amphotericinum b",
+   "chembl"
+  ],
+  [
+   "Amphotericitin b",
+   "chembl"
+  ],
+  [
+   "Amphotocerin",
+   "chembl"
+  ],
+  [
+   "Amphotreicin b",
+   "chembl"
+  ],
+  [
+   "Ampotericin b",
+   "chembl"
+  ],
+  [
+   "Fungilin",
+   "chembl"
+  ],
+  [
+   "Fungilin in orabase",
+   "chembl"
+  ],
+  [
+   "Fungizone",
+   "chembl"
+  ],
+  [
+   "Halizon",
+   "chembl"
+  ],
+  [
+   "NSC-527017",
+   "chembl"
+  ],
+  [
+   "amphozone",
+   "drugcentral"
+  ],
+  [
+   "amphocin",
+   "drugcentral"
+  ],
+  [
+   "abelecet",
+   "drugcentral"
+  ],
+  [
+   "apothecon",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1964",
+  "EMA": "Stage 4",
+  "EU_National": "1995",
+  "NMPA": "Approved",
+  "PMDA": "Approved",
+  "ANVISA": "Approved"
+ },
+ "fda": [
+  {
+   "appl": "ANDA214010",
+   "brand": "AMPHOTERICIN B",
+   "ap": "20221117",
+   "status": "Prescription",
+   "ingredient": "AMPHOTERICIN B",
+   "matched": "amphotericin b"
+  },
+  {
+   "appl": "ANDA062728",
+   "brand": "AMPHOTERICIN B",
+   "ap": "19870413",
+   "status": "Discontinued",
+   "ingredient": "AMPHOTERICIN B",
+   "matched": "amphotericin b"
+  },
+  {
+   "appl": "ANDA212514",
+   "brand": "AMPHOTERICIN B",
+   "ap": "20211214",
+   "status": "Prescription",
+   "ingredient": "AMPHOTERICIN B",
+   "matched": "amphotericin b"
+  },
+  {
+   "appl": "NDA050724",
+   "brand": "ABELCET",
+   "ap": "19951120",
+   "status": "Discontinued",
+   "ingredient": "AMPHOTERICIN B",
+   "matched": "amphotericin b"
+  },
+  {
+   "appl": "NDA050740",
+   "brand": "AMBISOME",
+   "ap": "19970811",
+   "status": "Prescription",
+   "ingredient": "AMPHOTERICIN B",
+   "matched": "amphotericin b"
+  },
+  {
+   "appl": "ANDA215354",
+   "brand": "AMPHOTERICIN B",
+   "ap": "20250602",
+   "status": "Prescription",
+   "ingredient": "AMPHOTERICIN B",
+   "matched": "amphotericin b"
+  },
+  {
+   "appl": "NDA050314",
+   "brand": "FUNGIZONE",
+   "ap": "19660207",
+   "status": "Discontinued",
+   "ingredient": "AMPHOTERICIN B",
+   "matched": "amphotericin b"
+  },
+  {
+   "appl": "ANDA060570",
+   "brand": "FUNGIZONE",
+   "ap": "19641112",
+   "status": "Discontinued",
+   "ingredient": "AMPHOTERICIN B",
+   "matched": "amphotericin b"
+  },
+  {
+   "appl": "NDA050729",
+   "brand": "AMPHOTEC",
+   "ap": "19961122",
+   "status": "Discontinued",
+   "ingredient": "AMPHOTERICIN B",
+   "matched": "amphotericin b"
+  },
+  {
+   "appl": "ANDA060517",
+   "brand": "FUNGIZONE",
+   "ap": "19660301",
+   "status": "Discontinued",
+   "ingredient": "AMPHOTERICIN B",
+   "matched": "amphotericin b"
+  },
+  {
+   "appl": "ANDA220139",
+   "brand": "AMPHOTERICIN B",
+   "ap": "20261014",
+   "status": "Prescription",
+   "ingredient": "AMPHOTERICIN B",
+   "matched": "amphotericin b"
+  },
+  {
+   "appl": "NDA050313",
+   "brand": "FUNGIZONE",
+   "ap": "19651013",
+   "status": "Discontinued",
+   "ingredient": "AMPHOTERICIN B",
+   "matched": "amphotericin b"
+  },
+  {
+   "appl": "NDA050341",
+   "brand": "FUNGIZONE",
+   "ap": "19710602",
+   "status": "Discontinued",
+   "ingredient": "AMPHOTERICIN B",
+   "matched": "amphotericin b"
+  },
+  {
+   "appl": "ANDA064062",
+   "brand": "AMPHOTERICIN B",
+   "ap": "19950331",
+   "status": "Discontinued",
+   "ingredient": "AMPHOTERICIN B",
+   "matched": "amphotericin b"
+  },
+  {
+   "appl": "ANDA063206",
+   "brand": "AMPHOTERICIN B",
+   "ap": "19920429",
+   "status": "Prescription",
+   "ingredient": "AMPHOTERICIN B",
+   "matched": "amphotericin b"
+  },
+  {
+   "appl": "ANDA212967",
+   "brand": "AMPHOTERICIN B",
+   "ap": "20250630",
+   "status": "Prescription",
+   "ingredient": "AMPHOTERICIN B",
+   "matched": "amphotericin b"
+  },
+  {
+   "appl": "ANDA064141",
+   "brand": "AMPHOTERICIN B",
+   "ap": "19961223",
+   "status": "Discontinued",
+   "ingredient": "AMPHOTERICIN B",
+   "matched": "amphotericin b"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Amphotericin B",
+   "EU_National": "1995",
+   "FR_year": "1997",
+   "ES_year": "1995",
+   "A57_countries": "Austria; Belgium; Bulgaria; Croatia; Cyprus; Czech Republic; Denmark; Estonia; Finland; France; Germany; Greece; Hungary; Iceland; Ireland; Italy; Latvia; Lithuania; Luxembourg; Malta; Netherlands; Norway; Poland; Portugal; Romania; Slovakia; Slovenia; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "63709997",
+   "name": "FUNGIZONE 50 mg, poudre pour solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "10/12/1997",
+   "matched": "amphotericine b"
+  },
+  {
+   "cis": "64346723",
+   "name": "FUNGIZONE 10 %, suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "23/11/1998",
+   "matched": "amphotericine b"
+  },
+  {
+   "cis": "65964911",
+   "name": "AMBISOME liposomal 50 mg, poudre pour dispersion pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "02/06/1998",
+   "matched": "amphotericine b"
+  },
+  {
+   "cis": "68138844",
+   "name": "AMPHOTERICINE B LIPOSOMAL MEDIPHA 50 mg, poudre pour dispersion à diluer pour dispersion pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "09/09/2025",
+   "matched": "amphotericine b"
+  },
+  {
+   "cis": "68211089",
+   "name": "FUNGIZONE NOURRISSONS ET ENFANTS 10 %, suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "23/11/1998",
+   "matched": "amphotericine b"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "60945",
+   "name": "ABELCET COMPLEJO LIPIDICO 5 mg/ml CONCENTRADO PARA DISPERSION PARA PERFUSION",
+   "aut": "1996-01-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "amfotericina b"
+  },
+  {
+   "nreg": "61117",
+   "name": "AMBISOME LIPOSOMAL 50 MG POLVO PARA DISPERSION PARA PERFUSION",
+   "aut": "1996-04-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "amfotericina b"
+  },
+  {
+   "nreg": "91502",
+   "name": "AMFOTERICINA B LIPOSOMAL HIKMA 50 MG POLVO PARA CONCENTRADO PARA DISPERSION PARA PERFUSION",
+   "aut": "2026-07-31",
+   "ema": false,
+   "comerc": false,
+   "matched": "amfotericina b"
+  },
+  {
+   "nreg": "90802",
+   "name": "AMFOTERICINA B LIPOSOMAL TILLOMED 50 MG POLVO PARA CONCENTRADO PARA DISPERSION PARA PERFUSION",
+   "aut": "2025-11-26",
+   "ema": false,
+   "comerc": true,
+   "matched": "amfotericina b"
+  },
+  {
+   "nreg": "3400955110712",
+   "name": "AMFOTERICINA B LIPOSOMAL TILLOMED 50 MG POLVO PARA CONCENTRADO PARA DISPERSION PARA PERFUSION",
+   "aut": "2026-09-28",
+   "ema": false,
+   "comerc": false,
+   "matched": "amfotericina b"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H13020285",
+   "zh": "注射用两性霉素B",
+   "en": "Amphotericin B for Injection",
+   "date": "2015-11-04",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "amphotericin"
+  },
+  {
+   "no": "国药准字H13020283",
+   "zh": "注射用两性霉素B",
+   "en": "Amphotericin B for Injection",
+   "date": "2015-11-04",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "amphotericin"
+  },
+  {
+   "no": "国药准字H13020285",
+   "zh": "注射用两性霉素B",
+   "en": "Amphotericin B for Injection",
+   "date": "2015-11-04",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "amphotericin b"
+  },
+  {
+   "no": "国药准字H13020283",
+   "zh": "注射用两性霉素B",
+   "en": "Amphotericin B for Injection",
+   "date": "2015-11-04",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "amphotericin b"
+  },
+  {
+   "no": "H20160687",
+   "zh": "两性霉素B",
+   "en": "Amphotericin B",
+   "brand": "",
+   "date": "2016-12-22",
+   "maker": "Xellia Pharmaceuticals ApS",
+   "country": "丹麦",
+   "type": "imported",
+   "form": "原料药",
+   "matched": "amphotericin"
+  },
+  {
+   "no": "H20160686",
+   "zh": "两性霉素B",
+   "en": "Amphotericin B",
+   "brand": "",
+   "date": "2016-12-22",
+   "maker": "Xellia Pharmaceuticals ApS",
+   "country": "丹麦",
+   "type": "imported",
+   "form": "原料药",
+   "matched": "amphotericin"
+  },
+  {
+   "no": "H20160687",
+   "zh": "两性霉素B",
+   "en": "Amphotericin B",
+   "brand": "",
+   "date": "2016-12-22",
+   "maker": "Xellia Pharmaceuticals ApS",
+   "country": "丹麦",
+   "type": "imported",
+   "form": "原料药",
+   "matched": "amphotericin b"
+  },
+  {
+   "no": "H20160686",
+   "zh": "两性霉素B",
+   "en": "Amphotericin B",
+   "brand": "",
+   "date": "2016-12-22",
+   "maker": "Xellia Pharmaceuticals ApS",
+   "country": "丹麦",
+   "type": "imported",
+   "form": "原料药",
+   "matched": "amphotericin b"
+  },
+  {
+   "no": "国药准字H13023857",
+   "zh": "两性霉素B阴道泡腾片",
+   "en": "Amphotericin B Vaginal Effervescent Tablets",
+   "date": "2020-04-21",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "amphotericin"
+  },
+  {
+   "no": "国药准字H13023857",
+   "zh": "两性霉素B阴道泡腾片",
+   "en": "Amphotericin B Vaginal Effervescent Tablets",
+   "date": "2020-04-21",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "amphotericin b"
+  },
+  {
+   "no": "国药准字H13020284",
+   "zh": "注射用两性霉素B",
+   "en": "Amphotericin B for Injection",
+   "date": "2020-07-08",
+   "maker": "",
+   "type": "domestic",
+   "matched": "amphotericin"
+  },
+  {
+   "no": "国药准字H13020284",
+   "zh": "注射用两性霉素B",
+   "en": "Amphotericin B for Injection",
+   "date": "2020-07-08",
+   "maker": "",
+   "type": "domestic",
+   "matched": "amphotericin b"
+  },
+  {
+   "no": "国药准字H20055765",
+   "zh": "两性霉素B",
+   "en": "Amphotericin B",
+   "date": "2020-07-31",
+   "maker": "华北制药华胜有限公司",
+   "type": "domestic",
+   "matched": "amphotericin"
+  },
+  {
+   "no": "国药准字H20055765",
+   "zh": "两性霉素B",
+   "en": "Amphotericin B",
+   "date": "2020-07-31",
+   "maker": "华北制药华胜有限公司",
+   "type": "domestic",
+   "matched": "amphotericin b"
+  }
+ ],
+ "nmpa_n": 14,
+ "nmpa_zh": [
+  "两性霉素B阴道泡腾"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D00203",
+   "name": "Amphotericin B (JP19/USP/INN)",
+   "matched": "amphotericin b"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "101800391",
+   "name": "TALSUTIN",
+   "date": "07/11/1979",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "101800073",
+   "name": "TALSUTIN",
+   "date": "06/12/1979",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "101800073",
+   "name": "TALSUTIN",
+   "date": "06/12/1979",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "101800073",
+   "name": "TALSUTIN",
+   "date": "06/12/1979",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "101800073",
+   "name": "TALSUTIN",
+   "date": "06/12/1979",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "104970223",
+   "name": "UNIANF",
+   "date": "07/06/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "104970223",
+   "name": "UNIANF",
+   "date": "07/06/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "104970223",
+   "name": "UNIANF",
+   "date": "07/06/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "103970066",
+   "name": "KANDINAL",
+   "date": "23/09/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33388182000179 - PRODUTOS FARMACÊUTICOS MILLET ROUX",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "103970066",
+   "name": "KANDINAL",
+   "date": "23/09/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33388182000179 - PRODUTOS FARMACÊUTICOS MILLET ROUX",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "100430584",
+   "name": "FUNGI B",
+   "date": "08/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "103700240",
+   "name": "ANFOTERIN",
+   "date": "14/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "107140204",
+   "name": "ANFOTERON",
+   "date": "18/09/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61068755000708 - SANVAL COMERCIO E INDUSTRIA LTDA",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "103700191",
+   "name": "ANFOTERICINA B",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "102350399",
+   "name": "TRICOCILIN B",
+   "date": "13/06/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "104650198",
+   "name": "GINO-TERACIN",
+   "date": "06/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "29785870000103 - LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRI",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "103700240",
+   "name": "ANFOTERIN",
+   "date": "14/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "104650198",
+   "name": "GINO-TERACIN",
+   "date": "06/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "29785870000103 - LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRI",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "100430621",
+   "name": "ANFOTERICINA B + CLORIDRATO DE  TETRACICLINA",
+   "date": "06/02/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "125760007",
+   "name": "AMBISOME",
+   "date": "08/05/1997",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "68949239000146 - UNITED MEDICAL LTDA",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "102350399",
+   "name": "TRICOCILIN B",
+   "date": "13/06/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "103700240",
+   "name": "ANFOTERIN",
+   "date": "14/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "102350399",
+   "name": "TRICOCILIN B",
+   "date": "13/06/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "102350399",
+   "name": "TRICOCILIN B",
+   "date": "13/06/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "102350400",
+   "name": "TRICANFOR",
+   "date": "17/07/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "103700240",
+   "name": "ANFOTERIN",
+   "date": "14/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "102350400",
+   "name": "TRICANFOR",
+   "date": "17/07/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "100430621",
+   "name": "ANFOTERICINA B + CLORIDRATO DE  TETRACICLINA",
+   "date": "06/02/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "103700240",
+   "name": "ANFOTERIN",
+   "date": "14/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "104650198",
+   "name": "GINO-TERACIN",
+   "date": "06/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "29785870000103 - LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRI",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "116370017",
+   "name": "NOVASUTIN",
+   "date": "29/09/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "102980229",
+   "name": "ANFORICIN B",
+   "date": "01/07/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "102980229",
+   "name": "ANFORICIN B",
+   "date": "01/07/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "122140028",
+   "name": "AMPHOCIL",
+   "date": "16/09/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "55980684000127 - ADIUM S.A.",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "102980229",
+   "name": "ANFORICIN B",
+   "date": "01/07/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "116370017",
+   "name": "NOVASUTIN",
+   "date": "29/09/1999",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "102980229",
+   "name": "ANFORICIN B",
+   "date": "01/07/1999",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "102980229",
+   "name": "ANFORICIN B",
+   "date": "01/07/1999",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "102980229",
+   "name": "ANFORICIN B",
+   "date": "01/07/1999",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "100470261",
+   "name": "FOCOTRIN",
+   "date": "20/12/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTD",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "116370017",
+   "name": "NOVASUTIN",
+   "date": "29/09/1999",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "122140028",
+   "name": "AMPHOCIL",
+   "date": "16/09/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "55980684000127 - ADIUM S.A.",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "116370017",
+   "name": "NOVASUTIN",
+   "date": "29/09/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "102940072",
+   "name": "ANFOTERICINA B",
+   "date": "27/04/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61541132000115 - NEOLATINA COMÉRCIO E INDÚSTRIA FARMACEUTICA",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "102980229",
+   "name": "ANFORICIN B",
+   "date": "01/07/1999",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "102980229",
+   "name": "ANFORICIN B",
+   "date": "01/07/1999",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "116370017",
+   "name": "NOVASUTIN",
+   "date": "29/09/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "102980229",
+   "name": "ANFORICIN B",
+   "date": "01/07/1999",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "116370017",
+   "name": "NOVASUTIN",
+   "date": "29/09/1999",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "103920054",
+   "name": "FUNGITRIN",
+   "date": "16/05/2000",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "103920054",
+   "name": "FUNGITRIN",
+   "date": "16/05/2000",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "109680047",
+   "name": "VAGIKLIN",
+   "date": "02/02/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "43521129000158 - LABORATÓRIO KINDER LTDA",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "103920054",
+   "name": "FUNGITRIN",
+   "date": "16/05/2000",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "103920081",
+   "name": "FUNGICINA",
+   "date": "01/09/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "109680047",
+   "name": "VAGIKLIN",
+   "date": "02/02/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "43521129000158 - LABORATÓRIO KINDER LTDA",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "103920054",
+   "name": "FUNGITRIN",
+   "date": "16/05/2000",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "109680047",
+   "name": "VAGIKLIN",
+   "date": "02/02/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "43521129000158 - LABORATÓRIO KINDER LTDA",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "109680047",
+   "name": "VAGIKLIN",
+   "date": "02/02/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "43521129000158 - LABORATÓRIO KINDER LTDA",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "100430774",
+   "name": "ANFOTERICINA B",
+   "date": "06/12/2001",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "anfotericina b"
+  },
+  {
+   "reg": "101810342",
+   "name": "TETRACICLINA + ANFOTERICINA B",
+   "date": "23/03/2001",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "50929710000179 - MEDLEY INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "anfotericina b"
+  }
+ ],
+ "anvisa_n": 114,
+ "trials": {
+  "terms": [
+   "Amphotericin B",
+   "Abelcet",
+   "Ambil",
+   "Ambisome",
+   "Amfotericina b",
+   "Amophotericin b",
+   "Ampho-moronal",
+   "Amphotec",
+   "Amphotercin b",
+   "Amphotericin",
+   "Amphotericin b deoxycholate",
+   "Amphotericin b lipid complex",
+   "Amphotericin b liposomal",
+   "Amphotericin b liposomal complex",
+   "Amphotericin b liposome",
+   "Amphotericine b",
+   "Amphotericinum b",
+   "Amphotericitin b",
+   "Amphotocerin",
+   "Amphotreicin b",
+   "Ampotericin b",
+   "Fungilin",
+   "Fungilin in orabase",
+   "Fungizone",
+   "Halizon"
+  ],
+  "n_raw": 210,
+  "n_kept": 175,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 34,
+    "top": [
+     {
+      "nct": "NCT00001107",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": null
+     },
+     {
+      "nct": "NCT00936910",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2006-09"
+     },
+     {
+      "nct": "NCT00161356",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2005-09"
+     },
+     {
+      "nct": "NCT00634166",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2007-09"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 27,
+    "top": [
+     {
+      "nct": "NCT00362544",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2003-10"
+     },
+     {
+      "nct": "NCT00334412",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-03"
+     },
+     {
+      "nct": "NCT00670657",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2007-05"
+     },
+     {
+      "nct": "NCT01303549",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-11"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 10,
+    "top": [
+     {
+      "nct": "NCT00986713",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2008-06"
+     },
+     {
+      "nct": "NCT06178627",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2023-08-13"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT05101187",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2022-04-29"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 10,
+    "top": [
+     {
+      "nct": "NCT01032187",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2007-10"
+     },
+     {
+      "nct": "NCT01310738",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2011-02"
+     }
+    ]
+   }
+  }
+ },
+ "row": 12
+}

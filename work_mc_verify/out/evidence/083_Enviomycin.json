@@ -1,0 +1,42 @@
+{
+ "name": "Enviomycin",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Enviomycin",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "1975",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Enviomycin"
+  ],
+  "n_raw": 1,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 83
+}

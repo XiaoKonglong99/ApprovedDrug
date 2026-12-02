@@ -1,0 +1,123 @@
+{
+ "name": "Patupilone",
+ "chembl": "CHEMBL94657",
+ "dc": [],
+ "preferred": "PATUPILONE",
+ "aliases": [
+  [
+   "Patupilone",
+   "table_name"
+  ],
+  [
+   "(-)-epothilone b",
+   "chembl"
+  ],
+  [
+   "EPO 906",
+   "chembl"
+  ],
+  [
+   "EPO 906A",
+   "chembl"
+  ],
+  [
+   "EPO906",
+   "chembl"
+  ],
+  [
+   "EPO906A",
+   "chembl"
+  ],
+  [
+   "Epithilone b",
+   "chembl"
+  ],
+  [
+   "Epo b",
+   "chembl"
+  ],
+  [
+   "GNF-PF-193",
+   "chembl"
+  ],
+  [
+   "Patupilona",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "NA",
+  "PMDA": "Stage 1",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Patupilone",
+   "EPO 906",
+   "EPO 906A",
+   "EPO906",
+   "EPO906A",
+   "Epithilone b",
+   "Epo b",
+   "GNF-PF-193",
+   "Patupilona"
+  ],
+  "n_raw": 68,
+  "n_kept": 28,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 23,
+    "top": [
+     {
+      "nct": "NCT00262990",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2005-11"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT00262990",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2005-11"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT00412789",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2006-08"
+     }
+    ]
+   }
+  }
+ },
+ "row": 185
+}

@@ -1,0 +1,750 @@
+{
+ "name": "Tetraxetan",
+ "chembl": "CHEMBL1721515",
+ "dc": [
+  {
+   "id": "1267",
+   "name": "gadoterate meglumine",
+   "fda_date": "2013-03-20",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "gadoterate meglumine"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Tetraxetan",
+   "table_name"
+  ],
+  [
+   "Gadoterate meglumine",
+   "round1-3"
+  ],
+  [
+   "Gadoteric Acid",
+   "round1-3"
+  ],
+  [
+   "DOT-A",
+   "chembl"
+  ],
+  [
+   "DOTA",
+   "chembl"
+  ],
+  [
+   "Dota acid",
+   "chembl"
+  ],
+  [
+   "NSC-681107",
+   "chembl"
+  ],
+  [
+   "magnescope",
+   "drugcentral"
+  ],
+  [
+   "Gd-DOTA meglumine",
+   "drugcentral"
+  ],
+  [
+   "dotarem",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2013",
+  "EMA": "Stage 4",
+  "EU_National": "Stage 4",
+  "NMPA": "2015",
+  "PMDA": "Stage 3",
+  "ANVISA": "2001"
+ },
+ "fda": [
+  {
+   "appl": "ANDA218073",
+   "brand": "GADOTERATE MEGLUMINE",
+   "ap": "20240617",
+   "status": "Prescription",
+   "ingredient": "GADOTERATE MEGLUMINE",
+   "matched": "gadoterate meglumine"
+  },
+  {
+   "appl": "ANDA215304",
+   "brand": "GADOTERATE MEGLUMINE",
+   "ap": "20220411",
+   "status": "Discontinued",
+   "ingredient": "GADOTERATE MEGLUMINE",
+   "matched": "gadoterate meglumine"
+  },
+  {
+   "appl": "NDA204781",
+   "brand": "DOTAREM",
+   "ap": "20130320",
+   "status": "Prescription",
+   "ingredient": "GADOTERATE MEGLUMINE",
+   "matched": "gadoterate meglumine"
+  },
+  {
+   "appl": "ANDA210016",
+   "brand": "CLARISCAN",
+   "ap": "20191101",
+   "status": "Prescription",
+   "ingredient": "GADOTERATE MEGLUMINE",
+   "matched": "gadoterate meglumine"
+  },
+  {
+   "appl": "ANDA219286",
+   "brand": "GADOTERATE MEGLUMINE",
+   "ap": "20260810",
+   "status": "Prescription",
+   "ingredient": "GADOTERATE MEGLUMINE",
+   "matched": "gadoterate meglumine"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "60314272",
+   "name": "ARTIREM 0,0025 mmol/mL, solution injectable en seringue préremplie",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "31/07/2002",
+   "matched": "dota"
+  },
+  {
+   "cis": "63078350",
+   "name": "DOTAREM 0,5 mmol/mL, solution injectable en seringue pré-remplie",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "13/02/1995",
+   "matched": "dota"
+  },
+  {
+   "cis": "64913426",
+   "name": "ACIDE GADOTERIQUE GUERBET 0,5 mmol/mL, solution injectable en seringue pré-remplie",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "01/12/2017",
+   "matched": "dota"
+  },
+  {
+   "cis": "65358155",
+   "name": "ARTIREM 0,0025 mmol/mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "27/12/2022",
+   "matched": "dota"
+  },
+  {
+   "cis": "65427676",
+   "name": "ACIDE GADOTERIQUE GUERBET 0,5 mmol/mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Non commercialisée",
+   "date": "01/12/2017",
+   "matched": "dota"
+  },
+  {
+   "cis": "69244971",
+   "name": "DOTAREM 0,5 mmol/mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "08/03/1989",
+   "matched": "dota"
+  }
+ ],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "H20160129",
+   "zh": "钆特酸葡胺注射液",
+   "en": "Gadoteric Acid Meglumine Salt Injection",
+   "brand": "DOTAREM",
+   "date": "2016-02-02",
+   "maker": "GUERBET",
+   "country": "法国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadoteric acid"
+  },
+  {
+   "no": "H20160128",
+   "zh": "钆特酸葡胺注射液",
+   "en": "Gadoteric Acid Meglumine Salt Injection",
+   "brand": "DOTAREM",
+   "date": "2016-02-02",
+   "maker": "GUERBET",
+   "country": "法国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadoteric acid"
+  },
+  {
+   "no": "H20160127",
+   "zh": "钆特酸葡胺注射液",
+   "en": "Gadoteric Acid Meglumine Salt Injection",
+   "brand": "DOTAREM",
+   "date": "2016-02-02",
+   "maker": "GUERBET",
+   "country": "法国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadoteric acid"
+  },
+  {
+   "no": "H20160126",
+   "zh": "钆特酸葡胺注射液",
+   "en": "Gadoteric Acid Meglumine Salt Injection",
+   "brand": "DOTAREM",
+   "date": "2016-02-02",
+   "maker": "GUERBET",
+   "country": "法国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadoteric acid"
+  },
+  {
+   "no": "H20160125",
+   "zh": "钆特酸葡胺注射液",
+   "en": "Gadoteric Acid Meglumine Salt Injection",
+   "brand": "DOTAREM",
+   "date": "2016-02-02",
+   "maker": "GUERBET",
+   "country": "法国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadoteric acid"
+  },
+  {
+   "no": "国药准字H20153167",
+   "zh": "钆特酸葡胺注射液",
+   "en": "Gadoteric Acid Meglumine Salt Injection",
+   "date": "2020-06-24",
+   "maker": "江苏恒瑞医药股份有限公司",
+   "type": "domestic",
+   "matched": "gadoteric acid"
+  },
+  {
+   "no": "国药准字H20150055",
+   "zh": "钆特酸葡胺",
+   "en": "Gadoteric Acid Meglumine",
+   "date": "2020-07-23",
+   "maker": "江苏恒瑞医药股份有限公司",
+   "type": "domestic",
+   "matched": "gadoteric acid"
+  }
+ ],
+ "nmpa_n": 7,
+ "nmpa_zh": [
+  "钆特酸葡胺"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "149800016",
+   "name": "DOTAREM",
+   "date": "31/05/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "42180406000143 - GUERBET PRODUTOS RADIOLÓGICOS LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "149800016",
+   "name": "DOTAREM",
+   "date": "31/05/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "42180406000143 - GUERBET PRODUTOS RADIOLÓGICOS LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "149800016",
+   "name": "DOTAREM",
+   "date": "31/05/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "42180406000143 - GUERBET PRODUTOS RADIOLÓGICOS LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "149800016",
+   "name": "DOTAREM",
+   "date": "31/05/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "42180406000143 - GUERBET PRODUTOS RADIOLÓGICOS LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "149800016",
+   "name": "DOTAREM",
+   "date": "31/05/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "42180406000143 - GUERBET PRODUTOS RADIOLÓGICOS LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "149800016",
+   "name": "DOTAREM",
+   "date": "31/05/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "42180406000143 - GUERBET PRODUTOS RADIOLÓGICOS LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "149800016",
+   "name": "DOTAREM",
+   "date": "31/05/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "42180406000143 - GUERBET PRODUTOS RADIOLÓGICOS LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "149800016",
+   "name": "DOTAREM",
+   "date": "31/05/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "42180406000143 - GUERBET PRODUTOS RADIOLÓGICOS LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "149800016",
+   "name": "DOTAREM",
+   "date": "31/05/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "42180406000143 - GUERBET PRODUTOS RADIOLÓGICOS LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "149800016",
+   "name": "DOTAREM",
+   "date": "31/05/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "42180406000143 - GUERBET PRODUTOS RADIOLÓGICOS LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "149800016",
+   "name": "DOTAREM",
+   "date": "31/05/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "42180406000143 - GUERBET PRODUTOS RADIOLÓGICOS LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "149800016",
+   "name": "DOTAREM",
+   "date": "31/05/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "42180406000143 - GUERBET PRODUTOS RADIOLÓGICOS LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "149800016",
+   "name": "DOTAREM",
+   "date": "31/05/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "42180406000143 - GUERBET PRODUTOS RADIOLÓGICOS LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "149800016",
+   "name": "DOTAREM",
+   "date": "31/05/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "42180406000143 - GUERBET PRODUTOS RADIOLÓGICOS LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "149800016",
+   "name": "DOTAREM",
+   "date": "31/05/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "42180406000143 - GUERBET PRODUTOS RADIOLÓGICOS LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "183960004",
+   "name": "CLARISCAN",
+   "date": "18/04/2022",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "00029372000140 - GE HEALTHCARE DO BRASIL COMÉRCIO E SERVIÇOS",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "183960004",
+   "name": "CLARISCAN",
+   "date": "18/04/2022",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "00029372000140 - GE HEALTHCARE DO BRASIL COMÉRCIO E SERVIÇOS",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "183960004",
+   "name": "CLARISCAN",
+   "date": "18/04/2022",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "00029372000140 - GE HEALTHCARE DO BRASIL COMÉRCIO E SERVIÇOS",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "183960004",
+   "name": "CLARISCAN",
+   "date": "18/04/2022",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "00029372000140 - GE HEALTHCARE DO BRASIL COMÉRCIO E SERVIÇOS",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "183960004",
+   "name": "CLARISCAN",
+   "date": "18/04/2022",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "00029372000140 - GE HEALTHCARE DO BRASIL COMÉRCIO E SERVIÇOS",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "183960004",
+   "name": "CLARISCAN",
+   "date": "18/04/2022",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "00029372000140 - GE HEALTHCARE DO BRASIL COMÉRCIO E SERVIÇOS",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "183960004",
+   "name": "CLARISCAN",
+   "date": "18/04/2022",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "00029372000140 - GE HEALTHCARE DO BRASIL COMÉRCIO E SERVIÇOS",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "183960004",
+   "name": "CLARISCAN",
+   "date": "18/04/2022",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "00029372000140 - GE HEALTHCARE DO BRASIL COMÉRCIO E SERVIÇOS",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "183960004",
+   "name": "CLARISCAN",
+   "date": "18/04/2022",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "00029372000140 - GE HEALTHCARE DO BRASIL COMÉRCIO E SERVIÇOS",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "183960004",
+   "name": "CLARISCAN",
+   "date": "18/04/2022",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "00029372000140 - GE HEALTHCARE DO BRASIL COMÉRCIO E SERVIÇOS",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "183960004",
+   "name": "CLARISCAN",
+   "date": "18/04/2022",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "00029372000140 - GE HEALTHCARE DO BRASIL COMÉRCIO E SERVIÇOS",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "113980037",
+   "name": "DOTAREM",
+   "date": "07/11/2025",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "30153811000193 - GUERBET IMAGEM DO BRASIL LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "113980037",
+   "name": "DOTAREM",
+   "date": "07/11/2025",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "30153811000193 - GUERBET IMAGEM DO BRASIL LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "113980037",
+   "name": "DOTAREM",
+   "date": "07/11/2025",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "30153811000193 - GUERBET IMAGEM DO BRASIL LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "113980037",
+   "name": "DOTAREM",
+   "date": "07/11/2025",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "30153811000193 - GUERBET IMAGEM DO BRASIL LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "113980037",
+   "name": "DOTAREM",
+   "date": "07/11/2025",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "30153811000193 - GUERBET IMAGEM DO BRASIL LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "113980037",
+   "name": "DOTAREM",
+   "date": "07/11/2025",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "30153811000193 - GUERBET IMAGEM DO BRASIL LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "113980037",
+   "name": "DOTAREM",
+   "date": "07/11/2025",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "30153811000193 - GUERBET IMAGEM DO BRASIL LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "113980037",
+   "name": "DOTAREM",
+   "date": "07/11/2025",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "30153811000193 - GUERBET IMAGEM DO BRASIL LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "113980037",
+   "name": "DOTAREM",
+   "date": "07/11/2025",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "30153811000193 - GUERBET IMAGEM DO BRASIL LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "113980037",
+   "name": "DOTAREM",
+   "date": "07/11/2025",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "30153811000193 - GUERBET IMAGEM DO BRASIL LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "113980037",
+   "name": "DOTAREM",
+   "date": "07/11/2025",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "30153811000193 - GUERBET IMAGEM DO BRASIL LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "113980037",
+   "name": "DOTAREM",
+   "date": "07/11/2025",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "30153811000193 - GUERBET IMAGEM DO BRASIL LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "113980037",
+   "name": "DOTAREM",
+   "date": "07/11/2025",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "30153811000193 - GUERBET IMAGEM DO BRASIL LTDA",
+   "ingredient": "ácido gadotérico"
+  },
+  {
+   "reg": "113980037",
+   "name": "DOTAREM",
+   "date": "07/11/2025",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "30153811000193 - GUERBET IMAGEM DO BRASIL LTDA",
+   "ingredient": "ácido gadotérico"
+  }
+ ],
+ "anvisa_n": 40,
+ "trials": {
+  "terms": [
+   "Tetraxetan",
+   "Gadoterate meglumine",
+   "Gadoteric Acid",
+   "DOT-A",
+   "DOTA",
+   "Dota acid",
+   "NSC-681107",
+   "magnescope",
+   "Gd-DOTA meglumine",
+   "dotarem"
+  ],
+  "n_raw": 386,
+  "n_kept": 294,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 135,
+    "top": [
+     {
+      "nct": "NCT02070380",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-02"
+     },
+     {
+      "nct": "NCT02034708",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-06"
+     },
+     {
+      "nct": "NCT02431598",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2015-06"
+     },
+     {
+      "nct": "NCT03602339",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2018-11-14"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 58,
+    "top": [
+     {
+      "nct": "NCT00650845",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-01"
+     },
+     {
+      "nct": "NCT00764387",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-03"
+     },
+     {
+      "nct": "NCT00955617",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-07"
+     },
+     {
+      "nct": "NCT01026389",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-10"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 23,
+    "top": [
+     {
+      "nct": "NCT04776187",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2021-03-01"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT05915728",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-07-24"
+     },
+     {
+      "nct": "NCT05915702",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-07-24"
+     },
+     {
+      "nct": "NCT05939414",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2024-03-12"
+     },
+     {
+      "nct": "NCT06240741",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2024-03-21"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT04373564",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2021-03-24"
+     }
+    ]
+   }
+  }
+ },
+ "row": 253
+}

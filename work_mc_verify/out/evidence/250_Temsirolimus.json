@@ -1,0 +1,269 @@
+{
+ "name": "Temsirolimus",
+ "chembl": "CHEMBL1201182",
+ "dc": [
+  {
+   "id": "4161",
+   "name": "temsirolimus",
+   "fda_date": "2007-05-30",
+   "ema_date": "2007-11-19",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "temsirolimus"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Temsirolimus",
+   "table_name"
+  ],
+  [
+   "CCI-779",
+   "chembl"
+  ],
+  [
+   "Torisel",
+   "chembl"
+  ],
+  [
+   "temsorolimus",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2007",
+  "EMA": "2007",
+  "EU_National": "2021",
+  "NMPA": "Stage 4",
+  "PMDA": "2010",
+  "ANVISA": "2009"
+ },
+ "fda": [
+  {
+   "appl": "ANDA207383",
+   "brand": "TEMSIROLIMUS",
+   "ap": "20190816",
+   "status": "Prescription",
+   "ingredient": "TEMSIROLIMUS",
+   "matched": "temsirolimus"
+  },
+  {
+   "appl": "ANDA203153",
+   "brand": "TEMSIROLIMUS",
+   "ap": "20180730",
+   "status": "Prescription",
+   "ingredient": "TEMSIROLIMUS",
+   "matched": "temsirolimus"
+  },
+  {
+   "appl": "NDA022088",
+   "brand": "TORISEL",
+   "ap": "20070530",
+   "status": "Prescription",
+   "ingredient": "TEMSIROLIMUS",
+   "matched": "temsirolimus"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Torisel",
+   "no": "EMEA/H/C/000799",
+   "status": "Authorised",
+   "ec_date": "25/02/2025",
+   "ma_date": "19/11/2007",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/torisel",
+   "opinion": "",
+   "matched": "temsirolimus"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Temsirolimus",
+   "EU_National": "2021",
+   "FR_year": "",
+   "ES_year": "2021",
+   "A57_countries": "Croatia; Iceland; Liechtenstein; Norway"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "60443413",
+   "name": "TORISEL 30 mg, solution à diluer et solvant pour solution pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "19/11/2007",
+   "matched": "temsirolimus"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "07424001",
+   "name": "TORISEL 30 MG CONCENTRADO Y DISOLVENTE PARA SOLUCION PARA PERFUSION",
+   "aut": "2007-12-12",
+   "ema": true,
+   "comerc": true,
+   "matched": "temsirolimus"
+  },
+  {
+   "nreg": "86058",
+   "name": "TEMSIROLIMUS ACCORD 30 MG CONCENTRADO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2021-07-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "temsirolimus"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D06068",
+   "name": "Temsirolimus (JAN/USAN/INN)",
+   "matched": "temsirolimus"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "121100276",
+   "name": "TORISEL",
+   "date": "21/12/2009",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "tensirolimo"
+  },
+  {
+   "reg": "121100276",
+   "name": "TORISEL",
+   "date": "21/12/2009",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "tensirolimo"
+  },
+  {
+   "reg": "102160253",
+   "name": "TORISEL",
+   "date": "07/08/2017",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "46070868003699 - LABORATÓRIOS PFIZER LTDA",
+   "ingredient": "tensirolimo"
+  },
+  {
+   "reg": "102160253",
+   "name": "TORISEL",
+   "date": "07/08/2017",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "46070868003699 - LABORATÓRIOS PFIZER LTDA",
+   "ingredient": "tensirolimo"
+  },
+  {
+   "reg": "121100461",
+   "name": "TORISEL",
+   "date": "09/09/2019",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "tensirolimo"
+  }
+ ],
+ "anvisa_n": 5,
+ "trials": {
+  "terms": [
+   "Temsirolimus",
+   "CCI-779",
+   "Torisel",
+   "temsorolimus"
+  ],
+  "n_raw": 1036,
+  "n_kept": 209,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 144,
+    "top": [
+     {
+      "nct": "NCT01180049",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-03"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 37,
+    "top": [
+     {
+      "nct": "NCT01180049",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-03"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT04406870",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2020-07"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT00980460",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2009-09-15"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT00117598",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2005-05"
+     },
+     {
+      "nct": "NCT00631371",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2008-04"
+     },
+     {
+      "nct": "NCT00980460",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2009-09-15"
+     },
+     {
+      "nct": "NCT01646021",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2012-12-10"
+     }
+    ]
+   }
+  }
+ },
+ "row": 250
+}

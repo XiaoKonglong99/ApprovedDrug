@@ -1,0 +1,91 @@
+{
+ "name": "Lypressin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "2959",
+   "name": "lypressin",
+   "fda_date": "",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "lypressin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Lypressin",
+   "table_name"
+  ],
+  [
+   "lysine pitressin",
+   "drugcentral"
+  ],
+  [
+   "lysine vasopressin",
+   "drugcentral"
+  ],
+  [
+   "syntopressin",
+   "drugcentral"
+  ],
+  [
+   "lysipressin",
+   "drugcentral"
+  ],
+  [
+   "lysylvasopressin",
+   "drugcentral"
+  ],
+  [
+   "lysopressin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "Approved",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA016755",
+   "brand": "DIAPID",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "LYPRESSIN",
+   "matched": "lypressin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Lypressin",
+   "lysine pitressin",
+   "lysine vasopressin",
+   "syntopressin",
+   "lysipressin",
+   "lysylvasopressin",
+   "lysopressin"
+  ],
+  "n_raw": 87,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 143
+}

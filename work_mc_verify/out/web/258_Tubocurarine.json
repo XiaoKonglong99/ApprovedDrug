@@ -1,0 +1,18 @@
+{
+ "row": 258,
+ "name": "Tubocurarine",
+ "checked": "2026-12-02",
+ "cells": {
+  "EMA": {
+   "value": "NA",
+   "source": "ClinicalTrials.gov term search 'tubocurarine'/'d-tubocurarine': 0 studies; EU CTR search 'tubocurarine': 0 results; no EPAR.",
+   "note": "Stage 4 -> NA: no trial behind the table value found (EU 'curare' trials, e.g. NCT01628952, use unspecified/other NMBAs)"
+  },
+  "EU_National": {
+   "value": "NA",
+   "source": "ClinicalTrials.gov term search 'tubocurarine': 0 studies; EU CTR 'tubocurarine': 0 results; no current FR/ES national authorisation found.",
+   "note": "Stage 4 -> NA: no trial found. Historic UK licence (Jexin, withdrawn) not counted; change to Approved only if pre-Brexit UK licences are in scope"
+  }
+ },
+ "note": ""
+}

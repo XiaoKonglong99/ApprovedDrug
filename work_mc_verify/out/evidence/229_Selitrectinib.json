@@ -1,0 +1,84 @@
+{
+ "name": "Selitrectinib",
+ "chembl": "CHEMBL4297627",
+ "dc": [],
+ "preferred": "SELITRECTINIB",
+ "aliases": [
+  [
+   "Selitrectinib",
+   "table_name"
+  ],
+  [
+   "LOXO-195",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "Stage 1",
+  "EU_National": "Stage 1",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Selitrectinib",
+   "LOXO-195"
+  ],
+  "n_raw": 4,
+  "n_kept": 4,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT03215511",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2017-07-03"
+     },
+     {
+      "nct": "NCT04771390",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2021-02-16"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT03215511",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2017-07-03"
+     },
+     {
+      "nct": "NCT04275960",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2020-02-28"
+     }
+    ]
+   }
+  }
+ },
+ "row": 229
+}

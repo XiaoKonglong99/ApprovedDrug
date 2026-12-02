@@ -1,0 +1,144 @@
+{
+ "name": "Candicidin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "4424",
+   "name": "candicidin",
+   "fda_date": "",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "candicidin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Candicidin",
+   "table_name"
+  ],
+  [
+   "Candicidina",
+   "mc_rescue"
+  ],
+  [
+   "Candicidine",
+   "mc_rescue"
+  ],
+  [
+   "G01AA04",
+   "mc_rescue"
+  ],
+  [
+   "Levorin",
+   "mc_rescue"
+  ],
+  [
+   "Levorina",
+   "mc_rescue"
+  ],
+  [
+   "Levorine",
+   "mc_rescue"
+  ],
+  [
+   "NSC-759868",
+   "mc_rescue"
+  ],
+  [
+   "NSC-94219",
+   "mc_rescue"
+  ],
+  [
+   "Vanobid",
+   "mc_rescue"
+  ],
+  [
+   "Candicidin D",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "Approved",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "ANDA061613",
+   "brand": "VANOBID",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "CANDICIDIN",
+   "matched": "candicidin"
+  },
+  {
+   "appl": "ANDA061596",
+   "brand": "VANOBID",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "CANDICIDIN",
+   "matched": "candicidin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Candicidin",
+   "Candicidina",
+   "Candicidine",
+   "G01AA04",
+   "Levorin",
+   "Levorina",
+   "Levorine",
+   "NSC-759868",
+   "NSC-94219",
+   "Vanobid",
+   "Candicidin D"
+  ],
+  "n_raw": 3,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT03007147",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2017-08-08"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03007147",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2017-08-08"
+     }
+    ]
+   }
+  }
+ },
+ "row": 34
+}

@@ -1,0 +1,280 @@
+{
+ "name": "Colistin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "4425",
+   "name": "colistin",
+   "fda_date": "1962-05-17",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "colistin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Colistin",
+   "table_name"
+  ],
+  [
+   "Belcomycin",
+   "mc_rescue"
+  ],
+  [
+   "Belcomycine",
+   "mc_rescue"
+  ],
+  [
+   "COLISTIN SULFATE",
+   "mc_rescue"
+  ],
+  [
+   "Cantrex",
+   "mc_rescue"
+  ],
+  [
+   "Colimycin sulfate",
+   "mc_rescue"
+  ],
+  [
+   "Colimycin sulphate",
+   "mc_rescue"
+  ],
+  [
+   "Colistin sulfate component of coly-mycin s",
+   "mc_rescue"
+  ],
+  [
+   "Colistin sulphate",
+   "mc_rescue"
+  ],
+  [
+   "Colistina",
+   "mc_rescue"
+  ],
+  [
+   "Colistine",
+   "mc_rescue"
+  ],
+  [
+   "Colistins sulfate",
+   "mc_rescue"
+  ],
+  [
+   "Colistins sulphate",
+   "mc_rescue"
+  ],
+  [
+   "Coly-mycin s",
+   "mc_rescue"
+  ],
+  [
+   "Kannasyn",
+   "mc_rescue"
+  ],
+  [
+   "Kantrim",
+   "mc_rescue"
+  ],
+  [
+   "NSC-759273",
+   "mc_rescue"
+  ],
+  [
+   "Polymixin e sulfate",
+   "mc_rescue"
+  ],
+  [
+   "Polymixin e sulphate",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin e",
+   "mc_rescue"
+  ],
+  [
+   "Sogecoli",
+   "mc_rescue"
+  ],
+  [
+   "colimycin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1962",
+  "EMA": "Stage 4",
+  "EU_National": "Approved",
+  "NMPA": "Approved",
+  "PMDA": "NA",
+  "ANVISA": "Stage 3"
+ },
+ "fda": [
+  {
+   "appl": "NDA050355",
+   "brand": "COLY-MYCIN S",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "COLISTIN SULFATE",
+   "matched": "colistin"
+  },
+  {
+   "appl": "NDA050356",
+   "brand": "COLY-MYCIN S",
+   "ap": "19620517",
+   "status": "Prescription",
+   "ingredient": "COLISTIN SULFATE",
+   "matched": "colistin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H31020822",
+   "zh": "注射用硫酸黏菌素",
+   "en": "",
+   "date": "2018-04-16",
+   "maker": "上海上药新亚药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H11020474",
+   "zh": "硫酸黏菌素片",
+   "en": "Colistin Sulfate Tablets",
+   "date": "2020-01-14",
+   "maker": "北京市燕京药业有限公司",
+   "type": "domestic",
+   "matched": "colistin"
+  },
+  {
+   "no": "国药准字H32021321",
+   "zh": "硫酸黏菌素",
+   "en": "Colistin Sulfate",
+   "date": "2020-08-10",
+   "maker": "江苏联环药业股份有限公司",
+   "type": "domestic",
+   "matched": "colistin"
+  },
+  {
+   "no": "国药准字H32021260",
+   "zh": "硫酸黏菌素片",
+   "en": "Colistin Sulfate Tablets",
+   "date": "2020-08-10",
+   "maker": "江苏联环药业股份有限公司",
+   "type": "domestic",
+   "matched": "colistin"
+  }
+ ],
+ "nmpa_n": 4,
+ "nmpa_zh": [
+  "硫酸黏菌素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Colistin",
+   "Belcomycin",
+   "Belcomycine",
+   "COLISTIN SULFATE",
+   "Cantrex",
+   "Colimycin sulfate",
+   "Colimycin sulphate",
+   "Colistin sulfate component of coly-mycin s",
+   "Colistin sulphate",
+   "Colistina",
+   "Colistine",
+   "Colistins sulfate",
+   "Colistins sulphate",
+   "Coly-mycin s",
+   "Kannasyn",
+   "Kantrim",
+   "NSC-759273",
+   "Polymixin e sulfate",
+   "Polymixin e sulphate",
+   "Polymyxin e",
+   "Sogecoli",
+   "colimycin"
+  ],
+  "n_raw": 127,
+  "n_kept": 93,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT02918409",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2016-08-26"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 18,
+    "top": [
+     {
+      "nct": "NCT01400750",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2001-08"
+     },
+     {
+      "nct": "NCT01732250",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2013-03"
+     },
+     {
+      "nct": "NCT06440304",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2025-01-30"
+     },
+     {
+      "nct": "NCT07004049",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2025-04-21"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT07004049",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2025-04-21"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03894046",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2019-09-05"
+     }
+    ]
+   }
+  }
+ },
+ "row": 52
+}

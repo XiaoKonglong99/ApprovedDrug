@@ -1,0 +1,72 @@
+{
+ "name": "Ciaftalan",
+ "chembl": "CHEMBL262101",
+ "dc": [],
+ "preferred": "CIAFTALAN",
+ "aliases": [
+  [
+   "Ciaftalan",
+   "table_name"
+  ],
+  [
+   "Phthalocyanine",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Ciaftalan",
+   "Phthalocyanine"
+  ],
+  "n_raw": 5,
+  "n_kept": 5,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT00103246",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2004-09"
+     },
+     {
+      "nct": "NCT01800838",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2013-04"
+     },
+     {
+      "nct": "NCT00023790",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2001-08"
+     }
+    ]
+   }
+  }
+ },
+ "row": 46
+}

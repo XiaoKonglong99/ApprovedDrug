@@ -1,0 +1,23 @@
+{
+ "row": 193,
+ "name": "Polymyxin B",
+ "cells": {
+  "NMPA": {
+   "value": "Approved",
+   "source": "注射用硫酸多黏菌素B (50万单位), 上海上药第一生化药业, re-registration approval Jan 2017; sole domestic maker until an import generic was approved 2025-04-14 (Shanghai SAMR penalty decision, scjgj.sh.gov.cn)",
+   "note": "confirmed approved; no first-approval year found (pre-2003 registration). NCT07004049 (Ph4, China) also present"
+  },
+  "PMDA": {
+   "value": "Approved",
+   "source": "PMDA package insert 672212_6126001F2042 ポリミキシンB硫酸塩錠100万単位「ファイザー」, approval no. 30500AMX00163 (2023 re-approval for name change), launched 1987-12; KEGG D01066 Polymixin B sulfate (JP19)",
+   "note": "confirmed approved. Kept 'Approved' because the 1987 launch is for the current tablet only and older polymyxin B products may have existed in Japan"
+  },
+  "ANVISA": {
+   "value": "2000",
+   "source": "Brazil: Sulfato de polimixina B 500.000 UI injectable generic (Eurofarma, Lei 9.787/1999) and Polixil B (Mylan/Viatris) leaflets; NCT03725267 (Ph2, Brazil) is a melatonin trial",
+   "note": "approval confirmed, but the year 2000 is unconfirmed: no ANVISA registration number or date could be reached online, so the table value was kept"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

@@ -1,0 +1,23 @@
+{
+ "row": 276,
+ "name": "Zidesamtinib",
+ "cells": {
+  "EMA": {
+   "value": "Stage 1/2",
+   "source": "ARROS-1 NCT05118789 = EudraCT 2021-002477-26 = CTIS 2024-511793-71-00 (Phase 1/2 integrated; BE, DE, ES, FR, IT, NL). No EPAR in EMA medicines list (Dec 2026).",
+   "note": "Stage 2 -> Stage 1/2: only EU trial is the integrated Phase 1/2 ARROS-1; no standalone Phase 2/3 found."
+  },
+  "EU_National": {
+   "value": "Stage 1/2",
+   "source": "ARROS-1 NCT05118789 = EudraCT 2021-002477-26 = CTIS 2024-511793-71-00 (Phase 1/2; EU sites). https://clinicaltrials.gov/study/NCT05118789",
+   "note": "Stage 2 -> Stage 1/2: same reason as EMA."
+  },
+  "PMDA": {
+   "value": "Stage 1/2",
+   "source": "ARROS-1 NCT05118789 Phase 1/2, 7 sites in Japan. https://clinicaltrials.gov/study/NCT05118789",
+   "note": "Stage 2 -> Stage 1/2: no other Japan trial found."
+  }
+ },
+ "note": "FDA 2026 cross-checked: Drugs@FDA NDA220185 JIDEYTRO (Nuvalent), approved 2026-07-22.",
+ "checked": "2026-12-02"
+}

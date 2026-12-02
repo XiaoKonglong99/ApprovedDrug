@@ -1,0 +1,1847 @@
+{
+ "name": "Everolimus",
+ "chembl": "CHEMBL1908360",
+ "dc": [
+  {
+   "id": "1118",
+   "name": "everolimus",
+   "fda_date": "2009-03-30",
+   "ema_date": "2011-09-02",
+   "pmda_date": "2019-08-22",
+   "cfda_date": "",
+   "matched": "everolimus"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Everolimus",
+   "table_name"
+  ],
+  [
+   "40-o-(2-hydroxyethyl)-rapamycin",
+   "chembl"
+  ],
+  [
+   "42-o-(2-hydroxyethyl)rapamycin",
+   "chembl"
+  ],
+  [
+   "Afinitor",
+   "chembl"
+  ],
+  [
+   "Afinitor disperz",
+   "chembl"
+  ],
+  [
+   "Certican",
+   "chembl"
+  ],
+  [
+   "RAD 666",
+   "chembl"
+  ],
+  [
+   "RAD-001",
+   "chembl"
+  ],
+  [
+   "RAD001",
+   "chembl"
+  ],
+  [
+   "Rapamycin, 42-o-(2-hydroxyethyl)-",
+   "chembl"
+  ],
+  [
+   "SDZ-RAD",
+   "chembl"
+  ],
+  [
+   "Votubia",
+   "chembl"
+  ],
+  [
+   "Zortress",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "2009",
+  "EMA": "2009",
+  "EU_National": "2004",
+  "NMPA": "2015",
+  "PMDA": "2007",
+  "ANVISA": "2004"
+ },
+ "fda": [
+  {
+   "appl": "ANDA206133",
+   "brand": "EVEROLIMUS",
+   "ap": "20180412",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "NDA203985",
+   "brand": "AFINITOR DISPERZ",
+   "ap": "20120829",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA207934",
+   "brand": "EVEROLIMUS",
+   "ap": "20191209",
+   "status": "Discontinued",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA205432",
+   "brand": "EVEROLIMUS",
+   "ap": "20210520",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA216140",
+   "brand": "EVEROLIMUS",
+   "ap": "20250409",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA219464",
+   "brand": "EVEROLIMUS",
+   "ap": "20260630",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA210130",
+   "brand": "EVEROLIMUS",
+   "ap": "20190419",
+   "status": "Discontinued",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "NDA021560",
+   "brand": "ZORTRESS",
+   "ap": "20100420",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA214138",
+   "brand": "EVEROLIMUS",
+   "ap": "20211126",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA207486",
+   "brand": "EVEROLIMUS",
+   "ap": "20200608",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA219955",
+   "brand": "EVEROLIMUS",
+   "ap": "20251030",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA205426",
+   "brand": "EVEROLIMUS",
+   "ap": "20210305",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA212936",
+   "brand": "EVEROLIMUS",
+   "ap": "20200608",
+   "status": "Discontinued",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA214182",
+   "brand": "EVEROLIMUS",
+   "ap": "20210211",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA219533",
+   "brand": "EVEROLIMUS",
+   "ap": "20260225",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA220597",
+   "brand": "EVEROLIMUS",
+   "ap": "20260921",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA205775",
+   "brand": "EVEROLIMUS",
+   "ap": "20211018",
+   "status": "Discontinued",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA217216",
+   "brand": "EVEROLIMUS",
+   "ap": "20260109",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA217640",
+   "brand": "EVEROLIMUS",
+   "ap": "20250128",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "NDA022334",
+   "brand": "AFINITOR",
+   "ap": "20090330",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA210050",
+   "brand": "EVEROLIMUS",
+   "ap": "20191209",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA218488",
+   "brand": "EVEROLIMUS",
+   "ap": "20260512",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  },
+  {
+   "appl": "ANDA218863",
+   "brand": "EVEROLIMUS",
+   "ap": "20250110",
+   "status": "Prescription",
+   "ingredient": "EVEROLIMUS",
+   "matched": "everolimus"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Afinitor",
+   "no": "EMEA/H/C/001038",
+   "status": "Authorised",
+   "ec_date": "20/11/2025",
+   "ma_date": "02/08/2009",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/afinitor",
+   "opinion": "",
+   "matched": "everolimus"
+  },
+  {
+   "name": "Votubia",
+   "no": "EMEA/H/C/002311",
+   "status": "Authorised",
+   "ec_date": "20/11/2025",
+   "ma_date": "02/09/2011",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/votubia",
+   "opinion": "",
+   "matched": "everolimus"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Everolimus",
+   "EU_National": "2004",
+   "FR_year": "2004",
+   "ES_year": "2004",
+   "A57_countries": "Austria; Belgium; Bulgaria; Croatia; Cyprus; Czech Republic; Denmark; Estonia; Finland; France; Germany; Greece; Hungary; Iceland; Ireland; Italy; Latvia; Liechtenstein; Lithuania; Luxembourg; Malta; Netherlands; Norway; Poland; Portugal; Romania; Slovakia; Slovenia; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "60223417",
+   "name": "VOTUBIA 5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "02/09/2011",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "60298932",
+   "name": "CERTICAN 0,75 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "15/04/2004",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "60658711",
+   "name": "CERTICAN 0,5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "15/04/2004",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "60795076",
+   "name": "EVEROLIMUS HCS 2,5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "10/08/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "61063232",
+   "name": "VOTUBIA 2,5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "02/09/2011",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "61503742",
+   "name": "EVEROLIMUS BIOGARAN 10 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "03/07/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "61601738",
+   "name": "EVEROLIMUS ZENTIVA 2,5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "09/07/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "61907012",
+   "name": "EVEROLIMUS ARROW 5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "03/07/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "62142469",
+   "name": "AFINITOR 2,5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "18/12/2012",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "62437640",
+   "name": "EVEROLIMUS EG 5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "29/05/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "62460176",
+   "name": "EVEROLIMUS ZENTIVA 10 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "09/07/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "62507754",
+   "name": "CERTICAN 1,0 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "21/11/2017",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "62601043",
+   "name": "VOTUBIA 5 mg, comprimé dispersible",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "15/11/2013",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "62654074",
+   "name": "CERTICAN 0,25 mg, comprimé dispersible",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "15/04/2004",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "62849957",
+   "name": "EVEROLIMUS TEVA 5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "07/12/2017",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "62978311",
+   "name": "EVEROLIMUS VIATRIS 5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "29/06/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "63177804",
+   "name": "CERTICAN 0,1 mg, comprimé dipersible",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "15/04/2004",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "63197924",
+   "name": "EVEROLIMUS HCS 10 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "10/08/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "63398304",
+   "name": "EVEROLIMUS VIATRIS 10 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "29/06/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "63445939",
+   "name": "EVEROLIMUS BIOGARAN 2,5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "03/07/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "63578583",
+   "name": "EVEROLIMUS SANDOZ 5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "01/02/2019",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "63871604",
+   "name": "EVEROLIMUS TEVA 2,5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "07/12/2017",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "64201368",
+   "name": "AFINITOR 10 mg, comprimés",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "03/08/2009",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "64299095",
+   "name": "CERTICAN 0,25 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "15/04/2004",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "64444441",
+   "name": "EVEROLIMUS SANDOZ 10 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "01/02/2019",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "64945242",
+   "name": "VOTUBIA 3 mg, comprimé dispersible",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "15/11/2013",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "65218477",
+   "name": "EVEROLIMUS HCS 5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "10/08/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "65419708",
+   "name": "EVEROLIMUS ARROW 2,5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "03/07/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "65605189",
+   "name": "EVEROLIMUS ZENTIVA 5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "09/07/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "66163507",
+   "name": "EVEROLIMUS TEVA 10 mg comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "07/12/2017",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "66246173",
+   "name": "EVEROLIMUS ARROW 10 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "03/07/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "66520037",
+   "name": "VOTUBIA 10 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "02/09/2011",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "66603725",
+   "name": "EVEROLIMUS EG 2,5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "29/05/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "66873927",
+   "name": "EVEROLIMUS VIATRIS 2,5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "29/06/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "67298970",
+   "name": "EVEROLIMUS SANDOZ 2,5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "01/02/2019",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "67489178",
+   "name": "EVEROLIMUS EG 10 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "29/05/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "69772164",
+   "name": "EVEROLIMUS BIOGARAN 5 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "03/07/2018",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "69793977",
+   "name": "VOTUBIA 2 mg, comprimé dispersible",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "15/11/2013",
+   "matched": "everolimus"
+  },
+  {
+   "cis": "69867865",
+   "name": "AFINITOR 5 mg, comprimés",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "03/08/2009",
+   "matched": "everolimus"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "09538004",
+   "name": "AFINITOR 10 MG COMPRIMIDOS",
+   "aut": "2009-09-17",
+   "ema": true,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "09538001",
+   "name": "AFINITOR 5 MG COMPRIMIDOS",
+   "aut": "2009-09-17",
+   "ema": true,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "66009",
+   "name": "CERTICAN 0,1 mg COMPRIMIDOS DISPERSABLES",
+   "aut": "2004-03-30",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "66001",
+   "name": "CERTICAN 0,25 mg COMPRIMIDOS",
+   "aut": "2004-03-29",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "66002",
+   "name": "CERTICAN 0,25 mg COMPRIMIDOS DISPERSABLES",
+   "aut": "2004-03-29",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "66006",
+   "name": "CERTICAN 0,5 mg COMPRIMIDOS",
+   "aut": "2004-03-31",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "66007",
+   "name": "CERTICAN 0,75 mg COMPRIMIDOS",
+   "aut": "2004-03-31",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "66008",
+   "name": "CERTICAN 1 mg COMPRIMIDOS",
+   "aut": "2004-03-31",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "84202",
+   "name": "EVEROLIMUS AVALON 10 MG COMPRIMIDOS EFG",
+   "aut": "2019-06-11",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "84203",
+   "name": "EVEROLIMUS AVALON 2,5 MG COMPRIMIDOS EFG",
+   "aut": "2019-06-11",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "84204",
+   "name": "EVEROLIMUS AVALON 5 MG COMPRIMIDOS EFG",
+   "aut": "2019-06-11",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83424",
+   "name": "EVEROLIMUS DR. REDDYS 2,5 MG COMPRIMIDOS EFG",
+   "aut": "2018-09-19",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83425",
+   "name": "EVEROLIMUS DR. REDDYS 5 MG COMPRIMIDOS EFG",
+   "aut": "2018-09-19",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83145",
+   "name": "EVEROLIMUS STADA 10 MG COMPRIMIDOS EFG",
+   "aut": "2018-07-19",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83147",
+   "name": "EVEROLIMUS STADA 5 MG COMPRIMIDOS EFG",
+   "aut": "2018-07-19",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "111710006",
+   "name": "VOTUBIA 10 MG COMPRIMIDOS",
+   "aut": "2013-04-26",
+   "ema": true,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "111710010",
+   "name": "VOTUBIA 2 MG COMPRIMIDOS DISPERSABLES",
+   "aut": "2014-04-10",
+   "ema": true,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "11710002",
+   "name": "VOTUBIA 2,5 MG COMPRIMIDOS",
+   "aut": "2011-09-28",
+   "ema": true,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "111710012",
+   "name": "VOTUBIA 3 MG COMPRIMIDOS DISPERSABLES",
+   "aut": "2014-04-10",
+   "ema": true,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "11710004",
+   "name": "VOTUBIA 5 MG COMPRIMIDOS",
+   "aut": "2011-09-28",
+   "ema": true,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "111710014",
+   "name": "VOTUBIA 5 MG COMPRIMIDOS DISPERSABLES",
+   "aut": "2014-04-10",
+   "ema": true,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83597",
+   "name": "ADEROLIO 0,25 MG COMPRIMIDOS EFG",
+   "aut": "2018-11-19",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "88846",
+   "name": "ADEROLIO 0,25 MG COMPRIMIDOS EFG",
+   "aut": "2023-05-22",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "88847",
+   "name": "ADEROLIO 0,5 MG COMPRIMIDOS EFG",
+   "aut": "2023-05-22",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83598",
+   "name": "ADEROLIO 0,50 MG COMPRIMIDOS EFG",
+   "aut": "2018-11-19",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83599",
+   "name": "ADEROLIO 0,75 MG COMPRIMIDOS EFG",
+   "aut": "2018-11-19",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "88848",
+   "name": "ADEROLIO 0,75 MG COMPRIMIDOS EFG",
+   "aut": "2023-05-22",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83600",
+   "name": "ADEROLIO 1 MG COMPRIMIDOS EFG",
+   "aut": "2018-11-19",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "88849",
+   "name": "ADEROLIO 1 MG COMPRIMIDOS EFG",
+   "aut": "2023-05-22",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83447",
+   "name": "EVEROLIMUS ACCORD 10 MG COMPRIMIDOS EFG",
+   "aut": "2018-10-24",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83445",
+   "name": "EVEROLIMUS ACCORD 2,5 MG COMPRIMIDOS EFG",
+   "aut": "2018-10-24",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83446",
+   "name": "EVEROLIMUS ACCORD 5 MG COMPRIMIDOS EFG",
+   "aut": "2018-10-24",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "86608",
+   "name": "EVEROLIMUS BIOCON 10 MG COMPRIMIDOS EFG",
+   "aut": "2022-03-03",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "86609",
+   "name": "EVEROLIMUS BIOCON 2,5 MG COMPRIMIDOS EFG",
+   "aut": "2022-03-03",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "86610",
+   "name": "EVEROLIMUS BIOCON 5 MG COMPRIMIDOS EFG",
+   "aut": "2022-03-03",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83423",
+   "name": "EVEROLIMUS DR. REDDYS 10 MG COMPRIMIDOS EFG",
+   "aut": "2018-09-19",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83479",
+   "name": "EVEROLIMUS ETHYPHARM 10 MG COMPRIMIDOS EFG",
+   "aut": "2019-09-19",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83478",
+   "name": "EVEROLIMUS ETHYPHARM 2,5 MG COMPRIMIDOS EFG",
+   "aut": "2019-09-19",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83480",
+   "name": "EVEROLIMUS ETHYPHARM 5 MG COMPRIMIDOS EFG",
+   "aut": "2019-09-19",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83919",
+   "name": "EVEROLIMUS SANDOZ 10 MG COMPRIMIDOS EFG",
+   "aut": "2019-03-13",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83922",
+   "name": "EVEROLIMUS SANDOZ 5 MG COMPRIMIDOS EFG",
+   "aut": "2019-03-13",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83146",
+   "name": "EVEROLIMUS STADA 2,5 MG COMPRIMIDOS EFG",
+   "aut": "2018-07-19",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "85345",
+   "name": "EVEROLIMUS SWANPOND INVESTMENTS 10 MG COMPRIMIDOS EFG",
+   "aut": "2020-08-10",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "85346",
+   "name": "EVEROLIMUS SWANPOND INVESTMENTS 5 MG COMPRIMIDOS EFG",
+   "aut": "2020-08-10",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83528",
+   "name": "EVEROLIMUS TAD 10 MG COMPRIMIDOS EFG",
+   "aut": "2018-10-19",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83526",
+   "name": "EVEROLIMUS TAD 2,5 MG COMPRIMIDOS EFG",
+   "aut": "2018-10-19",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83527",
+   "name": "EVEROLIMUS TAD 5 MG COMPRIMIDOS EFG",
+   "aut": "2018-10-19",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "84199",
+   "name": "EVEROLIMUS TAMARANG 10 MG COMPRIMIDOS EFG",
+   "aut": "2019-06-11",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "84200",
+   "name": "EVEROLIMUS TAMARANG 2,5 MG COMPRIMIDOS EFG",
+   "aut": "2019-06-11",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "84201",
+   "name": "EVEROLIMUS TAMARANG 5 MG COMPRIMIDOS EFG",
+   "aut": "2019-06-11",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83395",
+   "name": "EVEROLIMUS TILLOMED 10 MG COMPRIMIDOS EFG",
+   "aut": "2019-04-24",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83393",
+   "name": "EVEROLIMUS TILLOMED 2,5 MG COMPRIMIDOS EFG",
+   "aut": "2019-04-24",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83394",
+   "name": "EVEROLIMUS TILLOMED 5 MG COMPRIMIDOS EFG",
+   "aut": "2019-04-24",
+   "ema": false,
+   "comerc": false,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83503",
+   "name": "EVEROLIMUS VIATRIS 10 MG COMPRIMIDOS EFG",
+   "aut": "2020-01-09",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  },
+  {
+   "nreg": "83502",
+   "name": "EVEROLIMUS VIATRIS 5 MG COMPRIMIDOS EFG",
+   "aut": "2020-01-09",
+   "ema": false,
+   "comerc": true,
+   "matched": "everolimus"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "H20171145",
+   "zh": "依维莫司片",
+   "en": "Everolimus Tablets",
+   "brand": "Afinitor",
+   "date": "2017-09-12",
+   "maker": "Novartis Pharma Schweiz AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "片剂",
+   "matched": "everolimus"
+  },
+  {
+   "no": "H20171146",
+   "zh": "依维莫司片",
+   "en": "Everolimus Tablets",
+   "brand": "Afinitor",
+   "date": "2017-09-12",
+   "maker": "Novartis Pharma Schweiz AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "片剂",
+   "matched": "everolimus"
+  },
+  {
+   "no": "H20150093",
+   "zh": "依维莫司片",
+   "en": "Everolimus Tablets",
+   "brand": "Afinitor",
+   "date": "2018-12-05",
+   "maker": "Novartis Pharma Schweiz AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "片剂",
+   "matched": "everolimus"
+  }
+ ],
+ "nmpa_n": 3,
+ "nmpa_zh": [
+  "依维莫司"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D02714",
+   "name": "Everolimus (JAN/USAN/INN)",
+   "matched": "everolimus"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "100680959",
+   "name": "CERTICAN",
+   "date": "09/02/2004",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "100680959",
+   "name": "CERTICAN",
+   "date": "09/02/2004",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "100680959",
+   "name": "CERTICAN",
+   "date": "09/02/2004",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "100680959",
+   "name": "CERTICAN",
+   "date": "09/02/2004",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "100680959",
+   "name": "CERTICAN",
+   "date": "09/02/2004",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "100680959",
+   "name": "CERTICAN",
+   "date": "09/02/2004",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "100681065",
+   "name": "AFINITOR",
+   "date": "22/06/2009",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "100681065",
+   "name": "AFINITOR",
+   "date": "22/06/2009",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "100681065",
+   "name": "AFINITOR",
+   "date": "22/06/2009",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "110390169",
+   "name": "EVEROLIMO",
+   "date": "05/05/2014",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "110390169",
+   "name": "EVEROLIMO",
+   "date": "05/05/2014",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "110390169",
+   "name": "EVEROLIMO",
+   "date": "05/05/2014",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "110390169",
+   "name": "EVEROLIMO",
+   "date": "05/05/2014",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "110390169",
+   "name": "EVEROLIMO",
+   "date": "05/05/2014",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "110390169",
+   "name": "EVEROLIMO",
+   "date": "05/05/2014",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "100330198",
+   "name": "OSYS",
+   "date": "26/12/2016",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "100330198",
+   "name": "OSYS",
+   "date": "26/12/2016",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "100330198",
+   "name": "OSYS",
+   "date": "26/12/2016",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610002",
+   "name": "EVEROLIMO",
+   "date": "23/07/2018",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610002",
+   "name": "EVEROLIMO",
+   "date": "23/07/2018",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610002",
+   "name": "EVEROLIMO",
+   "date": "23/07/2018",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610002",
+   "name": "EVEROLIMO",
+   "date": "23/07/2018",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610002",
+   "name": "EVEROLIMO",
+   "date": "23/07/2018",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610002",
+   "name": "EVEROLIMO",
+   "date": "23/07/2018",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610002",
+   "name": "EVEROLIMO",
+   "date": "23/07/2018",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610002",
+   "name": "EVEROLIMO",
+   "date": "23/07/2018",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610002",
+   "name": "EVEROLIMO",
+   "date": "23/07/2018",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610002",
+   "name": "EVEROLIMO",
+   "date": "23/07/2018",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610002",
+   "name": "EVEROLIMO",
+   "date": "23/07/2018",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610002",
+   "name": "EVEROLIMO",
+   "date": "23/07/2018",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610004",
+   "name": "EXHER",
+   "date": "09/03/2020",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610004",
+   "name": "EXHER",
+   "date": "09/03/2020",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610004",
+   "name": "EXHER",
+   "date": "09/03/2020",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610004",
+   "name": "EXHER",
+   "date": "09/03/2020",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610004",
+   "name": "EXHER",
+   "date": "09/03/2020",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610004",
+   "name": "EXHER",
+   "date": "09/03/2020",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610004",
+   "name": "EXHER",
+   "date": "09/03/2020",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "182610004",
+   "name": "EXHER",
+   "date": "09/03/2020",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "100470642",
+   "name": "ROMUFY",
+   "date": "02/08/2021",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTD",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "100470642",
+   "name": "ROMUFY",
+   "date": "02/08/2021",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTD",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "100470642",
+   "name": "ROMUFY",
+   "date": "02/08/2021",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTD",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "112060026",
+   "name": "EVEROLIMO",
+   "date": "26/12/2022",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "24365710000183 - UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "110630162",
+   "name": "EVEROLIMO",
+   "date": "26/12/2022",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "33781055000135 - FUNDAÇÃO OSWALDO CRUZ",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "110630162",
+   "name": "EVEROLIMO",
+   "date": "26/12/2022",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "33781055000135 - FUNDAÇÃO OSWALDO CRUZ",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "112060026",
+   "name": "EVEROLIMO",
+   "date": "26/12/2022",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "24365710000183 - UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "112060026",
+   "name": "EVEROLIMO",
+   "date": "26/12/2022",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "24365710000183 - UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "112060026",
+   "name": "EVEROLIMO",
+   "date": "26/12/2022",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "24365710000183 - UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "112060026",
+   "name": "EVEROLIMO",
+   "date": "26/12/2022",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "24365710000183 - UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "112060026",
+   "name": "EVEROLIMO",
+   "date": "26/12/2022",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "24365710000183 - UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "102351418",
+   "name": "EVEROLIMO",
+   "date": "28/11/2022",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "110630162",
+   "name": "EVEROLIMO",
+   "date": "26/12/2022",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "33781055000135 - FUNDAÇÃO OSWALDO CRUZ",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "110630162",
+   "name": "EVEROLIMO",
+   "date": "26/12/2022",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "33781055000135 - FUNDAÇÃO OSWALDO CRUZ",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "112060026",
+   "name": "EVEROLIMO",
+   "date": "26/12/2022",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "24365710000183 - UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "102351418",
+   "name": "EVEROLIMO",
+   "date": "28/11/2022",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "110630162",
+   "name": "EVEROLIMO",
+   "date": "26/12/2022",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "33781055000135 - FUNDAÇÃO OSWALDO CRUZ",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "110630162",
+   "name": "EVEROLIMO",
+   "date": "26/12/2022",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "33781055000135 - FUNDAÇÃO OSWALDO CRUZ",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "102351418",
+   "name": "EVEROLIMO",
+   "date": "28/11/2022",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "102351418",
+   "name": "EVEROLIMO",
+   "date": "28/11/2022",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "110630162",
+   "name": "EVEROLIMO",
+   "date": "26/12/2022",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "33781055000135 - FUNDAÇÃO OSWALDO CRUZ",
+   "ingredient": "everolimo"
+  },
+  {
+   "reg": "102351418",
+   "name": "EVEROLIMO",
+   "date": "28/11/2022",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "everolimo"
+  }
+ ],
+ "anvisa_n": 99,
+ "trials": {
+  "terms": [
+   "Everolimus",
+   "Afinitor",
+   "Afinitor disperz",
+   "Certican",
+   "RAD 666",
+   "RAD-001",
+   "RAD001",
+   "SDZ-RAD",
+   "Votubia",
+   "Zortress"
+  ],
+  "n_raw": 1229,
+  "n_kept": 1026,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 425,
+    "top": [
+     {
+      "nct": "NCT00911976",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-05"
+     },
+     {
+      "nct": "NCT01106534",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-08"
+     },
+     {
+      "nct": "NCT01012869",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-11"
+     },
+     {
+      "nct": "NCT01624948",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2012-09"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 302,
+    "top": [
+     {
+      "nct": "NCT00443937",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-01"
+     },
+     {
+      "nct": "NCT00170859",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-08"
+     },
+     {
+      "nct": "NCT00160966",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-09"
+     },
+     {
+      "nct": "NCT00154310",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2005-06"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 59,
+    "top": [
+     {
+      "nct": "NCT00402272",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2006-11"
+     },
+     {
+      "nct": "NCT01178268",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2010-08"
+     },
+     {
+      "nct": "NCT02842749",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2016-03-14"
+     },
+     {
+      "nct": "NCT03525834",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2018-11-09"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 4",
+    "n_trials": 35,
+    "top": [
+     {
+      "nct": "NCT01035450",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2010-02"
+     },
+     {
+      "nct": "NCT01303640",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-05"
+     },
+     {
+      "nct": "NCT01950819",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2013-12-03"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 44,
+    "top": [
+     {
+      "nct": "NCT01239472",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-01"
+     },
+     {
+      "nct": "NCT01354301",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-05"
+     },
+     {
+      "nct": "NCT01469884",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-11"
+     },
+     {
+      "nct": "NCT01653041",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2012-08"
+     }
+    ]
+   }
+  }
+ },
+ "row": 91
+}

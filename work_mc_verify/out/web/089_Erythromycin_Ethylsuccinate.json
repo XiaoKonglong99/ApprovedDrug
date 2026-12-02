@@ -1,0 +1,13 @@
+{
+ "row": 89,
+ "name": "Erythromycin Ethylsuccinate",
+ "checked": "2026-12-02",
+ "cells": {
+  "NMPA": {
+   "value": "Approved",
+   "source": "NMPA 药品数据库: 国药准字H53020908 / H53020907 琥乙红霉素片 (云南省曲靖药业有限公司, record 2015-05-28); ~385 domestic 琥乙红霉素 records (tablets, granules); ChP monograph. https://www.nmpa.gov.cn/datasearch/",
+   "note": "NA -> Approved: many 国药准字 approvals; H5302xxxx numbers derive from pre-2002 provincial approvals, no reliable first year"
+  }
+ },
+ "note": ""
+}

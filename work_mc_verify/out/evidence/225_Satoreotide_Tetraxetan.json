@@ -1,0 +1,99 @@
+{
+ "name": "Satoreotide Tetraxetan",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Satoreotide Tetraxetan",
+   "table_name"
+  ],
+  [
+   "DOTA-JR-11",
+   "mc_rescue"
+  ],
+  [
+   "Dota satoreotide",
+   "mc_rescue"
+  ],
+  [
+   "Satoreotida tetraxetan",
+   "mc_rescue"
+  ],
+  [
+   "Satoreotide dota",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1/2",
+  "EMA": "Stage 1/2",
+  "EU_National": "Stage 1/2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Satoreotide Tetraxetan",
+   "DOTA-JR-11",
+   "Dota satoreotide",
+   "Satoreotida tetraxetan",
+   "Satoreotide dota"
+  ],
+  "n_raw": 5,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1/2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT02592707",
+      "phase": "PHASE1|PHASE2",
+      "status": "TERMINATED",
+      "start": "2017-03-06"
+     },
+     {
+      "nct": "NCT03773133",
+      "phase": "PHASE1|PHASE2",
+      "status": "TERMINATED",
+      "start": "2019-05-14"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1/2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT02592707",
+      "phase": "PHASE1|PHASE2",
+      "status": "TERMINATED",
+      "start": "2017-03-06"
+     },
+     {
+      "nct": "NCT03773133",
+      "phase": "PHASE1|PHASE2",
+      "status": "TERMINATED",
+      "start": "2019-05-14"
+     }
+    ]
+   }
+  }
+ },
+ "row": 225
+}

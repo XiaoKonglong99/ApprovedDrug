@@ -1,0 +1,765 @@
+{
+ "name": "Rifandin",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Rifandin",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Approved",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H62020954",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-06-08",
+   "maker": "兰州佛慈制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H35021565",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-06-09",
+   "maker": "福建华海药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H14023637",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2015-06-15",
+   "maker": "山西仟源医药集团股份有限公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H44024443",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-06-16",
+   "maker": "特一药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H44024216",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-06-18",
+   "maker": "广东邦民制药厂有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H23022528",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-06-30",
+   "maker": "哈药集团制药总厂",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H42022551",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-06-30",
+   "maker": "湖北民康制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H34023726",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-07-07",
+   "maker": "上海宝龙安庆药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H36022311",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-07-07",
+   "maker": "江西海尔思药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H34022174",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-07-16",
+   "maker": "安徽国森药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H36022197",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-07-17",
+   "maker": "江西青春康源制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H23022901",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2015-07-20",
+   "maker": "黑龙江百泰药业有限公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H32026325",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-07-20",
+   "maker": "南通久和药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H34024147",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2015-07-24",
+   "maker": "安徽国正药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H34024150",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-07-27",
+   "maker": "淮南佳盟药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H23022972",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-07-29",
+   "maker": "葵花药业集团(佳木斯)有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H21024066",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-07-30",
+   "maker": "沈阳明华制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H35021173",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2015-07-31",
+   "maker": "福州海王福药制药有限公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H35021489",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2015-07-31",
+   "maker": "福建中合医药股份有限公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H62020960",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-08-05",
+   "maker": "甘肃成纪生物药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H32026067",
+   "zh": "利福定片",
+   "en": "Rifandin Tablets",
+   "date": "2015-08-10",
+   "maker": "江苏正大清江制药有限公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H45021032",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-08-12",
+   "maker": "桂林南药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H45021112",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-08-13",
+   "maker": "广西南宁百会药业集团有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H52020535",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-08-14",
+   "maker": "贵州大华制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H61022701",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-08-14",
+   "maker": "陕西新丰禾制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H21022770",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2015-08-15",
+   "maker": "锦州九洋药业有限责任公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H21023364",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-08-15",
+   "maker": "辽宁新高制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H21022796",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-08-15",
+   "maker": "沈阳东新药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H45021065",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2015-08-17",
+   "maker": "广西天天乐药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H51023403",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-08-17",
+   "maker": "成都通德药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H36021912",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-08-18",
+   "maker": "江西天之海药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20073531",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2015-08-21",
+   "maker": "甘肃兰药药业有限公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H32026021",
+   "zh": "利福定片",
+   "en": "Rifandime Tablets",
+   "date": "2015-08-25",
+   "maker": "精华制药集团股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H44024532",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2015-08-27",
+   "maker": "国药集团汕头金石制药有限公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H51023337",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-09-02",
+   "maker": "绵阳一康制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H61022621",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-09-11",
+   "maker": "陕西健民制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H32025573",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-09-15",
+   "maker": "江苏悦兴药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H61022537",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-09-17",
+   "maker": "陕西孙思邈高新制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H42022398",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2015-09-25",
+   "maker": "湖北仁悦药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H61023210",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-09-28",
+   "maker": "西安天一秦昆制药有限责任公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H32025578",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-09-28",
+   "maker": "江苏鹏鹞药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H36022137",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2015-09-30",
+   "maker": "江西和明制药有限公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H13024239",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-09-30",
+   "maker": "河北凯威制药有限责任公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H34024082",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-10-14",
+   "maker": "合肥立方制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H50021671",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-10-19",
+   "maker": "重庆迪康长江制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H36022062",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2015-11-05",
+   "maker": "江西国药有限责任公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H44024462",
+   "zh": "利福定胶囊",
+   "en": "",
+   "date": "2015-11-11",
+   "maker": "广州白云山制药股份有限公司白云山何济公制药厂",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H61022746",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-11-16",
+   "maker": "西安利君制药有限责任公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H65020223",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2015-11-25",
+   "maker": "国药集团新疆制药有限公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H51023442",
+   "zh": "利福定",
+   "en": "Rifamdin",
+   "date": "2015-11-27",
+   "maker": "四川省长征药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H61022806",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-11-27",
+   "maker": "陕西京西药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H11021946",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-11-27",
+   "maker": "北京曙光药业有限责任公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H11022005",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-11-27",
+   "maker": "华润紫竹药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H34023197",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2015-12-09",
+   "maker": "安徽艾珂尔制药有限公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H51023548",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2015-12-21",
+   "maker": "四川奇力制药有限公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H36022007",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-12-24",
+   "maker": "江西恒康药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H51023454",
+   "zh": "利福定",
+   "en": "Rifandine",
+   "date": "2015-12-24",
+   "maker": "成都锦华药业有限责任公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H61022738",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2016-01-04",
+   "maker": "西安迪赛生物药业有限责任公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H32025419",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2016-01-15",
+   "maker": "扬州艾迪制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H61022595",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2016-01-27",
+   "maker": "西安风华药业有限公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H36022163",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2016-02-16",
+   "maker": "江西施美药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H36022088",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2016-02-16",
+   "maker": "江西天施康弋阳制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H36022109",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Cpsules",
+   "date": "2016-04-21",
+   "maker": "江西新赣江药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H36021872",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2016-09-09",
+   "maker": "江西制药有限责任公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H20073346",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2017-02-28",
+   "maker": "辅仁药业集团有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H44024388",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2019-03-22",
+   "maker": "广州白云山制药股份有限公司广州白云山制药总厂",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H41025120",
+   "zh": "利福定片",
+   "en": "Rifandime Tablets",
+   "date": "2019-11-25",
+   "maker": "天方药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H41025121",
+   "zh": "利福定片",
+   "en": "Rifandime Tablets",
+   "date": "2019-11-25",
+   "maker": "天方药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H13023766",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2019-12-11",
+   "maker": "万邦德制药集团有限公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  },
+  {
+   "no": "国药准字H52020874",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2019-12-13",
+   "maker": "贵州盛世龙方制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H22025881",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2020-02-25",
+   "maker": "吉林显锋科技制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H51023455",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2020-02-26",
+   "maker": "成都锦华药业有限责任公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H35021153",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2020-02-27",
+   "maker": "福州屏山制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H14023982",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2020-03-09",
+   "maker": "山西兰花药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H46020524",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2020-03-13",
+   "maker": "海南海灵化学制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H22024548",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2020-03-19",
+   "maker": "通化卫京药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H22026539",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2020-03-23",
+   "maker": "辽源市百康药业有限责任公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H33021970",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2020-03-31",
+   "maker": "浙江医药股份有限公司新昌制药厂",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H44024623",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2020-04-01",
+   "maker": "广东南国药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H44024286",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2020-04-03",
+   "maker": "广州白云山天心制药股份有限公司",
+   "type": "domestic",
+   "matched": "rifandin"
+  }
+ ],
+ "nmpa_n": 130,
+ "nmpa_zh": [
+  "利福定"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Rifandin"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 211
+}

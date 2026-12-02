@@ -1,0 +1,302 @@
+{
+ "name": "Linaclotide",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "4622",
+   "name": "linaclotide",
+   "fda_date": "2012-08-30",
+   "ema_date": "",
+   "pmda_date": "2016-12-19",
+   "cfda_date": "",
+   "matched": "linaclotide"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Linaclotide",
+   "table_name"
+  ],
+  [
+   "ASP-0456",
+   "mc_rescue"
+  ],
+  [
+   "ASP0456",
+   "mc_rescue"
+  ],
+  [
+   "Constella",
+   "mc_rescue"
+  ],
+  [
+   "LINACLOTIDE ACETATE",
+   "mc_rescue"
+  ],
+  [
+   "Linaclotida",
+   "mc_rescue"
+  ],
+  [
+   "Linzess",
+   "mc_rescue"
+  ],
+  [
+   "MD-1100",
+   "mc_rescue"
+  ],
+  [
+   "MD-1100 ACETATE",
+   "mc_rescue"
+  ],
+  [
+   "MD-7246 (DELAYED RELEASE FORMULATION)",
+   "mc_rescue"
+  ],
+  [
+   "MM-416775",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "2012",
+  "EMA": "2012",
+  "EU_National": "Approved",
+  "NMPA": "2019",
+  "PMDA": "2016",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "ANDA211255",
+   "brand": "LINACLOTIDE",
+   "ap": "20260924",
+   "status": "Prescription",
+   "ingredient": "LINACLOTIDE",
+   "matched": "linaclotide"
+  },
+  {
+   "appl": "NDA202811",
+   "brand": "LINZESS",
+   "ap": "20120830",
+   "status": "Prescription",
+   "ingredient": "LINACLOTIDE",
+   "matched": "linaclotide"
+  },
+  {
+   "appl": "ANDA209611",
+   "brand": "LINACLOTIDE",
+   "ap": "20230207",
+   "status": "Discontinued",
+   "ingredient": "LINACLOTIDE",
+   "matched": "linaclotide"
+  },
+  {
+   "appl": "ANDA209564",
+   "brand": "LINACLOTIDE",
+   "ap": "20210209",
+   "status": "Discontinued",
+   "ingredient": "LINACLOTIDE",
+   "matched": "linaclotide"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Constella",
+   "no": "EMEA/H/C/002490",
+   "status": "Authorised",
+   "ec_date": "19/06/2026",
+   "ma_date": "26/11/2012",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/constella",
+   "opinion": "",
+   "matched": "linaclotide"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [],
+ "es": [
+  {
+   "nreg": "112801002",
+   "name": "Constella 290 microgramos capsulas duras",
+   "aut": "2013-03-12",
+   "ema": true,
+   "comerc": true,
+   "matched": "linaclotida"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "H20190002",
+   "zh": "利那洛肽胶囊",
+   "en": "Linaclotide Capsules",
+   "brand": "Linzess",
+   "date": "2019-01-09",
+   "maker": "Ironwood Pharmaceuticals GmbH",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "linaclotide"
+  },
+  {
+   "no": "H20190001",
+   "zh": "利那洛肽胶囊",
+   "en": "Linaclotide Capsules",
+   "brand": "Linzess",
+   "date": "2019-01-09",
+   "maker": "Ironwood Pharmaceuticals GmbH",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "linaclotide"
+  },
+  {
+   "no": "H20191007",
+   "zh": "利那洛肽胶囊",
+   "en": "Linaclotide Capsules",
+   "brand": "Linzess",
+   "date": "2019-03-06",
+   "maker": "Ironwood Pharmaceuticals GmbH",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "linaclotide"
+  },
+  {
+   "no": "国药准字J20200012",
+   "zh": "利那洛肽胶囊",
+   "en": "Linaclotide Capsules",
+   "brand": "－－－－",
+   "date": "2020-05-14",
+   "maker": "Ironwood Pharmaceuticals GmbH",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "linaclotide"
+  }
+ ],
+ "nmpa_n": 4,
+ "nmpa_zh": [
+  "利那洛肽"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D09355",
+   "name": "Linaclotide (JAN/USAN)",
+   "matched": "linaclotide"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Linaclotide",
+   "ASP-0456",
+   "ASP0456",
+   "Constella",
+   "LINACLOTIDE ACETATE",
+   "Linaclotida",
+   "Linzess",
+   "MD-1100",
+   "MD-1100 ACETATE",
+   "MM-416775"
+  ],
+  "n_raw": 61,
+  "n_kept": 57,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 32,
+    "top": [
+     {
+      "nct": "NCT02465385",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2015-02"
+     },
+     {
+      "nct": "NCT03119584",
+      "phase": "PHASE4",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2015-09-01"
+     },
+     {
+      "nct": "NCT02590432",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2015-11-01"
+     },
+     {
+      "nct": "NCT07958054",
+      "phase": "PHASE4",
+      "status": "NOT_YET_RECRUITING",
+      "start": "2026-12-01"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT04026113",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2019-10-01"
+     },
+     {
+      "nct": "NCT04166058",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2019-11-19"
+     },
+     {
+      "nct": "NCT05652205",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2022-12-29"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT05134584",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2021-01-01"
+     },
+     {
+      "nct": "NCT06748638",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2024-09-01"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT02316899",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2014-10-21"
+     },
+     {
+      "nct": "NCT02809105",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2016-06-24"
+     }
+    ]
+   }
+  }
+ },
+ "row": 135
+}

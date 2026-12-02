@@ -1,0 +1,78 @@
+{
+ "name": "Furaprevir",
+ "chembl": "CHEMBL4297647",
+ "dc": [],
+ "preferred": "FURAPREVIR",
+ "aliases": [
+  [
+   "Furaprevir",
+   "table_name"
+  ],
+  [
+   "TG-2349",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Stage 3",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Furaprevir",
+   "TG-2349"
+  ],
+  "n_raw": 7,
+  "n_kept": 7,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT01523990",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2011-10"
+     },
+     {
+      "nct": "NCT02108418",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2014-04"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT04155515",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2019-06-13"
+     }
+    ]
+   }
+  }
+ },
+ "row": 101
+}

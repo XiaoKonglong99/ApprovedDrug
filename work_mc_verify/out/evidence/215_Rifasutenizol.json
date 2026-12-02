@@ -1,0 +1,60 @@
+{
+ "name": "Rifasutenizol",
+ "chembl": "CHEMBL5172403",
+ "dc": [],
+ "preferred": "RIFASUTENIZOL",
+ "aliases": [
+  [
+   "Rifasutenizol",
+   "table_name"
+  ],
+  [
+   "TNP-2198",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Stage 3",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Rifasutenizol",
+   "TNP-2198"
+  ],
+  "n_raw": 7,
+  "n_kept": 7,
+  "regions": {
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 7,
+    "top": [
+     {
+      "nct": "NCT05857163",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-05-18"
+     }
+    ]
+   }
+  }
+ },
+ "row": 215
+}

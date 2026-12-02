@@ -1,0 +1,519 @@
+{
+ "name": "Terlipressin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "2967",
+   "name": "terlipressin",
+   "fda_date": "2022-09-14",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "terlipressin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Terlipressin",
+   "table_name"
+  ],
+  [
+   "Glycylpressin",
+   "mc_rescue"
+  ],
+  [
+   "Glypressin",
+   "mc_rescue"
+  ],
+  [
+   "Terlipresina",
+   "mc_rescue"
+  ],
+  [
+   "Terlipressin acetate",
+   "mc_rescue"
+  ],
+  [
+   "Terlipressine",
+   "mc_rescue"
+  ],
+  [
+   "Terlivaz",
+   "mc_rescue"
+  ],
+  [
+   "Variquel",
+   "mc_rescue"
+  ],
+  [
+   "triglycyl-8-lysine-vasopressin",
+   "drugcentral"
+  ],
+  [
+   "remestyp",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2022",
+  "EMA": "Stage 4",
+  "EU_National": "1987",
+  "NMPA": "2009",
+  "PMDA": "Stage 1/2",
+  "ANVISA": "Approved"
+ },
+ "fda": [
+  {
+   "appl": "NDA022231",
+   "brand": "TERLIVAZ",
+   "ap": "20220914",
+   "status": "Prescription",
+   "ingredient": "TERLIPRESSIN ACETATE",
+   "matched": "terlipressin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "61929560",
+   "name": "GLYPRESSINE 1 mg/5 mL, poudre et solvant pour solution injectable (I.V.)",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "17/12/1987",
+   "matched": "terlipressine"
+  },
+  {
+   "cis": "66180816",
+   "name": "HAEMOPRESSIN 1 mg, poudre et solvant pour solution injectable",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Non commercialisée",
+   "date": "04/08/2009",
+   "matched": "terlipressine"
+  },
+  {
+   "cis": "66180816",
+   "name": "HAEMOPRESSIN 1 mg, poudre et solvant pour solution injectable",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Non commercialisée",
+   "date": "04/08/2009",
+   "matched": "terlipressine"
+  },
+  {
+   "cis": "68819052",
+   "name": "TERLIPRESSINE ALTAN 1 mg/8,5 mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "24/08/2020",
+   "matched": "terlipressine"
+  },
+  {
+   "cis": "68819052",
+   "name": "TERLIPRESSINE ALTAN 1 mg/8,5 mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "24/08/2020",
+   "matched": "terlipressine"
+  },
+  {
+   "cis": "69243168",
+   "name": "ACETATE DE TERLIPRESSINE EVER PHARMA 0,2 mg/ml, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "03/04/2017",
+   "matched": "terlipressine"
+  },
+  {
+   "cis": "69243168",
+   "name": "ACETATE DE TERLIPRESSINE EVER PHARMA 0,2 mg/ml, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "03/04/2017",
+   "matched": "terlipressine"
+  },
+  {
+   "cis": "69541549",
+   "name": "TERLIPRESSINE SUN 1 mg/8,5 mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "17/07/2017",
+   "matched": "terlipressine"
+  },
+  {
+   "cis": "69541549",
+   "name": "TERLIPRESSINE SUN 1 mg/8,5 mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "17/07/2017",
+   "matched": "terlipressine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "72359",
+   "name": "GLYPRESSIN 1 mg SOLUCION INYECTABLE",
+   "aut": "2010-06-07",
+   "ema": false,
+   "comerc": true,
+   "matched": "terlipresina"
+  },
+  {
+   "nreg": "61412",
+   "name": "GLYPRESSIN 1mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE",
+   "aut": "1997-11-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "terlipresina"
+  },
+  {
+   "nreg": "82806",
+   "name": "TERLIPRESINA ACETATO EVER PHARMA 1 MG SOLUCION INYECTABLE",
+   "aut": "2018-01-19",
+   "ema": false,
+   "comerc": true,
+   "matched": "terlipresina"
+  },
+  {
+   "nreg": "82807",
+   "name": "TERLIPRESINA ACETATO EVER PHARMA 2 MG SOLUCION INYECTABLE",
+   "aut": "2018-01-19",
+   "ema": false,
+   "comerc": false,
+   "matched": "terlipresina"
+  },
+  {
+   "nreg": "85432",
+   "name": "TERLIPRESINA ALTAN PHARMA 1 MG SOLUCION INYECTABLE EFG",
+   "aut": "2020-09-23",
+   "ema": false,
+   "comerc": false,
+   "matched": "terlipresina"
+  },
+  {
+   "nreg": "79485",
+   "name": "TERLIPRESINA ALTAN 1 MG SOLUCION INYECTABLE EFG",
+   "aut": "2015-02-18",
+   "ema": false,
+   "comerc": true,
+   "matched": "terlipresina"
+  },
+  {
+   "nreg": "78203",
+   "name": "TERLIPRESINA SUN 1 MG SOLUCION INYECTABLE EFG",
+   "aut": "2013-12-12",
+   "ema": false,
+   "comerc": true,
+   "matched": "terlipresina"
+  },
+  {
+   "nreg": "71539",
+   "name": "VARIQUEL 1 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE EFG",
+   "aut": "2009-10-15",
+   "ema": false,
+   "comerc": false,
+   "matched": "terlipresina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H20090275",
+   "zh": "醋酸特利加压素",
+   "en": "Terlipressin Acetate",
+   "date": "2019-04-03",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "terlipressin"
+  },
+  {
+   "no": "国药准字H20093804",
+   "zh": "注射用特利加压素",
+   "en": "Terlipressin for Injection",
+   "date": "2019-04-03",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "terlipressin"
+  },
+  {
+   "no": "H20140690",
+   "zh": "注射用特利加压素",
+   "en": "Terlipressin for Injection",
+   "brand": "Glypressin",
+   "date": "2019-09-18",
+   "maker": "Ferring GmbH",
+   "country": "德国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "terlipressin"
+  },
+  {
+   "no": "H20150516",
+   "zh": "注射用特利加压素",
+   "en": "Terlipressin for Injection",
+   "brand": "Glypressin",
+   "date": "2019-09-18",
+   "maker": "Ferring GmbH",
+   "country": "德国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "terlipressin"
+  },
+  {
+   "no": "国药准字H20103253",
+   "zh": "注射用特利加压素",
+   "en": "Terlipressin for Injection",
+   "date": "2020-04-15",
+   "maker": "辉凌制药(中国)有限公司",
+   "type": "domestic",
+   "matched": "terlipressin"
+  },
+  {
+   "no": "国药准字H20203202",
+   "zh": "注射用特利加压素",
+   "en": "Terlipressin for Injection",
+   "date": "2020-05-12",
+   "maker": "苏州天马医药集团天吉生物制药有限公司",
+   "type": "domestic",
+   "matched": "terlipressin"
+  },
+  {
+   "no": "国药准字H20203240",
+   "zh": "注射用特利加压素",
+   "en": "Terlipressin for Injection",
+   "date": "2020-06-12",
+   "maker": "南京星银药业集团有限公司",
+   "type": "domestic",
+   "matched": "terlipressin"
+  }
+ ],
+ "nmpa_n": 7,
+ "nmpa_zh": [
+  "醋酸特利加压素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "128760006",
+   "name": "GLYPRESSIN",
+   "date": "02/02/1999",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de terlipressina"
+  },
+  {
+   "reg": "128760006",
+   "name": "GLYPRESSIN",
+   "date": "02/02/1999",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de terlipressina"
+  },
+  {
+   "reg": "128760006",
+   "name": "GLYPRESSIN",
+   "date": "02/02/1999",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de terlipressina"
+  },
+  {
+   "reg": "128760006",
+   "name": "GLYPRESSIN",
+   "date": "02/02/1999",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de terlipressina"
+  },
+  {
+   "reg": "128760006",
+   "name": "GLYPRESSIN",
+   "date": "02/02/1999",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de terlipressina"
+  },
+  {
+   "reg": "128760006",
+   "name": "GLYPRESSIN",
+   "date": "02/02/1999",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de terlipressina"
+  },
+  {
+   "reg": "193570006",
+   "name": "TERGLY",
+   "date": "18/04/2022",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "14665928000108 - VOLPHARMA DISTRIBUIDORA DE PRODUTOS HOSPITA",
+   "ingredient": "acetato de terlipressina"
+  },
+  {
+   "reg": "193570005",
+   "name": "ACETATO DE TERLIPRESSINA",
+   "date": "21/03/2022",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "14665928000108 - VOLPHARMA DISTRIBUIDORA DE PRODUTOS HOSPITA",
+   "ingredient": "acetato de terlipressina"
+  },
+  {
+   "reg": "193570006",
+   "name": "TERGLY",
+   "date": "18/04/2022",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "14665928000108 - VOLPHARMA DISTRIBUIDORA DE PRODUTOS HOSPITA",
+   "ingredient": "acetato de terlipressina"
+  },
+  {
+   "reg": "193570005",
+   "name": "ACETATO DE TERLIPRESSINA",
+   "date": "21/03/2022",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "14665928000108 - VOLPHARMA DISTRIBUIDORA DE PRODUTOS HOSPITA",
+   "ingredient": "acetato de terlipressina"
+  }
+ ],
+ "anvisa_n": 10,
+ "trials": {
+  "terms": [
+   "Terlipressin",
+   "Glycylpressin",
+   "Glypressin",
+   "Terlipresina",
+   "Terlipressin acetate",
+   "Terlipressine",
+   "Terlivaz",
+   "Variquel",
+   "triglycyl-8-lysine-vasopressin",
+   "remestyp"
+  ],
+  "n_raw": 116,
+  "n_kept": 97,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 8,
+    "top": [
+     {
+      "nct": "NCT00089570",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2004-06"
+     },
+     {
+      "nct": "NCT01143246",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2010-10-11"
+     },
+     {
+      "nct": "NCT02770716",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2016-07-13"
+     },
+     {
+      "nct": "NCT04460560",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2020-12-11"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 16,
+    "top": [
+     {
+      "nct": "NCT00287664",
+      "phase": "PHASE4",
+      "status": "SUSPENDED",
+      "start": "2002-02"
+     },
+     {
+      "nct": "NCT01530711",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2012-04"
+     },
+     {
+      "nct": "NCT03336814",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2018-07-27"
+     },
+     {
+      "nct": "NCT04353193",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2020-06"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT02119884",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-02"
+     },
+     {
+      "nct": "NCT04358016",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2018-01-01"
+     },
+     {
+      "nct": "NCT06108362",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2023-10-25"
+     },
+     {
+      "nct": "NCT02489864",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2015-07"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 1/2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT01373606",
+      "phase": "PHASE1|PHASE2",
+      "status": "COMPLETED",
+      "start": "2007-11"
+     }
+    ]
+   }
+  }
+ },
+ "row": 251
+}

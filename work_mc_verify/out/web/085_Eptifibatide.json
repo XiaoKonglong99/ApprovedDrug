@@ -1,0 +1,13 @@
+{
+ "row": 85,
+ "name": "Eptifibatide",
+ "cells": {
+  "EU_National": {
+   "value": "Approved",
+   "source": "AIFA (Italy) AIC 052032 EPTIFIBATIDE ALIDA 0.75 mg/ml and 2 mg/ml, Alida Pharmaceuticals, Procedura Mutuo riconoscimento o Decentrata, Autorizzata; https://drive.aifa.gov.it/farmaci/confezioni.csv",
+   "note": "confirmed (MRP/DCP generic; year not documented). FR/ES list only central Integrilin/Eptifibatide Accord"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

@@ -1,0 +1,87 @@
+{
+ "name": "Valspodar",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Valspodar",
+   "table_name"
+  ],
+  [
+   "Amdray",
+   "mc_rescue"
+  ],
+  [
+   "PSC 833",
+   "mc_rescue"
+  ],
+  [
+   "PSC833",
+   "mc_rescue"
+  ],
+  [
+   "SDZ PSC 833",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Valspodar",
+   "Amdray",
+   "PSC 833",
+   "PSC833",
+   "SDZ PSC 833"
+  ],
+  "n_raw": 13,
+  "n_kept": 13,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 12,
+    "top": [
+     {
+      "nct": "NCT00002878",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "1997-06-30"
+     },
+     {
+      "nct": "NCT00003190",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "1998-01"
+     },
+     {
+      "nct": "NCT00006363",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2000-11"
+     }
+    ]
+   }
+  }
+ },
+ "row": 265
+}

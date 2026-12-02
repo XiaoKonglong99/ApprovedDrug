@@ -1,0 +1,18 @@
+{
+ "row": 141,
+ "name": "Lutetium (177Lu) vipivotide tetraxetan",
+ "cells": {
+  "EU_National": {
+   "value": "Approved",
+   "source": "Only EU MA is central: Pluvicto EPAR EMEA/H/C/005483 (EU/1/22/1703, Dec 2022; AEMPS CIMA nº 1221703001) https://www.ema.europa.eu/en/medicines/human/EPAR/pluvicto; no national MA found",
+   "note": "kept per convention (centrally authorised only, EU_National left as it is); no national MA document exists"
+  },
+  "PMDA": {
+   "value": "2025",
+   "source": "プルヴィクト静注 (Novartis), 承認番号 30700AMX00239000, approved Sept 2025 (PMDA review P20250912001 https://www.pmda.go.jp/drugs/2025/P20250912001/300242000_30700AMX00239_A100_1.pdf), launched 2025-11",
+   "note": "confirmed"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

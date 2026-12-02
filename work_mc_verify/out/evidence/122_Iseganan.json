@@ -1,0 +1,80 @@
+{
+ "name": "Iseganan",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Iseganan",
+   "table_name"
+  ],
+  [
+   "IB-367",
+   "mc_rescue"
+  ],
+  [
+   "IB-367-03",
+   "mc_rescue"
+  ],
+  [
+   "ISEGANAN HYDROCHLORIDE",
+   "mc_rescue"
+  ],
+  [
+   "Iseganan hydrochloride anhydrous",
+   "mc_rescue"
+  ],
+  [
+   "Iseganan hydrochloride hydrate",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Iseganan",
+   "IB-367",
+   "IB-367-03",
+   "ISEGANAN HYDROCHLORIDE",
+   "Iseganan hydrochloride anhydrous",
+   "Iseganan hydrochloride hydrate"
+  ],
+  "n_raw": 2,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT00022373",
+      "phase": "PHASE3",
+      "status": "UNKNOWN",
+      "start": "2000-12"
+     }
+    ]
+   }
+  }
+ },
+ "row": 122
+}

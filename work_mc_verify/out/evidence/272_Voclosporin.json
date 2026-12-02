@@ -1,0 +1,247 @@
+{
+ "name": "Voclosporin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "4366",
+   "name": "voclosporin",
+   "fda_date": "2021-01-22",
+   "ema_date": "2022-09-15",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "voclosporin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Voclosporin",
+   "table_name"
+  ],
+  [
+   "ISA-247",
+   "mc_rescue"
+  ],
+  [
+   "ISA247",
+   "mc_rescue"
+  ],
+  [
+   "ISATX-247",
+   "mc_rescue"
+  ],
+  [
+   "ISATX247",
+   "mc_rescue"
+  ],
+  [
+   "LX-211",
+   "mc_rescue"
+  ],
+  [
+   "LX211",
+   "mc_rescue"
+  ],
+  [
+   "Lupkynis",
+   "mc_rescue"
+  ],
+  [
+   "Voclosporina",
+   "mc_rescue"
+  ],
+  [
+   "Voclosporine",
+   "mc_rescue"
+  ],
+  [
+   "R-1524",
+   "drugcentral"
+  ],
+  [
+   "orelvo",
+   "drugcentral"
+  ],
+  [
+   "trans-R 1524",
+   "drugcentral"
+  ],
+  [
+   "voclera",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2021",
+  "EMA": "2022",
+  "EU_National": "Approved",
+  "NMPA": "Stage 3",
+  "PMDA": "2024",
+  "ANVISA": "Stage 3"
+ },
+ "fda": [
+  {
+   "appl": "NDA213716",
+   "brand": "LUPKYNIS",
+   "ap": "20210122",
+   "status": "Prescription",
+   "ingredient": "VOCLOSPORIN",
+   "matched": "voclosporin"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Lupkynis",
+   "no": "EMEA/H/C/005256",
+   "status": "Authorised",
+   "ec_date": "11/08/2026",
+   "ma_date": "15/09/2022",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lupkynis",
+   "opinion": "",
+   "matched": "voclosporin"
+  },
+  {
+   "name": "Luveniq",
+   "no": "EMEA/H/C/002069",
+   "status": "Application withdrawn",
+   "ec_date": "24/06/2011",
+   "ma_date": "",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/luveniq",
+   "opinion": "",
+   "matched": "voclosporin"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [],
+ "es": [
+  {
+   "nreg": "1221678001",
+   "name": "LUPKYNIS 7,9 MG CAPSULAS BLANDAS",
+   "aut": "2022-09-27",
+   "ema": true,
+   "comerc": true,
+   "matched": "voclosporina"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D09033",
+   "name": "Voclosporin (JAN/USAN/INN)",
+   "matched": "voclosporin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Voclosporin",
+   "ISA-247",
+   "ISA247",
+   "ISATX-247",
+   "ISATX247",
+   "LX-211",
+   "LX211",
+   "Lupkynis",
+   "Voclosporina",
+   "Voclosporine",
+   "R-1524",
+   "orelvo",
+   "trans-R 1524",
+   "voclera"
+  ],
+  "n_raw": 31,
+  "n_kept": 31,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 18,
+    "top": [
+     {
+      "nct": "NCT07225387",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2024-10-01"
+     },
+     {
+      "nct": "NCT07611214",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2026-04-22"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 9,
+    "top": [
+     {
+      "nct": "NCT07760480",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2026-04-23"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT06406205",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2023-12-25"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT03021499",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2017-05-17"
+     },
+     {
+      "nct": "NCT05288855",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2023-10-10"
+     },
+     {
+      "nct": "NCT05962788",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2024-03-28"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT01243983",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-02"
+     },
+     {
+      "nct": "NCT03021499",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2017-05-17"
+     }
+    ]
+   }
+  }
+ },
+ "row": 272
+}

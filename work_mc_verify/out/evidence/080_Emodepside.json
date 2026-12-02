@@ -1,0 +1,90 @@
+{
+ "name": "Emodepside",
+ "chembl": "CHEMBL2104404",
+ "dc": [
+  {
+   "id": "5531",
+   "name": "emodepside",
+   "fda_date": "",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "emodepside"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Emodepside",
+   "table_name"
+  ],
+  [
+   "BAY 44-4400",
+   "chembl"
+  ],
+  [
+   "Emodepsida",
+   "chembl"
+  ],
+  [
+   "Emodepside component of procox",
+   "chembl"
+  ],
+  [
+   "Emodepside component of profender",
+   "chembl"
+  ],
+  [
+   "PF 1022-221",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "Stage 1",
+  "EU_National": "Stage 1",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Emodepside",
+   "BAY 44-4400",
+   "Emodepsida",
+   "Emodepside component of procox",
+   "Emodepside component of profender",
+   "PF 1022-221"
+  ],
+  "n_raw": 11,
+  "n_kept": 11,
+  "regions": {
+   "EMA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT06412926",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2024-05-07"
+     }
+    ]
+   }
+  }
+ },
+ "row": 80
+}

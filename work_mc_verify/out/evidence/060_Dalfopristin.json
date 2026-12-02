@@ -1,0 +1,176 @@
+{
+ "name": "Dalfopristin",
+ "chembl": "CHEMBL1200937",
+ "dc": [
+  {
+   "id": "778",
+   "name": "dalfopristin",
+   "fda_date": "1999-09-21",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "dalfopristin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Dalfopristin",
+   "table_name"
+  ],
+  [
+   "Dalfopristin component of synercid",
+   "chembl"
+  ],
+  [
+   "Dalfopristina",
+   "chembl"
+  ],
+  [
+   "Dalfopristine",
+   "chembl"
+  ],
+  [
+   "RP 54476",
+   "chembl"
+  ],
+  [
+   "dalfopristin mesilate",
+   "drugcentral"
+  ],
+  [
+   "dalfopristin mesylate",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1999",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "Approved",
+  "ANVISA": "2001"
+ },
+ "fda": [
+  {
+   "appl": "NDA050748",
+   "brand": "SYNERCID",
+   "ap": "19990921",
+   "status": "Discontinued",
+   "ingredient": "DALFOPRISTIN",
+   "matched": "dalfopristin"
+  },
+  {
+   "appl": "NDA050747",
+   "brand": "SYNERCID",
+   "ap": "19990921",
+   "status": "Prescription",
+   "ingredient": "DALFOPRISTIN",
+   "matched": "dalfopristin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "113000316",
+   "name": "SYNERCID",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "dalfopristina"
+  },
+  {
+   "reg": "113000316",
+   "name": "SYNERCID",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "dalfopristina"
+  },
+  {
+   "reg": "113000316",
+   "name": "SYNERCID",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "dalfopristina"
+  },
+  {
+   "reg": "113000316",
+   "name": "SYNERCID",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "dalfopristina"
+  },
+  {
+   "reg": "113000316",
+   "name": "SYNERCID",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "dalfopristina"
+  },
+  {
+   "reg": "113000316",
+   "name": "SYNERCID",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "dalfopristina"
+  },
+  {
+   "reg": "113000316",
+   "name": "SYNERCID",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "dalfopristina"
+  }
+ ],
+ "anvisa_n": 7,
+ "trials": {
+  "terms": [
+   "Dalfopristin",
+   "Dalfopristin component of synercid",
+   "Dalfopristina",
+   "Dalfopristine",
+   "RP 54476",
+   "dalfopristin mesilate",
+   "dalfopristin mesylate"
+  ],
+  "n_raw": 2,
+  "n_kept": 1,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 0/1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT02099240",
+      "phase": "EARLY_PHASE1",
+      "status": "TERMINATED",
+      "start": "2014-03-06"
+     }
+    ]
+   }
+  }
+ },
+ "row": 60
+}

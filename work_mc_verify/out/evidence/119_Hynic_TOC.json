@@ -1,0 +1,55 @@
+{
+ "name": "Hynic-TOC",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Hynic-TOC",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "2016",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Hynic-TOC"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "ANVISA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT02691078",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2016-07"
+     }
+    ]
+   }
+  }
+ },
+ "row": 119
+}

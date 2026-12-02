@@ -1,0 +1,173 @@
+{
+ "name": "Vanzacaftor",
+ "chembl": "CHEMBL5314934",
+ "dc": [
+  {
+   "id": "5847",
+   "name": "vanzacaftor",
+   "fda_date": "2024-12-20",
+   "ema_date": "2025-06-30",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "vanzacaftor"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Vanzacaftor",
+   "table_name"
+  ],
+  [
+   "VX-121",
+   "chembl"
+  ],
+  [
+   "Vanzacaftor component of alyftrek",
+   "chembl"
+  ],
+  [
+   "vanzacaftor calcium dihydrate",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2024",
+  "EMA": "2025",
+  "EU_National": "Approved",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA218730",
+   "brand": "ALYFTREK",
+   "ap": "20241220",
+   "status": "Prescription",
+   "ingredient": "VANZACAFTOR CALCIUM",
+   "matched": "vanzacaftor"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Alyftrek",
+   "no": "EMEA/H/C/006382",
+   "status": "Authorised",
+   "ec_date": "23/07/2026",
+   "ma_date": "30/06/2025",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/alyftrek",
+   "opinion": "",
+   "matched": "vanzacaftor"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Vanzacaftor",
+   "EU_National": "Approved",
+   "FR_year": "",
+   "ES_year": "",
+   "A57_countries": "Iceland; Liechtenstein; Norway"
+  }
+ ],
+ "fr": [],
+ "es": [
+  {
+   "nreg": "1251943002",
+   "name": "ALYFTREK 125 MG/50 MG/10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "2025-08-13",
+   "ema": true,
+   "comerc": true,
+   "matched": "vanzacaftor"
+  },
+  {
+   "nreg": "1251943001",
+   "name": "ALYFTREK 50 MG/20 MG/4 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "2025-08-13",
+   "ema": true,
+   "comerc": true,
+   "matched": "vanzacaftor"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Vanzacaftor",
+   "VX-121",
+   "Vanzacaftor component of alyftrek",
+   "vanzacaftor calcium dihydrate"
+  ],
+  "n_raw": 18,
+  "n_kept": 14,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 12,
+    "top": [
+     {
+      "nct": "NCT05033080",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2021-09-14"
+     },
+     {
+      "nct": "NCT05076149",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2021-10-27"
+     },
+     {
+      "nct": "NCT05422222",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2022-06-21"
+     },
+     {
+      "nct": "NCT05444257",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2022-11-08"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 7,
+    "top": [
+     {
+      "nct": "NCT05033080",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2021-09-14"
+     },
+     {
+      "nct": "NCT05076149",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2021-10-27"
+     },
+     {
+      "nct": "NCT05422222",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2022-06-21"
+     },
+     {
+      "nct": "NCT05444257",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2022-11-08"
+     }
+    ]
+   }
+  }
+ },
+ "row": 268
+}

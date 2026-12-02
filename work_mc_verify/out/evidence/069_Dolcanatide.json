@@ -1,0 +1,65 @@
+{
+ "name": "Dolcanatide",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Dolcanatide",
+   "table_name"
+  ],
+  [
+   "Dolcanatida",
+   "mc_rescue"
+  ],
+  [
+   "SP-333",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Dolcanatide",
+   "Dolcanatida",
+   "SP-333"
+  ],
+  "n_raw": 3,
+  "n_kept": 3,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT01983306",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2013-11"
+     }
+    ]
+   }
+  }
+ },
+ "row": 69
+}

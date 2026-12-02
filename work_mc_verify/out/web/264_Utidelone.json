@@ -1,0 +1,23 @@
+{
+ "row": 264,
+ "name": "Utidelone",
+ "checked": "2026-12-02",
+ "cells": {
+  "FDA": {
+   "value": "Stage 2/3",
+   "source": "NCT06841679 Ph2/3 utidelone capsule + fluoropyrimidine/platinum, 1L gastric/GEJ adenocarcinoma (recruiting); sites China + United States (Hialeah, FL). https://clinicaltrials.gov/study/NCT06841679",
+   "note": "Stage 2 -> Stage 2/3: Ph2/3 trial with a US site"
+  },
+  "EMA": {
+   "value": "Stage 1/2",
+   "source": "NCT00337649 Ph1/2 epothilone D (KOS-862, = utidelone, PubChem CID 447865) + trastuzumab, sites Spain (Barcelona, Madrid, Valencia). No utidelone/KOS-862 entry in EU CTR; Ph2 NCT00080509 (Roche NO17352) lists no sites.",
+   "note": "Stage 2 -> Stage 1/2: no EU Ph2 trial found; highest documented EU stage is Ph1/2"
+  },
+  "EU_National": {
+   "value": "Stage 1/2",
+   "source": "NCT00337649 Ph1/2 epothilone D (KOS-862) + trastuzumab, Spain sites. https://clinicaltrials.gov/study/NCT00337649 ; EU CTR search 'utidelone'/'KOS-862': no results",
+   "note": "Stage 2 -> Stage 1/2: same as EMA"
+  }
+ },
+ "note": "PubChem resolves 'utidelone' and 'epothilone D' to the same CID 447865 (C27H41NO5S), so Kosan/Roche KOS-862 (epothilone D) trials count for this row."
+}

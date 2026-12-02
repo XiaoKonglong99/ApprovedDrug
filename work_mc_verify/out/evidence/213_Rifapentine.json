@@ -1,0 +1,293 @@
+{
+ "name": "Rifapentine",
+ "chembl": "CHEMBL1660",
+ "dc": [
+  {
+   "id": "2378",
+   "name": "rifapentine",
+   "fda_date": "1998-06-22",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "rifapentine"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Rifapentine",
+   "table_name"
+  ],
+  [
+   "ANTIBIOTIC DL-473IT",
+   "chembl"
+  ],
+  [
+   "DL-473",
+   "chembl"
+  ],
+  [
+   "KTC-1",
+   "chembl"
+  ],
+  [
+   "MDL 473",
+   "chembl"
+  ],
+  [
+   "Prifitin",
+   "chembl"
+  ],
+  [
+   "Priftin",
+   "chembl"
+  ],
+  [
+   "R-77-3",
+   "chembl"
+  ],
+  [
+   "R-773",
+   "chembl"
+  ],
+  [
+   "Rifapentin",
+   "chembl"
+  ],
+  [
+   "Rifapentina",
+   "chembl"
+  ],
+  [
+   "DL473",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1998",
+  "EMA": "Stage 4",
+  "EU_National": "Stage 4",
+  "NMPA": "2005",
+  "PMDA": "NA",
+  "ANVISA": "Stage 4"
+ },
+ "fda": [
+  {
+   "appl": "NDA021024",
+   "brand": "PRIFTIN",
+   "ap": "19980622",
+   "status": "Prescription",
+   "ingredient": "RIFAPENTINE",
+   "matched": "rifapentine"
+  },
+  {
+   "appl": "ANDA217042",
+   "brand": "RIFAPENTINE",
+   "ap": "20260623",
+   "status": "Prescription",
+   "ingredient": "RIFAPENTINE",
+   "matched": "rifapentine"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H10940212",
+   "zh": "利福喷丁胶囊",
+   "en": "Rifapentin Capsules",
+   "date": "2015-09-16",
+   "maker": "四川省长征药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifapentin"
+  },
+  {
+   "no": "国药准字H10800008",
+   "zh": "利福喷丁",
+   "en": "Rifapentine",
+   "date": "2015-09-16",
+   "maker": "四川省长征药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifapentine"
+  },
+  {
+   "no": "国药准字H10940211",
+   "zh": "利福喷丁胶囊",
+   "en": "Rifapentin Capsules",
+   "date": "2015-09-18",
+   "maker": "四川省长征药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifapentin"
+  },
+  {
+   "no": "国药准字H20120045",
+   "zh": "利福喷丁分散片",
+   "en": "Rifapentin Dispersible Tablets",
+   "date": "2017-03-16",
+   "maker": "山东鲁抗医药股份有限公司",
+   "type": "domestic",
+   "matched": "rifapentin"
+  },
+  {
+   "no": "国药准字H20133047",
+   "zh": "利福喷丁胶囊",
+   "en": "Rifapentine Capsules",
+   "date": "2017-12-12",
+   "maker": "河北爱尔海泰制药有限公司",
+   "type": "domestic",
+   "matched": "rifapentine"
+  },
+  {
+   "no": "国药准字H10840004",
+   "zh": "利福喷丁胶囊",
+   "en": "Rifapentine Capsules",
+   "date": "2019-04-09",
+   "maker": "四川明欣药业有限责任公司",
+   "type": "domestic",
+   "matched": "rifapentine"
+  },
+  {
+   "no": "国药准字H20093872",
+   "zh": "利福喷丁胶囊",
+   "en": "Rifapentine Capsules",
+   "date": "2019-06-21",
+   "maker": "沈阳红旗制药有限公司",
+   "type": "domestic",
+   "matched": "rifapentine"
+  },
+  {
+   "no": "国药准字H10940199",
+   "zh": "利福喷丁胶囊",
+   "en": "",
+   "date": "2019-12-04",
+   "maker": "上海信谊万象药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H10940011",
+   "zh": "利福喷丁胶囊",
+   "en": "Rifapentin Capsules",
+   "date": "2020-07-23",
+   "maker": "无锡福祈制药有限公司",
+   "type": "domestic",
+   "matched": "rifapentin"
+  },
+  {
+   "no": "国药准字H10940012",
+   "zh": "利福喷丁胶囊",
+   "en": "Rifapentin Capsules",
+   "date": "2020-07-23",
+   "maker": "无锡福祈制药有限公司",
+   "type": "domestic",
+   "matched": "rifapentin"
+  },
+  {
+   "no": "国药准字H20058994",
+   "zh": "利福喷丁",
+   "en": "Rifapentine",
+   "date": "2020-08-21",
+   "maker": "无锡福祈制药有限公司",
+   "type": "domestic",
+   "matched": "rifapentine"
+  }
+ ],
+ "nmpa_n": 11,
+ "nmpa_zh": [
+  "利福喷丁"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Rifapentine",
+   "ANTIBIOTIC DL-473IT",
+   "DL-473",
+   "KTC-1",
+   "MDL 473",
+   "Prifitin",
+   "Priftin",
+   "R-77-3",
+   "R-773",
+   "Rifapentin",
+   "Rifapentina",
+   "DL473"
+  ],
+  "n_raw": 77,
+  "n_kept": 70,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 22,
+    "top": [
+     {
+      "nct": "NCT05411744",
+      "phase": "PHASE4",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2022-07-01"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT03266991",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2017-10-27"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 7,
+    "top": [
+     {
+      "nct": "NCT01582711",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2012-09"
+     },
+     {
+      "nct": "NCT02430259",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2015-03"
+     },
+     {
+      "nct": "NCT02410772",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2016-01-25"
+     },
+     {
+      "nct": "NCT06022146",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2023-09-01"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 8,
+    "top": [
+     {
+      "nct": "NCT04703075",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2022-03-24"
+     }
+    ]
+   }
+  }
+ },
+ "row": 213
+}

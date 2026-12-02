@@ -1,0 +1,60 @@
+{
+ "name": "Azd-5991",
+ "chembl": "CHEMBL4297482",
+ "dc": [],
+ "preferred": "AZD-5991",
+ "aliases": [
+  [
+   "Azd-5991",
+   "table_name"
+  ],
+  [
+   "AZD5991",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Azd-5991",
+   "AZD5991"
+  ],
+  "n_raw": 2,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2/3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT03013998",
+      "phase": "PHASE2|PHASE3",
+      "status": "RECRUITING",
+      "start": "2016-11"
+     }
+    ]
+   }
+  }
+ },
+ "row": 18
+}

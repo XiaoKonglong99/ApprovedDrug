@@ -1,0 +1,79 @@
+{
+ "name": "Cabiotraxetan",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Cabiotraxetan",
+   "table_name"
+  ],
+  [
+   "(177lu)dota-biotin",
+   "mc_rescue"
+  ],
+  [
+   "177LU-ST2210",
+   "mc_rescue"
+  ],
+  [
+   "CABIOTRAXETAN LUTETIUM LU-177",
+   "mc_rescue"
+  ],
+  [
+   "Lutetium Lu 177 cabiotraxetan",
+   "mc_rescue"
+  ],
+  [
+   "ST-2210 LU-177",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Cabiotraxetan",
+   "177LU-ST2210",
+   "CABIOTRAXETAN LUTETIUM LU-177",
+   "Lutetium Lu 177 cabiotraxetan",
+   "ST-2210 LU-177"
+  ],
+  "n_raw": 2,
+  "n_kept": 1,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03188328",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2017-08-07"
+     }
+    ]
+   }
+  }
+ },
+ "row": 33
+}

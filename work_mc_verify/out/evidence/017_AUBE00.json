@@ -1,0 +1,72 @@
+{
+ "name": "AUBE00",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "AUBE00",
+   "table_name"
+  ],
+  [
+   "AUBE 00",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "Stage 1",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "AUBE00",
+   "AUBE 00"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT07030959",
+      "phase": "PHASE1",
+      "status": "RECRUITING",
+      "start": "2025-06-05"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT07030959",
+      "phase": "PHASE1",
+      "status": "RECRUITING",
+      "start": "2025-06-05"
+     }
+    ]
+   }
+  }
+ },
+ "row": 17
+}

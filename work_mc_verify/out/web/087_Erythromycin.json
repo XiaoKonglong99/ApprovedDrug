@@ -1,0 +1,13 @@
+{
+ "row": 87,
+ "name": "Erythromycin",
+ "checked": "2026-12-02",
+ "cells": {
+  "EMA": {
+   "value": "Stage 4",
+   "source": "NCT03883269 Ph4 topical erythromycin 4% gel vs clindamycin in acne (recruiting), site Leiden, Netherlands. https://clinicaltrials.gov/study/NCT03883269",
+   "note": "Stage 3 -> Stage 4: Ph4 erythromycin trial with an EU site; no EMA central authorisation"
+  }
+ },
+ "note": ""
+}

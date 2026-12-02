@@ -1,0 +1,184 @@
+{
+ "name": "Rezafungin",
+ "chembl": "CHEMBL3989945",
+ "dc": [
+  {
+   "id": "5716",
+   "name": "rezafungin",
+   "fda_date": "2023-03-22",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "rezafungin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Rezafungin",
+   "table_name"
+  ],
+  [
+   "Biafungin",
+   "chembl"
+  ],
+  [
+   "CD-101",
+   "chembl"
+  ],
+  [
+   "CD101",
+   "chembl"
+  ],
+  [
+   "Rezafungin cation",
+   "chembl"
+  ],
+  [
+   "Rezafungin ion",
+   "chembl"
+  ],
+  [
+   "SP-3025",
+   "chembl"
+  ],
+  [
+   "SP3025",
+   "drugcentral"
+  ],
+  [
+   "rezafungin acetate",
+   "drugcentral"
+  ],
+  [
+   "rezzayo",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2023",
+  "EMA": "2023",
+  "EU_National": "Approved",
+  "NMPA": "Stage 3",
+  "PMDA": "NA",
+  "ANVISA": "2024"
+ },
+ "fda": [
+  {
+   "appl": "NDA217417",
+   "brand": "REZZAYO",
+   "ap": "20230322",
+   "status": "Prescription",
+   "ingredient": "REZAFUNGIN ACETATE",
+   "matched": "rezafungin"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Rezzayo",
+   "no": "EMEA/H/C/005900",
+   "status": "Authorised",
+   "ec_date": "12/06/2026",
+   "ma_date": "22/12/2023",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rezzayo",
+   "opinion": "",
+   "matched": "rezafungin"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Rezafungin",
+   "EU_National": "Approved",
+   "FR_year": "",
+   "ES_year": "",
+   "A57_countries": "Iceland; Liechtenstein; Norway; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "191980014",
+   "name": "REZZAYO",
+   "date": "29/04/2024",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "15127898000130 - MUNDIPHARMA BRASIL PRODUTOS MÉDICOS E FARMA",
+   "ingredient": "acetato de rezafungina"
+  }
+ ],
+ "anvisa_n": 1,
+ "trials": {
+  "terms": [
+   "Rezafungin",
+   "Biafungin",
+   "CD-101",
+   "CD101",
+   "Rezafungin cation",
+   "Rezafungin ion",
+   "SP-3025",
+   "SP3025",
+   "rezafungin acetate",
+   "rezzayo"
+  ],
+  "n_raw": 17,
+  "n_kept": 15,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 8,
+    "top": [
+     {
+      "nct": "NCT03667690",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2018-10-07"
+     },
+     {
+      "nct": "NCT04368559",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2020-05-11"
+     },
+     {
+      "nct": "NCT06774144",
+      "phase": "PHASE3",
+      "status": "ENROLLING_BY_INVITATION",
+      "start": "2025-10-15"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT06985758",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2026-01-07"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03667690",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2018-10-07"
+     }
+    ]
+   }
+  }
+ },
+ "row": 203
+}

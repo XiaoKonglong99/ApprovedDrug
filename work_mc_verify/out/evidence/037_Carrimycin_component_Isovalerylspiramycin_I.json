@@ -1,0 +1,96 @@
+{
+ "name": "Carrimycin component: Isovalerylspiramycin I",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Carrimycin component: Isovalerylspiramycin I",
+   "table_name"
+  ],
+  [
+   "Carrimycin",
+   "parent_product"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "2019",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H20190029",
+   "zh": "可利霉素片",
+   "en": "Carrimycin tablets",
+   "date": "2019-06-24",
+   "maker": "上海同联制药有限公司",
+   "type": "domestic",
+   "matched": "carrimycin"
+  }
+ ],
+ "nmpa_n": 1,
+ "nmpa_zh": [
+  "可利霉素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Carrimycin component: Isovalerylspiramycin I",
+   "Carrimycin"
+  ],
+  "n_raw": 4,
+  "n_kept": 4,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04672564",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2021-03-30"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04413214",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2019-12-20"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04672564",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2021-03-30"
+     }
+    ]
+   }
+  }
+ },
+ "row": 37
+}

@@ -1,0 +1,23 @@
+{
+ "row": 157,
+ "name": "Motexafin",
+ "cells": {
+  "FDA": {
+   "value": "Stage 3",
+   "source": "NCT00054795 Ph3 SMART (Pharmacyclics), motexafin gadolinium + WBRT for brain metastases from NSCLC, 44 US sites, completed. https://clinicaltrials.gov/study/NCT00054795",
+   "note": "changed Stage 1 -> Stage 3; Xcytrin (motexafin Gd) never approved (FDA not-approvable 2007)"
+  },
+  "EMA": {
+   "value": "Stage 3",
+   "source": "NCT00054795 Ph3, motexafin gadolinium, sites in France (10), Germany (9), Belgium (4), Netherlands (3), Austria (2). https://clinicaltrials.gov/study/NCT00054795",
+   "note": "changed NA -> Stage 3"
+  },
+  "EU_National": {
+   "value": "Stage 3",
+   "source": "NCT00054795 Ph3, motexafin gadolinium, EU sites FR/DE/BE/NL/AT. https://clinicaltrials.gov/study/NCT00054795",
+   "note": "changed NA -> Stage 3"
+  }
+ },
+ "note": "Row SMILES is the metal-free texaphyrin ligand; all clinical products are its Gd (Xcytrin) or Lu (Lutrin/Antrin/Optrin) complexes, and the table already uses those trials (NCT00004262 Gd, NCT00005067 Lu), so the Gd Ph3 counts for this row.",
+ "checked": "2026-12-02"
+}

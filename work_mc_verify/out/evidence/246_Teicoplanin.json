@@ -1,0 +1,1028 @@
+{
+ "name": "Teicoplanin",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Teicoplanin",
+   "table_name"
+  ],
+  [
+   "MDL 507",
+   "mc_rescue"
+  ],
+  [
+   "NSC-759183",
+   "mc_rescue"
+  ],
+  [
+   "Tagocid",
+   "mc_rescue"
+  ],
+  [
+   "Targocid",
+   "mc_rescue"
+  ],
+  [
+   "Targosid",
+   "mc_rescue"
+  ],
+  [
+   "Teichomycin a2",
+   "mc_rescue"
+  ],
+  [
+   "Teicoplanin a2",
+   "mc_rescue"
+  ],
+  [
+   "Teicoplanina",
+   "mc_rescue"
+  ],
+  [
+   "Teicoplanine",
+   "mc_rescue"
+  ],
+  [
+   "Teikoplanin",
+   "mc_rescue"
+  ],
+  [
+   "Ticocin",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 4",
+  "EU_National": "1988",
+  "NMPA": "2004",
+  "PMDA": "1998",
+  "ANVISA": "1988"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "60330180",
+   "name": "TEICOPLANINE VIATRIS 100 mg, poudre pour solution injectable/pour perfusion ou solution buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "05/11/2010",
+   "matched": "teicoplanine"
+  },
+  {
+   "cis": "60462328",
+   "name": "TARGOCID 100 mg, poudre et solvant pour solution injectable/pour perfusion ou solution buvable",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Non commercialisée",
+   "date": "12/02/1988",
+   "matched": "teicoplanine"
+  },
+  {
+   "cis": "63584166",
+   "name": "TEICOPLANINE VIATRIS 400 mg, poudre pour solution injectable/pour perfusion ou solution buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "05/11/2010",
+   "matched": "teicoplanine"
+  },
+  {
+   "cis": "64077917",
+   "name": "TARGOCID 400 mg, poudre et solvant pour solution injectable/pour perfusion ou solution buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "12/02/1988",
+   "matched": "teicoplanine"
+  },
+  {
+   "cis": "64196782",
+   "name": "TEICOPLANINE ALTAN 400 mg, poudre pour solution injectable/pour perfusion ou solution buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "07/07/2020",
+   "matched": "teicoplanine"
+  },
+  {
+   "cis": "64935262",
+   "name": "TEICOPLANINE HIKMA 200 mg, poudre pour solution injectable/pour perfusion ou solution buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "01/03/2019",
+   "matched": "teicoplanine"
+  },
+  {
+   "cis": "66077182",
+   "name": "TEICOPLANINE HIKMA 100 mg, poudre pour solution injectable/pour perfusion ou solution buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "03/07/2025",
+   "matched": "teicoplanine"
+  },
+  {
+   "cis": "68582226",
+   "name": "TEICOPLANINE HIKMA 400 mg, poudre pour solution injectable/pour perfusion ou solution buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "01/03/2019",
+   "matched": "teicoplanine"
+  },
+  {
+   "cis": "68756495",
+   "name": "TEICOPLANINE ALTAN 200 mg, poudre pour solution injectable/pour perfusion ou solution buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "07/07/2020",
+   "matched": "teicoplanine"
+  },
+  {
+   "cis": "69006105",
+   "name": "TARGOCID 200 mg, poudre et solvant pour solution injectable/pour perfusion ou solution buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "12/02/1988",
+   "matched": "teicoplanine"
+  },
+  {
+   "cis": "69079480",
+   "name": "TEICOPLANINE VIATRIS 200 mg, poudre pour solution injectable/pour perfusion ou solution buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "05/11/2010",
+   "matched": "teicoplanine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "78342",
+   "name": "TEICOPLANINA ACCORDPHARMA 400 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2013-12-26",
+   "ema": false,
+   "comerc": false,
+   "matched": "teicoplanina"
+  },
+  {
+   "nreg": "58921",
+   "name": "TARGOCID 200 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION",
+   "aut": "1991-03-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "teicoplanina"
+  },
+  {
+   "nreg": "58922",
+   "name": "TARGOCID 400 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION",
+   "aut": "1991-03-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "teicoplanina"
+  },
+  {
+   "nreg": "78613",
+   "name": "TEICOPLANINA ACCORD 200 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2014-04-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "teicoplanina"
+  },
+  {
+   "nreg": "78614",
+   "name": "TEICOPLANINA ACCORD 400 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2014-04-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "teicoplanina"
+  },
+  {
+   "nreg": "78341",
+   "name": "TEICOPLANINA ACCORDPHARMA 200 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2013-12-26",
+   "ema": false,
+   "comerc": false,
+   "matched": "teicoplanina"
+  },
+  {
+   "nreg": "83080",
+   "name": "TEICOPLANINA ALTAN 200 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2018-08-08",
+   "ema": false,
+   "comerc": true,
+   "matched": "teicoplanina"
+  },
+  {
+   "nreg": "83081",
+   "name": "TEICOPLANINA ALTAN 400 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2018-08-08",
+   "ema": false,
+   "comerc": true,
+   "matched": "teicoplanina"
+  },
+  {
+   "nreg": "90379",
+   "name": "TEICOPLANINA HIKMA 100 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION",
+   "aut": "2026-09-10",
+   "ema": false,
+   "comerc": false,
+   "matched": "teicoplanina"
+  },
+  {
+   "nreg": "85875",
+   "name": "TEICOPLANINA HIKMA 200 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2021-05-10",
+   "ema": false,
+   "comerc": true,
+   "matched": "teicoplanina"
+  },
+  {
+   "nreg": "85874",
+   "name": "TEICOPLANINA HIKMA 400 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2021-05-13",
+   "ema": false,
+   "comerc": true,
+   "matched": "teicoplanina"
+  },
+  {
+   "nreg": "80097",
+   "name": "TEICOPLANINA NORIDEM 200 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2019-10-15",
+   "ema": false,
+   "comerc": true,
+   "matched": "teicoplanina"
+  },
+  {
+   "nreg": "80096",
+   "name": "TEICOPLANINA NORIDEM 400 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2019-10-15",
+   "ema": false,
+   "comerc": true,
+   "matched": "teicoplanina"
+  },
+  {
+   "nreg": "78750",
+   "name": "TEICOPLANINA SALA 200 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2014-05-09",
+   "ema": false,
+   "comerc": true,
+   "matched": "teicoplanina"
+  },
+  {
+   "nreg": "78751",
+   "name": "TEICOPLANINA SALA 400 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2014-05-09",
+   "ema": false,
+   "comerc": true,
+   "matched": "teicoplanina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H20123370",
+   "zh": "替考拉宁",
+   "en": "Teicoplanin",
+   "date": "2017-10-31",
+   "maker": "华北制药华胜有限公司",
+   "type": "domestic",
+   "matched": "teicoplanin"
+  },
+  {
+   "no": "国药准字H20123376",
+   "zh": "注射用替考拉宁",
+   "en": "Teicoplanin　for　Injection",
+   "date": "2017-11-07",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "teicoplanin"
+  },
+  {
+   "no": "国药准字H20123375",
+   "zh": "注射用替考拉宁",
+   "en": "Teicoplanin　for　Injection",
+   "date": "2017-11-07",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "teicoplanin"
+  },
+  {
+   "no": "H20160586",
+   "zh": "注射用替考拉宁",
+   "en": "Teicoplanin for Injection",
+   "brand": "Targocid",
+   "date": "2019-01-17",
+   "maker": "Sanofi S.p.A",
+   "country": "意大利",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "teicoplanin"
+  },
+  {
+   "no": "H20160587",
+   "zh": "注射用替考拉宁",
+   "en": "Teicoplanin for Injection",
+   "brand": "Targocid",
+   "date": "2019-01-17",
+   "maker": "Sanofi S.p.A",
+   "country": "意大利",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "teicoplanin"
+  },
+  {
+   "no": "国药准字H20093536",
+   "zh": "替考拉宁",
+   "en": "Teicoplanin",
+   "date": "2019-02-27",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "teicoplanin"
+  },
+  {
+   "no": "国药准字H20093651",
+   "zh": "注射用替考拉宁",
+   "en": "Teicoplanin for Injection",
+   "date": "2019-03-15",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "teicoplanin"
+  },
+  {
+   "no": "国药准字J20171006",
+   "zh": "注射用替考拉宁",
+   "en": "Teicoplanin for Injection",
+   "brand": "他格适",
+   "date": "2019-06-14",
+   "maker": "Sanofi S.p.A",
+   "country": "意大利",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "teicoplanin"
+  },
+  {
+   "no": "国药准字H20040386",
+   "zh": "替考拉宁",
+   "en": "Teicoplanin",
+   "date": "2020-04-01",
+   "maker": "浙江医药股份有限公司新昌制药厂",
+   "type": "domestic",
+   "matched": "teicoplanin"
+  },
+  {
+   "no": "国药准字H20040387",
+   "zh": "注射用替考拉宁",
+   "en": "Teicoplanin for Injection",
+   "date": "2020-04-09",
+   "maker": "浙江医药股份有限公司新昌制药厂",
+   "type": "domestic",
+   "matched": "teicoplanin"
+  }
+ ],
+ "nmpa_n": 10,
+ "nmpa_zh": [
+  "替考拉宁"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D02142",
+   "name": "Teicoplanin (JP19/USAN/INN)",
+   "matched": "teicoplanin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "113000171",
+   "name": "TARGOCID",
+   "date": "25/07/1988",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "113000171",
+   "name": "TARGOCID",
+   "date": "25/07/1988",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "113000171",
+   "name": "TARGOCID",
+   "date": "25/07/1988",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "113000171",
+   "name": "TARGOCID",
+   "date": "25/07/1988",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "113000171",
+   "name": "TARGOCID",
+   "date": "25/07/1988",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "113000171",
+   "name": "TARGOCID",
+   "date": "25/07/1988",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "113000171",
+   "name": "TARGOCID",
+   "date": "25/07/1988",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "113000171",
+   "name": "TARGOCID",
+   "date": "25/07/1988",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "113000171",
+   "name": "TARGOCID",
+   "date": "25/07/1988",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "113000171",
+   "name": "TARGOCID",
+   "date": "25/07/1988",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "113000171",
+   "name": "TARGOCID",
+   "date": "25/07/1988",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "113000171",
+   "name": "TARGOCID",
+   "date": "25/07/1988",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "113000171",
+   "name": "TARGOCID",
+   "date": "25/07/1988",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "113000171",
+   "name": "TARGOCID",
+   "date": "25/07/1988",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "113000171",
+   "name": "TARGOCID",
+   "date": "25/07/1988",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "100630145",
+   "name": "TEICONIN",
+   "date": "25/09/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "100630145",
+   "name": "TEICONIN",
+   "date": "25/09/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "100630145",
+   "name": "TEICONIN",
+   "date": "25/09/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "100630145",
+   "name": "TEICONIN",
+   "date": "25/09/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "100630145",
+   "name": "TEICONIN",
+   "date": "25/09/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "100630145",
+   "name": "TEICONIN",
+   "date": "25/09/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "100630145",
+   "name": "TEICONIN",
+   "date": "25/09/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "100630145",
+   "name": "TEICONIN",
+   "date": "25/09/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "100630145",
+   "name": "TEICONIN",
+   "date": "25/09/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "100630145",
+   "name": "TEICONIN",
+   "date": "25/09/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "104970254",
+   "name": "TEIPLAN",
+   "date": "06/02/1997",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "104970254",
+   "name": "TEIPLAN",
+   "date": "06/02/1997",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102700103",
+   "name": "TEICOSTON",
+   "date": "10/02/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61391769000172 - ARISTON INDS QUIMS FTCAS LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102700103",
+   "name": "TEICOSTON",
+   "date": "10/02/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61391769000172 - ARISTON INDS QUIMS FTCAS LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102700103",
+   "name": "TEICOSTON",
+   "date": "10/02/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61391769000172 - ARISTON INDS QUIMS FTCAS LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102700103",
+   "name": "TEICOSTON",
+   "date": "10/02/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61391769000172 - ARISTON INDS QUIMS FTCAS LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102700103",
+   "name": "TEICOSTON",
+   "date": "10/02/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61391769000172 - ARISTON INDS QUIMS FTCAS LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102700103",
+   "name": "TEICOSTON",
+   "date": "10/02/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61391769000172 - ARISTON INDS QUIMS FTCAS LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "100430724",
+   "name": "KIROM",
+   "date": "10/07/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "100430724",
+   "name": "KIROM",
+   "date": "10/07/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "100430724",
+   "name": "KIROM",
+   "date": "10/07/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102980288",
+   "name": "BACTOMAX",
+   "date": "31/10/2001",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102010058",
+   "name": "COPLAXIL",
+   "date": "19/06/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33036815000180 - QUIMICA HALLER LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102010058",
+   "name": "COPLAXIL",
+   "date": "19/06/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33036815000180 - QUIMICA HALLER LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102010058",
+   "name": "COPLAXIL",
+   "date": "19/06/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33036815000180 - QUIMICA HALLER LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "102010058",
+   "name": "COPLAXIL",
+   "date": "19/06/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33036815000180 - QUIMICA HALLER LTDA",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "100430938",
+   "name": "TEICOPLANINA",
+   "date": "28/08/2006",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "teicoplanina"
+  },
+  {
+   "reg": "100430938",
+   "name": "TEICOPLANINA",
+   "date": "28/08/2006",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "teicoplanina"
+  }
+ ],
+ "anvisa_n": 184,
+ "trials": {
+  "terms": [
+   "Teicoplanin",
+   "MDL 507",
+   "NSC-759183",
+   "Tagocid",
+   "Targocid",
+   "Targosid",
+   "Teichomycin a2",
+   "Teicoplanin a2",
+   "Teicoplanina",
+   "Teicoplanine",
+   "Teikoplanin",
+   "Ticocin"
+  ],
+  "n_raw": 44,
+  "n_kept": 33,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT00428844",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2007-06-26"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT00719056",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-08"
+     },
+     {
+      "nct": "NCT01592032",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2012-05"
+     },
+     {
+      "nct": "NCT05914467",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2023-08-01"
+     },
+     {
+      "nct": "NCT07590648",
+      "phase": "PHASE4",
+      "status": "NOT_YET_RECRUITING",
+      "start": "2026-06-01"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT04370145",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2021-05-01"
+     },
+     {
+      "nct": "NCT04003818",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2020-05-15"
+     }
+    ]
+   }
+  }
+ },
+ "row": 246
+}

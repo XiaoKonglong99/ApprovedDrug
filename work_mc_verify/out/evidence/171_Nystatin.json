@@ -1,0 +1,1645 @@
+{
+ "name": "Nystatin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "1977",
+   "name": "nystatin",
+   "fda_date": "1964-07-08",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "nystatin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Nystatin",
+   "table_name"
+  ],
+  [
+   "Barstatin 100",
+   "mc_rescue"
+  ],
+  [
+   "Candex",
+   "mc_rescue"
+  ],
+  [
+   "Infestat",
+   "mc_rescue"
+  ],
+  [
+   "Korostatin",
+   "mc_rescue"
+  ],
+  [
+   "L-nystatin",
+   "mc_rescue"
+  ],
+  [
+   "Mikostatin",
+   "mc_rescue"
+  ],
+  [
+   "Multilind",
+   "mc_rescue"
+  ],
+  [
+   "Mycostatin",
+   "mc_rescue"
+  ],
+  [
+   "Mykinac",
+   "mc_rescue"
+  ],
+  [
+   "NSC-150817",
+   "mc_rescue"
+  ],
+  [
+   "Nilstat",
+   "mc_rescue"
+  ],
+  [
+   "Nistatina",
+   "mc_rescue"
+  ],
+  [
+   "Nysert",
+   "mc_rescue"
+  ],
+  [
+   "Nyspes",
+   "mc_rescue"
+  ],
+  [
+   "Nystaform",
+   "mc_rescue"
+  ],
+  [
+   "Nystan triple pack",
+   "mc_rescue"
+  ],
+  [
+   "Nystatin component of mycolog",
+   "mc_rescue"
+  ],
+  [
+   "Nystatin component of mykacet",
+   "mc_rescue"
+  ],
+  [
+   "Nystatin component of mytrex f",
+   "mc_rescue"
+  ],
+  [
+   "Nystatin component of nystaform",
+   "mc_rescue"
+  ],
+  [
+   "Nystatine",
+   "mc_rescue"
+  ],
+  [
+   "Nystatinum",
+   "mc_rescue"
+  ],
+  [
+   "Nystavescent",
+   "mc_rescue"
+  ],
+  [
+   "Nystex",
+   "mc_rescue"
+  ],
+  [
+   "Nystop",
+   "mc_rescue"
+  ],
+  [
+   "Terrastatin",
+   "mc_rescue"
+  ],
+  [
+   "Tinaderm m",
+   "mc_rescue"
+  ],
+  [
+   "nystatin A1",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1964",
+  "EMA": "Stage 4",
+  "EU_National": "1957",
+  "NMPA": "Approved",
+  "PMDA": "NA",
+  "ANVISA": "Approved"
+ },
+ "fda": [
+  {
+   "appl": "ANDA207316",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20191118",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA208136",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20161024",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA210532",
+   "brand": "KLAYESTA",
+   "ap": "20180430",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA212557",
+   "brand": "NYSTATIN",
+   "ap": "20190724",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA214181",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20220713",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA214751",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20210817",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA220367",
+   "brand": "NYSTATIN",
+   "ap": "20260205",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "NDA050235",
+   "brand": "NYSTAFORM",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA061718",
+   "brand": "KOROSTATIN",
+   "ap": "19740930",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062472",
+   "brand": "NYSTATIN",
+   "ap": "19840213",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062599",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "19851008",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062602",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "19851009",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062657",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062838",
+   "brand": "NYSTATIN",
+   "ap": "19881222",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA208287",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20161230",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA209114",
+   "brand": "NYSTATIN",
+   "ap": "20171006",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA210077",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20180129",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA213566",
+   "brand": "NYSTATIN",
+   "ap": "20210810",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "NDA050619",
+   "brand": "MYCOSTATIN",
+   "ap": "19870409",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA060571",
+   "brand": "MYCOSTATIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA061445",
+   "brand": "NILSTAT",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062065",
+   "brand": "NYSTATIN",
+   "ap": "19940916",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062186",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA065315",
+   "brand": "NYSTATIN",
+   "ap": "20060531",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA203621",
+   "brand": "NYSTATIN",
+   "ap": "20160107",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA214090",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20210331",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA060574",
+   "brand": "MYCOSTATIN",
+   "ap": "19640916",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA061966",
+   "brand": "NYSTATIN",
+   "ap": "19760525",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062124",
+   "brand": "NYSTATIN",
+   "ap": "19820923",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062225",
+   "brand": "NYSTATIN",
+   "ap": "19791211",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062367",
+   "brand": "MYKACET",
+   "ap": "19850528",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062876",
+   "brand": "NYSTATIN",
+   "ap": "19880229",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA209990",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20180215",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA214346",
+   "brand": "NYSTATIN",
+   "ap": "20220310",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "NDA050576",
+   "brand": "NILSTAT",
+   "ap": "19831222",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062474",
+   "brand": "NYSTATIN",
+   "ap": "19831222",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062519",
+   "brand": "NYSTEX",
+   "ap": "19840706",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062731",
+   "brand": "MYKINAC",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA064042",
+   "brand": "NYSTATIN",
+   "ap": "19940228",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA207767",
+   "brand": "NYSTATIN",
+   "ap": "20180525",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA208205",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20180531",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA213826",
+   "brand": "NYSTATIN",
+   "ap": "20210114",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "NDA050299",
+   "brand": "NILSTAT",
+   "ap": "19710414",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA060575",
+   "brand": "MYCOSTATIN",
+   "ap": "19650209",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062176",
+   "brand": "NYSTATIN",
+   "ap": "19800211",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062364",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "19871222",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062541",
+   "brand": "NYSTATIN",
+   "ap": "19850116",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062596",
+   "brand": "NYSTATIN TRIAMCINOLONE ACETONIDE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062597",
+   "brand": "MYTREX F",
+   "ap": "19851008",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062601",
+   "brand": "MYTREX F",
+   "ap": "19851009",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062656",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062832",
+   "brand": "NYSTATIN",
+   "ap": "19911227",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062840",
+   "brand": "NYSTATIN",
+   "ap": "19871113",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA064142",
+   "brand": "NYSTATIN",
+   "ap": "19980625",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA065138",
+   "brand": "NYSTATIN",
+   "ap": "20040723",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA065148",
+   "brand": "NYSTATIN",
+   "ap": "20050628",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA206785",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20161229",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA207733",
+   "brand": "NYSTATIN",
+   "ap": "20170926",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA209082",
+   "brand": "NYSTATIN",
+   "ap": "20180521",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA060577",
+   "brand": "MYCOSTATIN",
+   "ap": "19640708",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA060578",
+   "brand": "MYCOSTATIN",
+   "ap": "19640908",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA061444",
+   "brand": "NILSTAT",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062347",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "19870330",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062525",
+   "brand": "NYSTATIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062603",
+   "brand": "NYSTATIN-TRIAMCINOLONE ACETONIDE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062733",
+   "brand": "MYKACET",
+   "ap": "19870306",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062776",
+   "brand": "NYSTATIN",
+   "ap": "19871217",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062835",
+   "brand": "NYSTATIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA063010",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA064022",
+   "brand": "NYSTATIN",
+   "ap": "19930129",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA208581",
+   "brand": "NYSTATIN",
+   "ap": "20170608",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA061151",
+   "brand": "NILSTAT",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062129",
+   "brand": "NYSTATIN",
+   "ap": "19790201",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062349",
+   "brand": "NYSTATIN",
+   "ap": "19820714",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062459",
+   "brand": "NYSTATIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062524",
+   "brand": "NYSTATIN",
+   "ap": "19851126",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062613",
+   "brand": "NYSTATIN",
+   "ap": "19851126",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA065183",
+   "brand": "NYSTATIN",
+   "ap": "20050503",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA207217",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20170804",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA207731",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20171226",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA207741",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20170131",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA208326",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20161026",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA208838",
+   "brand": "NYSTATIN",
+   "ap": "20170530",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA211838",
+   "brand": "NYSTATIN",
+   "ap": "20190128",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA213142",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20200714",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA060576",
+   "brand": "MYCOLOG-II",
+   "ap": "19850501",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA061965",
+   "brand": "NYSTATIN",
+   "ap": "19940916",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062045",
+   "brand": "MYCO-TRIACET II",
+   "ap": "19851126",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062387",
+   "brand": "MYKINAC",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062402",
+   "brand": "NYSTATIN",
+   "ap": "19821216",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062506",
+   "brand": "NYSTATIN",
+   "ap": "19840116",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062512",
+   "brand": "NYSTATIN",
+   "ap": "19841029",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062518",
+   "brand": "NYSTATIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA064118",
+   "brand": "NYSTOP",
+   "ap": "19960816",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA065321",
+   "brand": "NYSTATIN",
+   "ap": "20060818",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA207380",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20161220",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA207730",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20171226",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA207764",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20181108",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA208300",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20160623",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA208479",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20170814",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA219527",
+   "brand": "NYSTATIN",
+   "ap": "20250321",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "NDA050478",
+   "brand": "NYSERT",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA060572",
+   "brand": "MYCOLOG-II",
+   "ap": "19850628",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA061810",
+   "brand": "CANDEX",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062460",
+   "brand": "NYSTATIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062489",
+   "brand": "BARSTATIN 100",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062502",
+   "brand": "NYSTATIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062517",
+   "brand": "NYSTATIN",
+   "ap": "19840607",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062606",
+   "brand": "MYCOLOG-II",
+   "ap": "19850515",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062949",
+   "brand": "NYSTATIN",
+   "ap": "19880613",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA214186",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "20220304",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "NDA050233",
+   "brand": "CANDEX",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA061325",
+   "brand": "NILSTAT",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA061533",
+   "brand": "MYCOSTATIN",
+   "ap": "19720225",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA061954",
+   "brand": "MYCO-TRIACET II",
+   "ap": "19850920",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062280",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062457",
+   "brand": "NYSTATIN",
+   "ap": "19830728",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062509",
+   "brand": "NYSTATIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062571",
+   "brand": "NYSTATIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062615",
+   "brand": "NYSTATIN",
+   "ap": "19851017",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA062670",
+   "brand": "NYSTATIN",
+   "ap": "19870618",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA063305",
+   "brand": "NYSTATIN AND TRIAMCINOLONE ACETONIDE",
+   "ap": "19930329",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA065175",
+   "brand": "NYSTATIN",
+   "ap": "20041217",
+   "status": "Discontinued",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  },
+  {
+   "appl": "ANDA065203",
+   "brand": "NYSTATIN",
+   "ap": "20040715",
+   "status": "Prescription",
+   "ingredient": "NYSTATIN",
+   "matched": "nystatin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "62250594",
+   "name": "MYCOSTATINE 100 000 UI/ml, suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "28/06/1999",
+   "matched": "nystatine"
+  },
+  {
+   "cis": "66085108",
+   "name": "POLYGYNAX, capsule vaginale",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "11/02/1997",
+   "matched": "nystatine"
+  },
+  {
+   "cis": "66592652",
+   "name": "AURICULARUM, poudre et solvant pour suspension pour instillation auriculaire",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "06/08/1987",
+   "matched": "nystatine"
+  },
+  {
+   "cis": "68739115",
+   "name": "POLYGYNAX VIRGO, capsule vaginale",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "27/01/1997",
+   "matched": "nystatine"
+  },
+  {
+   "cis": "68802779",
+   "name": "TERGYNAN, comprimé vaginal",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "02/05/1997",
+   "matched": "nystatine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "28262",
+   "name": "MYCOSTATIN 100.000 UI/ml SUSPENSION ORAL",
+   "aut": "1957-11-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "nistatina"
+  },
+  {
+   "nreg": "48825",
+   "name": "POSITON 2500 UI/G + 1 MG/G + 100.000 UI/G CREMA",
+   "aut": "1970-02-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "nistatina"
+  },
+  {
+   "nreg": "34215",
+   "name": "POSITON 2500 UI/G + 1 MG/G + 100.000 UI/G POMADA",
+   "aut": "1968-04-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "nistatina"
+  },
+  {
+   "nreg": "52411",
+   "name": "INTERDERM CREMA 30 GRAMOS",
+   "aut": "1974-05-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "nistatina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H43020068",
+   "zh": "制霉素片",
+   "en": "TABELLAE NYSFUNGINI",
+   "date": "2015-06-15",
+   "maker": "岳阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H34023417",
+   "zh": "制霉素片",
+   "en": "Nystatin Tablets",
+   "date": "2015-07-07",
+   "maker": "安徽圣鹰药业有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H34023418",
+   "zh": "制霉素片",
+   "en": "Nystatin Tablets",
+   "date": "2015-07-07",
+   "maker": "安徽圣鹰药业有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H42021705",
+   "zh": "制霉素",
+   "en": "Nysfungin",
+   "date": "2015-09-21",
+   "maker": "华中药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H36020174",
+   "zh": "制霉素片",
+   "en": "Nystatin Tablets",
+   "date": "2015-11-05",
+   "maker": "江西天施康中药股份有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H36020173",
+   "zh": "制霉素片",
+   "en": "Nystatin Tablets",
+   "date": "2015-11-05",
+   "maker": "江西天施康中药股份有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H36020175",
+   "zh": "制霉素片",
+   "en": "Nystatin Tablets",
+   "date": "2015-11-05",
+   "maker": "江西天施康中药股份有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H34022657",
+   "zh": "制霉素片",
+   "en": "Nystatin Tablets",
+   "date": "2015-12-09",
+   "maker": "安徽艾珂尔制药有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H34023348",
+   "zh": "制霉素片",
+   "en": "Nystatin Tablets",
+   "date": "2015-12-09",
+   "maker": "安徽艾珂尔制药有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H34023347",
+   "zh": "制霉素片",
+   "en": "Nystatin Tablets",
+   "date": "2015-12-09",
+   "maker": "安徽艾珂尔制药有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H20067247",
+   "zh": "制霉素阴道泡腾片",
+   "en": "Nystatin Vaginal Effervescent Tablets",
+   "date": "2016-01-06",
+   "maker": "湖南恒生制药股份有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "H20160388",
+   "zh": "制霉菌素",
+   "en": "Nystatin",
+   "brand": "",
+   "date": "2016-07-05",
+   "maker": "S.C.ANTIBIOTICE S.A",
+   "country": "罗马尼亚",
+   "type": "imported",
+   "form": "原料药",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H20067560",
+   "zh": "制霉素阴道泡腾片",
+   "en": "Nysfungin Vaginal Effervescent Tablets",
+   "date": "2016-07-13",
+   "maker": "湖北东信药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20065927",
+   "zh": "制霉素阴道泡腾片",
+   "en": "Nysfungin Vaginal Effervescent Tablets",
+   "date": "2016-07-25",
+   "maker": "河北三九爱德福药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H33021392",
+   "zh": "制霉素",
+   "en": "Nysfungin",
+   "date": "2019-06-19",
+   "maker": "浙江震元制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H44023396",
+   "zh": "制霉素片",
+   "en": "Nysfungin Tablets",
+   "date": "2020-02-19",
+   "maker": "广州市香雪制药股份有限公司(上市许可持有人)",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H31020639",
+   "zh": "制霉素片",
+   "en": "",
+   "date": "2020-02-26",
+   "maker": "上海上药信谊药厂有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H37022916",
+   "zh": "制霉菌素片",
+   "en": "Nystatin Tablets",
+   "date": "2020-03-12",
+   "maker": "山东鲁抗医药股份有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H37022915",
+   "zh": "制霉菌素片",
+   "en": "Nystatin Tablets",
+   "date": "2020-03-12",
+   "maker": "山东鲁抗医药股份有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H37022917",
+   "zh": "制霉菌素片",
+   "en": "Nystatin Tablets",
+   "date": "2020-03-12",
+   "maker": "山东鲁抗医药股份有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H44020419",
+   "zh": "制霉素片",
+   "en": "Nysfungin Tablets",
+   "date": "2020-04-01",
+   "maker": "广州白云山光华制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H44020398",
+   "zh": "制霉素片",
+   "en": "Nysfungin Tablets",
+   "date": "2020-04-02",
+   "maker": "广州白云山光华制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H44020438",
+   "zh": "制霉素片",
+   "en": "Nysfungin Tablets",
+   "date": "2020-04-07",
+   "maker": "广州白云山光华制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H33021393",
+   "zh": "制霉素片",
+   "en": "Nysfungin Tablets",
+   "date": "2020-04-17",
+   "maker": "浙江震元制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H44022915",
+   "zh": "制霉素片",
+   "en": "Nystatin Tablets",
+   "date": "2020-04-21",
+   "maker": "广东香山堂制药有限公司(药品上市许可持有人)",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H44023241",
+   "zh": "制霉素片",
+   "en": "Nystatin Tablets",
+   "date": "2020-04-27",
+   "maker": "三才石岐制药股份有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H33022018",
+   "zh": "制霉素阴道栓",
+   "en": "Nysfungin Vaginal Suppositories",
+   "date": "2020-04-30",
+   "maker": "浙江迪耳药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H34020740",
+   "zh": "制霉素片",
+   "en": "Nystatin Tablets",
+   "date": "2020-05-18",
+   "maker": "上海华源安徽仁济制药有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H42021755",
+   "zh": "制霉素片",
+   "en": "Nystatin Tablets",
+   "date": "2020-06-10",
+   "maker": "远大医药(中国)有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H42021548",
+   "zh": "制霉素片",
+   "en": "TABELLAE NYSFUNGINI",
+   "date": "2020-06-17",
+   "maker": "华中药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H44021121",
+   "zh": "制霉素片",
+   "en": "Nysfungin Tablets",
+   "date": "2020-06-19",
+   "maker": "特一药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H34023950",
+   "zh": "制霉素片",
+   "en": "Nystatin Tablets",
+   "date": "2020-06-29",
+   "maker": "蚌埠丰原涂山制药有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H34023951",
+   "zh": "制霉素片",
+   "en": "Nystatin Tablets",
+   "date": "2020-06-29",
+   "maker": "蚌埠丰原涂山制药有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H32026101",
+   "zh": "制霉素阴道栓",
+   "en": "Nysfungin Vaginal Suppositories",
+   "date": "2020-07-07",
+   "maker": "江苏远恒药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H34024132",
+   "zh": "制霉菌素片",
+   "en": "Nystatin Tablets",
+   "date": "2020-08-07",
+   "maker": "云鹏医药集团有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H34021192",
+   "zh": "制霉菌素片",
+   "en": "Nystatin Tablets",
+   "date": "2020-08-07",
+   "maker": "云鹏医药集团有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H34024131",
+   "zh": "制霉菌素片",
+   "en": "Nystatin Tablets",
+   "date": "2020-08-07",
+   "maker": "云鹏医药集团有限公司",
+   "type": "domestic",
+   "matched": "nystatin"
+  },
+  {
+   "no": "国药准字H11022120",
+   "zh": "制霉素阴道栓",
+   "en": "Nysfungin Vaginal Suppositories",
+   "date": "2020-11-16",
+   "maker": "北京双吉制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  }
+ ],
+ "nmpa_n": 38,
+ "nmpa_zh": [
+  "制霉素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Nystatin",
+   "Barstatin 100",
+   "Candex",
+   "Infestat",
+   "Korostatin",
+   "L-nystatin",
+   "Mikostatin",
+   "Multilind",
+   "Mycostatin",
+   "Mykinac",
+   "NSC-150817",
+   "Nilstat",
+   "Nistatina",
+   "Nysert",
+   "Nyspes",
+   "Nystaform",
+   "Nystan triple pack",
+   "Nystatin component of mycolog",
+   "Nystatin component of mykacet",
+   "Nystatin component of mytrex f",
+   "Nystatin component of nystaform",
+   "Nystatine",
+   "Nystatinum",
+   "Nystavescent",
+   "Nystex"
+  ],
+  "n_raw": 68,
+  "n_kept": 39,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 8,
+    "top": [
+     {
+      "nct": "NCT00629122",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-02"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT01495039",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-11"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT02642900",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-07"
+     }
+    ]
+   }
+  }
+ },
+ "row": 171
+}

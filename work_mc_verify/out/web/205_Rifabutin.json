@@ -1,0 +1,13 @@
+{
+ "row": 205,
+ "name": "Rifabutin",
+ "checked": "2026-12-02",
+ "cells": {
+  "EMA": {
+   "value": "Stage 4",
+   "source": "NCT04090021 Ph4 resistance-guided vs empirical H. pylori therapy incl. rifabutin 150 mg arm (status unknown), site Athens, Greece. https://clinicaltrials.gov/study/NCT04090021",
+   "note": "Stage 2/3 -> Stage 4: Ph4 trial with rifabutin arm and EU site; no EMA central authorisation"
+  }
+ },
+ "note": ""
+}

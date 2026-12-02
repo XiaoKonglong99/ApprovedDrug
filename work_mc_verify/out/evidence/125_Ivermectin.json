@@ -1,0 +1,1240 @@
+{
+ "name": "Ivermectin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "3972",
+   "name": "ivermectin",
+   "fda_date": "1996-11-22",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "ivermectin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Ivermectin",
+   "table_name"
+  ],
+  [
+   "22,23-dihydro c-076b1",
+   "mc_rescue"
+  ],
+  [
+   "22,23-dihydroabamectin",
+   "mc_rescue"
+  ],
+  [
+   "22,23-dihydroavermectin b1",
+   "mc_rescue"
+  ],
+  [
+   "22,23-dihydroavermectin b1a",
+   "mc_rescue"
+  ],
+  [
+   "Acarexx",
+   "mc_rescue"
+  ],
+  [
+   "Bimectin",
+   "mc_rescue"
+  ],
+  [
+   "Bovinet",
+   "mc_rescue"
+  ],
+  [
+   "CD-5024",
+   "mc_rescue"
+  ],
+  [
+   "CD5024",
+   "mc_rescue"
+  ],
+  [
+   "Cardomec",
+   "mc_rescue"
+  ],
+  [
+   "Cardotek 30",
+   "mc_rescue"
+  ],
+  [
+   "Cevamec",
+   "mc_rescue"
+  ],
+  [
+   "Dihydroavermectin b1a",
+   "mc_rescue"
+  ],
+  [
+   "Equimec",
+   "mc_rescue"
+  ],
+  [
+   "Eqvalan",
+   "mc_rescue"
+  ],
+  [
+   "Heartgard",
+   "mc_rescue"
+  ],
+  [
+   "Heartguard",
+   "mc_rescue"
+  ],
+  [
+   "Hyvermectin",
+   "mc_rescue"
+  ],
+  [
+   "Ivectin",
+   "mc_rescue"
+  ],
+  [
+   "Ivermectin b1a",
+   "mc_rescue"
+  ],
+  [
+   "Ivermectin component of b1a",
+   "mc_rescue"
+  ],
+  [
+   "Ivermectina",
+   "mc_rescue"
+  ],
+  [
+   "Ivermectine",
+   "mc_rescue"
+  ],
+  [
+   "Ivertin",
+   "mc_rescue"
+  ],
+  [
+   "Ivomec",
+   "mc_rescue"
+  ],
+  [
+   "Ivosint",
+   "mc_rescue"
+  ],
+  [
+   "Jetamec",
+   "mc_rescue"
+  ],
+  [
+   "L 640471",
+   "mc_rescue"
+  ],
+  [
+   "MK 933",
+   "mc_rescue"
+  ],
+  [
+   "Mectizan",
+   "mc_rescue"
+  ],
+  [
+   "NSC-755843",
+   "mc_rescue"
+  ],
+  [
+   "Noramectin",
+   "mc_rescue"
+  ],
+  [
+   "Noromectin",
+   "mc_rescue"
+  ],
+  [
+   "Oramec",
+   "mc_rescue"
+  ],
+  [
+   "Pandex",
+   "mc_rescue"
+  ],
+  [
+   "Phoenectin",
+   "mc_rescue"
+  ],
+  [
+   "Sklice",
+   "mc_rescue"
+  ],
+  [
+   "Soolantra",
+   "mc_rescue"
+  ],
+  [
+   "Stromectol",
+   "mc_rescue"
+  ],
+  [
+   "Uvemec",
+   "mc_rescue"
+  ],
+  [
+   "Vermic",
+   "mc_rescue"
+  ],
+  [
+   "Vetmec",
+   "mc_rescue"
+  ],
+  [
+   "Zimecterin",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "1996",
+  "EMA": "Stage 4",
+  "EU_National": "1999",
+  "NMPA": "Approved",
+  "PMDA": "Approved",
+  "ANVISA": "1999"
+ },
+ "fda": [
+  {
+   "appl": "ANDA212485",
+   "brand": "IVERMECTIN",
+   "ap": "20220321",
+   "status": "Discontinued",
+   "ingredient": "IVERMECTIN",
+   "matched": "ivermectin"
+  },
+  {
+   "appl": "ANDA204154",
+   "brand": "IVERMECTIN",
+   "ap": "20141024",
+   "status": "Prescription",
+   "ingredient": "IVERMECTIN",
+   "matched": "ivermectin"
+  },
+  {
+   "appl": "ANDA215922",
+   "brand": "IVERMECTIN",
+   "ap": "20250122",
+   "status": "Prescription",
+   "ingredient": "IVERMECTIN",
+   "matched": "ivermectin"
+  },
+  {
+   "appl": "ANDA218324",
+   "brand": "IVERMECTIN",
+   "ap": "20241016",
+   "status": "Prescription",
+   "ingredient": "IVERMECTIN",
+   "matched": "ivermectin"
+  },
+  {
+   "appl": "ANDA216808",
+   "brand": "IVERMECTIN",
+   "ap": "20260309",
+   "status": "Prescription",
+   "ingredient": "IVERMECTIN",
+   "matched": "ivermectin"
+  },
+  {
+   "appl": "ANDA210225",
+   "brand": "IVERMECTIN",
+   "ap": "20200413",
+   "status": "Prescription",
+   "ingredient": "IVERMECTIN",
+   "matched": "ivermectin"
+  },
+  {
+   "appl": "ANDA210720",
+   "brand": "IVERMECTIN",
+   "ap": "20200506",
+   "status": "Over-the-counter",
+   "ingredient": "IVERMECTIN",
+   "matched": "ivermectin"
+  },
+  {
+   "appl": "NDA050742",
+   "brand": "STROMECTOL",
+   "ap": "19961122",
+   "status": "Discontinued",
+   "ingredient": "IVERMECTIN",
+   "matched": "ivermectin"
+  },
+  {
+   "appl": "ANDA215210",
+   "brand": "IVERMECTIN",
+   "ap": "20220802",
+   "status": "Prescription",
+   "ingredient": "IVERMECTIN",
+   "matched": "ivermectin"
+  },
+  {
+   "appl": "ANDA218805",
+   "brand": "IVERMECTIN",
+   "ap": "20250909",
+   "status": "Prescription",
+   "ingredient": "IVERMECTIN",
+   "matched": "ivermectin"
+  },
+  {
+   "appl": "NDA206255",
+   "brand": "SOOLANTRA",
+   "ap": "20141219",
+   "status": "Prescription",
+   "ingredient": "IVERMECTIN",
+   "matched": "ivermectin"
+  },
+  {
+   "appl": "ANDA216863",
+   "brand": "IVERMECTIN",
+   "ap": "20260226",
+   "status": "Prescription",
+   "ingredient": "IVERMECTIN",
+   "matched": "ivermectin"
+  },
+  {
+   "appl": "ANDA218509",
+   "brand": "IVERMECTIN",
+   "ap": "20260407",
+   "status": "Prescription",
+   "ingredient": "IVERMECTIN",
+   "matched": "ivermectin"
+  },
+  {
+   "appl": "NDA202736",
+   "brand": "SKLICE",
+   "ap": "20120207",
+   "status": "Over-the-counter",
+   "ingredient": "IVERMECTIN",
+   "matched": "ivermectin"
+  },
+  {
+   "appl": "ANDA210019",
+   "brand": "IVERMECTIN",
+   "ap": "20190913",
+   "status": "Prescription",
+   "ingredient": "IVERMECTIN",
+   "matched": "ivermectin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "61064455",
+   "name": "IVERMECTINE EG LABO 3 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "01/08/2023",
+   "matched": "ivermectine"
+  },
+  {
+   "cis": "61350360",
+   "name": "STROMECTOL 3 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "19/11/1999",
+   "matched": "ivermectine"
+  },
+  {
+   "cis": "61843531",
+   "name": "IVERMECTINE SUBSTIPHARM 3 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "27/08/2018",
+   "matched": "ivermectine"
+  },
+  {
+   "cis": "62026945",
+   "name": "IVERMECTINE BIOGARAN 3 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "22/05/2018",
+   "matched": "ivermectine"
+  },
+  {
+   "cis": "62533172",
+   "name": "IVERMECTINE TEVA 3 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "20/12/2022",
+   "matched": "ivermectine"
+  },
+  {
+   "cis": "64296537",
+   "name": "IVERMECTINE SANDOZ 3 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "27/08/2018",
+   "matched": "ivermectine"
+  },
+  {
+   "cis": "65078623",
+   "name": "IVERMECTINE VIATRIS 3 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "22/05/2018",
+   "matched": "ivermectine"
+  },
+  {
+   "cis": "65676300",
+   "name": "IVERMECTINE CRISTERS 3 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "22/05/2018",
+   "matched": "ivermectine"
+  },
+  {
+   "cis": "67988035",
+   "name": "IVERMECTINE ARROW LAB 3 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "27/08/2018",
+   "matched": "ivermectine"
+  },
+  {
+   "cis": "68665113",
+   "name": "IVERMECTINE PIERRE FABRE 3 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "27/08/2018",
+   "matched": "ivermectine"
+  },
+  {
+   "cis": "69323365",
+   "name": "IVERMECTINE ZENTIVA 3 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "27/08/2018",
+   "matched": "ivermectine"
+  },
+  {
+   "cis": "69444281",
+   "name": "SOOLANTRA 10 mg/g, crème",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "21/07/2015",
+   "matched": "ivermectine"
+  },
+  {
+   "cis": "69498425",
+   "name": "IVERMECTINE EG 3 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "22/05/2018",
+   "matched": "ivermectine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "91147",
+   "name": "DEMODECTIN 10 MG/G CREMA",
+   "aut": "2026-04-13",
+   "ema": false,
+   "comerc": true,
+   "matched": "ivermectina"
+  },
+  {
+   "nreg": "86297",
+   "name": "IVERCARE 3 MG COMPRIMIDOS EFG",
+   "aut": "2021-10-08",
+   "ema": false,
+   "comerc": true,
+   "matched": "ivermectina"
+  },
+  {
+   "nreg": "85728",
+   "name": "IVERGALEN 3 MG COMPRIMIDOS EFG",
+   "aut": "2021-01-27",
+   "ema": false,
+   "comerc": true,
+   "matched": "ivermectina"
+  },
+  {
+   "nreg": "91187",
+   "name": "IVERMECTINA ARISTO 3 MG COMPRIMIDOS EFG",
+   "aut": "2026-04-23",
+   "ema": false,
+   "comerc": false,
+   "matched": "ivermectina"
+  },
+  {
+   "nreg": "91188",
+   "name": "IVERMECTINA ARISTO 6 MG COMPRIMIDOS",
+   "aut": "2026-04-23",
+   "ema": false,
+   "comerc": false,
+   "matched": "ivermectina"
+  },
+  {
+   "nreg": "90863",
+   "name": "IVERMECTINA STADA 3 MG COMPRIMIDOS EFG",
+   "aut": "2026-04-06",
+   "ema": false,
+   "comerc": true,
+   "matched": "ivermectina"
+  },
+  {
+   "nreg": "88545",
+   "name": "IVERMECTINA TEVA 3 MG COMPRIMIDOS EFG",
+   "aut": "2023-03-07",
+   "ema": false,
+   "comerc": true,
+   "matched": "ivermectina"
+  },
+  {
+   "nreg": "90070",
+   "name": "IVERTILENE 3 MG COMPRIMIDOS EFG",
+   "aut": "2025-01-16",
+   "ema": false,
+   "comerc": true,
+   "matched": "ivermectina"
+  },
+  {
+   "nreg": "79911",
+   "name": "SOOLANTRA 10 MG/G CREMA",
+   "aut": "2015-06-02",
+   "ema": false,
+   "comerc": true,
+   "matched": "ivermectina"
+  },
+  {
+   "nreg": "85956",
+   "name": "ZULIMA 3 MG COMPRIMIDOS EFG",
+   "aut": "2021-05-05",
+   "ema": false,
+   "comerc": false,
+   "matched": "ivermectina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H20041990",
+   "zh": "伊维菌素咀嚼片",
+   "en": "Ivermectin Chewable Tablets",
+   "date": "2020-06-03",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "ivermectin"
+  },
+  {
+   "no": "国药准字H20041733",
+   "zh": "伊维菌素胶囊",
+   "en": "Ivermectin Capsules",
+   "date": "2020-06-03",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "ivermectin"
+  },
+  {
+   "no": "国药准字H20010758",
+   "zh": "伊维菌素片",
+   "en": "Ivermectin Tablets",
+   "date": "2020-06-03",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "ivermectin"
+  },
+  {
+   "no": "国药准字H20010757",
+   "zh": "伊维菌素",
+   "en": "Ivermectin",
+   "date": "2020-06-04",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "ivermectin"
+  }
+ ],
+ "nmpa_n": 4,
+ "nmpa_zh": [
+  "伊维菌素",
+  "伊维菌素咀嚼"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D00804",
+   "name": "Ivermectin (JAN/USP/INN)",
+   "matched": "ivermectin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "100820141",
+   "name": "REVECTINA",
+   "date": "31/03/1999",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "60499639000195 - ABBOTT PRODUTOS PARA SAÚDE LTDA.",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "100820141",
+   "name": "REVECTINA",
+   "date": "31/03/1999",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "60499639000195 - ABBOTT PRODUTOS PARA SAÚDE LTDA.",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "100820141",
+   "name": "REVECTINA",
+   "date": "31/03/1999",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "60499639000195 - ABBOTT PRODUTOS PARA SAÚDE LTDA.",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "100820141",
+   "name": "REVECTINA",
+   "date": "31/03/1999",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "60499639000195 - ABBOTT PRODUTOS PARA SAÚDE LTDA.",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "100820141",
+   "name": "REVECTINA",
+   "date": "31/03/1999",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "60499639000195 - ABBOTT PRODUTOS PARA SAÚDE LTDA.",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "100820141",
+   "name": "REVECTINA",
+   "date": "31/03/1999",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "60499639000195 - ABBOTT PRODUTOS PARA SAÚDE LTDA.",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "100820141",
+   "name": "REVECTINA",
+   "date": "31/03/1999",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "60499639000195 - ABBOTT PRODUTOS PARA SAÚDE LTDA.",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "100820141",
+   "name": "REVECTINA",
+   "date": "31/03/1999",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "60499639000195 - ABBOTT PRODUTOS PARA SAÚDE LTDA.",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "115600106",
+   "name": "VERMECTIL",
+   "date": "18/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "115600106",
+   "name": "VERMECTIL",
+   "date": "18/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "105500141",
+   "name": "IVERMEC",
+   "date": "17/12/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "48396378000182 - UCI - FARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "105500141",
+   "name": "IVERMEC",
+   "date": "17/12/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "48396378000182 - UCI - FARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "115600106",
+   "name": "VERMECTIL",
+   "date": "18/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "115600106",
+   "name": "VERMECTIL",
+   "date": "18/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "115600106",
+   "name": "VERMECTIL",
+   "date": "18/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "105500141",
+   "name": "IVERMEC",
+   "date": "17/12/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "48396378000182 - UCI - FARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "115600106",
+   "name": "VERMECTIL",
+   "date": "18/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "115600106",
+   "name": "VERMECTIL",
+   "date": "18/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "115600106",
+   "name": "VERMECTIL",
+   "date": "18/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "115600106",
+   "name": "VERMECTIL",
+   "date": "18/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "115600106",
+   "name": "VERMECTIL",
+   "date": "18/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "105500141",
+   "name": "IVERMEC",
+   "date": "17/12/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "48396378000182 - UCI - FARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "105500141",
+   "name": "IVERMEC",
+   "date": "17/12/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "48396378000182 - UCI - FARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "105500141",
+   "name": "IVERMEC",
+   "date": "17/12/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "48396378000182 - UCI - FARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "105500141",
+   "name": "IVERMEC",
+   "date": "17/12/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "48396378000182 - UCI - FARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "109740163",
+   "name": "PLURIMEC",
+   "date": "15/08/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "109740163",
+   "name": "PLURIMEC",
+   "date": "15/08/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "109740163",
+   "name": "PLURIMEC",
+   "date": "15/08/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "109740163",
+   "name": "PLURIMEC",
+   "date": "15/08/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "109740163",
+   "name": "PLURIMEC",
+   "date": "15/08/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "109740163",
+   "name": "PLURIMEC",
+   "date": "15/08/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "109740163",
+   "name": "PLURIMEC",
+   "date": "15/08/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "109740163",
+   "name": "PLURIMEC",
+   "date": "15/08/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "102350577",
+   "name": "LEVERCTIN",
+   "date": "15/01/2003",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "102350577",
+   "name": "LEVERCTIN",
+   "date": "15/01/2003",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "102350577",
+   "name": "LEVERCTIN",
+   "date": "15/01/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "102350577",
+   "name": "LEVERCTIN",
+   "date": "15/01/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "103920167",
+   "name": "IVERMECTINA",
+   "date": "16/11/2010",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "103920167",
+   "name": "IVERMECTINA",
+   "date": "16/11/2010",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "177940011",
+   "name": "VERMECTIL",
+   "date": "16/11/2010",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "09545589000188 - MABRA FARMACEUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "177940011",
+   "name": "VERMECTIL",
+   "date": "16/11/2010",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "09545589000188 - MABRA FARMACEUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "177940011",
+   "name": "VERMECTIL",
+   "date": "16/11/2010",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "09545589000188 - MABRA FARMACEUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "103920167",
+   "name": "IVERMECTINA",
+   "date": "16/11/2010",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "103920167",
+   "name": "IVERMECTINA",
+   "date": "16/11/2010",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "177940011",
+   "name": "VERMECTIL",
+   "date": "16/11/2010",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "09545589000188 - MABRA FARMACEUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "177940011",
+   "name": "VERMECTIL",
+   "date": "16/11/2010",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "09545589000188 - MABRA FARMACEUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "103920167",
+   "name": "IVERMECTINA",
+   "date": "16/11/2010",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "103920167",
+   "name": "IVERMECTINA",
+   "date": "16/11/2010",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "177940011",
+   "name": "VERMECTIL",
+   "date": "16/11/2010",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "09545589000188 - MABRA FARMACEUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "103920167",
+   "name": "IVERMECTINA",
+   "date": "16/11/2010",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "177940011",
+   "name": "VERMECTIL",
+   "date": "16/11/2010",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "09545589000188 - MABRA FARMACEUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "177940011",
+   "name": "VERMECTIL",
+   "date": "16/11/2010",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "09545589000188 - MABRA FARMACEUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "103920167",
+   "name": "IVERMECTINA",
+   "date": "16/11/2010",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "177940011",
+   "name": "VERMECTIL",
+   "date": "16/11/2010",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "09545589000188 - MABRA FARMACEUTICA LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "105530351",
+   "name": "REVECTINA",
+   "date": "21/11/2011",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "102940154",
+   "name": "IVERLAT",
+   "date": "22/08/2011",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61541132000115 - NEOLATINA COMÉRCIO E INDÚSTRIA FARMACEUTICA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "172870397",
+   "name": "IVERMECTINA",
+   "date": "11/04/2011",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "02932074000191 - HYPERA S.A.",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "105530351",
+   "name": "REVECTINA",
+   "date": "21/11/2011",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "172870398",
+   "name": "IVERNEO",
+   "date": "18/04/2011",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02932074000191 - HYPERA S.A.",
+   "ingredient": "ivermectina"
+  },
+  {
+   "reg": "172870397",
+   "name": "IVERMECTINA",
+   "date": "11/04/2011",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "02932074000191 - HYPERA S.A.",
+   "ingredient": "ivermectina"
+  }
+ ],
+ "anvisa_n": 160,
+ "trials": {
+  "terms": [
+   "Ivermectin",
+   "Acarexx",
+   "Bimectin",
+   "Bovinet",
+   "CD-5024",
+   "CD5024",
+   "Cardomec",
+   "Cardotek 30",
+   "Cevamec",
+   "Dihydroavermectin b1a",
+   "Equimec",
+   "Eqvalan",
+   "Heartgard",
+   "Heartguard",
+   "Hyvermectin",
+   "Ivectin",
+   "Ivermectin b1a",
+   "Ivermectin component of b1a",
+   "Ivermectina",
+   "Ivermectine",
+   "Ivertin",
+   "Ivomec",
+   "Ivosint",
+   "Jetamec",
+   "L 640471"
+  ],
+  "n_raw": 246,
+  "n_kept": 231,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 34,
+    "top": [
+     {
+      "nct": "NCT02616250",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2015-12"
+     },
+     {
+      "nct": "NCT03075891",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-07-05"
+     },
+     {
+      "nct": "NCT04729140",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2020-12-28"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 15,
+    "top": [
+     {
+      "nct": "NCT03075891",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-07-05"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT02735707",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2016-04-11"
+     },
+     {
+      "nct": "NCT05056883",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2021-10-22"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 2",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT05041907",
+      "phase": "PHASE2",
+      "status": "RECRUITING",
+      "start": "2021-09-30"
+     },
+     {
+      "nct": "NCT04332068",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2023-11-18"
+     },
+     {
+      "nct": "NCT06404333",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2025-02-25"
+     },
+     {
+      "nct": "NCT04431466",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2020-07-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 125
+}

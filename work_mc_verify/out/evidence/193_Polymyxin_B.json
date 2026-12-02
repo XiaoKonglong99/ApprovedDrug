@@ -1,0 +1,1275 @@
+{
+ "name": "Polymyxin B",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "4246",
+   "name": "Polymyxin B",
+   "fda_date": "1957-03-26",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "polymyxin b"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Polymyxin B",
+   "table_name"
+  ],
+  [
+   "Aerosporin",
+   "mc_rescue"
+  ],
+  [
+   "Gppe pdr ster",
+   "mc_rescue"
+  ],
+  [
+   "NSC-757278",
+   "mc_rescue"
+  ],
+  [
+   "POLYMYXIN B SULFATE",
+   "mc_rescue"
+  ],
+  [
+   "Polimixina B",
+   "mc_rescue"
+  ],
+  [
+   "Poly-rx",
+   "mc_rescue"
+  ],
+  [
+   "Polyfax",
+   "mc_rescue"
+  ],
+  [
+   "Polymixin b",
+   "mc_rescue"
+  ],
+  [
+   "Polymixin b sulfate",
+   "mc_rescue"
+  ],
+  [
+   "Polymixin b sulphate",
+   "mc_rescue"
+  ],
+  [
+   "Polymycin b sulfate",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin B sulphate",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b component of polysporin",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of chloromyxin",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of cortisporin",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of dexacidin",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of dexasporin",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of lanabiotic",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of maxitrol",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of mycitracin",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of neo-polycin",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of neosporin",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of ocumycin",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of ophthocort",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of oticair",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of otobione",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of otobiotic",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of otocort",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of pediotic",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of poly-pred",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of polysporin",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of polytrim",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of pyocidin",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxin b sulfate component of statrol",
+   "mc_rescue"
+  ],
+  [
+   "Polymyxine B",
+   "mc_rescue"
+  ],
+  [
+   "Sulfato de polimixina B",
+   "mc_rescue"
+  ],
+  [
+   "多黏菌素B",
+   "mc_rescue"
+  ],
+  [
+   "mastimyxin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1954",
+  "EMA": "Stage 4",
+  "EU_National": "1953",
+  "NMPA": "Approved",
+  "PMDA": "Approved",
+  "ANVISA": "2000"
+ },
+ "fda": [
+  {
+   "appl": "ANDA206589",
+   "brand": "POLYMYXIN B SULFATE",
+   "ap": "20160404",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA050023",
+   "brand": "MAXITROL",
+   "ap": "19630606",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA050416",
+   "brand": "CORTISPORIN",
+   "ap": "19710510",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA050456",
+   "brand": "STATROL",
+   "ap": "19740312",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA050479",
+   "brand": "CORTISPORIN",
+   "ap": "19751209",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA061048",
+   "brand": "MYCITRACIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062381",
+   "brand": "NEOMYCIN & POLYMYXIN B SULFATES & BACITRACIN ZINC & HYDROCORTISONE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062617",
+   "brand": "NEOMYCIN SULFATE, POLYMYXIN B SULFATE & HYDROCORTISONE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062874",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND HYDROCORTISONE",
+   "ap": "19880511",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA064047",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND GRAMICIDIN",
+   "ap": "19960131",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA064064",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND BACITRACIN ZINC",
+   "ap": "19951030",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA065372",
+   "brand": "POLYMYXIN B SULFATE",
+   "ap": "20080110",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA061015",
+   "brand": "TERRAMYCIN W/ POLYMYXIN B SULFATE",
+   "ap": "19650708",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062386",
+   "brand": "BACITRACIN ZINC-NEOMYCIN SULFATE-POLYMYXIN B SULFATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062455",
+   "brand": "POLYMYXIN B SULFATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062544",
+   "brand": "DEXACIDIN",
+   "ap": "19841029",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062788",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND GRAMICIDIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA064053",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND HYDROCORTISONE",
+   "ap": "19951229",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA064120",
+   "brand": "TRIMETHOPRIM SULFATE AND POLYMYXIN B SULFATE",
+   "ap": "19970214",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA065088",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND BACITRACIN ZINC",
+   "ap": "20040206",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA065213",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES, BACITRACIN ZINC AND HYDROCORTISONE",
+   "ap": "20120725",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA090110",
+   "brand": "POLYMYXIN B SULFATE",
+   "ap": "20110629",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA217735",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND HYDROCORTISONE",
+   "ap": "20250930",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA050169",
+   "brand": "CORTISPORIN",
+   "ap": "19641218",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA050176",
+   "brand": "NEOSPORIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA050203",
+   "brand": "CHLOROMYXIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA050417",
+   "brand": "LUMI-SPORYN",
+   "ap": "19710510",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA050598",
+   "brand": "LANABIOTIC",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA060764",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND BACITRACIN ZINC",
+   "ap": "19810122",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA061816",
+   "brand": "OTOBIONE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062488",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND HYDROCORTISONE",
+   "ap": "19851106",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062521",
+   "brand": "OTOCORT",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062721",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND DEXAMETHASONE",
+   "ap": "19861117",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062822",
+   "brand": "PEDIOTIC",
+   "ap": "19870929",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA064028",
+   "brand": "BACITRACIN ZINC AND POLYMYXIN B SULFATE",
+   "ap": "19950130",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA065187",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND GRAMICIDIN",
+   "ap": "20051028",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA050065",
+   "brand": "MAXITROL",
+   "ap": "19630719",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA061841",
+   "brand": "TERRAMYCIN W/ POLYMYXIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062167",
+   "brand": "BACITRACIN-NEOMYCIN-POLYMYXIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062399",
+   "brand": "OTICAIR",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062428",
+   "brand": "DEXASPORIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062499",
+   "brand": "LANABIOTIC",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA065219",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND HYDROCORTISONE",
+   "ap": "20060501",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062389",
+   "brand": "ZINC BACITRACIN,NEOMYCIN SULFATE,POLYMYXIN B SULFATE & HYDROCORTISONE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062566",
+   "brand": "DEXACIDIN",
+   "ap": "19850222",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062623",
+   "brand": "NEOMYCIN SULFATE-POLYMYXIN B SULFATE-HYDROCORTISONE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062818",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND GRAMICIDIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062938",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND DEXAMETHASONE",
+   "ap": "19890731",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA063000",
+   "brand": "POLYMYXIN B SULFATE",
+   "ap": "19940930",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA064046",
+   "brand": "BACITRACIN ZINC AND POLYMYXIN B SULFATE",
+   "ap": "19950126",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA064065",
+   "brand": "OTICAIR",
+   "ap": "19960828",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA064068",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES, BACITRACIN ZINC AND HYDROCORTISONE",
+   "ap": "19951030",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA065106",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATE",
+   "ap": "20060131",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA211572",
+   "brand": "TRIMETHOPRIM SULFATE AND POLYMYXIN B SULFATE",
+   "ap": "20240805",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA050081",
+   "brand": "POLY-PRED",
+   "ap": "19630510",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA050167",
+   "brand": "POLYSPORIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA060582",
+   "brand": "NEOSPORIN",
+   "ap": "19680703",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA061009",
+   "brand": "TERRAMYCIN-POLYMYXIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA061578",
+   "brand": "POLY-RX",
+   "ap": "19720105",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062302",
+   "brand": "OTOBIOTIC",
+   "ap": "19811201",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062383",
+   "brand": "NEOMYCIN SULFATE AND POLYMYXIN B SULFATE GRAMICIDIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062394",
+   "brand": "NEOMYCIN SULFATE-POLYMYXIN B SULFATE-HYDROCORTISONE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA064211",
+   "brand": "TRIMETHOPRIM SULFATE AND POLYMYXIN B SULFATE",
+   "ap": "19980413",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA050201",
+   "brand": "OPHTHOCORT",
+   "ap": "19580625",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA050567",
+   "brand": "POLYTRIM",
+   "ap": "19881020",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA060427",
+   "brand": "NEO-POLYCIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA061229",
+   "brand": "POLYSPORIN",
+   "ap": "19740416",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062166",
+   "brand": "BACITRACIN-NEOMYCIN-POLYMYXIN W/ HYDROCORTISONE ACETATE",
+   "ap": "19810414",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062423",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND HYDROCORTISONE",
+   "ap": "19830825",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA217803",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND HYDROCORTISONE",
+   "ap": "20251029",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062036",
+   "brand": "AEROSPORIN",
+   "ap": "19801113",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062664",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATE",
+   "ap": "19860408",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062833",
+   "brand": "BACITRACIN ZINC-NEOMYCIN SULFATE-POLYMYXIN B SULFATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA065108",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATE",
+   "ap": "20060131",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA202766",
+   "brand": "POLYMYXIN B SULFATE",
+   "ap": "20140115",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA207322",
+   "brand": "POLYMYXIN B SULFATE",
+   "ap": "20160414",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA050168",
+   "brand": "CORTISPORIN",
+   "ap": "19570326",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA060613",
+   "brand": "CASPORYN HC",
+   "ap": "19750525",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA060707",
+   "brand": "NEOSPORIN G.U. IRRIGANT",
+   "ap": "19660628",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA060707",
+   "brand": "NEOSPORIN G.U. IRRIGANT",
+   "ap": "19660628",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA060730",
+   "brand": "OTOCORT",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA061606",
+   "brand": "PYOCIDIN",
+   "ap": "19721011",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062339",
+   "brand": "STATROL",
+   "ap": "19841130",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062341",
+   "brand": "MAXITROL",
+   "ap": "19840522",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA220938",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND HYDROCORTISONE",
+   "ap": "20260827",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA050218",
+   "brand": "CORTISPORIN",
+   "ap": "19630416",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "NDA050344",
+   "brand": "STATROL",
+   "ap": "19740312",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA060647",
+   "brand": "NEO-POLYCIN",
+   "ap": "19540419",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA060716",
+   "brand": "POLYMYXIN B SULFATE",
+   "ap": "19640629",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA060731",
+   "brand": "BACITRACIN-NEOMYCIN-POLYMYXIN W/ HYDROCORTISONE ACETATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062411",
+   "brand": "DEXASPORIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062430",
+   "brand": "OCUMYCIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA062849",
+   "brand": "BACITRACIN ZINC-POLYMYXIN B SULFATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA064063",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND DEXAMETHASONE",
+   "ap": "19940725",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA064135",
+   "brand": "DEXASPORIN",
+   "ap": "19950913",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA065006",
+   "brand": "TRIMETHOPRIM SULFATE AND POLYMYXIN B SULFATE",
+   "ap": "19981217",
+   "status": "Prescription",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA065022",
+   "brand": "BACITRACIN ZINC AND POLYMYXIN B SULFATE",
+   "ap": "20020227",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  },
+  {
+   "appl": "ANDA065216",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND HYDROCORTISONE",
+   "ap": "20051031",
+   "status": "Discontinued",
+   "ingredient": "POLYMYXIN B SULFATE",
+   "matched": "polymyxin b"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "60798567",
+   "name": "ANTIBIO SYNALAR, solution pour instillation auriculaire",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "14/06/1996",
+   "matched": "polymyxine b"
+  },
+  {
+   "cis": "61605665",
+   "name": "MAXIDROL, collyre",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "30/12/1991",
+   "matched": "polymyxine b"
+  },
+  {
+   "cis": "62067340",
+   "name": "MAXIDROL, pommade ophtalmique",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "31/12/1997",
+   "matched": "polymyxine b"
+  },
+  {
+   "cis": "62307903",
+   "name": "CEBEMYXINE, collyre en solution",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "11/04/1997",
+   "matched": "polymyxine b"
+  },
+  {
+   "cis": "66085108",
+   "name": "POLYGYNAX, capsule vaginale",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "11/02/1997",
+   "matched": "polymyxine b"
+  },
+  {
+   "cis": "66129490",
+   "name": "POLYDEXA, solution auriculaire, gouttes",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "13/09/1977",
+   "matched": "polymyxine b"
+  },
+  {
+   "cis": "66586731",
+   "name": "FRAMYXONE, solution pour instillation auriculaire",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "06/08/1996",
+   "matched": "polymyxine b"
+  },
+  {
+   "cis": "66592652",
+   "name": "AURICULARUM, poudre et solvant pour suspension pour instillation auriculaire",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "06/08/1987",
+   "matched": "polymyxine b"
+  },
+  {
+   "cis": "68039248",
+   "name": "PANOTILE, solution pour instillation auriculaire",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "04/07/1996",
+   "matched": "polymyxine b"
+  },
+  {
+   "cis": "68176656",
+   "name": "ATEBEMYXINE, collyre en solution",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "11/04/1997",
+   "matched": "polymyxine b"
+  },
+  {
+   "cis": "68739115",
+   "name": "POLYGYNAX VIRGO, capsule vaginale",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "27/01/1997",
+   "matched": "polymyxine b"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "42610",
+   "name": "MAXITROL 3.500 UI/ML + 6.000 UI/ML + 1 MG/ML COLIRIO EN SUSPENSIÓN",
+   "aut": "1966-07-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "polimixina b"
+  },
+  {
+   "nreg": "59381",
+   "name": "OTIX GOTAS OTICAS EN SOLUCIÓN",
+   "aut": "1992-10-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "polimixina b"
+  },
+  {
+   "nreg": "45030",
+   "name": "OFTALMOWELL COLIRIO EN SOLUCIÓN",
+   "aut": "1968-01-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "polimixina b"
+  },
+  {
+   "nreg": "34053",
+   "name": "TERRACORTRIL 5 MG/G + 10 MG/G + 10.000 UI/G POMADA ÓTICO OFTÁLMICA",
+   "aut": "1960-06-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "polimixina b"
+  },
+  {
+   "nreg": "19650",
+   "name": "TERRAMICINA 30 MG/G + 10.000 UI/G POMADA",
+   "aut": "1953-07-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "polimixina b"
+  },
+  {
+   "nreg": "39071",
+   "name": "PHONAL COMPRIMIDOS PARA CHUPAR",
+   "aut": "1963-04-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "polimixina b"
+  },
+  {
+   "nreg": "5730-2005-01",
+   "name": "MAXITROL COLIRIO",
+   "aut": "2016-09-22",
+   "ema": false,
+   "comerc": true,
+   "matched": "polimixina b"
+  },
+  {
+   "nreg": "PL 00649-5915R",
+   "name": "MAXITROL colirio",
+   "aut": "2013-06-13",
+   "ema": false,
+   "comerc": false,
+   "matched": "polimixina b"
+  },
+  {
+   "nreg": "11751201901",
+   "name": "MAXITROL 3.500 UI/ML + 6.000 UI/ML + 1 MG/ML COLIRIO EN SUSPENSIÓN",
+   "aut": "2025-12-17",
+   "ema": false,
+   "comerc": true,
+   "matched": "polimixina b"
+  },
+  {
+   "nreg": "45656",
+   "name": "POMADA ANTIBIOTICA LIADE",
+   "aut": "1968-03-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "polimixina b"
+  },
+  {
+   "nreg": "48457",
+   "name": "SYNALAR NASAL",
+   "aut": "1969-10-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "polimixina b"
+  },
+  {
+   "nreg": "49384",
+   "name": "SYNALAR NASAL INFANTIL",
+   "aut": "1971-06-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "polimixina b"
+  },
+  {
+   "nreg": "40827",
+   "name": "SYNALAR OTICO",
+   "aut": "1965-05-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "polimixina b"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [
+  "多黏菌素B"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Polymyxin B",
+   "Aerosporin",
+   "Gppe pdr ster",
+   "NSC-757278",
+   "POLYMYXIN B SULFATE",
+   "Polimixina B",
+   "Poly-rx",
+   "Polyfax",
+   "Polymixin b",
+   "Polymixin b sulfate",
+   "Polymixin b sulphate",
+   "Polymycin b sulfate",
+   "Polymyxin B sulphate",
+   "Polymyxin b component of polysporin",
+   "Polymyxin b sulfate component of chloromyxin",
+   "Polymyxin b sulfate component of cortisporin",
+   "Polymyxin b sulfate component of dexacidin",
+   "Polymyxin b sulfate component of dexasporin",
+   "Polymyxin b sulfate component of lanabiotic",
+   "Polymyxin b sulfate component of maxitrol",
+   "Polymyxin b sulfate component of mycitracin",
+   "Polymyxin b sulfate component of neo-polycin",
+   "Polymyxin b sulfate component of neosporin",
+   "Polymyxin b sulfate component of ocumycin",
+   "Polymyxin b sulfate component of ophthocort"
+  ],
+  "n_raw": 81,
+  "n_kept": 53,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT02641236",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2016-03"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT00629382",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-12"
+     },
+     {
+      "nct": "NCT07004049",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2025-04-21"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT07004049",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2025-04-21"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03725267",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2018-10-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 193
+}

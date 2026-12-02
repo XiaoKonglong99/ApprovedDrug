@@ -1,0 +1,18 @@
+{
+ "row": 50,
+ "name": "Cobamamide",
+ "cells": {
+  "EU_National": {
+   "value": "Approved",
+   "source": "AIFA (Italy) AIC 021146 COBAFORTE (cobamamide 5000 mcg inj., 2.5 mg caps), S.F. Group, Procedura Nazionale, Autorizzata; AIC 021852 COCARNITIN B12 (cobamamide+levocarnitine); https://drive.aifa.gov.it/farmaci/confezioni.csv",
+   "note": "confirmed (Italian national authorisation; no year in AIFA data). Not in French BDPM or Spanish CIMA"
+  },
+  "ANVISA": {
+   "value": "1983",
+   "source": "ANVISA open data: registro 102350257 COMBEVIT (EMS, cobamamida + ciproeptadina), DATA_FINALIZACAO_PROCESSO 15/08/1983, Inativo; also 100820009 COBAVITAL (Abbott) 10/07/1984; 103940032 ENZICOBA 30/10/1989",
+   "note": "1989 -> 1983: earliest product containing cobamamide in ANVISA open data is COMBEVIT (combination) 1983; 1989 was the first single-ingredient product (Enzicoba)"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

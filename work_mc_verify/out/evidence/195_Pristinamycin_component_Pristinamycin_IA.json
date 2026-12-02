@@ -1,0 +1,90 @@
+{
+ "name": "Pristinamycin component: Pristinamycin IA",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Pristinamycin component: Pristinamycin IA",
+   "table_name"
+  ],
+  [
+   "Mikamycin B",
+   "mc_rescue"
+  ],
+  [
+   "Ostreogrycin B",
+   "mc_rescue"
+  ],
+  [
+   "Pristinamycin IA",
+   "mc_rescue"
+  ],
+  [
+   "Streptogramin B",
+   "mc_rescue"
+  ],
+  [
+   "Vernamycin B alpha",
+   "mc_rescue"
+  ],
+  [
+   "Pristinamycin",
+   "parent_product"
+  ],
+  [
+   "Pristinamycin; Mikamycin",
+   "parent_product"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "Stage 4",
+  "EU_National": "1983",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "Approved"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Pristinamycin component: Pristinamycin IA",
+   "Mikamycin B",
+   "Ostreogrycin B",
+   "Pristinamycin IA",
+   "Streptogramin B",
+   "Vernamycin B alpha",
+   "Pristinamycin",
+   "Pristinamycin; Mikamycin"
+  ],
+  "n_raw": 4,
+  "n_kept": 3,
+  "regions": {
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT02332577",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2015-04-30"
+     }
+    ]
+   }
+  }
+ },
+ "row": 195
+}

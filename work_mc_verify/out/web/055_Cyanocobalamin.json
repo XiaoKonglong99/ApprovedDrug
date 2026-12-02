@@ -1,0 +1,33 @@
+{
+ "row": 55,
+ "name": "Cyanocobalamin",
+ "cells": {
+  "FDA": {
+   "value": "1949",
+   "source": "Drugs@FDA NDA007012 VI-TWEL, ORIG approval 1949-09-15; NDA007085 Cyanocobalamin 1949-12-06; DrugCentral FDA 1949-09-15",
+   "note": "confirmed 1949; the 1947 date of NDA006071 (Berocca PN multivitamin) predates the isolation of vitamin B12 (1948), so it reflects the original application, not a B12-containing product"
+  },
+  "EMA": {
+   "value": "Stage 4",
+   "source": "No EPAR with cyanocobalamin; EU trial CT.gov NCT04585334 (Ph4, Italy, Tricortin 1000 = 1 mg cyanocobalamin + phospholipids, AIFA AIC 019941); https://clinicaltrials.gov/study/NCT04585334",
+   "note": "2007 -> Stage 4: 2007 is Cyanokit (EMEA/H/C/000806), which contains hydroxocobalamin, not cyanocobalamin; cyanocobalamin is only nationally authorised in the EU"
+  },
+  "EU_National": {
+   "value": "Approved",
+   "source": "ANSM CIS 65647512 VITAMINE B12 GERDA 1000 ug/4 ml (nationale, 17/12/1996), CIS 60423791 VITAMINE B12 DELAGRANGE; AIFA AIC 003785 DOBETIN (cianocobalamina, Procedura Nazionale)",
+   "note": "NA -> Approved: national authorisations in France and Italy (first year not documented)"
+  },
+  "NMPA": {
+   "value": "Approved",
+   "source": "维生素B12注射液 listed in the Chinese Pharmacopoeia (ChP 2020, Part II) and the National Essential Medicines List (2018)",
+   "note": "kept Approved; no specific 国药准字 number retrieved in this check (local NMPA list lacks the Chinese name 维生素B12)"
+  },
+  "PMDA": {
+   "value": "Approved",
+   "source": "KEGG D00166; PMDA package inserts: シアノコバラミン注射液1,000μg「トーワ」 承認番号15900AMZ00437 (sale 1984-10); 「ツルハラ」 21900AMX01000000 (sale 1981-06); https://www.pmda.go.jp/PmdaSearch/iyakuDetail/480235_3136402A3050_1_11",
+   "note": "NA -> Approved: marketed in Japan (Rx injections), first approval year not documented"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

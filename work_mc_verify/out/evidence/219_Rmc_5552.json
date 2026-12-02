@@ -1,0 +1,61 @@
+{
+ "name": "Rmc-5552",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Rmc-5552",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Rmc-5552"
+  ],
+  "n_raw": 2,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT04774952",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2021-04-07"
+     },
+     {
+      "nct": "NCT05557292",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2023-04-03"
+     }
+    ]
+   }
+  }
+ },
+ "row": 219
+}

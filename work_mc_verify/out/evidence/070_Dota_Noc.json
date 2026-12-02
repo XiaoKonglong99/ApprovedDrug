@@ -1,0 +1,65 @@
+{
+ "name": "Dota-Noc",
+ "chembl": "CHEMBL4297373",
+ "dc": [],
+ "preferred": "DOTA-NOC",
+ "aliases": [
+  [
+   "Dota-Noc",
+   "table_name"
+  ],
+  [
+   "Dota-nal3-octreotide",
+   "chembl"
+  ],
+  [
+   "Dotanoc",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Dota-Noc",
+   "Dota-nal3-octreotide",
+   "Dotanoc"
+  ],
+  "n_raw": 13,
+  "n_kept": 11,
+  "regions": {
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT01321996",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2009-02"
+     }
+    ]
+   }
+  }
+ },
+ "row": 70
+}

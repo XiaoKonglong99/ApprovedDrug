@@ -1,0 +1,60 @@
+{
+ "name": "ITF2984",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "ITF2984",
+   "table_name"
+  ],
+  [
+   "ITF 2984",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "ITF2984",
+   "ITF 2984"
+  ],
+  "n_raw": 3,
+  "n_kept": 3,
+  "regions": {
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT02111044",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2014-04"
+     }
+    ]
+   }
+  }
+ },
+ "row": 124
+}

@@ -1,0 +1,352 @@
+{
+ "name": "Capreomycin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "3063",
+   "name": "capreomycin",
+   "fda_date": "1971-06-02",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "capreomycin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Capreomycin",
+   "table_name"
+  ],
+  [
+   "34977",
+   "mc_rescue"
+  ],
+  [
+   "CAPREOMYCIN SULFATE",
+   "mc_rescue"
+  ],
+  [
+   "Capastat",
+   "mc_rescue"
+  ],
+  [
+   "Capastat sulfate",
+   "mc_rescue"
+  ],
+  [
+   "Capastat sulphate",
+   "mc_rescue"
+  ],
+  [
+   "Capostatin",
+   "mc_rescue"
+  ],
+  [
+   "Capreomicin",
+   "mc_rescue"
+  ],
+  [
+   "Capreomicina",
+   "mc_rescue"
+  ],
+  [
+   "Capreomycin disulfate",
+   "mc_rescue"
+  ],
+  [
+   "Capreomycin sulphate",
+   "mc_rescue"
+  ],
+  [
+   "Capreomycine",
+   "mc_rescue"
+  ],
+  [
+   "Capreomycini sulfas",
+   "mc_rescue"
+  ],
+  [
+   "Capromycin",
+   "mc_rescue"
+  ],
+  [
+   "NSC-755904",
+   "mc_rescue"
+  ],
+  [
+   "Ogostal",
+   "mc_rescue"
+  ],
+  [
+   "capreomycine sulfate",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1971",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Approved",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "ANDA204796",
+   "brand": "CAPREOMYCIN SULFATE",
+   "ap": "20181018",
+   "status": "Discontinued",
+   "ingredient": "CAPREOMYCIN SULFATE",
+   "matched": "capreomycin"
+  },
+  {
+   "appl": "ANDA202634",
+   "brand": "CAPREOMYCIN SULFATE",
+   "ap": "20171127",
+   "status": "Discontinued",
+   "ingredient": "CAPREOMYCIN SULFATE",
+   "matched": "capreomycin"
+  },
+  {
+   "appl": "NDA050095",
+   "brand": "CAPASTAT SULFATE",
+   "ap": "19710602",
+   "status": "Discontinued",
+   "ingredient": "CAPREOMYCIN SULFATE",
+   "matched": "capreomycin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H21022195",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2015-06-30",
+   "maker": "辽宁药联制药有限公司",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H41025318",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2015-09-01",
+   "maker": "河南泰丰生物科技有限公司",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H41025458",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2015-09-01",
+   "maker": "河南泰丰生物科技有限公司",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H20033534",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2015-09-25",
+   "maker": "南宁中科药业有限责任公司",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H20046423",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2015-09-25",
+   "maker": "南宁中科药业有限责任公司",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H20053649",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2015-09-25",
+   "maker": "南宁中科药业有限责任公司",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H20183427",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2018-10-23",
+   "maker": "瑞阳制药有限公司",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H20183426",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2018-10-23",
+   "maker": "瑞阳制药有限公司",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H20055186",
+   "zh": "硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate",
+   "date": "2020-03-12",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H20030041",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2020-03-26",
+   "maker": "河南泰丰生物科技有限公司",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H20030042",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2020-03-26",
+   "maker": "河南泰丰生物科技有限公司",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H20040448",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2020-03-26",
+   "maker": "河南泰丰生物科技有限公司",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H20055187",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2020-04-02",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H20094030",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2020-04-02",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H20055189",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2020-04-02",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H20045553",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2020-07-08",
+   "maker": "",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H20173199",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2020-07-14",
+   "maker": "",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H20173198",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2020-07-14",
+   "maker": "",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H20033879",
+   "zh": "硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate",
+   "date": "2020-07-31",
+   "maker": "华北制药华胜有限公司",
+   "type": "domestic",
+   "matched": "capreomycin"
+  },
+  {
+   "no": "国药准字H50020691",
+   "zh": "注射用硫酸卷曲霉素",
+   "en": "Capreomycin Sulfate for Injection",
+   "date": "2020-09-30",
+   "maker": "重庆药友制药有限责任公司",
+   "type": "domestic",
+   "matched": "capreomycin"
+  }
+ ],
+ "nmpa_n": 20,
+ "nmpa_zh": [
+  "硫酸卷曲霉素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Capreomycin",
+   "CAPREOMYCIN SULFATE",
+   "Capastat",
+   "Capastat sulfate",
+   "Capastat sulphate",
+   "Capostatin",
+   "Capreomicin",
+   "Capreomicina",
+   "Capreomycin disulfate",
+   "Capreomycin sulphate",
+   "Capreomycine",
+   "Capreomycini sulfas",
+   "Capromycin",
+   "NSC-755904",
+   "Ogostal",
+   "capreomycine sulfate"
+  ],
+  "n_raw": 7,
+  "n_kept": 5,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 0/1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT02099240",
+      "phase": "EARLY_PHASE1",
+      "status": "TERMINATED",
+      "start": "2014-03-06"
+     }
+    ]
+   }
+  }
+ },
+ "row": 35
+}

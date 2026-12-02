@@ -1,0 +1,1687 @@
+{
+ "name": "Vancomycin",
+ "chembl": "CHEMBL262777",
+ "dc": [
+  {
+   "id": "2807",
+   "name": "vancomycin",
+   "fda_date": "1964-11-06",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "vancomycin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Vancomycin",
+   "table_name"
+  ],
+  [
+   "Vancomicina",
+   "chembl"
+  ],
+  [
+   "Vancomycine",
+   "chembl"
+  ],
+  [
+   "vancoled",
+   "drugcentral"
+  ],
+  [
+   "vancocin",
+   "drugcentral"
+  ],
+  [
+   "vancocine",
+   "drugcentral"
+  ],
+  [
+   "diatracin",
+   "drugcentral"
+  ],
+  [
+   "vancomycin HCl",
+   "drugcentral"
+  ],
+  [
+   "vancomycin hydrochloride",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1964",
+  "EMA": "Stage 4",
+  "EU_National": "1988",
+  "NMPA": "Approved",
+  "PMDA": "Approved",
+  "ANVISA": "Approved"
+ },
+ "fda": [
+  {
+   "appl": "ANDA215197",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20220728",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA215338",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20230623",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA060180",
+   "brand": "VANCOCIN HYDROCHLORIDE",
+   "ap": "19641106",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA062879",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "19880802",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA062931",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "19921029",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA065397",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20081230",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA065455",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20090429",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA200837",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20120810",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA202464",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20131009",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA203300",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20200811",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA203300",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20200811",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA205780",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20160331",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA214913",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20221114",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA216591",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20220706",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA062812",
+   "brand": "VANCOCIN HYDROCHLORIDE",
+   "ap": "19871117",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA062956",
+   "brand": "VANCOR",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA201048",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20120810",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA205779",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20160329",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "NDA208910",
+   "brand": "FIRVANQ KIT",
+   "ap": "20180126",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "NDA209481",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20180710",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "NDA209481",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20180710",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "NDA210274",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20230120",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA210729",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20190429",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA213059",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20220215",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "NDA050671",
+   "brand": "VANCOMYCIN HYDROCHLORIDE IN PLASTIC CONTAINER",
+   "ap": "19930429",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA065432",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20081230",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA090250",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20100427",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA201250",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20151223",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA202274",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20131031",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA204125",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20151228",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA215195",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20220915",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA062716",
+   "brand": "VANCOCIN HYDROCHLORIDE",
+   "ap": "19870313",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA065453",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20120618",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA065490",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20120409",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA215324",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20251002",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA061667",
+   "brand": "VANCOCIN HYDROCHLORIDE",
+   "ap": "19830713",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA061667",
+   "brand": "VANCOCIN HYDROCHLORIDE",
+   "ap": "19830713",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA062682",
+   "brand": "VANCOLED",
+   "ap": "19860722",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA063076",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "19901221",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA063321",
+   "brand": "VANCOLED",
+   "ap": "19931015",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA065478",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20120409",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA091532",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20160106",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA202275",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20131031",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA205694",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20160121",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA218130",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20260807",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA062476",
+   "brand": "VANCOCIN HYDROCHLORIDE",
+   "ap": "19860321",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA062911",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "19880804",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA062912",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "19880804",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA065401",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20080630",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA065510",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20120409",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA090439",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20150128",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA091377",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20150909",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA204360",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20181015",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA206243",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20151223",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA206616",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20181003",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "NDA213895",
+   "brand": "VANCOMYCIN",
+   "ap": "20210826",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA215196",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20220727",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA215821",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20211118",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA217401",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20230804",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA218140",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20250321",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA201251",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20151223",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA204107",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20151228",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA062845",
+   "brand": "VANCOMYCIN HCL",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA091469",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20110701",
+   "status": "Discontinued",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA091554",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20110919",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "NDA211962",
+   "brand": "TYZAVAN",
+   "ap": "20190215",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA212332",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20190612",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "NDA050606",
+   "brand": "VANCOCIN HYDROCHLORIDE",
+   "ap": "19860415",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA062933",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "19921029",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA217489",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "20230629",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  },
+  {
+   "appl": "ANDA062663",
+   "brand": "VANCOMYCIN HYDROCHLORIDE",
+   "ap": "19870317",
+   "status": "Prescription",
+   "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+   "matched": "vancomycin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Vancomycin",
+   "EU_National": "1988",
+   "FR_year": "1988",
+   "ES_year": "2005",
+   "A57_countries": "Austria; Belgium; Bulgaria; Croatia; Cyprus; Czech Republic; Denmark; Estonia; Finland; France; Germany; Greece; Hungary; Iceland; Ireland; Italy; Latvia; Lithuania; Luxembourg; Malta; Netherlands; Norway; Poland; Portugal; Romania; Slovakia; Slovenia; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "60900335",
+   "name": "VANCOMYCINE SANDOZ 125 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "29/05/1995",
+   "matched": "vancomycine"
+  },
+  {
+   "cis": "64022454",
+   "name": "VANCOMYCINE SANDOZ 500 mg, poudre pour solution à diluer pour perfusion ou pour solution buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "23/12/1988",
+   "matched": "vancomycine"
+  },
+  {
+   "cis": "64022454",
+   "name": "VANCOMYCINE SANDOZ 500 mg, poudre pour solution à diluer pour perfusion ou pour solution buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "23/12/1988",
+   "matched": "vancomycine"
+  },
+  {
+   "cis": "64048709",
+   "name": "VANCOMYCINE SANDOZ 250 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "29/05/1995",
+   "matched": "vancomycine"
+  },
+  {
+   "cis": "66193112",
+   "name": "VANCOMYCINE SANDOZ 1 g, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "29/05/1995",
+   "matched": "vancomycine"
+  },
+  {
+   "cis": "60033510",
+   "name": "VANCOMYCINE VIATRIS 125 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "31/07/1996",
+   "matched": "chlorhydrate de vancomycine"
+  },
+  {
+   "cis": "60900335",
+   "name": "VANCOMYCINE SANDOZ 125 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "29/05/1995",
+   "matched": "chlorhydrate de vancomycine"
+  },
+  {
+   "cis": "61113361",
+   "name": "VANCOMYCINE HIKMA 500 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "06/08/2018",
+   "matched": "chlorhydrate de vancomycine"
+  },
+  {
+   "cis": "62747735",
+   "name": "VANCOMYCINE VIATRIS 250 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "31/07/1996",
+   "matched": "chlorhydrate de vancomycine"
+  },
+  {
+   "cis": "64048709",
+   "name": "VANCOMYCINE SANDOZ 250 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "29/05/1995",
+   "matched": "chlorhydrate de vancomycine"
+  },
+  {
+   "cis": "65005479",
+   "name": "VANCOMYCINE MIP 1000 mg, poudre pour solution pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "24/01/2011",
+   "matched": "chlorhydrate de vancomycine"
+  },
+  {
+   "cis": "66193112",
+   "name": "VANCOMYCINE SANDOZ 1 g, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "29/05/1995",
+   "matched": "chlorhydrate de vancomycine"
+  },
+  {
+   "cis": "68624821",
+   "name": "VANCOMYCINE MIP 500 mg, poudre pour solution pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "24/01/2011",
+   "matched": "chlorhydrate de vancomycine"
+  },
+  {
+   "cis": "68678566",
+   "name": "VANCOMYCINE HIKMA 1 g, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "06/08/2018",
+   "matched": "chlorhydrate de vancomycine"
+  },
+  {
+   "cis": "69031610",
+   "name": "VANCOMYCINE VIATRIS 500 mg, poudre pour solution à diluer pour perfusion ou pour solution buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "12/08/1991",
+   "matched": "chlorhydrate de vancomycine"
+  },
+  {
+   "cis": "69553715",
+   "name": "VANCOMYCINE VIATRIS 1000 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "11/04/1997",
+   "matched": "chlorhydrate de vancomycine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "85651",
+   "name": "VANCOMICINA NORMON 1000 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-12-15",
+   "ema": false,
+   "comerc": true,
+   "matched": "vancomicina"
+  },
+  {
+   "nreg": "85652",
+   "name": "VANCOMICINA NORMON 500 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-12-15",
+   "ema": false,
+   "comerc": true,
+   "matched": "vancomicina"
+  },
+  {
+   "nreg": "73785",
+   "name": "VANCOMICINA PFIZER 1000 mg POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2011-08-30",
+   "ema": false,
+   "comerc": false,
+   "matched": "vancomicina"
+  },
+  {
+   "nreg": "73784",
+   "name": "VANCOMICINA PFIZER 500 mg POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2011-08-30",
+   "ema": false,
+   "comerc": false,
+   "matched": "vancomicina"
+  },
+  {
+   "nreg": "78671",
+   "name": "VANCOMICINA MIP 1000 MG POLVO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2016-02-03",
+   "ema": false,
+   "comerc": true,
+   "matched": "vancomicina"
+  },
+  {
+   "nreg": "78672",
+   "name": "VANCOMICINA MIP 500 MG POLVO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2016-02-03",
+   "ema": false,
+   "comerc": true,
+   "matched": "vancomicina"
+  },
+  {
+   "nreg": "91205",
+   "name": "VANCOMICINA NORIDEM 1000 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2026-06-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "vancomicina"
+  },
+  {
+   "nreg": "91206",
+   "name": "VANCOMICINA NORIDEM 500 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2026-06-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "vancomicina"
+  },
+  {
+   "nreg": "67283",
+   "name": "VANCOMICINA SALA 1.000 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2005-11-29",
+   "ema": false,
+   "comerc": true,
+   "matched": "vancomicina"
+  },
+  {
+   "nreg": "67282",
+   "name": "VANCOMICINA SALA 500 MG POLVO PARA CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN EFG",
+   "aut": "2005-11-29",
+   "ema": false,
+   "comerc": true,
+   "matched": "vancomicina"
+  },
+  {
+   "nreg": "90305",
+   "name": "VANGOZYR 125 MG CAPSULAS DURAS",
+   "aut": "2025-05-29",
+   "ema": false,
+   "comerc": true,
+   "matched": "vancomicina"
+  },
+  {
+   "nreg": "90304",
+   "name": "VANGOZYR 250 MG CAPSULAS DURAS",
+   "aut": "2025-05-29",
+   "ema": false,
+   "comerc": false,
+   "matched": "vancomicina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "HC20150054",
+   "zh": "注射用盐酸万古霉素",
+   "en": "Vancomycin Hydrochloride for Injection",
+   "brand": "",
+   "date": "2015-09-21",
+   "maker": "Gentle pharma Co.,Ltd.",
+   "country": "中国台湾",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "vancomycin"
+  },
+  {
+   "no": "国药准字H20065148",
+   "zh": "盐酸万古霉素",
+   "en": "Vancomycin Hydrochloride",
+   "date": "2016-05-04",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "vancomycin"
+  },
+  {
+   "no": "H20171132",
+   "zh": "注射用盐酸万古霉素",
+   "en": "Vancomycin Hydrochloride for Injection",
+   "brand": "Vancorin",
+   "date": "2017-09-11",
+   "maker": "CJ HealthCare Corporation",
+   "country": "韩国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "vancomycin"
+  },
+  {
+   "no": "国药准字H20173350",
+   "zh": "盐酸万古霉素",
+   "en": "Vancomycin Hydrochloride",
+   "date": "2017-11-29",
+   "maker": "华北制药华胜有限公司",
+   "type": "domestic",
+   "matched": "vancomycin"
+  },
+  {
+   "no": "国药准字H20084269",
+   "zh": "注射用盐酸万古霉素",
+   "en": "Vancomycin Hydrochloride for Injection",
+   "date": "2018-08-31",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "vancomycin"
+  },
+  {
+   "no": "国药准字H20084268",
+   "zh": "注射用盐酸万古霉素",
+   "en": "Vancomycin Hydrochloride for Injection",
+   "date": "2018-08-31",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "vancomycin"
+  },
+  {
+   "no": "国药准字H20193378",
+   "zh": "注射用盐酸万古霉素",
+   "en": "Vancomycin Hydrochloride for lnjection",
+   "date": "2019-12-18",
+   "maker": "丽珠集团丽珠制药厂",
+   "type": "domestic",
+   "matched": "vancomycin"
+  },
+  {
+   "no": "H20140174",
+   "zh": "注射用盐酸万古霉素",
+   "en": "Vancomycin Hydrochloride for Injection",
+   "brand": "Vancocin",
+   "date": "2020-01-03",
+   "maker": "VANCOCIN ITALIA S.R.L.",
+   "country": "意大利",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "vancomycin"
+  },
+  {
+   "no": "国药准字H20033365",
+   "zh": "盐酸万古霉素",
+   "en": "Vancomycin Hydrochloride",
+   "date": "2020-04-09",
+   "maker": "浙江医药股份有限公司新昌制药厂",
+   "type": "domestic",
+   "matched": "vancomycin"
+  },
+  {
+   "no": "国药准字H20033366",
+   "zh": "注射用盐酸万古霉素",
+   "en": "Vancomycin Hydrochloride for Injection",
+   "date": "2020-04-26",
+   "maker": "浙江医药股份有限公司新昌制药厂",
+   "type": "domestic",
+   "matched": "vancomycin"
+  }
+ ],
+ "nmpa_n": 10,
+ "nmpa_zh": [
+  "盐酸万古霉素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D00926",
+   "name": "Vancomycin hydrochloride (JP19/USP)",
+   "matched": "vancomycin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "120690003",
+   "name": "LIBRAMICINA",
+   "date": "03/01/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "94869054000131 - LABORATÓRIOS LIBRA DO BRASIL LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "120690003",
+   "name": "LIBRAMICINA",
+   "date": "03/01/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "94869054000131 - LABORATÓRIOS LIBRA DO BRASIL LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "120690003",
+   "name": "LIBRAMICINA",
+   "date": "03/01/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "94869054000131 - LABORATÓRIOS LIBRA DO BRASIL LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "100430579",
+   "name": "VANCOMICINA",
+   "date": "08/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "vancomicina"
+  },
+  {
+   "reg": "100430579",
+   "name": "VANCOMICINA",
+   "date": "08/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "vancomicina"
+  },
+  {
+   "reg": "104080039",
+   "name": "VANCOPLUS",
+   "date": "01/11/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "100630157",
+   "name": "VANCOCID",
+   "date": "30/12/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "105530211",
+   "name": "VANCOABBOTT",
+   "date": "16/09/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "104080039",
+   "name": "VANCOPLUS",
+   "date": "01/11/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "104970242",
+   "name": "VANCOTRAT",
+   "date": "01/11/1996",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "100630157",
+   "name": "VANCOCID",
+   "date": "30/12/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "105530211",
+   "name": "VANCOABBOTT",
+   "date": "16/09/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "104970242",
+   "name": "VANCOTRAT",
+   "date": "01/11/1996",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "102700083",
+   "name": "VANCOSON",
+   "date": "22/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61391769000172 - ARISTON INDS QUIMS FTCAS LTDA",
+   "ingredient": "vancomicina"
+  },
+  {
+   "reg": "102700083",
+   "name": "VANCOSON",
+   "date": "22/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61391769000172 - ARISTON INDS QUIMS FTCAS LTDA",
+   "ingredient": "vancomicina"
+  },
+  {
+   "reg": "102700083",
+   "name": "VANCOSON",
+   "date": "22/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61391769000172 - ARISTON INDS QUIMS FTCAS LTDA",
+   "ingredient": "vancomicina"
+  },
+  {
+   "reg": "102700083",
+   "name": "VANCOSON",
+   "date": "22/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61391769000172 - ARISTON INDS QUIMS FTCAS LTDA",
+   "ingredient": "vancomicina"
+  },
+  {
+   "reg": "102700083",
+   "name": "VANCOSON",
+   "date": "22/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61391769000172 - ARISTON INDS QUIMS FTCAS LTDA",
+   "ingredient": "vancomicina"
+  },
+  {
+   "reg": "112600013",
+   "name": "VANCOCINA CP",
+   "date": "27/02/1997",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "43940618000144 - ELI LILLY DO BRASIL LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "112600013",
+   "name": "VANCOCINA CP",
+   "date": "27/02/1997",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "43940618000144 - ELI LILLY DO BRASIL LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "103700230",
+   "name": "VANCLOMIN",
+   "date": "04/09/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "103700230",
+   "name": "VANCLOMIN",
+   "date": "04/09/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "103700230",
+   "name": "VANCLOMIN",
+   "date": "04/09/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "112600013",
+   "name": "VANCOCINA CP",
+   "date": "27/02/1997",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "43940618000144 - ELI LILLY DO BRASIL LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "112600013",
+   "name": "VANCOCINA CP",
+   "date": "27/02/1997",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "43940618000144 - ELI LILLY DO BRASIL LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "103700230",
+   "name": "VANCLOMIN",
+   "date": "04/09/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "112600013",
+   "name": "VANCOCINA CP",
+   "date": "27/02/1997",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "43940618000144 - ELI LILLY DO BRASIL LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "112600013",
+   "name": "VANCOCINA CP",
+   "date": "27/02/1997",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "43940618000144 - ELI LILLY DO BRASIL LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "131390006",
+   "name": "FAULDVANCO",
+   "date": "23/12/1998",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "01209109000104 - DISAQ FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "131390006",
+   "name": "FAULDVANCO",
+   "date": "23/12/1998",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "01209109000104 - DISAQ FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "108580168",
+   "name": "CLORIDRATO DE VANCOMICINA",
+   "date": "12/07/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "51603488000182 - PRODOTTI LABORATÓRIO FARMACÊUTICO LTDA.",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "126030014",
+   "name": "VANCONORTH",
+   "date": "01/03/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "74019670000196 - ÍTACA LABORATÓRIOS LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "126030014",
+   "name": "VANCONORTH",
+   "date": "01/03/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "74019670000196 - ÍTACA LABORATÓRIOS LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "126030014",
+   "name": "VANCONORTH",
+   "date": "01/03/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "74019670000196 - ÍTACA LABORATÓRIOS LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "126030014",
+   "name": "VANCONORTH",
+   "date": "01/03/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "74019670000196 - ÍTACA LABORATÓRIOS LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "126030014",
+   "name": "VANCONORTH",
+   "date": "01/03/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "74019670000196 - ÍTACA LABORATÓRIOS LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "126030014",
+   "name": "VANCONORTH",
+   "date": "01/03/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "74019670000196 - ÍTACA LABORATÓRIOS LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "126030014",
+   "name": "VANCONORTH",
+   "date": "01/03/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "74019670000196 - ÍTACA LABORATÓRIOS LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "126030014",
+   "name": "VANCONORTH",
+   "date": "01/03/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "74019670000196 - ÍTACA LABORATÓRIOS LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "111020002",
+   "name": "EDICIN",
+   "date": "28/01/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "43295831000140 - INTERLAB FARMACÊUTICA LTDA",
+   "ingredient": "vancomicina"
+  },
+  {
+   "reg": "111020002",
+   "name": "EDICIN",
+   "date": "28/01/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "43295831000140 - INTERLAB FARMACÊUTICA LTDA",
+   "ingredient": "vancomicina"
+  },
+  {
+   "reg": "106460132",
+   "name": "AMPLOBAC",
+   "date": "01/02/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61282661000141 - LABORATORIO QUIMICO FARMACEUTICO BERGAMO LT",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "106460132",
+   "name": "AMPLOBAC",
+   "date": "01/02/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61282661000141 - LABORATORIO QUIMICO FARMACEUTICO BERGAMO LT",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "100430709",
+   "name": "CLORIDRATO DE VANCOMICINA",
+   "date": "31/03/2000",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "106460132",
+   "name": "AMPLOBAC",
+   "date": "01/02/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61282661000141 - LABORATORIO QUIMICO FARMACEUTICO BERGAMO LT",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "100430709",
+   "name": "CLORIDRATO DE VANCOMICINA",
+   "date": "31/03/2000",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "100430709",
+   "name": "CLORIDRATO DE VANCOMICINA",
+   "date": "31/03/2000",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "100430709",
+   "name": "CLORIDRATO DE VANCOMICINA",
+   "date": "31/03/2000",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "100430709",
+   "name": "CLORIDRATO DE VANCOMICINA",
+   "date": "31/03/2000",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "100430709",
+   "name": "CLORIDRATO DE VANCOMICINA",
+   "date": "31/03/2000",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "137640020",
+   "name": "CELOVAN",
+   "date": "09/02/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02433631000120 - ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "137640020",
+   "name": "CELOVAN",
+   "date": "09/02/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02433631000120 - ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "137640020",
+   "name": "CELOVAN",
+   "date": "09/02/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02433631000120 - ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "137640020",
+   "name": "CELOVAN",
+   "date": "09/02/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02433631000120 - ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "137640020",
+   "name": "CELOVAN",
+   "date": "09/02/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02433631000120 - ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "112830046",
+   "name": "VANCO - MAX",
+   "date": "09/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "52208733000110 - LABORATORIO ITAFARMA LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "137640020",
+   "name": "CELOVAN",
+   "date": "09/02/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02433631000120 - ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "137640020",
+   "name": "CELOVAN",
+   "date": "09/02/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02433631000120 - ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "137640020",
+   "name": "CELOVAN",
+   "date": "09/02/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02433631000120 - ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  },
+  {
+   "reg": "155620005",
+   "name": "VANCOCINA CP",
+   "date": "13/08/2003",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "05439635000103 - ANTIBIÓTICOS DO BRASIL LTDA",
+   "ingredient": "cloridrato de vancomicina"
+  }
+ ],
+ "anvisa_n": 258,
+ "trials": {
+  "terms": [
+   "Vancomycin",
+   "Vancomicina",
+   "Vancomycine",
+   "vancoled",
+   "vancocin",
+   "vancocine",
+   "diatracin",
+   "vancomycin HCl",
+   "vancomycin hydrochloride"
+  ],
+  "n_raw": 710,
+  "n_kept": 536,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 207,
+    "top": [
+     {
+      "nct": "NCT00572559",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2002-11"
+     },
+     {
+      "nct": "NCT00087490",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-10"
+     },
+     {
+      "nct": "NCT00084266",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-10"
+     },
+     {
+      "nct": "NCT00304811",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2006-01"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 73,
+    "top": [
+     {
+      "nct": "NCT00087490",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-10"
+     },
+     {
+      "nct": "NCT00084266",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-10"
+     },
+     {
+      "nct": "NCT00437580",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2007-02-02"
+     },
+     {
+      "nct": "NCT00871104",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-07"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 10,
+    "top": [
+     {
+      "nct": "NCT04088305",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2019-10-01"
+     },
+     {
+      "nct": "NCT06161870",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2021-01-01"
+     },
+     {
+      "nct": "NCT02443064",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2014-01"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 4",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT05137119",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2022-02-16"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 13,
+    "top": [
+     {
+      "nct": "NCT00087490",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-10"
+     },
+     {
+      "nct": "NCT00084266",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-10"
+     },
+     {
+      "nct": "NCT01626560",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2012-07"
+     },
+     {
+      "nct": "NCT03438214",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2018-04-28"
+     }
+    ]
+   }
+  }
+ },
+ "row": 266
+}

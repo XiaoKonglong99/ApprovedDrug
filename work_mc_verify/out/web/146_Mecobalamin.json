@@ -1,0 +1,28 @@
+{
+ "row": 146,
+ "name": "Mecobalamin",
+ "cells": {
+  "FDA": {
+   "value": "Stage 3",
+   "source": "CT.gov NCT07475546 (Ph3, US, completed; B12 arm = methylcobalamin, MeSH mecobalamin); https://clinicaltrials.gov/study/NCT07475546",
+   "note": "Stage 2/3 -> Stage 3: confirmed (combination gerotherapy trial, methylcobalamin 100 ug/day). NCT00726713 (Ph4, US) tests Metanx, a medical food containing methylcobalamin; not used since it is not a drug post-marketing study"
+  },
+  "EMA": {
+   "value": "Stage 1/2",
+   "source": "CT.gov NCT05008042 (Ph1/Ph2, Sweden, mecobalamin 5 mg vs placebo, completed); no EudraCT hits for mecobalamin/methylcobalamin",
+   "note": "NA -> Stage 1/2: confirmed"
+  },
+  "EU_National": {
+   "value": "Stage 1/2",
+   "source": "CT.gov NCT05008042 (Ph1/Ph2, Sweden)",
+   "note": "NA -> Stage 1/2: confirmed; no national authorisation found in FR/ES/IT registers"
+  },
+  "PMDA": {
+   "value": "Approved",
+   "source": "KEGG D03246; Methycobal (Eisai): injection approval 1982-11-30 (IF); tablets 500 ug on sale 1981-09; PMDA general list https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3136403",
+   "note": "Stage 3 -> Approved: marketed in Japan as Methycobal since at least 1981; first approval year not documented"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

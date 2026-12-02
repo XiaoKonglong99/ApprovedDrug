@@ -1,0 +1,92 @@
+{
+ "name": "Mepartricin",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Mepartricin",
+   "table_name"
+  ],
+  [
+   "Ipertrofan",
+   "mc_rescue"
+  ],
+  [
+   "Mepartricina",
+   "mc_rescue"
+  ],
+  [
+   "Mepartricine",
+   "mc_rescue"
+  ],
+  [
+   "Methylpartricin",
+   "mc_rescue"
+  ],
+  [
+   "NSC-760091",
+   "mc_rescue"
+  ],
+  [
+   "Orofungin",
+   "mc_rescue"
+  ],
+  [
+   "SN 654",
+   "mc_rescue"
+  ],
+  [
+   "SPA-S-160",
+   "mc_rescue"
+  ],
+  [
+   "Tricandil",
+   "mc_rescue"
+  ],
+  [
+   "Tricangine",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "Approved",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "2000"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Mepartricin",
+   "Ipertrofan",
+   "Mepartricina",
+   "Mepartricine",
+   "Methylpartricin",
+   "NSC-760091",
+   "Orofungin",
+   "SN 654",
+   "SPA-S-160",
+   "Tricandil",
+   "Tricangine"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 148
+}

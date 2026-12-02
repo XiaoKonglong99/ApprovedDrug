@@ -1,0 +1,867 @@
+{
+ "name": "Mecobalamin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "4600",
+   "name": "mecobalamin",
+   "fda_date": "",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "mecobalamin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Mecobalamin",
+   "table_name"
+  ],
+  [
+   "methycobal",
+   "drugcentral"
+  ],
+  [
+   "methylcobaz",
+   "drugcentral"
+  ],
+  [
+   "methyl cobalamine",
+   "drugcentral"
+  ],
+  [
+   "methylcobalamin",
+   "drugcentral"
+  ],
+  [
+   "Methyl vitamin B12",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2/3",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Approved",
+  "PMDA": "Stage 3",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H20041195",
+   "zh": "甲钴胺",
+   "en": "Mecobalamin",
+   "date": "2015-06-30",
+   "maker": "四川德峰药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20050705",
+   "zh": "甲钴胺",
+   "en": "Mecobalamin",
+   "date": "2015-07-24",
+   "maker": "山东海山药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20030812",
+   "zh": "甲钴胺片",
+   "en": "Mecobalamin Tablets",
+   "date": "2015-07-29",
+   "maker": "卫材(中国)药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20041642",
+   "zh": "甲钴胺片",
+   "en": "Mecobalamin Tablets",
+   "date": "2015-07-29",
+   "maker": "南京瑞尔医药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20041641",
+   "zh": "甲钴胺",
+   "en": "Mecobalamin",
+   "date": "2015-07-29",
+   "maker": "南京瑞尔医药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20051774",
+   "zh": "甲钴胺片",
+   "en": "Mecobalamin Tablets",
+   "date": "2015-08-06",
+   "maker": "苏州爱美津制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20052043",
+   "zh": "甲钴胺",
+   "en": "Mecobalamin",
+   "date": "2015-08-14",
+   "maker": "天津天药药业股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20050960",
+   "zh": "甲钴胺",
+   "en": "Mecobalamin",
+   "date": "2015-08-18",
+   "maker": "佛山市南海北沙制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20051410",
+   "zh": "甲钴胺片",
+   "en": "Mecobalamin Tablets",
+   "date": "2015-08-20",
+   "maker": "江苏四环生物制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20041227",
+   "zh": "注射用甲钴胺",
+   "en": "Mecobalamin for Injection",
+   "date": "2015-08-24",
+   "maker": "福安药业集团湖北人民制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20063086",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2015-08-31",
+   "maker": "亚宝药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20041767",
+   "zh": "甲钴胺片",
+   "en": "Mecobalamin Tablets",
+   "date": "2015-08-31",
+   "maker": "亚宝药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20056628",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2015-09-15",
+   "maker": "青海晨菲制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20041226",
+   "zh": "甲钴胺",
+   "en": "Mecobalamin",
+   "date": "2015-09-24",
+   "maker": "福建金山生物制药股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20044740",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2015-09-24",
+   "maker": "福建金山生物制药股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20056653",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2015-09-28",
+   "maker": "江苏四环生物制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20058038",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2015-09-30",
+   "maker": "天津金耀药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20044627",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2015-10-21",
+   "maker": "哈尔滨三联药业股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20050332",
+   "zh": "注射用甲钴胺",
+   "en": "Mecobalamin for Injection",
+   "date": "2015-10-23",
+   "maker": "哈尔滨三联药业股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20041313",
+   "zh": "甲钴胺",
+   "en": "Mecobalamin",
+   "date": "2015-11-05",
+   "maker": "江西青峰药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20057233",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2015-11-17",
+   "maker": "葵花药业集团(冀州)有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20041224",
+   "zh": "甲钴胺",
+   "en": "Mecobalamin",
+   "date": "2015-11-24",
+   "maker": "兰西哈三联制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20059033",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2015-11-27",
+   "maker": "福建华灿制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20050320",
+   "zh": "甲钴胺片",
+   "en": "Mecobalamin Tablets",
+   "date": "2016-03-29",
+   "maker": "深圳市中联制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20060921",
+   "zh": "甲钴胺片",
+   "en": "Mecobalamin Tablets",
+   "date": "2016-04-05",
+   "maker": "杭州康恩贝制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20060253",
+   "zh": "甲钴胺胶囊",
+   "en": "Mecobalamin Capsules",
+   "date": "2016-04-06",
+   "maker": "涿州东乐制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20057884",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2016-04-21",
+   "maker": "湖南五洲通药业有限责任公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20060864",
+   "zh": "甲钴胺胶囊",
+   "en": "Mecobalamin Capsules",
+   "date": "2016-06-16",
+   "maker": "北京星昊医药股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20060865",
+   "zh": "甲钴胺片",
+   "en": "Mecobalamin Tablets",
+   "date": "2016-06-16",
+   "maker": "北京星昊医药股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "H20160386",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "brand": "Methycobal",
+   "date": "2016-07-05",
+   "maker": "Eisai Co.,Ltd",
+   "country": "日本",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20066715",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2016-07-11",
+   "maker": "石家庄四药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20065478",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2016-08-03",
+   "maker": "丹东医创药业有限责任公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20070279",
+   "zh": "甲钴胺胶囊",
+   "en": "Mecobalamin Capsules",
+   "date": "2016-11-29",
+   "maker": "山东仁和制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20070137",
+   "zh": "甲钴胺胶囊",
+   "en": "Mecobalamin Capsules",
+   "date": "2017-01-20",
+   "maker": "福建华海药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20070103",
+   "zh": "甲钴胺胶囊",
+   "en": "Mecobalamin Capsules",
+   "date": "2017-03-28",
+   "maker": "南通华山药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20060828",
+   "zh": "甲钴胺胶囊",
+   "en": "Mecobalamin Capsules",
+   "date": "2017-07-14",
+   "maker": "北京春风药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20174048",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2017-07-31",
+   "maker": "卫材(中国)药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20057823",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2017-09-08",
+   "maker": "武汉海特生物制药股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20080290",
+   "zh": "甲钴胺分散片",
+   "en": "Methylcobalamin Dispersible Tablets",
+   "date": "2017-11-08",
+   "maker": "江苏四环生物制药有限公司",
+   "type": "domestic",
+   "matched": "methylcobalamin"
+  },
+  {
+   "no": "国药准字H20080478",
+   "zh": "甲钴胺胶囊",
+   "en": "Mecobalamin Capsules",
+   "date": "2018-07-13",
+   "maker": "江苏德源药业股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20084594",
+   "zh": "甲钴胺",
+   "en": "Mecobalamin",
+   "date": "2018-08-17",
+   "maker": "宁夏金维制药股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20054667",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2018-10-12",
+   "maker": "山东海山药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20066982",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2018-11-22",
+   "maker": "长春海悦药业股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20143234",
+   "zh": "甲钴胺",
+   "en": "Mecobalamin",
+   "date": "2019-06-25",
+   "maker": "河北玉星生物工程股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20080102",
+   "zh": "甲钴胺胶囊",
+   "en": "Mecobalamin Capsules",
+   "date": "2019-11-29",
+   "maker": "北京四环制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20051425",
+   "zh": "甲钴胺片",
+   "en": "Mecobalamin Tablets",
+   "date": "2020-02-11",
+   "maker": "辰欣药业股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20041229",
+   "zh": "甲钴胺片",
+   "en": "Mecobalamin Tablets",
+   "date": "2020-02-26",
+   "maker": "四川德峰药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20050475",
+   "zh": "注射用甲钴胺",
+   "en": "Mecobalamin for Injection",
+   "date": "2020-03-27",
+   "maker": "石药集团欧意药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20051621",
+   "zh": "注射用甲钴胺",
+   "en": "Mecobalamin for Injection",
+   "date": "2020-04-09",
+   "maker": "广东众生药业股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20040485",
+   "zh": "甲钴胺",
+   "en": "Mecobalamin",
+   "date": "2020-04-09",
+   "maker": "重庆药友制药有限责任公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20050352",
+   "zh": "注射用甲钴胺",
+   "en": "Mecobalamin for Injection",
+   "date": "2020-04-13",
+   "maker": "瑞阳制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20055382",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2020-04-13",
+   "maker": "石药集团欧意药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20051424",
+   "zh": "甲钴胺胶囊",
+   "en": "Mecobalamin Capsules",
+   "date": "2020-04-15",
+   "maker": "山东鲁抗医药集团赛特有限责任公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20031126",
+   "zh": "甲钴胺片",
+   "en": "Mecobalamin Tablets",
+   "date": "2020-04-21",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20055734",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2020-04-24",
+   "maker": "辰欣药业股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20052207",
+   "zh": "甲钴胺片",
+   "en": "",
+   "date": "2020-04-28",
+   "maker": "上海新亚药业闵行有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20051132",
+   "zh": "甲钴胺",
+   "en": "Mecobalamin",
+   "date": "2020-05-11",
+   "maker": "扬子江药业集团江苏海慈生物药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20052325",
+   "zh": "甲钴胺片",
+   "en": "Mecobalamin Tablets",
+   "date": "2020-05-11",
+   "maker": "扬子江药业集团南京海陵药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20058993",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2020-05-11",
+   "maker": "扬子江药业集团南京海陵药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20052315",
+   "zh": "甲钴胺胶囊",
+   "en": "Mecobalamin Capsules",
+   "date": "2020-05-11",
+   "maker": "扬子江药业集团南京海陵药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20046588",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2020-05-18",
+   "maker": "广东星昊药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20041570",
+   "zh": "甲钴胺",
+   "en": "Mecobalamin",
+   "date": "2020-06-09",
+   "maker": "山东科源制药股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20044316",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2020-06-11",
+   "maker": "海南斯达制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20050997",
+   "zh": "甲钴胺片",
+   "en": "Mecobalamin Tablets",
+   "date": "2020-06-17",
+   "maker": "海南斯达制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20063027",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2020-06-22",
+   "maker": "晋城海斯制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20031125",
+   "zh": "甲钴胺",
+   "en": "Mecobalamin",
+   "date": "2020-06-29",
+   "maker": "华北制药威可达有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20050706",
+   "zh": "甲钴胺胶囊",
+   "en": "Mecobalamin Capsules",
+   "date": "2020-07-01",
+   "maker": "山东海山药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20050167",
+   "zh": "甲钴胺",
+   "en": "Mecobalamin",
+   "date": "2020-07-07",
+   "maker": "河北华荣制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20143107",
+   "zh": "甲钴胺片",
+   "en": "Mecobalamin Tablets",
+   "date": "2020-07-09",
+   "maker": "卫材(中国)药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20041811",
+   "zh": "注射用甲钴胺",
+   "en": "Mecobalamin for Injection",
+   "date": "2020-07-09",
+   "maker": "",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20051390",
+   "zh": "甲钴胺",
+   "en": "Mecobalamin",
+   "date": "2020-07-21",
+   "maker": "江苏四环生物制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20052226",
+   "zh": "甲钴胺胶囊",
+   "en": "Mecobalamin Capsules",
+   "date": "2020-07-22",
+   "maker": "重庆药友制药有限责任公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20045424",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2020-07-24",
+   "maker": "江苏迪赛诺制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20051440",
+   "zh": "甲钴胺片",
+   "en": "Mecobalamin Tablets",
+   "date": "2020-07-24",
+   "maker": "江西青峰药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20052564",
+   "zh": "甲钴胺片",
+   "en": "Mecobalamin Tablets",
+   "date": "2020-07-24",
+   "maker": "江苏迪赛诺制药有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20043557",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2020-08-03",
+   "maker": "重庆药友制药有限责任公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20050168",
+   "zh": "甲钴胺片",
+   "en": "Mecobalamin Tablets",
+   "date": "2020-08-19",
+   "maker": "石药集团欧意药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20055602",
+   "zh": "甲钴胺注射液",
+   "en": "Mecobalamin Injection",
+   "date": "2020-08-21",
+   "maker": "江苏联环药业股份有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  },
+  {
+   "no": "国药准字H20041703",
+   "zh": "甲钴胺",
+   "en": "Mecobalamin",
+   "date": "2020-09-27",
+   "maker": "重庆莱美隆宇药业有限公司",
+   "type": "domestic",
+   "matched": "mecobalamin"
+  }
+ ],
+ "nmpa_n": 79,
+ "nmpa_zh": [
+  "甲钴胺"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D03246",
+   "name": "Mecobalamin (JP19/USAN)",
+   "matched": "mecobalamin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Mecobalamin",
+   "methycobal",
+   "methylcobaz",
+   "methyl cobalamine",
+   "methylcobalamin",
+   "Methyl vitamin B12"
+  ],
+  "n_raw": 655,
+  "n_kept": 44,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT07475546",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2025-07-23"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1/2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT05008042",
+      "phase": "PHASE1|PHASE2",
+      "status": "COMPLETED",
+      "start": "2019-02-06"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 14,
+    "top": [
+     {
+      "nct": "NCT00165711",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2003-03"
+     },
+     {
+      "nct": "NCT01192113",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2010-04"
+     },
+     {
+      "nct": "NCT07133438",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2025-08-01"
+     },
+     {
+      "nct": "NCT05184049",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2022-01"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT03548311",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2017-11-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 146
+}

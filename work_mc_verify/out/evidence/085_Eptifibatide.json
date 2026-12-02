@@ -1,0 +1,442 @@
+{
+ "name": "Eptifibatide",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "1040",
+   "name": "eptifibatide",
+   "fda_date": "1998-05-18",
+   "ema_date": "1999-07-01",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "eptifibatide"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Eptifibatide",
+   "table_name"
+  ],
+  [
+   "Eptifibatida",
+   "mc_rescue"
+  ],
+  [
+   "Eptifibatide accord",
+   "mc_rescue"
+  ],
+  [
+   "Integrelin",
+   "mc_rescue"
+  ],
+  [
+   "Integrilin",
+   "mc_rescue"
+  ],
+  [
+   "intrifiban",
+   "drugcentral"
+  ],
+  [
+   "eftifibatide",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1998",
+  "EMA": "1999",
+  "EU_National": "Approved",
+  "NMPA": "2012",
+  "PMDA": "NA",
+  "ANVISA": "1998"
+ },
+ "fda": [
+  {
+   "appl": "ANDA091555",
+   "brand": "EPTIFIBATIDE",
+   "ap": "20150605",
+   "status": "Discontinued",
+   "ingredient": "EPTIFIBATIDE",
+   "matched": "eptifibatide"
+  },
+  {
+   "appl": "ANDA207864",
+   "brand": "EPTIFIBATIDE",
+   "ap": "20200320",
+   "status": "Discontinued",
+   "ingredient": "EPTIFIBATIDE",
+   "matched": "eptifibatide"
+  },
+  {
+   "appl": "ANDA203258",
+   "brand": "EPTIFIBATIDE",
+   "ap": "20180720",
+   "status": "Prescription",
+   "ingredient": "EPTIFIBATIDE",
+   "matched": "eptifibatide"
+  },
+  {
+   "appl": "ANDA213599",
+   "brand": "EPTIFIBATIDE",
+   "ap": "20240509",
+   "status": "Prescription",
+   "ingredient": "EPTIFIBATIDE",
+   "matched": "eptifibatide"
+  },
+  {
+   "appl": "ANDA204362",
+   "brand": "EPTIFIBATIDE",
+   "ap": "20190311",
+   "status": "Discontinued",
+   "ingredient": "EPTIFIBATIDE",
+   "matched": "eptifibatide"
+  },
+  {
+   "appl": "ANDA208554",
+   "brand": "EPTIFIBATIDE",
+   "ap": "20181123",
+   "status": "Prescription",
+   "ingredient": "EPTIFIBATIDE",
+   "matched": "eptifibatide"
+  },
+  {
+   "appl": "ANDA208554",
+   "brand": "EPTIFIBATIDE",
+   "ap": "20181123",
+   "status": "Discontinued",
+   "ingredient": "EPTIFIBATIDE",
+   "matched": "eptifibatide"
+  },
+  {
+   "appl": "ANDA213081",
+   "brand": "EPTIFIBATIDE",
+   "ap": "20210907",
+   "status": "Prescription",
+   "ingredient": "EPTIFIBATIDE",
+   "matched": "eptifibatide"
+  },
+  {
+   "appl": "ANDA204589",
+   "brand": "EPTIFIBATIDE",
+   "ap": "20170418",
+   "status": "Discontinued",
+   "ingredient": "EPTIFIBATIDE",
+   "matched": "eptifibatide"
+  },
+  {
+   "appl": "ANDA204361",
+   "brand": "EPTIFIBATIDE",
+   "ap": "20190314",
+   "status": "Discontinued",
+   "ingredient": "EPTIFIBATIDE",
+   "matched": "eptifibatide"
+  },
+  {
+   "appl": "ANDA204693",
+   "brand": "EPTIFIBATIDE",
+   "ap": "20180307",
+   "status": "Prescription",
+   "ingredient": "EPTIFIBATIDE",
+   "matched": "eptifibatide"
+  },
+  {
+   "appl": "ANDA209864",
+   "brand": "EPTIFIBATIDE",
+   "ap": "20190125",
+   "status": "Prescription",
+   "ingredient": "EPTIFIBATIDE",
+   "matched": "eptifibatide"
+  },
+  {
+   "appl": "ANDA205557",
+   "brand": "EPTIFIBATIDE",
+   "ap": "20171106",
+   "status": "Discontinued",
+   "ingredient": "EPTIFIBATIDE",
+   "matched": "eptifibatide"
+  },
+  {
+   "appl": "ANDA090854",
+   "brand": "EPTIFIBATIDE",
+   "ap": "20150612",
+   "status": "Prescription",
+   "ingredient": "EPTIFIBATIDE",
+   "matched": "eptifibatide"
+  },
+  {
+   "appl": "ANDA206127",
+   "brand": "EPTIFIBATIDE",
+   "ap": "20151208",
+   "status": "Prescription",
+   "ingredient": "EPTIFIBATIDE",
+   "matched": "eptifibatide"
+  },
+  {
+   "appl": "NDA020718",
+   "brand": "INTEGRILIN",
+   "ap": "19980518",
+   "status": "Discontinued",
+   "ingredient": "EPTIFIBATIDE",
+   "matched": "eptifibatide"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Integrilin",
+   "no": "EMEA/H/C/000230",
+   "status": "Withdrawn",
+   "ec_date": "24/09/2021",
+   "ma_date": "01/07/1999",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/integrilin",
+   "opinion": "",
+   "matched": "eptifibatide"
+  },
+  {
+   "name": "Eptifibatide Accord",
+   "no": "EMEA/H/C/004104",
+   "status": "Authorised",
+   "ec_date": "02/05/2025",
+   "ma_date": "11/01/2016",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eptifibatide-accord",
+   "opinion": "",
+   "matched": "eptifibatide"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "60124020",
+   "name": "INTEGRILIN 2 mg/ml, solution injectable",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure centralisée",
+   "comm": "Non commercialisée",
+   "date": "01/07/1999",
+   "matched": "eptifibatide"
+  },
+  {
+   "cis": "61707499",
+   "name": "EPTIFIBATIDE ACCORD 0,75 mg/ml, solution pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "11/01/2016",
+   "matched": "eptifibatide"
+  },
+  {
+   "cis": "66506404",
+   "name": "INTEGRILIN 0,75 mg/ml, solution pour perfusion",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure centralisée",
+   "comm": "Non commercialisée",
+   "date": "01/07/1999",
+   "matched": "eptifibatide"
+  },
+  {
+   "cis": "67185951",
+   "name": "EPTIFIBATIDE ACCORD 2 mg/ml, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "11/01/2016",
+   "matched": "eptifibatide"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "1151065001",
+   "name": "EPTIFIBATIDA ACCORD 0,75 MG/ML SOLUCION PARA PERFUSION EFG",
+   "aut": "2017-06-22",
+   "ema": true,
+   "comerc": false,
+   "matched": "eptifibatida"
+  },
+  {
+   "nreg": "1151065002",
+   "name": "EPTIFIBATIDA ACCORD 2 MG/ML SOLUCION INYECTABLE EFG",
+   "aut": "2017-10-20",
+   "ema": true,
+   "comerc": false,
+   "matched": "eptifibatida"
+  },
+  {
+   "nreg": "99109001",
+   "name": "INTEGRILIN 0,75 mg/ml, SOLUCION PARA PERFUSION",
+   "aut": "1999-09-01",
+   "ema": true,
+   "comerc": false,
+   "matched": "eptifibatida"
+  },
+  {
+   "nreg": "99109002",
+   "name": "INTEGRILIN 2 mg/ml, SOLUCION INYECTABLE",
+   "aut": "1999-09-01",
+   "ema": true,
+   "comerc": false,
+   "matched": "eptifibatida"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H20120092",
+   "zh": "依替巴肽",
+   "en": "Eptifibatide",
+   "date": "2017-05-19",
+   "maker": "江苏豪森药业集团有限公司",
+   "type": "domestic",
+   "matched": "eptifibatide"
+  },
+  {
+   "no": "国药准字H20120093",
+   "zh": "依替巴肽注射液",
+   "en": "Eptifibatide Injection",
+   "date": "2017-05-19",
+   "maker": "江苏豪森药业集团有限公司",
+   "type": "domestic",
+   "matched": "eptifibatide"
+  },
+  {
+   "no": "国药准字H20184117",
+   "zh": "依替巴肽注射液",
+   "en": "Eptifibatide Injection",
+   "date": "2019-12-05",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "eptifibatide"
+  },
+  {
+   "no": "国药准字H20140142",
+   "zh": "依替巴肽注射液",
+   "en": "Eptifibatide Injection",
+   "date": "2019-12-05",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "eptifibatide"
+  },
+  {
+   "no": "国药准字H20140141",
+   "zh": "依替巴肽",
+   "en": "Eptifibatide",
+   "date": "2019-12-05",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "eptifibatide"
+  }
+ ],
+ "nmpa_n": 5,
+ "nmpa_zh": [
+  "依替巴肽"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "100930193",
+   "name": "ACETATO DE EPTIFIBATIDE",
+   "date": "05/02/1998",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "33060740000172 - MANTECORP INDÚSTRIA QUÍMICA E FARMACÊUTICA ",
+   "ingredient": "acetato de eptifibatide"
+  },
+  {
+   "reg": "100930193",
+   "name": "ACETATO DE EPTIFIBATIDE",
+   "date": "05/02/1998",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "33060740000172 - MANTECORP INDÚSTRIA QUÍMICA E FARMACÊUTICA ",
+   "ingredient": "acetato de eptifibatide"
+  }
+ ],
+ "anvisa_n": 2,
+ "trials": {
+  "terms": [
+   "Eptifibatide",
+   "Eptifibatida",
+   "Eptifibatide accord",
+   "Integrelin",
+   "Integrilin",
+   "intrifiban",
+   "eftifibatide"
+  ],
+  "n_raw": 35,
+  "n_kept": 31,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 18,
+    "top": [
+     {
+      "nct": "NCT01863134",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2005-01"
+     },
+     {
+      "nct": "NCT00370045",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2006-03"
+     },
+     {
+      "nct": "NCT00289601",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2006-03"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 8,
+    "top": [
+     {
+      "nct": "NCT01863134",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2005-01"
+     },
+     {
+      "nct": "NCT01454440",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2007-10"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT03844594",
+      "phase": "PHASE3",
+      "status": "UNKNOWN",
+      "start": "2019-04-06"
+     },
+     {
+      "nct": "NCT07347626",
+      "phase": "PHASE3",
+      "status": "NOT_YET_RECRUITING",
+      "start": "2026-03-01"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT01076764",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2010-04"
+     }
+    ]
+   }
+  }
+ },
+ "row": 85
+}

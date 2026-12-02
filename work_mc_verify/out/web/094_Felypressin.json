@@ -1,0 +1,23 @@
+{
+ "row": 94,
+ "name": "Felypressin",
+ "checked": "2026-12-02",
+ "cells": {
+  "EU_National": {
+   "value": "1980",
+   "source": "HPRA Ireland PA1045/001/001 Citanest with Octapressin Dental (prilocaine 3% + felypressin 0.54 ug/ml, Dentsply), licence issued 1980-04-01. https://www.hpra.ie/find-a-medicine/for-human-use/authorised-medicines/details/24036",
+   "note": "confirmed (earliest EU national licence found; earlier Nordic/German licences possible but undocumented)"
+  },
+  "PMDA": {
+   "value": "1975",
+   "source": "PMDA: 歯科用シタネスト-オクタプレシン カートリッジ (prilocaine + felypressin, Dentsply Sirona), 承認番号 22100AMX01010 (later re-approval), 販売開始 1975-08; KEGG D04817. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/300174_2710813U1030_3_06",
+   "note": "confirmed by launch date 1975-08 (original approval date not shown)"
+  },
+  "ANVISA": {
+   "value": "Approved",
+   "source": "ANVISA: Citocaina 3% + felipressina (Cristalia), registro MS 1.0298.0330; Citanest 3% com Octapressin (Dentsply) bula on bula.com.br. https://bula.com.br/citocaina-3/dizeres-legais",
+   "note": "confirmed; no first-registration year found"
+  }
+ },
+ "note": ""
+}

@@ -1,0 +1,121 @@
+{
+ "name": "Murepavadin",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Murepavadin",
+   "table_name"
+  ],
+  [
+   "Murepavadina",
+   "mc_rescue"
+  ],
+  [
+   "Murepavadine",
+   "mc_rescue"
+  ],
+  [
+   "POL-7080",
+   "mc_rescue"
+  ],
+  [
+   "POL7080",
+   "mc_rescue"
+  ],
+  [
+   "RO-7033877",
+   "mc_rescue"
+  ],
+  [
+   "RO7033877",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "Stage 3"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Murepavadin",
+   "Murepavadina",
+   "Murepavadine",
+   "POL-7080",
+   "POL7080",
+   "RO-7033877",
+   "RO7033877"
+  ],
+  "n_raw": 9,
+  "n_kept": 9,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT03409679",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2018-03-23"
+     },
+     {
+      "nct": "NCT03582007",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2018-10-22"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 7,
+    "top": [
+     {
+      "nct": "NCT03409679",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2018-03-23"
+     },
+     {
+      "nct": "NCT03582007",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2018-10-22"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03409679",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2018-03-23"
+     }
+    ]
+   }
+  }
+ },
+ "row": 159
+}

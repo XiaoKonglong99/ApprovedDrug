@@ -1,0 +1,7 @@
+{
+ "row": 212,
+ "name": "Rifandine",
+ "cells": {},
+ "note": "Same drug as Rifamdin (row 207, 利福定). SMILES = PubChem CID 124086 (C45H63N3O12, stereo-variant of CID 6438469, no CH=N linker), not the reported C46H64N4O12 / CAS 89499-17-2 hydrazone (CID 135754249). Duplicate row; suggest merging into row 207 or replacing the SMILES.",
+ "checked": "2026-12-02"
+}

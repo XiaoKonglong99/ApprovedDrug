@@ -1,0 +1,103 @@
+{
+ "name": "Padeliporfin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "5273",
+   "name": "padeliporfin",
+   "fda_date": "",
+   "ema_date": "2017-11-10",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "padeliporfin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Padeliporfin",
+   "table_name"
+  ],
+  [
+   "padeliporfin potassium",
+   "drugcentral"
+  ],
+  [
+   "tookad",
+   "drugcentral"
+  ],
+  [
+   "padeliporfin dipotassium",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "2017",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [
+  {
+   "name": "Tookad",
+   "no": "EMEA/H/C/004182",
+   "status": "Authorised",
+   "ec_date": "07/12/2022",
+   "ma_date": "10/11/2017",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tookad",
+   "opinion": "",
+   "matched": "padeliporfin"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Padeliporfin",
+   "padeliporfin potassium",
+   "tookad",
+   "padeliporfin dipotassium"
+  ],
+  "n_raw": 19,
+  "n_kept": 12,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT04620239",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2021-03-22"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT03849365",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2019-01-21"
+     }
+    ]
+   }
+  }
+ },
+ "row": 181
+}

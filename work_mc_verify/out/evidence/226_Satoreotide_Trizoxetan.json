@@ -1,0 +1,110 @@
+{
+ "name": "Satoreotide Trizoxetan",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Satoreotide Trizoxetan",
+   "table_name"
+  ],
+  [
+   "JR-11-NODAGA",
+   "mc_rescue"
+  ],
+  [
+   "NODAGA-JR11",
+   "mc_rescue"
+  ],
+  [
+   "OPS-202",
+   "mc_rescue"
+  ],
+  [
+   "Ops202",
+   "mc_rescue"
+  ],
+  [
+   "Satoreotida trizoxetan",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1/2",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "Stage 0/1",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Satoreotide Trizoxetan",
+   "JR-11-NODAGA",
+   "NODAGA-JR11",
+   "OPS-202",
+   "Ops202",
+   "Satoreotida trizoxetan"
+  ],
+  "n_raw": 6,
+  "n_kept": 6,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT03220217",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2017-09-26"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT03220217",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2017-09-26"
+     },
+     {
+      "nct": "NCT03697551",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2018-10-22"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT04491851",
+      "phase": "PHASE2",
+      "status": "UNKNOWN",
+      "start": "2020-10-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 226
+}

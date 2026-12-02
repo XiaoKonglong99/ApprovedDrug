@@ -1,0 +1,333 @@
+{
+ "name": "Chlorophyllin copper",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Chlorophyllin copper",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Approved",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H21024305",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2015-06-30",
+   "maker": "沈阳红旗制药有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H21023179",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2015-07-30",
+   "maker": "辽宁华鑫药业有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H45021152",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2015-08-12",
+   "maker": "桂林南药股份有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H44024852",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2015-09-02",
+   "maker": "广东新峰药业股份有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H11022145",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2015-10-12",
+   "maker": "北京万辉双鹤药业有限责任公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H51023474",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2015-12-30",
+   "maker": "四川康特能药业有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H61023050",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2016-01-04",
+   "maker": "西安迪赛生物药业有限责任公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H20054758",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2016-05-12",
+   "maker": "青海晶珠藏药高新技术产业股份有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H33022334",
+   "zh": "叶绿素铜钠片",
+   "en": "Sodium Cupper Chlorophyllin Tablets",
+   "date": "2019-11-01",
+   "maker": "浙江万晟药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H44024818",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2019-11-20",
+   "maker": "广东和平药业有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H44024755",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2020-01-13",
+   "maker": "特一药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H44024732",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Complex Sodium Capsules",
+   "date": "2020-01-17",
+   "maker": "广州市香雪制药股份有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H51023565",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2020-01-19",
+   "maker": "成都通德药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H62021211",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2020-01-21",
+   "maker": "甘肃河西制药有限责任公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H22025211",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2020-02-13",
+   "maker": "通化兴华药业有限责任公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H44024681",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2020-02-18",
+   "maker": "广州白云山星群(药业)股份有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H22025365",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Complex Sodium Capsules",
+   "date": "2020-02-24",
+   "maker": "吉林省正和药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H22025761",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Complex Sodium Capsules",
+   "date": "2020-03-11",
+   "maker": "通化仁民药业股份有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H22025571",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Complex Sodium Capsules",
+   "date": "2020-03-11",
+   "maker": "通化仁民药业股份有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H22024529",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2020-03-23",
+   "maker": "通化金马药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H37023609",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2020-04-04",
+   "maker": "中孚药业股份有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H20054091",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Complex Sodium Capsules",
+   "date": "2020-04-16",
+   "maker": "吉林恒金药业股份有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H37023180",
+   "zh": "叶绿素铜钠乳膏",
+   "en": "Chlorophyllin Cupper Complex Sodium Cream",
+   "date": "2020-04-17",
+   "maker": "山东博山制药有限公司(上市许可持有人),山东健康药业有限公司(受托生产企业)",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H23023655",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Sodium Copper Chlotophyllin Capsules",
+   "date": "2020-04-20",
+   "maker": "哈尔滨国康药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H15021265",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorphyllin Copper Sodium Capsules",
+   "date": "2020-04-26",
+   "maker": "内蒙古黄河制药厂",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H33022113",
+   "zh": "叶绿素铜钠片",
+   "en": "Sodium Cupper Chlorphyllin Tablets",
+   "date": "2020-05-13",
+   "maker": "浙江前进药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H41024943",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2020-05-14",
+   "maker": "上海凯宝新谊(新乡)药业有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H22025519",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Complex Sodium Capsules",
+   "date": "2020-06-05",
+   "maker": "吉林龙泰制药股份有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H23023039",
+   "zh": "叶绿素铜钠片",
+   "en": "Sodium Cupper Chlorophyllin Tablets",
+   "date": "2020-06-22",
+   "maker": "哈药集团三精制药四厂有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H14022895",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2020-09-09",
+   "maker": "山西太原药业有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H13024059",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2020-09-09",
+   "maker": "",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  },
+  {
+   "no": "国药准字H41025610",
+   "zh": "叶绿素铜钠胶囊",
+   "en": "Chlorophyllin Copper Sodium Capsules",
+   "date": "2020-09-11",
+   "maker": "河南羚锐制药股份有限公司",
+   "type": "domestic",
+   "matched": "chlorophyllin copper"
+  }
+ ],
+ "nmpa_n": 32,
+ "nmpa_zh": [
+  "叶绿素铜钠"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Chlorophyllin copper"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 45
+}

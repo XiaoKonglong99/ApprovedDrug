@@ -1,0 +1,79 @@
+{
+ "name": "Abbv-467",
+ "chembl": "CHEMBL6033457",
+ "dc": [],
+ "preferred": "ABBV-467",
+ "aliases": [
+  [
+   "Abbv-467",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "Stage 1",
+  "EU_National": "Stage 1",
+  "NMPA": "NA",
+  "PMDA": "Stage 1",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Abbv-467"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04178902",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2020-05-19"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04178902",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2020-05-19"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04178902",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2020-05-19"
+     }
+    ]
+   }
+  }
+ },
+ "row": 1
+}

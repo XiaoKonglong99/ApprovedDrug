@@ -1,0 +1,66 @@
+{
+ "name": "Geldanamycin",
+ "chembl": "CHEMBL278315",
+ "dc": [],
+ "preferred": "GELDANAMYCIN",
+ "aliases": [
+  [
+   "Geldanamycin",
+   "table_name"
+  ],
+  [
+   "NSC-122750",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Geldanamycin",
+   "NSC-122750"
+  ],
+  "n_raw": 11,
+  "n_kept": 3,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT00019708",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "1999-06"
+     },
+     {
+      "nct": "NCT01193491",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2010-06"
+     }
+    ]
+   }
+  }
+ },
+ "row": 109
+}

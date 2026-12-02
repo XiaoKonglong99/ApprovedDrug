@@ -1,0 +1,206 @@
+{
+ "name": "Spinosad",
+ "chembl": "CHEMBL4297065",
+ "dc": [
+  {
+   "id": "4623",
+   "name": "spinosad",
+   "fda_date": "2011-01-18",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "spinosad"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Spinosad",
+   "table_name"
+  ],
+  [
+   "Blackhawk",
+   "chembl"
+  ],
+  [
+   "Comfortis",
+   "chembl"
+  ],
+  [
+   "Conserve",
+   "chembl"
+  ],
+  [
+   "DE-105",
+   "chembl"
+  ],
+  [
+   "Entrust",
+   "chembl"
+  ],
+  [
+   "Extinosad",
+   "chembl"
+  ],
+  [
+   "Justice",
+   "chembl"
+  ],
+  [
+   "LY-232105",
+   "chembl"
+  ],
+  [
+   "Natroba",
+   "chembl"
+  ],
+  [
+   "Natrova",
+   "chembl"
+  ],
+  [
+   "Naturalyte",
+   "chembl"
+  ],
+  [
+   "PP-105",
+   "chembl"
+  ],
+  [
+   "Spinosad component of trifexis",
+   "chembl"
+  ],
+  [
+   "Spinosyns spinosad",
+   "chembl"
+  ],
+  [
+   "Spintor",
+   "chembl"
+  ],
+  [
+   "Success",
+   "chembl"
+  ],
+  [
+   "Tracer",
+   "chembl"
+  ],
+  [
+   "XDE-105",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "2011",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "Stage 2",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA022408",
+   "brand": "NATROBA",
+   "ap": "20110118",
+   "status": "Prescription",
+   "ingredient": "SPINOSAD",
+   "matched": "spinosad"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Spinosad",
+   "Blackhawk",
+   "Comfortis",
+   "Conserve",
+   "DE-105",
+   "Entrust",
+   "Extinosad",
+   "Justice",
+   "LY-232105",
+   "Natroba",
+   "Natrova",
+   "Naturalyte",
+   "PP-105",
+   "Spinosad component of trifexis",
+   "Spinosyns spinosad",
+   "Spintor",
+   "Success",
+   "Tracer",
+   "XDE-105"
+  ],
+  "n_raw": 10000,
+  "n_kept": 218,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 20,
+    "top": [
+     {
+      "nct": "NCT01255761",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2010-11"
+     },
+     {
+      "nct": "NCT07095205",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2024-10-03"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 8,
+    "top": [
+     {
+      "nct": "NCT00519753",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2007-08"
+     },
+     {
+      "nct": "NCT07533110",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2026-03-19"
+     },
+     {
+      "nct": "NCT00180570",
+      "phase": "PHASE4",
+      "status": "SUSPENDED",
+      "start": "1997-01"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT06554652",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2024-11-19"
+     }
+    ]
+   }
+  }
+ },
+ "row": 236
+}

@@ -1,0 +1,13 @@
+{
+ "row": 83,
+ "name": "Enviomycin",
+ "cells": {
+  "PMDA": {
+   "value": "1975",
+   "source": "PMDA interview form 100898_6165400D1033 ツベラクチン筋注用1g (enviomycin sulfate, Asahi Kasei Pharma): launched 1975-11; current approval 2008-03-07 (name change); KEGG D03278 Tuberactin (JP19)",
+   "note": "confirmed. 1975 is the launch year, since the original approval date is superseded by the 2008 re-approval. MHLW doc 001364898 says Asahi Kasei is ending manufacture"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

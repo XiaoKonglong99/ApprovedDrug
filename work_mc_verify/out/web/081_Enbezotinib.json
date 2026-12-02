@@ -1,0 +1,13 @@
+{
+ "row": 81,
+ "name": "Enbezotinib",
+ "cells": {
+  "FDA": {
+   "value": "Stage 1/2",
+   "source": "NCT04161391 (TPX-0046 = enbezotinib, RET/SRC inhibitor, Phase 1/2, terminated; 20 US sites). No other trial found on CT.gov or EU CTR. https://clinicaltrials.gov/study/NCT04161391",
+   "note": "Stage 2 -> Stage 1/2: the only trial is the Phase 1/2 SWORD-1 study, terminated."
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

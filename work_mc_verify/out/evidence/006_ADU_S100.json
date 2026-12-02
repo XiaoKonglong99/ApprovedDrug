@@ -1,0 +1,109 @@
+{
+ "name": "ADU-S100",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "ADU-S100",
+   "table_name"
+  ],
+  [
+   "ADU-S-100",
+   "mc_rescue"
+  ],
+  [
+   "CDN AGONIST ADU-S100",
+   "mc_rescue"
+  ],
+  [
+   "MIW 815",
+   "mc_rescue"
+  ],
+  [
+   "MIW815",
+   "mc_rescue"
+  ],
+  [
+   "ML RR-S2 CDA",
+   "mc_rescue"
+  ],
+  [
+   "MW-815",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 1",
+  "EU_National": "Stage 1",
+  "NMPA": "NA",
+  "PMDA": "Stage 1",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "ADU-S100",
+   "ADU-S-100",
+   "CDN AGONIST ADU-S100",
+   "MIW 815",
+   "MIW815",
+   "ML RR-S2 CDA",
+   "MW-815"
+  ],
+  "n_raw": 3,
+  "n_kept": 3,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT03937141",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2019-08-26"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03172936",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2017-09-08"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03172936",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2017-09-08"
+     }
+    ]
+   }
+  }
+ },
+ "row": 6
+}

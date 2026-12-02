@@ -1,0 +1,18 @@
+{
+ "row": 119,
+ "name": "Hynic-TOC",
+ "cells": {
+  "EU_National": {
+   "value": "2008",
+   "source": "Tektrotyd (NCBJ Polatom) admitted to Polish market by Ministry of Health in 2008 (https://ncbj.gov.pl/en/node/234); 2016 DCP: Poland URPL reg. 23479 (DCP), France CIS 61249354 AMM 21/12/2016 (décentralisée)",
+   "note": "changed 2016 -> 2008: 2016 is the DCP extension to ~18 EU/EEA states; first national authorisation was Poland 2008 (NCBJ; Polish 2008 registration number not found online)"
+  },
+  "ANVISA": {
+   "value": "Stage 2",
+   "source": "NCT02691078 Ph2 (completed), validation of 99mTc-EDDA-HYNIC-TOC kits vs 111In-pentetreotide for NETs, single site in Brazil. https://clinicaltrials.gov/study/NCT02691078",
+   "note": "changed NA -> Stage 2; trial confirmed to test HYNIC-TOC with a Brazilian site"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

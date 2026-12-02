@@ -1,0 +1,13 @@
+{
+ "row": 28,
+ "name": "Boclatixafortide",
+ "checked": "2026-12-02",
+ "cells": {
+  "NMPA": {
+   "value": "Stage 2/3",
+   "source": "NCT04859959 Gallium-68 labeled pentixafor PET/CT in adrenal masses, Phase 2/3, single site in China (status unknown). https://clinicaltrials.gov/study/NCT04859959",
+   "note": "Stage 1/2 -> Stage 2/3: trial tests [68Ga]pentixafor (= boclatixafortide, PubChem CID 54575322) with a site in mainland China."
+  }
+ },
+ "note": "Boclatixafortide is the INN of pentixafor (CPCR4-2), PubChem CID 54575322; trials use the 68Ga-labelled form."
+}

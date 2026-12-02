@@ -1,0 +1,120 @@
+{
+ "name": "Zotiraciclib",
+ "chembl": "CHEMBL1944698",
+ "dc": [],
+ "preferred": "ZOTIRACICLIB",
+ "aliases": [
+  [
+   "Zotiraciclib",
+   "table_name"
+  ],
+  [
+   "EX45",
+   "chembl"
+  ],
+  [
+   "Ex 45",
+   "chembl"
+  ],
+  [
+   "SB-1317",
+   "chembl"
+  ],
+  [
+   "SB1317",
+   "chembl"
+  ],
+  [
+   "Sb-1317 free base",
+   "chembl"
+  ],
+  [
+   "TG02",
+   "chembl"
+  ],
+  [
+   "Tg-02",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 1",
+  "EU_National": "Stage 1",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Zotiraciclib",
+   "EX45",
+   "Ex 45",
+   "SB-1317",
+   "SB1317",
+   "Sb-1317 free base",
+   "TG02",
+   "Tg-02"
+  ],
+  "n_raw": 9,
+  "n_kept": 8,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1/2",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT05588141",
+      "phase": "PHASE1|PHASE2",
+      "status": "RECRUITING",
+      "start": "2023-05-16"
+     },
+     {
+      "nct": "NCT02942264",
+      "phase": "PHASE1|PHASE2",
+      "status": "TERMINATED",
+      "start": "2016-12-14"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03224104",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2018-06-12"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03904628",
+      "phase": "PHASE1",
+      "status": "UNKNOWN",
+      "start": "2019-03-22"
+     }
+    ]
+   }
+  }
+ },
+ "row": 279
+}

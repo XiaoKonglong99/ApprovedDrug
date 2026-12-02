@@ -1,0 +1,13 @@
+{
+ "row": 184,
+ "name": "Pasireotide",
+ "cells": {
+  "EU_National": {
+   "value": "Approved",
+   "source": "Only central authorisation found: Signifor EU/1/12/753, EMEA/H/C/002052 (2012-04-24); ANSM BDPM lists Signifor CIS 68045233 etc. as 'Procédure centralisée'; no pasireotide in AEMPS CIMA national list; Art.57 lists only EU/IS/LI/NO central entries.",
+   "note": "unconfirmed as national: no national/MRP/DCP authorisation found; value kept per convention (centrally approved drug, EU_National left as it is)."
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

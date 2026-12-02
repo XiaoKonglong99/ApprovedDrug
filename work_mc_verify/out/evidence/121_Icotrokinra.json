@@ -1,0 +1,183 @@
+{
+ "name": "Icotrokinra",
+ "chembl": "CHEMBL6068124",
+ "dc": [],
+ "preferred": "ICOTROKINRA",
+ "aliases": [
+  [
+   "Icotrokinra",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "2026",
+  "EMA": "2026",
+  "EU_National": "NA",
+  "NMPA": "Stage 3",
+  "PMDA": "Stage 3",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA220149",
+   "brand": "ICOTYDE",
+   "ap": "20260317",
+   "status": "Prescription",
+   "ingredient": "ICOTROKINRA HYDROCHLORIDE",
+   "matched": "icotrokinra"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Icotyde",
+   "no": "EMEA/H/C/006730",
+   "status": "Authorised",
+   "ec_date": "",
+   "ma_date": "18/09/2026",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/icotyde",
+   "opinion": "",
+   "matched": "icotrokinra"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D13093",
+   "name": "Icotrokinra hydrochloride (JAN/USAN)",
+   "matched": "icotrokinra"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Icotrokinra"
+  ],
+  "n_raw": 4,
+  "n_kept": 4,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT06807424",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2025-01-09"
+     },
+     {
+      "nct": "NCT06878404",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2025-02-21"
+     },
+     {
+      "nct": "NCT07196748",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2025-10-01"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT06807424",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2025-01-09"
+     },
+     {
+      "nct": "NCT06878404",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2025-02-21"
+     },
+     {
+      "nct": "NCT07196748",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2025-10-01"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT06807424",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2025-01-09"
+     },
+     {
+      "nct": "NCT06878404",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2025-02-21"
+     },
+     {
+      "nct": "NCT07196748",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2025-10-01"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT06807424",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2025-01-09"
+     },
+     {
+      "nct": "NCT06878404",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2025-02-21"
+     },
+     {
+      "nct": "NCT07196748",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2025-10-01"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT06807424",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2025-01-09"
+     },
+     {
+      "nct": "NCT07196748",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2025-10-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 121
+}

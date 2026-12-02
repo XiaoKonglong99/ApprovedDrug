@@ -1,0 +1,793 @@
+{
+ "name": "Cobamamide",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "4404",
+   "name": "cobamamide",
+   "fda_date": "",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "cobamamide"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Cobamamide",
+   "table_name"
+  ],
+  [
+   "5'-deoxyadenosyl-b12",
+   "mc_rescue"
+  ],
+  [
+   "5'-deoxyadenosylcobalamin",
+   "mc_rescue"
+  ],
+  [
+   "Ademide",
+   "mc_rescue"
+  ],
+  [
+   "Adenosyl-b12",
+   "mc_rescue"
+  ],
+  [
+   "Adocbl",
+   "mc_rescue"
+  ],
+  [
+   "Calomide",
+   "mc_rescue"
+  ],
+  [
+   "Cobaltamin s",
+   "mc_rescue"
+  ],
+  [
+   "Cobamamida",
+   "mc_rescue"
+  ],
+  [
+   "Cobamamidum",
+   "mc_rescue"
+  ],
+  [
+   "Cobanzyme",
+   "mc_rescue"
+  ],
+  [
+   "Coenzile",
+   "mc_rescue"
+  ],
+  [
+   "Coenzyme b12",
+   "mc_rescue"
+  ],
+  [
+   "Dibenzcozamide",
+   "mc_rescue"
+  ],
+  [
+   "Dimebenzcozamide",
+   "mc_rescue"
+  ],
+  [
+   "Enzicoba",
+   "mc_rescue"
+  ],
+  [
+   "HL-009",
+   "mc_rescue"
+  ],
+  [
+   "Heraclene",
+   "mc_rescue"
+  ],
+  [
+   "Indusil",
+   "mc_rescue"
+  ],
+  [
+   "LM 176",
+   "mc_rescue"
+  ],
+  [
+   "NSC-757791",
+   "mc_rescue"
+  ],
+  [
+   "Vitamin b12 coenzyme",
+   "mc_rescue"
+  ],
+  [
+   "cobalamin coenzyme",
+   "drugcentral"
+  ],
+  [
+   "adenosylcobalamin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "NA",
+  "EU_National": "Approved",
+  "NMPA": "Approved",
+  "PMDA": "Approved",
+  "ANVISA": "1989"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H20059356",
+   "zh": "注射用腺苷钴胺",
+   "en": "",
+   "date": "2015-06-18",
+   "maker": "上海上药第一生化药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20057016",
+   "zh": "腺苷钴胺",
+   "en": "Cobamamide",
+   "date": "2015-09-25",
+   "maker": "华北制药集团华栾有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20058286",
+   "zh": "注射用腺苷钴胺",
+   "en": "Cobamamide for Injection",
+   "date": "2015-10-09",
+   "maker": "酒泉大得利制药股份有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20003872",
+   "zh": "注射用腺苷钴胺",
+   "en": "Cobamamide for Injection",
+   "date": "2015-10-09",
+   "maker": "华润双鹤药业股份有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20045993",
+   "zh": "注射用腺苷钴胺",
+   "en": "Cobamamide for Injection",
+   "date": "2015-10-23",
+   "maker": "哈尔滨三联药业股份有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20045994",
+   "zh": "注射用腺苷钴胺",
+   "en": "Cobamamide for Injection",
+   "date": "2015-10-30",
+   "maker": "哈尔滨三联药业股份有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20058604",
+   "zh": "注射用腺苷钴胺",
+   "en": "Cobamamide for Injection",
+   "date": "2015-11-20",
+   "maker": "河北智同生物制药股份有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20065221",
+   "zh": "注射用腺苷钴胺",
+   "en": "Cobamamide for Injection",
+   "date": "2015-12-22",
+   "maker": "江苏九旭药业有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20058602",
+   "zh": "注射用腺苷钴胺",
+   "en": "Cobamamide for Injection",
+   "date": "2016-01-07",
+   "maker": "河北智同生物制药股份有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20058603",
+   "zh": "注射用腺苷钴胺",
+   "en": "Cobamamide for Injection",
+   "date": "2016-01-07",
+   "maker": "河北智同生物制药股份有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H13022256",
+   "zh": "腺苷钴胺片",
+   "en": "Cobamamide Tablets",
+   "date": "2016-01-25",
+   "maker": "石家庄华曙善合药业有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20066850",
+   "zh": "注射用腺苷钴胺",
+   "en": "Cobamamide for Injection",
+   "date": "2016-02-15",
+   "maker": "重庆药友制药有限责任公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20066482",
+   "zh": "注射用腺苷钴胺",
+   "en": "Cobamamide for Injection",
+   "date": "2016-03-04",
+   "maker": "海南斯达制药有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20066456",
+   "zh": "注射用腺苷钴胺",
+   "en": "Cobamamide for Injection",
+   "date": "2016-03-31",
+   "maker": "重庆药友制药有限责任公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20067069",
+   "zh": "腺苷钴胺",
+   "en": "Cobamamide",
+   "date": "2016-06-24",
+   "maker": "宁夏金维制药股份有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20073587",
+   "zh": "腺苷钴胺片",
+   "en": "Cobamamide Tablets",
+   "date": "2016-12-01",
+   "maker": "国药集团容生制药有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20066849",
+   "zh": "注射用腺苷钴胺",
+   "en": "Cobamamide for Injection",
+   "date": "2017-04-24",
+   "maker": "重庆药友制药有限责任公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20059111",
+   "zh": "注射用腺苷钴胺",
+   "en": "Cobamamide for Injection",
+   "date": "2017-06-01",
+   "maker": "武汉人福药业有限责任公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20059357",
+   "zh": "注射用腺苷钴胺",
+   "en": "",
+   "date": "2018-04-03",
+   "maker": "上海上药第一生化药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H13021027",
+   "zh": "腺苷钴胺片",
+   "en": "Cobamamide Tablets",
+   "date": "2020-03-27",
+   "maker": "石药集团欧意药业有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H10950322",
+   "zh": "腺苷钴胺片",
+   "en": "Cobamamide Tablets",
+   "date": "2020-03-27",
+   "maker": "石家庄康力药业有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20058510",
+   "zh": "腺苷钴胺片",
+   "en": "Cobamamide Tablets",
+   "date": "2020-04-07",
+   "maker": "宁夏多维药业有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H13020514",
+   "zh": "腺苷钴胺片",
+   "en": "Cobamamide Tablets",
+   "date": "2020-04-21",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20003080",
+   "zh": "腺苷钴胺片",
+   "en": "Cobamamide Tablets",
+   "date": "2020-05-08",
+   "maker": "福建古田药业有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H31022962",
+   "zh": "注射用腺苷钴胺",
+   "en": "Cobamamide for Injection",
+   "date": "2020-05-22",
+   "maker": "上海上药第一生化药业有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H13022452",
+   "zh": "腺苷钴胺",
+   "en": "Cobamamide",
+   "date": "2020-06-29",
+   "maker": "华北制药威可达有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20033003",
+   "zh": "腺苷钴胺",
+   "en": "Cobamamide",
+   "date": "2020-07-07",
+   "maker": "河北华荣制药有限公司",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H13024485",
+   "zh": "注射用腺苷钴胺",
+   "en": "Cobamamide for Injection",
+   "date": "2020-07-08",
+   "maker": "",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H13024484",
+   "zh": "注射用腺苷钴胺",
+   "en": "Cobamamide for Injection",
+   "date": "2020-07-08",
+   "maker": "",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H20173147",
+   "zh": "注射用腺苷钴胺",
+   "en": "Cobamamide for Injection",
+   "date": "2020-07-14",
+   "maker": "",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H13023130",
+   "zh": "腺苷钴胺片",
+   "en": "Cobamamide Tablets",
+   "date": "2020-08-06",
+   "maker": "",
+   "type": "domestic",
+   "matched": "cobamamide"
+  },
+  {
+   "no": "国药准字H13020362",
+   "zh": "腺苷钴胺片",
+   "en": "Cobamamide Tablets",
+   "date": "2020-09-09",
+   "maker": "",
+   "type": "domestic",
+   "matched": "cobamamide"
+  }
+ ],
+ "nmpa_n": 32,
+ "nmpa_zh": [
+  "腺苷钴胺"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D00042",
+   "name": "Cobamamide (JAN/INN)",
+   "matched": "cobamamide"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "102350257",
+   "name": "COMBEVIT",
+   "date": "15/08/1983",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "102350257",
+   "name": "COMBEVIT",
+   "date": "15/08/1983",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "102350257",
+   "name": "COMBEVIT",
+   "date": "15/08/1983",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "100820009",
+   "name": "COBAVITAL",
+   "date": "10/07/1984",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "60499639000195 - ABBOTT PRODUTOS PARA SAÚDE LTDA.",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "100820009",
+   "name": "COBAVITAL",
+   "date": "10/07/1984",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "60499639000195 - ABBOTT PRODUTOS PARA SAÚDE LTDA.",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "100820009",
+   "name": "COBAVITAL",
+   "date": "10/07/1984",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "60499639000195 - ABBOTT PRODUTOS PARA SAÚDE LTDA.",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "100820009",
+   "name": "COBAVITAL",
+   "date": "10/07/1984",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "60499639000195 - ABBOTT PRODUTOS PARA SAÚDE LTDA.",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "103940032",
+   "name": "ENZICOBA",
+   "date": "30/10/1989",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "61150819000120 - LABORATÓRIO AMERICANO DE FARMACOTERAPIA S/A",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "103940032",
+   "name": "ENZICOBA",
+   "date": "30/10/1989",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "61150819000120 - LABORATÓRIO AMERICANO DE FARMACOTERAPIA S/A",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "103940032",
+   "name": "ENZICOBA",
+   "date": "30/10/1989",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "61150819000120 - LABORATÓRIO AMERICANO DE FARMACOTERAPIA S/A",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "103940032",
+   "name": "ENZICOBA",
+   "date": "30/10/1989",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "61150819000120 - LABORATÓRIO AMERICANO DE FARMACOTERAPIA S/A",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "100840008",
+   "name": "COBACTIN",
+   "date": "30/09/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61100004000136 - ZAMBON LABORATÓRIOS FARMACÊUTICOS LTDA.",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "100840008",
+   "name": "COBACTIN",
+   "date": "30/09/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61100004000136 - ZAMBON LABORATÓRIOS FARMACÊUTICOS LTDA.",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "100840008",
+   "name": "COBACTIN",
+   "date": "30/09/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61100004000136 - ZAMBON LABORATÓRIOS FARMACÊUTICOS LTDA.",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "100840008",
+   "name": "COBACTIN",
+   "date": "30/09/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61100004000136 - ZAMBON LABORATÓRIOS FARMACÊUTICOS LTDA.",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "115600070",
+   "name": "COBAPETIT",
+   "date": "17/07/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "105830020",
+   "name": "COBAGLOBAL",
+   "date": "20/07/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "105830020",
+   "name": "COBAGLOBAL",
+   "date": "20/07/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "105830020",
+   "name": "COBAGLOBAL",
+   "date": "20/07/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "115600070",
+   "name": "COBAPETIT",
+   "date": "17/07/2000",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "105830020",
+   "name": "COBAGLOBAL",
+   "date": "20/07/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "115600070",
+   "name": "COBAPETIT",
+   "date": "17/07/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17562075000169 - CIFARMA CIENTÍFICA FARMACÊUTICA LTDA",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "105830020",
+   "name": "COBAGLOBAL",
+   "date": "20/07/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "172870097",
+   "name": "ENZICOBA",
+   "date": "23/11/2010",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "02932074000191 - HYPERA S.A.",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "172870097",
+   "name": "ENZICOBA",
+   "date": "23/11/2010",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "02932074000191 - HYPERA S.A.",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "172870097",
+   "name": "ENZICOBA",
+   "date": "23/11/2010",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "02932074000191 - HYPERA S.A.",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "178170062",
+   "name": "ENZICOBA",
+   "date": "10/01/2011",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENT",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "105530344",
+   "name": "COBAVITAL",
+   "date": "12/09/2011",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "105530344",
+   "name": "COBAVITAL",
+   "date": "12/09/2011",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "105530344",
+   "name": "COBAVITAL",
+   "date": "12/09/2011",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "178170062",
+   "name": "ENZICOBA",
+   "date": "10/01/2011",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENT",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "105530344",
+   "name": "COBAVITAL",
+   "date": "12/09/2011",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "178170062",
+   "name": "ENZICOBA",
+   "date": "10/01/2011",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "61082426000207 - COSMED INDUSTRIA DE COSMETICOS E MEDICAMENT",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "105530344",
+   "name": "COBAVITAL",
+   "date": "12/09/2011",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "cobamamida"
+  },
+  {
+   "reg": "105530344",
+   "name": "COBAVITAL",
+   "date": "12/09/2011",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "cobamamida"
+  }
+ ],
+ "anvisa_n": 35,
+ "trials": {
+  "terms": [
+   "Cobamamide",
+   "5'-deoxyadenosyl-b12",
+   "5'-deoxyadenosylcobalamin",
+   "Ademide",
+   "Adenosyl-b12",
+   "Adocbl",
+   "Calomide",
+   "Cobaltamin s",
+   "Cobamamida",
+   "Cobamamidum",
+   "Cobanzyme",
+   "Coenzile",
+   "Coenzyme b12",
+   "Dibenzcozamide",
+   "Dimebenzcozamide",
+   "Enzicoba",
+   "HL-009",
+   "Heraclene",
+   "Indusil",
+   "LM 176",
+   "NSC-757791",
+   "Vitamin b12 coenzyme",
+   "cobalamin coenzyme",
+   "adenosylcobalamin"
+  ],
+  "n_raw": 4,
+  "n_kept": 3,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT01568489",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2012-04-09"
+     }
+    ]
+   }
+  }
+ },
+ "row": 50
+}

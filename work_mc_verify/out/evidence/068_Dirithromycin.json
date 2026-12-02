@@ -1,0 +1,341 @@
+{
+ "name": "Dirithromycin",
+ "chembl": "CHEMBL1237072",
+ "dc": [
+  {
+   "id": "925",
+   "name": "dirithromycin",
+   "fda_date": "1995-06-19",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "dirithromycin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Dirithromycin",
+   "table_name"
+  ],
+  [
+   "Dirithromycine",
+   "chembl"
+  ],
+  [
+   "Diritromicina",
+   "chembl"
+  ],
+  [
+   "Dynabac",
+   "chembl"
+  ],
+  [
+   "LY 237216",
+   "chembl"
+  ],
+  [
+   "NSC-758672",
+   "chembl"
+  ],
+  [
+   "dirythromycin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1995",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Approved",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA050678",
+   "brand": "DYNABAC",
+   "ap": "19950619",
+   "status": "Discontinued",
+   "ingredient": "DIRITHROMYCIN",
+   "matched": "dirithromycin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H20052134",
+   "zh": "地红霉素肠溶胶囊",
+   "en": "Dirithromycin Enteric-coated Capsules",
+   "date": "2015-08-21",
+   "maker": "天津华津制药有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20050497",
+   "zh": "地红霉素肠溶胶囊",
+   "en": "Dirithromycin Enteric-Coated Capsules",
+   "date": "2015-09-02",
+   "maker": "四川合信药业有限责任公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20051768",
+   "zh": "地红霉素肠溶片",
+   "en": "Dirithromycin Enteric-coated Tablets",
+   "date": "2015-09-28",
+   "maker": "西安利君制药有限责任公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20140001",
+   "zh": "地红霉素肠溶片",
+   "en": "Dirithromycin Enteric-coated Tablets",
+   "date": "2015-10-19",
+   "maker": "西安利君制药有限责任公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20051767",
+   "zh": "地红霉素",
+   "en": "Dirithromycin",
+   "date": "2015-11-16",
+   "maker": "西安利君制药有限责任公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20064257",
+   "zh": "地红霉素肠溶片",
+   "en": "Dirithromycin Enteric-coated Tablets",
+   "date": "2015-12-11",
+   "maker": "华润双鹤药业股份有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20060874",
+   "zh": "地红霉素肠溶片",
+   "en": "Dirithromycin Enteric-coated Tablets",
+   "date": "2016-05-09",
+   "maker": "石药集团远大(大连)制药有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20060963",
+   "zh": "地红霉素肠溶胶囊",
+   "en": "Dirithromycin Enteric-Coated Capsules",
+   "date": "2016-05-13",
+   "maker": "大连奇运生制药有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20052541",
+   "zh": "地红霉素",
+   "en": "Dirithromycin",
+   "date": "2016-08-22",
+   "maker": "赤峰艾克制药科技股份有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20065176",
+   "zh": "地红霉素肠溶片",
+   "en": "Dirithromycin Enteric-Coated Tablets",
+   "date": "2016-09-30",
+   "maker": "黑龙江乌苏里江制药有限公司哈尔滨分公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20060858",
+   "zh": "地红霉素肠溶胶囊",
+   "en": "DirithromycinEnteric-CoaredCapsules",
+   "date": "2017-06-20",
+   "maker": "伊春药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20090281",
+   "zh": "地红霉素肠溶片",
+   "en": "Dirithromycin Enteric-coated Tablets",
+   "date": "2019-04-01",
+   "maker": "湖北舒邦药业有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20051109",
+   "zh": "地红霉素肠溶片",
+   "en": "Dirithromycin Enteric-coated Tablets",
+   "date": "2019-04-01",
+   "maker": "湖北舒邦药业有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20051401",
+   "zh": "地红霉素",
+   "en": "Dirithromycin",
+   "date": "2019-06-18",
+   "maker": "浙江金华康恩贝生物制药有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20030628",
+   "zh": "地红霉素",
+   "en": "Dirithromycin",
+   "date": "2019-08-16",
+   "maker": "湖南九典宏阳制药有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20061219",
+   "zh": "地红霉素肠溶胶囊",
+   "en": "Dirithromycin Enteric-coated Capsules",
+   "date": "2019-08-30",
+   "maker": "辰欣药业股份有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20051614",
+   "zh": "地红霉素肠溶胶囊",
+   "en": "Dirithromycin Enteric-coated Capsules",
+   "date": "2019-08-30",
+   "maker": "辰欣药业股份有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20030629",
+   "zh": "地红霉素肠溶片",
+   "en": "Dirithromycin Enteric-coated Tablets",
+   "date": "2019-09-25",
+   "maker": "湖南九典制药股份有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20143028",
+   "zh": "地红霉素肠溶片",
+   "en": "Dirithromycin Enteric-coated Tablets",
+   "date": "2019-09-25",
+   "maker": "湖南九典制药股份有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20050600",
+   "zh": "地红霉素肠溶片",
+   "en": "Dirithromycin Entric-coated Tablets",
+   "date": "2019-12-05",
+   "maker": "广州大光制药有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20051415",
+   "zh": "地红霉素肠溶片",
+   "en": "Dirithromycin Enteric-coated Tablets",
+   "date": "2019-12-18",
+   "maker": "浙江金华康恩贝生物制药有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20052624",
+   "zh": "地红霉素肠溶片",
+   "en": "Dirithromycin Enteric-coated Tablets",
+   "date": "2020-04-28",
+   "maker": "赤峰蒙欣药业有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20030577",
+   "zh": "地红霉素肠溶胶囊",
+   "en": "Dirithromycin Enteric-coated Capsules",
+   "date": "2020-05-07",
+   "maker": "山东淄博新达制药有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20060737",
+   "zh": "地红霉素",
+   "en": "Dirithromycin",
+   "date": "2020-06-23",
+   "maker": "海南皇隆制药股份有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20073368",
+   "zh": "地红霉素肠溶片",
+   "en": "Dirithromycin Enteric-coated Tablets",
+   "date": "2020-08-03",
+   "maker": "湖南九典制药股份有限公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  },
+  {
+   "no": "国药准字H20060996",
+   "zh": "地红霉素",
+   "en": "Dirithromycin",
+   "date": "2020-08-20",
+   "maker": "黑龙江乌苏里江制药有限公司迎春分公司",
+   "type": "domestic",
+   "matched": "dirithromycin"
+  }
+ ],
+ "nmpa_n": 26,
+ "nmpa_zh": [
+  "地红霉素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Dirithromycin",
+   "Dirithromycine",
+   "Diritromicina",
+   "Dynabac",
+   "LY 237216",
+   "NSC-758672",
+   "dirythromycin"
+  ],
+  "n_raw": 5,
+  "n_kept": 5,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 0/1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT02099240",
+      "phase": "EARLY_PHASE1",
+      "status": "TERMINATED",
+      "start": "2014-03-06"
+     }
+    ]
+   }
+  }
+ },
+ "row": 68
+}

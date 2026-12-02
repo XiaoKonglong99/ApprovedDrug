@@ -1,0 +1,78 @@
+{
+ "name": "Zurletrectinib",
+ "chembl": "CHEMBL5095426",
+ "dc": [],
+ "preferred": "ZURLETRECTINIB",
+ "aliases": [
+  [
+   "Zurletrectinib",
+   "table_name"
+  ],
+  [
+   "ICP-723",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "2025",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Zurletrectinib",
+   "ICP-723"
+  ],
+  "n_raw": 3,
+  "n_kept": 3,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT05537987",
+      "phase": "PHASE1",
+      "status": "UNKNOWN",
+      "start": "2021-07-30"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 1/2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT04685226",
+      "phase": "PHASE1|PHASE2",
+      "status": "RECRUITING",
+      "start": "2020-09-27"
+     },
+     {
+      "nct": "NCT05745623",
+      "phase": "PHASE1|PHASE2",
+      "status": "RECRUITING",
+      "start": "2022-12-27"
+     }
+    ]
+   }
+  }
+ },
+ "row": 281
+}

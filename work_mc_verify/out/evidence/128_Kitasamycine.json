@@ -1,0 +1,791 @@
+{
+ "name": "Kitasamycine",
+ "chembl": "CHEMBL2106399",
+ "dc": [],
+ "preferred": "KITASAMYCIN",
+ "aliases": [
+  [
+   "Kitasamycine",
+   "table_name"
+  ],
+  [
+   "Acetylkitasamycin",
+   "chembl"
+  ],
+  [
+   "Kitasamicina",
+   "chembl"
+  ],
+  [
+   "Kitasamycin",
+   "chembl"
+  ],
+  [
+   "Kitasamycin tartrate",
+   "chembl"
+  ],
+  [
+   "Leucomycin",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "2015",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H10910002",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-06-15",
+   "maker": "岳阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H14023963",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-06-15",
+   "maker": "山西仟源医药集团股份有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H14023645",
+   "zh": "注射用酒石酸吉他霉素",
+   "en": "Kitasamycin Tartrate for Injection",
+   "date": "2015-06-15",
+   "maker": "山西仟源医药集团股份有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H44025382",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-06-18",
+   "maker": "广东邦民制药厂有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H20056756",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-06-23",
+   "maker": "云南白药集团大理药业有限责任公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H21024404",
+   "zh": "注射用酒石酸吉他霉素",
+   "en": "Kitasamycin Tartrate for Injection",
+   "date": "2015-06-30",
+   "maker": "辽宁药联制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H10830002",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycine Tablets",
+   "date": "2015-07-03",
+   "maker": "成都利尔药业有限公司",
+   "type": "domestic",
+   "matched": "kitasamycine"
+  },
+  {
+   "no": "国药准字H41025587",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-07-07",
+   "maker": "上海惠仁(焦作)药业有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H44025379",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-07-13",
+   "maker": "广州迈特兴华制药厂有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H19990383",
+   "zh": "乙酰吉他霉素含片",
+   "en": "Acetylkitasamycin Troches",
+   "date": "2015-07-16",
+   "maker": "长春雷允上药业有限公司",
+   "type": "domestic",
+   "matched": "acetylkitasamycin"
+  },
+  {
+   "no": "国药准字H53022099",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-07-17",
+   "maker": "昆药集团股份有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H10960068",
+   "zh": "乙酰吉他霉素",
+   "en": "Acetyl Kitasamycin",
+   "date": "2015-07-17",
+   "maker": "上海玉瑞生物科技(安阳)药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H53022097",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-07-20",
+   "maker": "云南龙发制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H32026766",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-07-20",
+   "maker": "盖天力医药控股集团制药股份有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H13024586",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-07-22",
+   "maker": "万邦德制药集团有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H37023997",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-07-24",
+   "maker": "山东威高药业股份有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H21024422",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-07-30",
+   "maker": "丹东医创药业有限责任公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H21024418",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin　Tablets",
+   "date": "2015-07-30",
+   "maker": "辽宁可济药业有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H21024417",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-07-30",
+   "maker": "辽宁丹生生物制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H21024419",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-07-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H21024414",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-07-30",
+   "maker": "辽宁天铖制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H53022098",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-08-05",
+   "maker": "昆明梓橦宫全新生物制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H10970392",
+   "zh": "乙酰吉他霉素颗粒",
+   "en": "Acetylkitamycin Granules",
+   "date": "2015-08-09",
+   "maker": "北大医药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H32026710",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-08-10",
+   "maker": "江苏正大清江制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H64020289",
+   "zh": "吉他霉素片",
+   "en": "kitasamycinTablets",
+   "date": "2015-08-11",
+   "maker": "宁夏康亚药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H21024424",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-08-15",
+   "maker": "大连金石滩制药厂",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H21024420",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-08-15",
+   "maker": "美罗药业股份有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H21024429",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-08-15",
+   "maker": "辽宁汉草堂中药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H21024412",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-08-15",
+   "maker": "天津天士力(辽宁)制药有限责任公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H21020095",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-08-15",
+   "maker": "辽宁王牌速效制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H43022206",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-08-31",
+   "maker": "湖南尔康制药股份有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H14020484",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-08-31",
+   "maker": "山西津华晖星制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H43022207",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-09-01",
+   "maker": "湖南恒生制药股份有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H12021256",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-09-06",
+   "maker": "天津市中央药业有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H12021254",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-09-06",
+   "maker": "天津柏海药业有限责任公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H20010503",
+   "zh": "乙酰吉他霉素胶囊",
+   "en": "Acetylkitasamycin Capsules",
+   "date": "2015-09-11",
+   "maker": "武汉人福药业有限责任公司",
+   "type": "domestic",
+   "matched": "acetylkitasamycin"
+  },
+  {
+   "no": "国药准字H20010502",
+   "zh": "乙酰吉他霉素胶囊",
+   "en": "Acetylkitasamycin Capsules",
+   "date": "2015-09-11",
+   "maker": "武汉人福药业有限责任公司",
+   "type": "domestic",
+   "matched": "acetylkitasamycin"
+  },
+  {
+   "no": "国药准字H22025970",
+   "zh": "注射用酒石酸吉他霉素",
+   "en": "Kitasamycin Tartrate for Injection",
+   "date": "2015-09-11",
+   "maker": "吉林敖东洮南药业股份有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H42022983",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-09-16",
+   "maker": "湖北长久瑞华药业有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H10940018",
+   "zh": "乙酰吉他霉素颗粒",
+   "en": "Acetylkitasamycin Granules",
+   "date": "2015-09-24",
+   "maker": "云南永安制药有限公司",
+   "type": "domestic",
+   "matched": "acetylkitasamycin"
+  },
+  {
+   "no": "国药准字H20000033",
+   "zh": "乙酰吉他霉素片",
+   "en": "Acetylkitasamycin Tablets",
+   "date": "2015-09-24",
+   "maker": "云南永安制药有限公司",
+   "type": "domestic",
+   "matched": "acetylkitasamycin"
+  },
+  {
+   "no": "国药准字H10970021",
+   "zh": "乙酰吉他霉素含片",
+   "en": "Acetylkitasamycin Troches",
+   "date": "2015-09-24",
+   "maker": "云南永安制药有限公司",
+   "type": "domestic",
+   "matched": "acetylkitasamycin"
+  },
+  {
+   "no": "国药准字H10940020",
+   "zh": "乙酰吉他霉素",
+   "en": "Acetylkitasamycin",
+   "date": "2015-09-24",
+   "maker": "云南永安制药有限公司",
+   "type": "domestic",
+   "matched": "acetylkitasamycin"
+  },
+  {
+   "no": "国药准字H20044571",
+   "zh": "注射用酒石酸吉他霉素",
+   "en": "Kitasamycin Tartrate for Injection",
+   "date": "2015-09-24",
+   "maker": "福建省闽东力捷迅药业有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H53021957",
+   "zh": "注射用酒石酸吉他霉素",
+   "en": "Kitasamycin Tartrate For Injection",
+   "date": "2015-09-28",
+   "maker": "昆药集团股份有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H23022665",
+   "zh": "酒石酸吉他霉素",
+   "en": "Kitasamycin Tartrate",
+   "date": "2015-09-28",
+   "maker": "哈药集团三精明水药业有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H50022112",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-09-29",
+   "maker": "重庆迪康长江制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H45021585",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-09-29",
+   "maker": "广西昌弘制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H13024610",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-09-30",
+   "maker": "河北巨龙药业有限责任公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H34024183",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-10-14",
+   "maker": "合肥立方制药股份有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H23023495",
+   "zh": "注射用酒石酸吉他霉素",
+   "en": "Kitasamycin Tartrate for Injection",
+   "date": "2015-10-14",
+   "maker": "哈药集团制药总厂",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H13024587",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-10-27",
+   "maker": "北京中新药业股份有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H13024579",
+   "zh": "注射用酒石酸吉他霉素",
+   "en": "Kitasamycin Tartrate for Injection",
+   "date": "2015-11-04",
+   "maker": "石药集团欧意药业有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H11022576",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-11-27",
+   "maker": "华润紫竹药业有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H11022577",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-12-11",
+   "maker": "华润三九(北京)药业有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H11022575",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-12-14",
+   "maker": "北京海德润医药集团有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H44025380",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-12-25",
+   "maker": "深圳市中联制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H51023955",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2015-12-29",
+   "maker": "地奥集团成都药业股份有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H21024425",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2016-01-04",
+   "maker": "大连万福制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H10910001",
+   "zh": "吉他霉素",
+   "en": "Kitasamycin",
+   "date": "2016-01-11",
+   "maker": "岳阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H61023681",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2016-01-20",
+   "maker": "西安利君制药有限责任公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H22025818",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2016-03-02",
+   "maker": "吉林省百年六福堂药业有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H36022448",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2016-06-21",
+   "maker": "江西制药有限责任公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H20168014",
+   "zh": "乙酰吉他霉素干混悬剂",
+   "en": "Acetylkitasamycin for Suspension",
+   "date": "2016-09-05",
+   "maker": "广州一品红制药有限公司",
+   "type": "domestic",
+   "matched": "acetylkitasamycin"
+  },
+  {
+   "no": "国药准字H20168015",
+   "zh": "乙酰吉他霉素干混悬剂",
+   "en": "Acetylkiasamycin for suspension",
+   "date": "2016-09-05",
+   "maker": "广州一品红制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20055856",
+   "zh": "吉他霉素",
+   "en": "Kitasamycin",
+   "date": "2019-01-21",
+   "maker": "天方药业有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H41025581",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2019-01-21",
+   "maker": "天方药业有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H41025591",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2019-11-08",
+   "maker": "白云山汤阴东泰药业有限责任公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H64020290",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2019-12-18",
+   "maker": "宁夏启元国药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H51023956",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2020-01-19",
+   "maker": "成都锦华药业有限责任公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H10960066",
+   "zh": "乙酰吉他霉素颗粒",
+   "en": "Acetylkitasamycin Granules",
+   "date": "2020-03-05",
+   "maker": "河南省百泉制药有限公司",
+   "type": "domestic",
+   "matched": "acetylkitasamycin"
+  },
+  {
+   "no": "国药准字H22026651",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2020-03-05",
+   "maker": "长春万德制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H37023999",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2020-03-12",
+   "maker": "瑞阳制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H37023363",
+   "zh": "酒石酸吉他霉素",
+   "en": "Kitasamycin Tartrate",
+   "date": "2020-03-12",
+   "maker": "瑞阳制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H20053090",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2020-03-18",
+   "maker": "吉林省华威药业有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H37023853",
+   "zh": "注射用酒石酸吉他霉素",
+   "en": "Kitasamycin Tartrate for Injection",
+   "date": "2020-03-20",
+   "maker": "瑞阳制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H33022655",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2020-03-26",
+   "maker": "贝克诺顿(浙江)制药有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H41025590",
+   "zh": "吉他霉素片",
+   "en": "Kitasanycini Tablts",
+   "date": "2020-03-26",
+   "maker": "白云山东泰商丘药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H41025593",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2020-03-27",
+   "maker": "河南鼎昌药业有限公司",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  },
+  {
+   "no": "国药准字H33022651",
+   "zh": "吉他霉素片",
+   "en": "Kitasamycin Tablets",
+   "date": "2020-03-31",
+   "maker": "浙江医药股份有限公司新昌制药厂",
+   "type": "domestic",
+   "matched": "kitasamycin"
+  }
+ ],
+ "nmpa_n": 130,
+ "nmpa_zh": [
+  "乙酰吉他霉素",
+  "吉他霉素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Kitasamycine",
+   "Acetylkitasamycin",
+   "Kitasamicina",
+   "Kitasamycin",
+   "Kitasamycin tartrate",
+   "Leucomycin"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 128
+}

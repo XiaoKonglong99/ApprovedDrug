@@ -1,0 +1,65 @@
+{
+ "name": "Lff-571",
+ "chembl": "CHEMBL2063705",
+ "dc": [],
+ "preferred": "LFF-571",
+ "aliases": [
+  [
+   "Lff-571",
+   "table_name"
+  ],
+  [
+   "J3.333.591A",
+   "chembl"
+  ],
+  [
+   "LFF571",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Lff-571",
+   "J3.333.591A",
+   "LFF571"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT01232595",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2010-10"
+     }
+    ]
+   }
+  }
+ },
+ "row": 134
+}

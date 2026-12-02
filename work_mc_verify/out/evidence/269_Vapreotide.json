@@ -1,0 +1,121 @@
+{
+ "name": "Vapreotide",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Vapreotide",
+   "table_name"
+  ],
+  [
+   "BMY-41606",
+   "mc_rescue"
+  ],
+  [
+   "BMY-41606 ACETATE",
+   "mc_rescue"
+  ],
+  [
+   "DP-05-094",
+   "mc_rescue"
+  ],
+  [
+   "Docrised",
+   "mc_rescue"
+  ],
+  [
+   "Octastatin",
+   "mc_rescue"
+  ],
+  [
+   "Octastatin acetate",
+   "mc_rescue"
+  ],
+  [
+   "RC-160",
+   "mc_rescue"
+  ],
+  [
+   "RC-160 ACETATE",
+   "mc_rescue"
+  ],
+  [
+   "Sanvar",
+   "mc_rescue"
+  ],
+  [
+   "VAPREOTIDE ACETATE",
+   "mc_rescue"
+  ],
+  [
+   "Vapreotida",
+   "mc_rescue"
+  ],
+  [
+   "Vapreotide monoacetate",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Vapreotide",
+   "BMY-41606",
+   "BMY-41606 ACETATE",
+   "DP-05-094",
+   "Docrised",
+   "Octastatin",
+   "Octastatin acetate",
+   "RC-160",
+   "RC-160 ACETATE",
+   "Sanvar",
+   "VAPREOTIDE ACETATE",
+   "Vapreotida",
+   "Vapreotide monoacetate"
+  ],
+  "n_raw": 2,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT00331188",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2006-05"
+     },
+     {
+      "nct": "NCT00014651",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2001-03"
+     }
+    ]
+   }
+  }
+ },
+ "row": 269
+}

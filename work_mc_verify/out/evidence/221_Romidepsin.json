@@ -1,0 +1,242 @@
+{
+ "name": "Romidepsin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "4119",
+   "name": "romidepsin",
+   "fda_date": "2009-11-05",
+   "ema_date": "",
+   "pmda_date": "2017-07-03",
+   "cfda_date": "",
+   "matched": "romidepsin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Romidepsin",
+   "table_name"
+  ],
+  [
+   "CHROMADAX",
+   "mc_rescue"
+  ],
+  [
+   "CYCLIC (1.FWDARW.2)-DISULFIDE",
+   "mc_rescue"
+  ],
+  [
+   "CYCLIC PEPTIDE DERIV.(E)-(1S,4S,10S,21R)-7-[(Z)-ETHYLIDENE]-4,21-DIISOPROPYL-2- OXA-12,13-DITHIA-5,8,20,23- TETRAAZABICYCLO[8.7.6]TRICOS-16-ENE-3,6,9,19,22-PENTONEL-VALINE",
+   "mc_rescue"
+  ],
+  [
+   "DEPSIPEPTIDE",
+   "mc_rescue"
+  ],
+  [
+   "DEPSIPEPTIDEANTIBIOTIC FR 901228ROMIDEPSINROMIDEPSINAPI0005301FK228OXA-12,13-DITHIA-5,8,20,23-TETRAZABICYCLO[8.7.6]TRICOSANE",
+   "mc_rescue"
+  ],
+  [
+   "FK 228",
+   "mc_rescue"
+  ],
+  [
+   "FK228",
+   "mc_rescue"
+  ],
+  [
+   "FR 901228",
+   "mc_rescue"
+  ],
+  [
+   "FR901228",
+   "mc_rescue"
+  ],
+  [
+   "ISTODAX",
+   "mc_rescue"
+  ],
+  [
+   "N-(3-HYDROXY-7-MERCAPTO-1-OXO-4-HEPTENYL)VALYL- CYSTEINYL-2,3-DIDEHYDRO-2- AMINOBUTANOYL-,.XI.-LACTONE",
+   "mc_rescue"
+  ],
+  [
+   "NSC 630176",
+   "mc_rescue"
+  ],
+  [
+   "NSC754143",
+   "mc_rescue"
+  ],
+  [
+   "ROMIDEPSINA",
+   "mc_rescue"
+  ],
+  [
+   "ROMIDEPSINE",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "2009",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "NA",
+  "PMDA": "2017",
+  "ANVISA": "Stage 3"
+ },
+ "fda": [
+  {
+   "appl": "ANDA206254",
+   "brand": "ROMIDEPSIN",
+   "ap": "20211012",
+   "status": "Prescription",
+   "ingredient": "ROMIDEPSIN",
+   "matched": "romidepsin"
+  },
+  {
+   "appl": "ANDA219099",
+   "brand": "ROMIDEPSIN",
+   "ap": "20260602",
+   "status": "Prescription",
+   "ingredient": "ROMIDEPSIN",
+   "matched": "romidepsin"
+  },
+  {
+   "appl": "NDA022393",
+   "brand": "ISTODAX",
+   "ap": "20091105",
+   "status": "Prescription",
+   "ingredient": "ROMIDEPSIN",
+   "matched": "romidepsin"
+  },
+  {
+   "appl": "NDA208574",
+   "brand": "ROMIDEPSIN",
+   "ap": "20200313",
+   "status": "Discontinued",
+   "ingredient": "ROMIDEPSIN",
+   "matched": "romidepsin"
+  },
+  {
+   "appl": "ANDA220783",
+   "brand": "ROMIDEPSIN",
+   "ap": "20261019",
+   "status": "Prescription",
+   "ingredient": "ROMIDEPSIN",
+   "matched": "romidepsin"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Istodax",
+   "no": "EMEA/H/C/002122",
+   "status": "Refused",
+   "ec_date": "20/07/2012",
+   "ma_date": "",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/istodax",
+   "opinion": "",
+   "matched": "romidepsin"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D06637",
+   "name": "Romidepsin (JAN/USAN/INN)",
+   "matched": "romidepsin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Romidepsin",
+   "CHROMADAX",
+   "DEPSIPEPTIDE",
+   "FK 228",
+   "FK228",
+   "FR 901228",
+   "FR901228",
+   "ISTODAX",
+   "NSC 630176",
+   "NSC754143",
+   "ROMIDEPSINA",
+   "ROMIDEPSINE"
+  ],
+  "n_raw": 106,
+  "n_kept": 101,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 71,
+    "top": [
+     {
+      "nct": "NCT01482962",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2012-06-11"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 14,
+    "top": [
+     {
+      "nct": "NCT01482962",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2012-06-11"
+     },
+     {
+      "nct": "NCT01796002",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2013-01"
+     },
+     {
+      "nct": "NCT03593018",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2018-11-09"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT03703375",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2018-11-06"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT01482962",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2012-06-11"
+     }
+    ]
+   }
+  }
+ },
+ "row": 221
+}

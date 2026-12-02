@@ -1,0 +1,13 @@
+{
+ "row": 115,
+ "name": "Hemoporfin",
+ "cells": {
+  "FDA": {
+   "value": "Stage 2",
+   "source": "NCT05171894 (hemoporfin PDT light-dose study in port-wine birthmark, Phase 2, recruiting; 5 US sites). https://clinicaltrials.gov/study/NCT05171894",
+   "note": "Stage 1 -> Stage 2: trial tests hemoporfin (vs vehicle) with US sites."
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

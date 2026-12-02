@@ -1,0 +1,282 @@
+building aliases + indices ...
+indices ready
+001 Abbv-467                                 fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1,EMA:Stage 1,PMDA:Stage 1
+002 Acetylkitasamycin                        fda=0 ema=0 fr=0 es=0 nmpa=130 jp=0 br=0 ct=0/0 
+003 Acetylspiramycin                         fda=0 ema=0 fr=27 es=3 nmpa=613 jp=2 br=18 ct=4/5 FDA:Stage 4,EMA:Stage 3
+004 Adh-1                                    fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=6/9 FDA:Stage 2,EMA:Stage 1/2
+005 Adrabetadex                              fda=1 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=8/17 FDA:Stage 3,EMA:Stage 2/3
+006 ADU-S100                                 fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/3 FDA:Stage 2,EMA:Stage 1,PMDA:Stage 1
+007 AL-78898A                                fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/3 FDA:Stage 2
+008 Alfadex                                  fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=6/7 FDA:Stage 2
+009 Alisporivir                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=15/15 FDA:Stage 3,EMA:Stage 3
+010 Alvespimycin                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=7/7 FDA:Stage 1
+011 Amcipatricin                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=0/0 
+012 Amphotericin B                           fda=17 ema=0 fr=5 es=5 nmpa=14 jp=1 br=114 ct=175/210 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 3,ANVISA:Stage 4
+013 Amy-101                                  fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/3 FDA:Stage 1/2
+014 Anidulafungin                            fda=2 ema=1 fr=1 es=11 nmpa=0 jp=0 br=34 ct=41/44 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 3,ANVISA:Stage 4
+015 Apcitide                                 fda=1 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=0/0 
+016 Atosiban                                 fda=0 ema=2 fr=15 es=15 nmpa=16 jp=0 br=6 ct=23/23 FDA:Stage 3,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 3
+017 AUBE00                                   fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1,PMDA:Stage 1
+018 Azd-5991                                 fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 2/3
+020 Azitromycin                              fda=0 ema=0 fr=0 es=0 nmpa=561 jp=0 br=0 ct=1/3 
+021 Bacitracin                               fda=38 ema=0 fr=1 es=3 nmpa=1 jp=0 br=0 ct=31/55 FDA:Stage 4
+022 Balixafortide                            fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=8/9 FDA:Stage 3,EMA:Stage 3,ANVISA:Stage 3
+023 Bamzireotide navoxetan                   fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/3 FDA:Stage 1/2
+024 Barusiban                                fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/4 EMA:Stage 2
+025 Berbamine                                fda=0 ema=0 fr=0 es=0 nmpa=10 jp=0 br=0 ct=0/0 
+026 BMS-986189                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1
+027 BMX-010                                  fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=5/5 FDA:Stage 2
+028 Boclatixafortide                         fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=33/40 FDA:Stage 2,EMA:Stage 3,NMPA:Stage 2/3
+029 Bocodepsin                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=0/0 
+030 Bq-123                                   fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=17/23 FDA:Stage 4,EMA:Stage 2
+031 Bremelanotide                            fda=1 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=10/10 FDA:Stage 4
+032 Bryostatin 1                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=43/44 FDA:Stage 2,EMA:Stage 1
+033 Cabiotraxetan                            fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/2 FDA:Stage 1
+034 Candicidin                               fda=2 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/3 FDA:Stage 3,EMA:Stage 3
+035 Capreomycin                              fda=3 ema=0 fr=0 es=0 nmpa=20 jp=0 br=0 ct=5/7 FDA:Stage 0/1
+036 Carbetocin                               fda=0 ema=0 fr=2 es=4 nmpa=12 jp=0 br=3 ct=100/106 FDA:Stage 3,EMA:Stage 4
+037 Carrimycin component: Isovalerylspiramyc fda=0 ema=0 fr=0 es=0 nmpa=1 jp=0 br=0 ct=4/4 FDA:Stage 3,NMPA:Stage 1,ANVISA:Stage 3
+038 Carrimycin component: Isovalerylspiramyc fda=0 ema=0 fr=0 es=0 nmpa=1 jp=0 br=0 ct=4/4 FDA:Stage 3,NMPA:Stage 1,ANVISA:Stage 3
+039 Carrimycin component: Isovalerylspiramyc fda=0 ema=0 fr=0 es=0 nmpa=1 jp=0 br=0 ct=4/4 FDA:Stage 3,NMPA:Stage 1,ANVISA:Stage 3
+040 Caspofungin                              fda=9 ema=2 fr=32 es=36 nmpa=10 jp=1 br=26 ct=76/91 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,ANVISA:Stage 3
+041 Cefilavancin                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 2
+042 Cepharanthine                            fda=0 ema=0 fr=0 es=0 nmpa=0 jp=1 br=0 ct=1/1 NMPA:Stage 2
+043 Certepetide                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=9/10 FDA:Stage 2,NMPA:Stage 2
+044 Cethromycin                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 3
+045 Chlorophyllin copper                     fda=0 ema=0 fr=0 es=0 nmpa=32 jp=0 br=0 ct=0/0 
+046 Ciaftalan                                fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=5/5 FDA:Stage 1
+047 CID-078                                  fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1
+048 Cilengitide                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=30/30 FDA:Stage 3,EMA:Stage 3
+049 Clarithromycin                           fda=33 ema=0 fr=40 es=45 nmpa=213 jp=1 br=522 ct=404/565 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 3,ANVISA:Stage 3
+050 Cobamamide                               fda=0 ema=0 fr=0 es=0 nmpa=32 jp=1 br=35 ct=3/4 FDA:Stage 2
+051 Colistimethate sodium                    fda=7 ema=1 fr=7 es=20 nmpa=0 jp=0 br=0 ct=43/137 FDA:Stage 3,EMA:Stage 4,NMPA:Stage 3,ANVISA:Stage 3
+052 Colistin                                 fda=2 ema=0 fr=0 es=0 nmpa=4 jp=0 br=0 ct=93/127 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,ANVISA:Stage 3
+053 Copper dotatate Cu-64                    fda=1 ema=1 fr=0 es=0 nmpa=0 jp=0 br=0 ct=16/123 FDA:Stage 4,EMA:Stage 2
+054 Ct-1578                                  fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1
+055 Cyanocobalamin                           fda=64 ema=0 fr=0 es=0 nmpa=0 jp=1 br=1248 ct=33/778 FDA:Stage 4,EMA:Stage 3,ANVISA:Stage 4
+056 Cyclosporine                             fda=41 ema=5 fr=13 es=13 nmpa=50 jp=0 br=112 ct=915/1325 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 4,ANVISA:Stage 4
+057 CYT-1010                                 fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1/2
+058 Dactinomycin                             fda=7 ema=0 fr=1 es=0 nmpa=4 jp=0 br=6 ct=58/74 FDA:Stage 4,EMA:Stage 3,NMPA:Stage 3,PMDA:Stage 3
+059 Dalbavancin                              fda=6 ema=1 fr=4 es=9 nmpa=0 jp=0 br=0 ct=36/47 FDA:Stage 4,EMA:Stage 3,ANVISA:Stage 3
+060 Dalfopristin                             fda=2 ema=0 fr=0 es=0 nmpa=0 jp=0 br=7 ct=1/2 FDA:Stage 0/1
+061 Danoprevir                               fda=0 ema=0 fr=0 es=0 nmpa=1 jp=0 br=0 ct=34/36 FDA:Stage 2,EMA:Stage 2,NMPA:Stage 4,ANVISA:Stage 2
+062 Daptomycin                               fda=36 ema=2 fr=22 es=36 nmpa=10 jp=1 br=67 ct=109/122 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 3,PMDA:Stage 4,ANVISA:Stage 4
+063 Daraxonrasib                             fda=1 ema=1 fr=0 es=2 nmpa=0 jp=0 br=0 ct=16/16 FDA:Stage 3,EMA:Stage 3,NMPA:Stage 2,PMDA:Stage 3,ANVISA:Stage 3
+064 Dazostinag                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/3 FDA:Stage 1/2,EMA:Stage 1/2,NMPA:Stage 1/2,PMDA:Stage 1/2
+065 Demoxytocin                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=0/0 
+066 Depreotide                               fda=0 ema=1 fr=0 es=0 nmpa=0 jp=0 br=0 ct=0/2 
+067 Desmopressin                             fda=41 ema=0 fr=49 es=20 nmpa=14 jp=0 br=48 ct=117/132 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 3,ANVISA:Stage 4
+068 Dirithromycin                            fda=1 ema=0 fr=0 es=0 nmpa=26 jp=0 br=0 ct=5/5 FDA:Stage 0/1
+069 Dolcanatide                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/3 FDA:Stage 2
+070 Dota-Noc                                 fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=11/13 EMA:Stage 4
+071 Dotamtate                                fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 2
+072 E-6201                                   fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=6/6 FDA:Stage 2,EMA:Stage 2
+073 E-7130                                   fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 PMDA:Stage 1
+074 E-7766                                   fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 1,EMA:Stage 1
+075 E7107                                    fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 1,EMA:Stage 1
+076 Edotreotide                              fda=2 ema=1 fr=1 es=1 nmpa=0 jp=0 br=2 ct=60/101 FDA:Stage 3,EMA:Stage 3,NMPA:Stage 3
+077 Elironrasib                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=4/4 FDA:Stage 1/2,EMA:Stage 1/2
+078 Elisidepsin                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 1,EMA:Stage 1
+079 Elzovantinib                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1,EMA:Stage 1
+080 Emodepside                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=11/11 EMA:Stage 1
+081 Enbezotinib                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1/2
+082 Enlicitide decanoate                     fda=1 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=34/34 FDA:Stage 3,EMA:Stage 3,NMPA:Stage 3,PMDA:Stage 3,ANVISA:Stage 3
+083 Enviomycin                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=0/1 
+084 Epofolate                                fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 1/2,EMA:Stage 1/2
+085 Eptifibatide                             fda=16 ema=2 fr=4 es=4 nmpa=5 jp=0 br=2 ct=31/35 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 3,ANVISA:Stage 3
+086 Eribulin                                 fda=12 ema=3 fr=5 es=12 nmpa=1 jp=0 br=4 ct=241/278 FDA:Stage 3,EMA:Stage 4,NMPA:Stage 3,PMDA:Stage 3,ANVISA:Stage 3
+087 Erythromycin                             fda=109 ema=0 fr=14 es=17 nmpa=1511 jp=3 br=441 ct=97/1012 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 3,PMDA:Stage 1/2,ANVISA:Stage 3
+088 Erythromycin cyclocarbonate              fda=0 ema=0 fr=0 es=0 nmpa=7 jp=0 br=0 ct=0/0 
+089 Erythromycin Ethylsuccinate              fda=30 ema=0 fr=0 es=0 nmpa=385 jp=1 br=0 ct=4/1012 FDA:Stage 2
+090 Erythromycin Propionate                  fda=14 ema=0 fr=0 es=0 nmpa=242 jp=0 br=0 ct=0/1012 
+091 Everolimus                               fda=23 ema=2 fr=39 es=55 nmpa=3 jp=1 br=99 ct=1026/1229 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 4,ANVISA:Stage 4
+092 Exeporfinium                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 2
+093 FAPI-46                                  fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=44/57 FDA:Stage 2,EMA:Stage 2
+094 Felypressin                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/2 
+095 Fidaxomicin                              fda=7 ema=1 fr=2 es=3 nmpa=0 jp=1 br=2 ct=33/40 FDA:Stage 4,EMA:Stage 4,PMDA:Stage 3
+096 Fimaporfin                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=6/6 FDA:Stage 2,EMA:Stage 2
+097 Flotegatide                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=7/8 FDA:Stage 2,EMA:Stage 2
+098 Flotufolastat                            fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=23/25 FDA:Stage 4,EMA:Stage 3,NMPA:Stage 1
+099 Flotufolastat F 18                       fda=1 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=32/32 FDA:Stage 4,EMA:Stage 3
+100 Fluciclatide                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=10/12 FDA:Stage 2
+101 Furaprevir                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=7/7 FDA:Stage 1,NMPA:Stage 3
+102 Fusafungine                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=1 ct=0/0 
+103 Gadobutrol                               fda=8 ema=0 fr=5 es=8 nmpa=4 jp=1 br=4 ct=84/116 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 3,PMDA:Stage 3,ANVISA:Stage 4
+104 Gadopiclenol                             fda=1 ema=2 fr=2 es=3 nmpa=0 jp=0 br=0 ct=25/27 FDA:Stage 4,EMA:Stage 3,PMDA:Stage 3
+105 Gadoquatrane                             fda=1 ema=0 fr=0 es=0 nmpa=0 jp=1 br=0 ct=6/7 FDA:Stage 3,EMA:Stage 3,NMPA:Stage 3,PMDA:Stage 3
+106 Gadoteridol                              fda=3 ema=0 fr=2 es=2 nmpa=9 jp=1 br=3 ct=16/21 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 3,PMDA:Stage 3,ANVISA:Stage 4
+107 Gamitrinib                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1
+108 Gamma-Cyclodextrin                       fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/4 EMA:Stage 1
+109 Geldanamycin                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/11 FDA:Stage 1
+110 Glasmacinal                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=0/0 
+111 Glecaprevir                              fda=2 ema=1 fr=2 es=3 nmpa=1 jp=0 br=1 ct=67/77 FDA:Stage 4,EMA:Stage 3,NMPA:Stage 3,PMDA:Stage 2/3,ANVISA:Stage 3
+112 Grazoprevir                              fda=1 ema=1 fr=2 es=2 nmpa=0 jp=0 br=2 ct=79/95 FDA:Stage 4,EMA:Stage 4,PMDA:Stage 4
+113 Gs-9256                                  fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 2,EMA:Stage 2
+114 H3B-8800                                 fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1,EMA:Stage 1
+115 Hemoporfin                               fda=0 ema=0 fr=0 es=0 nmpa=5 jp=0 br=0 ct=11/45 FDA:Stage 2,NMPA:Stage 4
+116 Hpph                                     fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=18/18 FDA:Stage 2,NMPA:Stage 1
+117 Hydroxocobalamin                         fda=7 ema=1 fr=1 es=5 nmpa=2 jp=1 br=54 ct=19/778 FDA:Stage 4,EMA:Stage 4
+118 Hydroxocobalamin acetate                 fda=7 ema=1 fr=1 es=5 nmpa=2 jp=1 br=54 ct=19/778 FDA:Stage 4,EMA:Stage 4
+119 Hynic-TOC                                fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 ANVISA:Stage 2
+120 Icotinib                                 fda=0 ema=0 fr=0 es=0 nmpa=2 jp=0 br=0 ct=97/106 NMPA:Stage 4
+121 Icotrokinra                              fda=1 ema=1 fr=0 es=0 nmpa=0 jp=1 br=0 ct=4/4 FDA:Stage 3,EMA:Stage 3,NMPA:Stage 3,PMDA:Stage 3,ANVISA:Stage 3
+122 Iseganan                                 fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 3
+123 Isotetrandrine                           fda=0 ema=0 fr=0 es=0 nmpa=8 jp=0 br=0 ct=0/4 
+124 ITF2984                                  fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/3 EMA:Stage 2
+125 Ivermectin                               fda=15 ema=0 fr=13 es=10 nmpa=4 jp=1 br=160 ct=231/246 FDA:Stage 4,EMA:Stage 4,PMDA:Stage 3,ANVISA:Stage 2
+126 Ixabepilone                              fda=1 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=117/120 FDA:Stage 3,EMA:Stage 3,NMPA:Stage 3,PMDA:Stage 2,ANVISA:Stage 3
+127 Josamycin                                fda=0 ema=0 fr=8 es=1 nmpa=20 jp=0 br=0 ct=1/1 EMA:Stage 3
+128 Kitasamycine                             fda=0 ema=0 fr=0 es=0 nmpa=130 jp=0 br=0 ct=0/0 
+129 Kos-1584                                 fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 2
+130 Kosn-1724                                fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1
+131 Lanreotide                               fda=4 ema=0 fr=14 es=13 nmpa=4 jp=1 br=17 ct=100/119 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 3,ANVISA:Stage 4
+132 Lapemelanotide zapixetan                 fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/3 FDA:Stage 1/2
+133 Lemuteporfin                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/3 FDA:Stage 2
+134 Lff-571                                  fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 2
+135 Linaclotide                              fda=4 ema=1 fr=0 es=1 nmpa=4 jp=1 br=0 ct=57/61 FDA:Stage 4,EMA:Stage 3,NMPA:Stage 4,PMDA:Stage 3
+136 Livoletide                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 2/3,EMA:Stage 2/3
+137 Lonodelestat                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 EMA:Stage 1/2
+138 Lorlatinib                               fda=1 ema=1 fr=2 es=2 nmpa=0 jp=1 br=5 ct=81/88 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 4
+139 LS301                                    fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=5/5 FDA:Stage 2
+140 Lutetium (177Lu) oxodotreotide           fda=3 ema=1 fr=1 es=1 nmpa=0 jp=1 br=0 ct=76/102 FDA:Stage 4,EMA:Stage 3,NMPA:Stage 3
+141 Lutetium (177Lu) vipivotide tetraxetan   fda=0 ema=1 fr=0 es=0 nmpa=0 jp=0 br=0 ct=116/135 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 3,ANVISA:Stage 3
+142 LY2510924                                fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=4/4 FDA:Stage 2
+143 Lypressin                                fda=1 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=0/87 
+144 Mannatide                                fda=0 ema=0 fr=0 es=0 nmpa=57 jp=0 br=0 ct=1/1 NMPA:Stage 2
+145 Maraciclatide                            fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=5/6 FDA:Stage 2
+146 Mecobalamin                              fda=0 ema=0 fr=0 es=0 nmpa=79 jp=1 br=0 ct=44/655 FDA:Stage 3,EMA:Stage 1/2,NMPA:Stage 4,PMDA:Stage 3
+147 Melanotan II                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 NMPA:Stage 2
+148 Mepartricin                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=0/0 
+149 Merotocin                                fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 2
+150 Metocurine                               fda=2 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=0/0 
+151 Micafungin                               fda=17 ema=1 fr=10 es=24 nmpa=9 jp=2 br=34 ct=65/72 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,ANVISA:Stage 3
+152 Midecamycin                              fda=0 ema=0 fr=0 es=1 nmpa=156 jp=0 br=0 ct=0/0 
+153 Midecamycin acetate                      fda=0 ema=0 fr=0 es=0 nmpa=46 jp=0 br=0 ct=0/0 
+154 Milvexian                                fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=26/26 FDA:Stage 3,EMA:Stage 3,NMPA:Stage 3,PMDA:Stage 3,ANVISA:Stage 3
+155 Mitemcinal                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=0/1 
+156 Modithromycin                            fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 2
+157 Motexafin                                fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=41/41 FDA:Stage 3,EMA:Stage 3
+158 Moxidectin                               fda=1 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=24/25 FDA:Stage 4,EMA:Stage 2
+159 Murepavadin                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=9/9 FDA:Stage 3,EMA:Stage 3,ANVISA:Stage 3
+160 Murizatoclax                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1,EMA:Stage 1,PMDA:Stage 1
+161 Nafithromycin                            fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=6/6 FDA:Stage 2
+162 Natamycin                                fda=1 ema=0 fr=0 es=0 nmpa=7 jp=0 br=0 ct=12/16 FDA:Stage 4,ANVISA:Stage 3
+163 Neladalkib                               fda=1 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/4 FDA:Stage 3,EMA:Stage 3,PMDA:Stage 3,ANVISA:Stage 3
+164 Nendratareotide Uzatansine               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1/2
+165 NeoB                                     fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=9/9 FDA:Stage 2,EMA:Stage 2,NMPA:Stage 1/2
+166 Nepadutant                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=4/4 FDA:Stage 2,EMA:Stage 2
+167 Nim811                                   fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 2,EMA:Stage 2
+168 Norvancomycin                            fda=0 ema=0 fr=0 es=0 nmpa=7 jp=0 br=0 ct=0/0 
+169 NXL103 component: Flopristin             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 2,EMA:Stage 2
+170 NXL103 component: Linopristin            fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 2,EMA:Stage 2
+171 Nystatin                                 fda=124 ema=0 fr=5 es=4 nmpa=38 jp=0 br=0 ct=39/68 FDA:Stage 4,EMA:Stage 4,ANVISA:Stage 4
+172 Obp-801                                  fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1
+173 Octreotide                               fda=28 ema=2 fr=18 es=19 nmpa=56 jp=1 br=36 ct=267/331 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,ANVISA:Stage 4
+174 Odalasvir                                fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=14/16 FDA:Stage 1,EMA:Stage 2,PMDA:Stage 2
+175 Oleandomycin                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=0/2 
+176 Onzigolide                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/3 FDA:Stage 2,EMA:Stage 2,ANVISA:Stage 2
+177 Oritavancin                              fda=2 ema=2 fr=2 es=2 nmpa=0 jp=0 br=0 ct=20/21 FDA:Stage 4,EMA:Stage 2
+178 Otx-008                                  fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 EMA:Stage 1
+179 Oxytocin                                 fda=11 ema=0 fr=4 es=3 nmpa=43 jp=1 br=33 ct=761/944 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 2,ANVISA:Stage 4
+180 Pacritinib                               fda=1 ema=0 fr=0 es=0 nmpa=0 jp=0 br=1 ct=58/58 FDA:Stage 3,EMA:Stage 3,PMDA:Stage 3,ANVISA:Stage 3
+181 Padeliporfin                             fda=0 ema=1 fr=0 es=0 nmpa=0 jp=0 br=0 ct=12/19 FDA:Stage 3,EMA:Stage 4
+182 Paluratide                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1,PMDA:Stage 1
+183 Paritaprevir                             fda=2 ema=1 fr=0 es=1 nmpa=0 jp=0 br=1 ct=96/111 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 2/3
+184 Pasireotide                              fda=2 ema=1 fr=8 es=9 nmpa=12 jp=1 br=10 ct=87/87 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 4,ANVISA:Stage 4
+185 Patupilone                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=28/68 FDA:Stage 3,EMA:Stage 3,PMDA:Stage 1
+186 Pentetreotide                            fda=0 ema=0 fr=1 es=1 nmpa=0 jp=1 br=0 ct=10/15 FDA:Stage 4,EMA:Stage 3
+187 Pimecrolimus                             fda=3 ema=0 fr=0 es=1 nmpa=2 jp=0 br=0 ct=73/75 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 3,PMDA:Stage 3,ANVISA:Stage 3
+188 Pl-3994                                  fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/3 FDA:Stage 2
+189 Pl-8177                                  fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 2
+190 Plecanatide                              fda=1 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=15/15 FDA:Stage 3,NMPA:Stage 3
+191 Plerixafor                               fda=10 ema=2 fr=7 es=8 nmpa=4 jp=1 br=3 ct=167/189 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 2
+192 Plitidepsin                              fda=0 ema=1 fr=0 es=0 nmpa=0 jp=0 br=0 ct=14/16 FDA:Stage 3,EMA:Stage 3,ANVISA:Stage 3
+193 Polymyxin B                              fda=98 ema=0 fr=11 es=13 nmpa=0 jp=0 br=0 ct=53/81 FDA:Stage 2,EMA:Stage 4,NMPA:Stage 4,ANVISA:Stage 2
+194 Primycin                                 fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=0/0 
+195 Pristinamycin component: Pristinamycin I fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/4 EMA:Stage 4
+196 Pristinamycin component: Pristinamycin I fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/4 EMA:Stage 4
+197 QPX9003                                  fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1
+198 Quinupristin                             fda=2 ema=0 fr=0 es=0 nmpa=0 jp=0 br=7 ct=2/2 FDA:Stage 3
+199 Recanaclotide                            fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 2,EMA:Stage 2
+200 Rencofilstat                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=5/5 FDA:Stage 2,EMA:Stage 2
+201 Repotrectinib                            fda=1 ema=1 fr=0 es=0 nmpa=0 jp=1 br=0 ct=17/17 FDA:Stage 3,EMA:Stage 3,NMPA:Stage 3,PMDA:Stage 3,ANVISA:Stage 3
+202 Retaspimycin                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=13/52 FDA:Stage 2,EMA:Stage 2
+203 Rezafungin                               fda=1 ema=1 fr=0 es=0 nmpa=0 jp=0 br=1 ct=15/17 FDA:Stage 3,EMA:Stage 4,NMPA:Stage 3
+204 Ridaforolimus                            fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=45/47 FDA:Stage 2
+205 Rifabutin                                fda=6 ema=0 fr=1 es=1 nmpa=2 jp=1 br=2 ct=75/95 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 2/3,ANVISA:Stage 2
+206 Rifalazil                                fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/3 FDA:Stage 3,ANVISA:Stage 3
+207 Rifamdin                                 fda=0 ema=0 fr=0 es=0 nmpa=130 jp=0 br=0 ct=0/0 
+208 Rifamide                                 fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=22 ct=0/0 
+209 Rifampin                                 fda=18 ema=0 fr=6 es=7 nmpa=820 jp=0 br=89 ct=535/728 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 2/3,ANVISA:Stage 4
+210 Rifamycin                                fda=1 ema=0 fr=4 es=1 nmpa=25 jp=0 br=76 ct=19/719 FDA:Stage 2,EMA:Stage 2
+211 Rifandin                                 fda=0 ema=0 fr=0 es=0 nmpa=130 jp=0 br=0 ct=0/0 
+212 Rifandine                                fda=0 ema=0 fr=0 es=0 nmpa=130 jp=0 br=0 ct=0/0 
+213 Rifapentine                              fda=2 ema=0 fr=0 es=0 nmpa=11 jp=0 br=0 ct=70/77 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 3,ANVISA:Stage 4
+214 Rifaquizinone                            fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=10/10 FDA:Stage 2,NMPA:Stage 2
+215 Rifasutenizol                            fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=7/7 NMPA:Stage 3
+216 Rifaximin                                fda=10 ema=0 fr=1 es=5 nmpa=31 jp=1 br=10 ct=203/232 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 2
+217 RM2                                      fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=12/16 FDA:Stage 2/3,EMA:Stage 2
+218 RMC-5127                                 fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1
+219 Rmc-5552                                 fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 1
+220 Rofapitide tetraxetan                    fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=6/6 FDA:Stage 1/2,EMA:Stage 1/2,NMPA:Stage 1
+221 Romidepsin                               fda=5 ema=1 fr=0 es=0 nmpa=0 jp=1 br=0 ct=101/106 FDA:Stage 3,EMA:Stage 3,PMDA:Stage 3,ANVISA:Stage 3
+222 Roxithromycin                            fda=0 ema=0 fr=10 es=2 nmpa=276 jp=1 br=91 ct=9/11 NMPA:Stage 1
+223 Ruboxistaurin                            fda=0 ema=1 fr=0 es=0 nmpa=0 jp=0 br=0 ct=13/15 FDA:Stage 3,EMA:Stage 3,ANVISA:Stage 3
+224 Sagopilone                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=14/14 FDA:Stage 2,EMA:Stage 2
+225 Satoreotide Tetraxetan                   fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/5 FDA:Stage 1/2,EMA:Stage 1/2
+226 Satoreotide Trizoxetan                   fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=6/6 FDA:Stage 2,EMA:Stage 2,NMPA:Stage 2
+227 Scy 635                                  fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1
+228 Selepressin                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/3 FDA:Stage 2/3,EMA:Stage 2/3
+229 Selitrectinib                            fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=4/4 FDA:Stage 1,EMA:Stage 1
+230 Setmelanotide                            fda=1 ema=1 fr=1 es=1 nmpa=0 jp=1 br=0 ct=26/27 FDA:Stage 4,EMA:Stage 4,PMDA:Stage 3
+231 Simeprevir                               fda=1 ema=1 fr=0 es=0 nmpa=0 jp=0 br=2 ct=99/111 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 3,PMDA:Stage 3,ANVISA:Stage 4
+232 Sirolimus                                fda=17 ema=3 fr=4 es=5 nmpa=13 jp=1 br=0 ct=937/2403 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 4,ANVISA:Stage 4
+233 Solithromycin                            fda=0 ema=1 fr=0 es=0 nmpa=0 jp=0 br=0 ct=11/11 FDA:Stage 3,EMA:Stage 3
+234 Solnatide                                fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/2 EMA:Stage 2
+235 Somatostatin                             fda=0 ema=0 fr=7 es=7 nmpa=49 jp=0 br=0 ct=152/364 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,ANVISA:Stage 3
+236 Spinosad                                 fda=1 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=218/10000 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 3
+237 Spiramycin                               fda=0 ema=0 fr=27 es=3 nmpa=613 jp=2 br=18 ct=4/5 FDA:Stage 4,EMA:Stage 3
+238 Sulanemadlin                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=6/6 FDA:Stage 1/2,EMA:Stage 1
+239 Surotomycin                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=4/4 
+240 Tacrolimus                               fda=26 ema=6 fr=42 es=56 nmpa=66 jp=0 br=148 ct=1305/1884 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 4,ANVISA:Stage 4
+241 Talaporfin                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=1 br=0 ct=11/13 FDA:Stage 2,EMA:Stage 3
+242 Talogreptide mesaroxetan                 fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/3 FDA:Stage 2
+243 Tanespimycin                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=37/53 FDA:Stage 3
+244 Tapotoclax                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/3 FDA:Stage 1,EMA:Stage 1,PMDA:Stage 1
+245 Tavilermide                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=6/6 FDA:Stage 3
+246 Teicoplanin                              fda=0 ema=0 fr=11 es=15 nmpa=10 jp=1 br=184 ct=33/44 FDA:Stage 2,EMA:Stage 4,NMPA:Stage 4
+247 Telavancin                               fda=3 ema=2 fr=0 es=2 nmpa=0 jp=0 br=0 ct=17/17 FDA:Stage 4
+248 Telithromycin                            fda=1 ema=2 fr=0 es=0 nmpa=0 jp=0 br=7 ct=25/26 FDA:Stage 4,EMA:Stage 4,PMDA:Stage 3,ANVISA:Stage 3
+249 Temoporfin                               fda=0 ema=1 fr=0 es=4 nmpa=0 jp=0 br=0 ct=8/9 FDA:Stage 2,EMA:Stage 2
+250 Temsirolimus                             fda=3 ema=1 fr=1 es=2 nmpa=0 jp=1 br=5 ct=209/1036 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 3,ANVISA:Stage 3
+251 Terlipressin                             fda=1 ema=0 fr=9 es=8 nmpa=7 jp=0 br=10 ct=97/116 FDA:Stage 3,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 1/2
+252 Tetrandrine                              fda=0 ema=0 fr=0 es=0 nmpa=8 jp=0 br=0 ct=4/4 NMPA:Stage 4
+253 Tetraxetan                               fda=5 ema=0 fr=6 es=0 nmpa=7 jp=0 br=40 ct=294/386 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 3,ANVISA:Stage 4
+254 THR-184                                  fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 2
+255 Tmc-647055                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=6/6 EMA:Stage 2
+256 Troleandomycin                           fda=2 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=0/2 
+257 Tt-232                                   fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 2,EMA:Stage 2
+258 Tubocurarine                             fda=4 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=0/0 
+259 Tyrothricin component: Tyrocidine A      fda=0 ema=0 fr=0 es=2 nmpa=0 jp=0 br=0 ct=1/6 
+260 Tzp-102                                  fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/3 FDA:Stage 2,EMA:Stage 2
+261 Ucasareotide dasaroxetan                 fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=4/4 FDA:Stage 1/2
+262 Ulevostinag                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 2,EMA:Stage 2,ANVISA:Stage 2
+263 Ulimorelin                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=7/11 FDA:Stage 3,EMA:Stage 3
+264 Utidelone                                fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=42/47 FDA:Stage 2/3,EMA:Stage 1/2,NMPA:Stage 3
+265 Valspodar                                fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=13/13 FDA:Stage 3
+266 Vancomycin                               fda=71 ema=0 fr=16 es=12 nmpa=10 jp=1 br=258 ct=536/710 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,PMDA:Stage 4,ANVISA:Stage 4
+267 Vaniprevir                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=12/12 
+268 Vanzacaftor                              fda=1 ema=1 fr=0 es=2 nmpa=0 jp=0 br=0 ct=14/18 FDA:Stage 3,EMA:Stage 3
+269 Vapreotide                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 3
+270 Vasopressin                              fda=21 ema=0 fr=0 es=0 nmpa=0 jp=1 br=0 ct=157/529 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 4,ANVISA:Stage 4
+271 Viomycin                                 fda=1 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=0/0 
+272 Voclosporin                              fda=1 ema=2 fr=0 es=1 nmpa=0 jp=1 br=0 ct=31/31 FDA:Stage 4,EMA:Stage 4,NMPA:Stage 3,PMDA:Stage 3,ANVISA:Stage 3
+273 Voxilaprevir                             fda=1 ema=0 fr=1 es=1 nmpa=0 jp=0 br=1 ct=29/34 FDA:Stage 4,EMA:Stage 3
+274 Zadavotide guraxetan                     fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=34/40 FDA:Stage 3,EMA:Stage 3,NMPA:Stage 3,PMDA:Stage 3,ANVISA:Stage 3
+275 Zamzetoclax                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1
+276 Zidesamtinib                             fda=1 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 1/2,EMA:Stage 1/2,PMDA:Stage 1/2
+277 Zoldonrasib                              fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=8/8 FDA:Stage 3,EMA:Stage 3
+278 Zosurabalpin                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=2/2 FDA:Stage 1,EMA:Stage 1
+279 Zotiraciclib                             fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=8/9 FDA:Stage 1/2,EMA:Stage 1,NMPA:Stage 1
+280 Zotizalkib                               fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=1/1 FDA:Stage 1
+281 Zurletrectinib                           fda=0 ema=0 fr=0 es=0 nmpa=0 jp=0 br=0 ct=3/3 FDA:Stage 1,NMPA:Stage 1/2

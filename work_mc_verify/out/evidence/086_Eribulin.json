@@ -1,0 +1,567 @@
+{
+ "name": "Eribulin",
+ "chembl": "CHEMBL1683590",
+ "dc": [
+  {
+   "id": "4171",
+   "name": "eribulin",
+   "fda_date": "2010-11-15",
+   "ema_date": "2011-03-17",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "eribulin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Eribulin",
+   "table_name"
+  ],
+  [
+   "B-1939",
+   "chembl"
+  ],
+  [
+   "E-7389 FREE BASE",
+   "chembl"
+  ],
+  [
+   "ER-086526",
+   "chembl"
+  ],
+  [
+   "Eribulina",
+   "chembl"
+  ],
+  [
+   "Eribuline",
+   "chembl"
+  ],
+  [
+   "halaven",
+   "drugcentral"
+  ],
+  [
+   "eribulin mesylate",
+   "drugcentral"
+  ],
+  [
+   "eribulin mesilate",
+   "drugcentral"
+  ],
+  [
+   "E7389",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2010",
+  "EMA": "2011",
+  "EU_National": "2023",
+  "NMPA": "2019",
+  "PMDA": "2011",
+  "ANVISA": "2013"
+ },
+ "fda": [
+  {
+   "appl": "ANDA217250",
+   "brand": "ERIBULIN MESYLATE",
+   "ap": "20241001",
+   "status": "Prescription",
+   "ingredient": "ERIBULIN MESYLATE",
+   "matched": "eribulin"
+  },
+  {
+   "appl": "NDA201532",
+   "brand": "HALAVEN",
+   "ap": "20101115",
+   "status": "Prescription",
+   "ingredient": "ERIBULIN MESYLATE",
+   "matched": "eribulin"
+  },
+  {
+   "appl": "ANDA214850",
+   "brand": "ERIBULIN MESYLATE",
+   "ap": "20240718",
+   "status": "Prescription",
+   "ingredient": "ERIBULIN MESYLATE",
+   "matched": "eribulin"
+  },
+  {
+   "appl": "ANDA217473",
+   "brand": "ERIBULIN MESYLATE",
+   "ap": "20250703",
+   "status": "Prescription",
+   "ingredient": "ERIBULIN MESYLATE",
+   "matched": "eribulin"
+  },
+  {
+   "appl": "ANDA218047",
+   "brand": "ERIBULIN MESYLATE",
+   "ap": "20240405",
+   "status": "Prescription",
+   "ingredient": "ERIBULIN MESYLATE",
+   "matched": "eribulin"
+  },
+  {
+   "appl": "ANDA218142",
+   "brand": "ERIBULIN MESYLATE",
+   "ap": "20250805",
+   "status": "Prescription",
+   "ingredient": "ERIBULIN MESYLATE",
+   "matched": "eribulin"
+  },
+  {
+   "appl": "ANDA218743",
+   "brand": "ERIBULIN MESYLATE",
+   "ap": "20250304",
+   "status": "Prescription",
+   "ingredient": "ERIBULIN MESYLATE",
+   "matched": "eribulin"
+  },
+  {
+   "appl": "ANDA219054",
+   "brand": "ERIBULIN MESYLATE",
+   "ap": "20260316",
+   "status": "Prescription",
+   "ingredient": "ERIBULIN MESYLATE",
+   "matched": "eribulin"
+  },
+  {
+   "appl": "ANDA217085",
+   "brand": "ERIBULIN MESYLATE",
+   "ap": "20260601",
+   "status": "Prescription",
+   "ingredient": "ERIBULIN MESYLATE",
+   "matched": "eribulin"
+  },
+  {
+   "appl": "ANDA218930",
+   "brand": "ERIBULIN MESYLATE",
+   "ap": "20261019",
+   "status": "Prescription",
+   "ingredient": "ERIBULIN MESYLATE",
+   "matched": "eribulin"
+  },
+  {
+   "appl": "ANDA218281",
+   "brand": "ERIBULIN MESYLATE",
+   "ap": "20240628",
+   "status": "Prescription",
+   "ingredient": "ERIBULIN MESYLATE",
+   "matched": "eribulin"
+  },
+  {
+   "appl": "ANDA214310",
+   "brand": "ERIBULIN MESYLATE",
+   "ap": "20250609",
+   "status": "Prescription",
+   "ingredient": "ERIBULIN MESYLATE",
+   "matched": "eribulin"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Eribulin Baxter",
+   "no": "EMEA/H/C/006191",
+   "status": "Authorised",
+   "ec_date": "24/02/2026",
+   "ma_date": "27/06/2024",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eribulin-baxter",
+   "opinion": "",
+   "matched": "eribulin"
+  },
+  {
+   "name": "Mevlyq",
+   "no": "EMEA/H/C/006134",
+   "status": "Authorised",
+   "ec_date": "14/10/2024",
+   "ma_date": "09/02/2024",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mevlyq",
+   "opinion": "",
+   "matched": "eribulin"
+  },
+  {
+   "name": "Halaven",
+   "no": "EMEA/H/C/002084",
+   "status": "Authorised",
+   "ec_date": "26/07/2024",
+   "ma_date": "17/03/2011",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/halaven",
+   "opinion": "",
+   "matched": "eribulin"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Eribulin",
+   "EU_National": "2023",
+   "FR_year": "2023",
+   "ES_year": "2023",
+   "A57_countries": "Austria; Belgium; Bulgaria; Croatia; Czech Republic; Denmark; Estonia; Finland; France; Germany; Greece; Hungary; Iceland; Ireland; Italy; Latvia; Liechtenstein; Lithuania; Luxembourg; Malta; Netherlands; Norway; Poland; Portugal; Romania; Slovakia; Slovenia; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "60267292",
+   "name": "ERIBULINE ADVANZ PHARMA 0,44 mg/mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "14/09/2023",
+   "matched": "eribuline"
+  },
+  {
+   "cis": "62435664",
+   "name": "ERIBULINE ZENTIVA 0,44 mg/mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "01/02/2024",
+   "matched": "eribuline"
+  },
+  {
+   "cis": "63816522",
+   "name": "HALAVEN 0,44 mg/ml, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "17/03/2011",
+   "matched": "eribuline"
+  },
+  {
+   "cis": "63980742",
+   "name": "ERIBULINE EVER PHARMA 0,44 mg/mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "05/04/2024",
+   "matched": "eribuline"
+  },
+  {
+   "cis": "64894431",
+   "name": "ERIBULINE BAXTER 0,44 mg/mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "27/06/2024",
+   "matched": "eribuline"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "1241819001",
+   "name": "ERIBULINA BAXTER 0,44 MG/ML SOLUCION INYECTABLE EFG",
+   "aut": "2024-07-15",
+   "ema": true,
+   "comerc": true,
+   "matched": "eribulina"
+  },
+  {
+   "nreg": "89251",
+   "name": "ERIBULINA GLENMARK 0,44 MG/ML SOLUCIÓN INYECTABLE EFG",
+   "aut": "2024-01-18",
+   "ema": false,
+   "comerc": true,
+   "matched": "eribulina"
+  },
+  {
+   "nreg": "89176",
+   "name": "ERIBULINA ADVANZ PHARMA 0,44 MG/ML SOLUCIÓN INYECTABLE EFG",
+   "aut": "2023-12-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "eribulina"
+  },
+  {
+   "nreg": "90846",
+   "name": "ERIBULINA CTTQ 0,44 MG/ML SOLUCION INYECTABLE EFG",
+   "aut": "2025-12-05",
+   "ema": false,
+   "comerc": false,
+   "matched": "eribulina"
+  },
+  {
+   "nreg": "89838",
+   "name": "ERIBULINA EVER PHARMA 0,44 MG/ML SOLUCION INYECTABLE EFG",
+   "aut": "2024-09-30",
+   "ema": false,
+   "comerc": true,
+   "matched": "eribulina"
+  },
+  {
+   "nreg": "90823",
+   "name": "ERIBULINA HIKMA 0,44 MG/ML SOLUCION INYECTABLE EFG",
+   "aut": "2025-11-28",
+   "ema": false,
+   "comerc": false,
+   "matched": "eribulina"
+  },
+  {
+   "nreg": "89127",
+   "name": "ERIBULINA STADA 0,44 MG/ML SOLUCION INYECTABLE EFG",
+   "aut": "2023-10-31",
+   "ema": false,
+   "comerc": true,
+   "matched": "eribulina"
+  },
+  {
+   "nreg": "91360",
+   "name": "ERIBULINA TILLOMED 0,44 MG/ML SOLUCIÓN INYECTABLE EFG",
+   "aut": "2026-06-19",
+   "ema": false,
+   "comerc": false,
+   "matched": "eribulina"
+  },
+  {
+   "nreg": "89659",
+   "name": "ERIBULINA VIATRIS 0,44 MG/ML SOLUCION INYECTABLE EFG",
+   "aut": "2024-06-24",
+   "ema": false,
+   "comerc": false,
+   "matched": "eribulina"
+  },
+  {
+   "nreg": "89728",
+   "name": "ERIBULINA ZENTIVA 0,44 MG/ML SOLUCION INYECTABLE EFG",
+   "aut": "2024-07-22",
+   "ema": false,
+   "comerc": true,
+   "matched": "eribulina"
+  },
+  {
+   "nreg": "111678003",
+   "name": "HALAVEN 0,44 MG/ML SOLUCION INYECTABLE",
+   "aut": "2016-12-06",
+   "ema": true,
+   "comerc": false,
+   "matched": "eribulina"
+  },
+  {
+   "nreg": "11678001",
+   "name": "HALAVEN 0,44 MG/ML SOLUCION INYECTABLE",
+   "aut": "2011-05-23",
+   "ema": true,
+   "comerc": true,
+   "matched": "eribulina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "H20190042",
+   "zh": "甲磺酸艾立布林注射液",
+   "en": "Eribulin Mesilate Injection",
+   "brand": "",
+   "date": "2019-07-12",
+   "maker": "Eisai Europe Ltd",
+   "country": "英国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "eribulin"
+  }
+ ],
+ "nmpa_n": 1,
+ "nmpa_zh": [
+  "甲磺酸艾立布林"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "173100001",
+   "name": "HALAVEN",
+   "date": "27/05/2013",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "08416362000170 - EISAI LABORATÓRIOS LTDA",
+   "ingredient": "mesilato de eribulina"
+  },
+  {
+   "reg": "125760026",
+   "name": "HALAVEN",
+   "date": "25/06/2018",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "68949239000146 - UNITED MEDICAL LTDA",
+   "ingredient": "mesilato de eribulina"
+  },
+  {
+   "reg": "182610024",
+   "name": "MESILATO DE ERIBULINA",
+   "date": "25/08/2025",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "mesilato de eribulina"
+  },
+  {
+   "reg": "182610025",
+   "name": "HALIXY",
+   "date": "24/11/2025",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "08157293000127 - NATCOFARMA DO BRASIL LTDA",
+   "ingredient": "mesilato de eribulina"
+  }
+ ],
+ "anvisa_n": 4,
+ "trials": {
+  "terms": [
+   "Eribulin",
+   "B-1939",
+   "E-7389 FREE BASE",
+   "ER-086526",
+   "Eribulina",
+   "Eribuline",
+   "halaven",
+   "eribulin mesylate",
+   "eribulin mesilate",
+   "E7389"
+  ],
+  "n_raw": 278,
+  "n_kept": 241,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 102,
+    "top": [
+     {
+      "nct": "NCT00337103",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2006-09-20"
+     },
+     {
+      "nct": "NCT00388726",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2006-11"
+     },
+     {
+      "nct": "NCT01327885",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-03-10"
+     },
+     {
+      "nct": "NCT01454934",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-12-09"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 49,
+    "top": [
+     {
+      "nct": "NCT02864030",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-05"
+     },
+     {
+      "nct": "NCT05033769",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2021-03-11"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 53,
+    "top": [
+     {
+      "nct": "NCT02225470",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2013-09-26"
+     },
+     {
+      "nct": "NCT03734029",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2018-12-27"
+     },
+     {
+      "nct": "NCT04639986",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2020-11-23"
+     },
+     {
+      "nct": "NCT05104866",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2021-10-18"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 14,
+    "top": [
+     {
+      "nct": "NCT01454934",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-12-09"
+     },
+     {
+      "nct": "NCT02514681",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2015-08-01"
+     },
+     {
+      "nct": "NCT03264547",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2017-08-28"
+     },
+     {
+      "nct": "NCT03734029",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2018-12-27"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 8,
+    "top": [
+     {
+      "nct": "NCT00337103",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2006-09-20"
+     },
+     {
+      "nct": "NCT00388726",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2006-11"
+     },
+     {
+      "nct": "NCT01327885",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-03-10"
+     },
+     {
+      "nct": "NCT05104866",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2021-10-18"
+     }
+    ]
+   }
+  }
+ },
+ "row": 86
+}

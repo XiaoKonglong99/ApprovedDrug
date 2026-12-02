@@ -1,0 +1,13 @@
+{
+ "row": 171,
+ "name": "Nystatin",
+ "cells": {
+  "ANVISA": {
+   "value": "Approved",
+   "source": "ANVISA Registro MS 1.0235.0505 (Nistatina gotas 100.000 UI/mL, EMS, https://bula.com.br/original/nistatina-gotas-100000-uiml); also Micostatin (BMS) and generics (Teuto, Cristália, Neo Química) marketed in Brazil",
+   "note": "confirmed; first registration year not found"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

@@ -1,0 +1,743 @@
+{
+ "name": "Rifaximin",
+ "chembl": "CHEMBL1617",
+ "dc": [
+  {
+   "id": "2379",
+   "name": "rifaximin",
+   "fda_date": "2004-05-25",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "rifaximin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Rifaximin",
+   "table_name"
+  ],
+  [
+   "L-105",
+   "chembl"
+  ],
+  [
+   "NSC-758957",
+   "chembl"
+  ],
+  [
+   "Normix",
+   "chembl"
+  ],
+  [
+   "Rifacol",
+   "chembl"
+  ],
+  [
+   "Rifamycin l 105",
+   "chembl"
+  ],
+  [
+   "Rifaxidin",
+   "chembl"
+  ],
+  [
+   "Rifaximina",
+   "chembl"
+  ],
+  [
+   "Rifaximine",
+   "chembl"
+  ],
+  [
+   "Targaxan",
+   "chembl"
+  ],
+  [
+   "Xifaxan",
+   "chembl"
+  ],
+  [
+   "Xifaxanta",
+   "chembl"
+  ],
+  [
+   "Xifaxsan",
+   "chembl"
+  ],
+  [
+   "refaximin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2004",
+  "EMA": "Stage 4",
+  "EU_National": "1999",
+  "NMPA": "2004",
+  "PMDA": "2016",
+  "ANVISA": "2009"
+ },
+ "fda": [
+  {
+   "appl": "ANDA214369",
+   "brand": "RIFAXIMIN",
+   "ap": null,
+   "status": "None (Tentative Approval)",
+   "ingredient": "RIFAXIMIN",
+   "matched": "rifaximin"
+  },
+  {
+   "appl": "ANDA220451",
+   "brand": "RIFAXIMIN",
+   "ap": null,
+   "status": "None (Tentative Approval)",
+   "ingredient": "RIFAXIMIN",
+   "matched": "rifaximin"
+  },
+  {
+   "appl": "ANDA218650",
+   "brand": "RIFAXIMIN",
+   "ap": null,
+   "status": "None (Tentative Approval)",
+   "ingredient": "RIFAXIMIN",
+   "matched": "rifaximin"
+  },
+  {
+   "appl": "ANDA214370",
+   "brand": "RIFAXIMIN",
+   "ap": null,
+   "status": "None (Tentative Approval)",
+   "ingredient": "RIFAXIMIN",
+   "matched": "rifaximin"
+  },
+  {
+   "appl": "ANDA219687",
+   "brand": "RIFAXIMIN",
+   "ap": null,
+   "status": "None (Tentative Approval)",
+   "ingredient": "RIFAXIMIN",
+   "matched": "rifaximin"
+  },
+  {
+   "appl": "ANDA208959",
+   "brand": "RIFAXIMIN",
+   "ap": "20260319",
+   "status": "Prescription",
+   "ingredient": "RIFAXIMIN",
+   "matched": "rifaximin"
+  },
+  {
+   "appl": "ANDA213713",
+   "brand": "RIFAXIMIN",
+   "ap": null,
+   "status": "None (Tentative Approval)",
+   "ingredient": "RIFAXIMIN",
+   "matched": "rifaximin"
+  },
+  {
+   "appl": "ANDA219570",
+   "brand": "RIFAXIMIN",
+   "ap": null,
+   "status": "None (Tentative Approval)",
+   "ingredient": "RIFAXIMIN",
+   "matched": "rifaximin"
+  },
+  {
+   "appl": "NDA022554",
+   "brand": "XIFAXAN",
+   "ap": "20100324",
+   "status": "Prescription",
+   "ingredient": "RIFAXIMIN",
+   "matched": "rifaximin"
+  },
+  {
+   "appl": "NDA021361",
+   "brand": "XIFAXAN",
+   "ap": "20040525",
+   "status": "Prescription",
+   "ingredient": "RIFAXIMIN",
+   "matched": "rifaximin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Rifaximin",
+   "EU_National": "1999",
+   "FR_year": "2015",
+   "ES_year": "1999",
+   "A57_countries": "Austria; Belgium; Czech Republic; Denmark; Finland; France; Germany; Greece; Hungary; Ireland; Italy; Luxembourg; Netherlands; Norway; Poland; Portugal; Romania; Slovakia; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "63467355",
+   "name": "TIXTAR 550 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "25/02/2015",
+   "matched": "rifaximine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "62250",
+   "name": "SPIRAXIN 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "1999-09-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "rifaximina"
+  },
+  {
+   "nreg": "90543",
+   "name": "SPIRAXIN 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "2025-09-05",
+   "ema": false,
+   "comerc": false,
+   "matched": "rifaximina"
+  },
+  {
+   "nreg": "77627",
+   "name": "TIXTAR 550 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "2013-06-13",
+   "ema": false,
+   "comerc": true,
+   "matched": "rifaximina"
+  },
+  {
+   "nreg": "77626",
+   "name": "TIXTELLER 550 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "2013-06-13",
+   "ema": false,
+   "comerc": true,
+   "matched": "rifaximina"
+  },
+  {
+   "nreg": "12333201901",
+   "name": "SPIRAXIN 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "2023-08-22",
+   "ema": false,
+   "comerc": false,
+   "matched": "rifaximina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H20040057",
+   "zh": "利福昔明片",
+   "en": "Rifaximin Tablets",
+   "date": "2015-07-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040052",
+   "zh": "利福昔明片",
+   "en": "Rifaximin Tablets",
+   "date": "2015-08-15",
+   "maker": "沈阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040051",
+   "zh": "利福昔明",
+   "en": "Rifaximin",
+   "date": "2015-08-15",
+   "maker": "沈阳抗生素厂",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040045",
+   "zh": "利福昔明胶囊",
+   "en": "Rifaximin Capsules",
+   "date": "2015-08-16",
+   "maker": "海南三叶制药厂有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040029",
+   "zh": "利福昔明",
+   "en": "Rifaximin",
+   "date": "2015-08-18",
+   "maker": "重庆赛诺生物药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040055",
+   "zh": "利福昔明片",
+   "en": "Rifaximin Tablets",
+   "date": "2015-09-02",
+   "maker": "陕西开元制药有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040049",
+   "zh": "利福昔明",
+   "en": "",
+   "date": "2015-09-25",
+   "maker": "上海上药新亚药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20040032",
+   "zh": "利福昔明胶囊",
+   "en": "Rifaximin Capsule",
+   "date": "2015-09-28",
+   "maker": "西南药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040053",
+   "zh": "利福昔明",
+   "en": "Rifaximin",
+   "date": "2015-11-23",
+   "maker": "四川省长征药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040042",
+   "zh": "利福昔明片",
+   "en": "Rifaximin Tablets",
+   "date": "2015-11-23",
+   "maker": "四川明星药业有限责任公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20061288",
+   "zh": "利福昔明片",
+   "en": "Rifaximin Tablets",
+   "date": "2016-08-10",
+   "maker": "重庆莱美药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20113423",
+   "zh": "利福昔明干混悬剂",
+   "en": "Rifaximin for Suspension",
+   "date": "2016-09-05",
+   "maker": "山东达因海洋生物制药股份有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20113422",
+   "zh": "利福昔明干混悬剂",
+   "en": "Rifaximin for Suspension",
+   "date": "2016-09-05",
+   "maker": "山东达因海洋生物制药股份有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20070170",
+   "zh": "利福昔明片",
+   "en": "Rifaximin Tablets",
+   "date": "2016-11-30",
+   "maker": "南昌市飞弘药业有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20070309",
+   "zh": "利福昔明干混悬剂",
+   "en": "Rifaximin For Suspension",
+   "date": "2017-08-09",
+   "maker": "扬州市三药制药有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20070299",
+   "zh": "利福昔明",
+   "en": "Rifaximin",
+   "date": "2017-09-19",
+   "maker": "扬州市三药制药有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "H20181212",
+   "zh": "利福昔明片",
+   "en": "Rifaximin Tablets",
+   "brand": "XIFAXAN",
+   "date": "2019-07-16",
+   "maker": "ALFASIGMA S.p.A.",
+   "country": "意大利",
+   "type": "imported",
+   "form": "片剂",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040043",
+   "zh": "利福昔明",
+   "en": "Rifaximin",
+   "date": "2020-01-16",
+   "maker": "海南海灵化学制药有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040048",
+   "zh": "利福昔明胶囊",
+   "en": "",
+   "date": "2020-03-02",
+   "maker": "上海新亚药业闵行有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20050659",
+   "zh": "利福昔明片",
+   "en": "Rifaximin Tablets",
+   "date": "2020-03-27",
+   "maker": "四川百利药业有限责任公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040025",
+   "zh": "利福昔明片",
+   "en": "Rifaximin Tablets",
+   "date": "2020-04-15",
+   "maker": "四川百利药业有限责任公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040039",
+   "zh": "利福昔明软胶囊",
+   "en": "Rifaximin Soft Capsules",
+   "date": "2020-04-15",
+   "maker": "浙江安宝药业有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20050128",
+   "zh": "利福昔明软胶囊",
+   "en": "Rifaximin Soft Capsules",
+   "date": "2020-04-15",
+   "maker": "浙江安宝药业有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20052354",
+   "zh": "利福昔明片",
+   "en": "Rifaximin Tablets",
+   "date": "2020-04-27",
+   "maker": "天津君安生物制药有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040050",
+   "zh": "利福昔明干混悬剂",
+   "en": "Rifaximin for Suspension",
+   "date": "2020-05-06",
+   "maker": "上海新亚药业闵行有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040047",
+   "zh": "利福昔明片",
+   "en": "Rifaximin Tablets",
+   "date": "2020-05-07",
+   "maker": "山东淄博新达制药有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040044",
+   "zh": "利福昔明胶囊",
+   "en": "Rifaximin Capsules",
+   "date": "2020-05-21",
+   "maker": "海南海灵化学制药有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040040",
+   "zh": "利福昔明干混悬剂",
+   "en": "Rifaximin For Suspension",
+   "date": "2020-06-05",
+   "maker": "南京臣功制药股份有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040060",
+   "zh": "利福昔明",
+   "en": "Rifaximin",
+   "date": "2020-06-19",
+   "maker": "重庆莱美隆宇药业有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20040030",
+   "zh": "利福昔明片",
+   "en": "Rifaximin Tablets",
+   "date": "2020-08-05",
+   "maker": "重庆赛诺生物药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  },
+  {
+   "no": "国药准字H20045270",
+   "zh": "利福昔明",
+   "en": "Rifaximin",
+   "date": "2020-08-14",
+   "maker": "西南药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifaximin"
+  }
+ ],
+ "nmpa_n": 31,
+ "nmpa_zh": [
+  "利福昔明",
+  "利福昔明软"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D02554",
+   "name": "Rifaximin (JAN/USAN/INN)",
+   "matched": "rifaximin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "109740225",
+   "name": "XIFAXAN",
+   "date": "15/09/2014",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "rifaximina"
+  },
+  {
+   "reg": "109740225",
+   "name": "XIFAXAN",
+   "date": "15/09/2014",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "rifaximina"
+  },
+  {
+   "reg": "109740225",
+   "name": "XIFAXAN",
+   "date": "15/09/2014",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "rifaximina"
+  },
+  {
+   "reg": "109740225",
+   "name": "XIFAXAN",
+   "date": "15/09/2014",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "rifaximina"
+  },
+  {
+   "reg": "109740225",
+   "name": "XIFAXAN",
+   "date": "15/09/2014",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "rifaximina"
+  },
+  {
+   "reg": "109740225",
+   "name": "XIFAXAN",
+   "date": "15/09/2014",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "rifaximina"
+  },
+  {
+   "reg": "109740225",
+   "name": "XIFAXAN",
+   "date": "15/09/2014",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "rifaximina"
+  },
+  {
+   "reg": "109740276",
+   "name": "XIFAXAN",
+   "date": "06/05/2019",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "rifaximina"
+  },
+  {
+   "reg": "109740276",
+   "name": "XIFAXAN",
+   "date": "06/05/2019",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "rifaximina"
+  },
+  {
+   "reg": "109740276",
+   "name": "XIFAXAN",
+   "date": "06/05/2019",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "rifaximina"
+  }
+ ],
+ "anvisa_n": 10,
+ "trials": {
+  "terms": [
+   "Rifaximin",
+   "L-105",
+   "NSC-758957",
+   "Normix",
+   "Rifacol",
+   "Rifamycin l 105",
+   "Rifaxidin",
+   "Rifaximina",
+   "Rifaximine",
+   "Targaxan",
+   "Xifaxan",
+   "Xifaxanta",
+   "Xifaxsan",
+   "refaximin"
+  ],
+  "n_raw": 232,
+  "n_kept": 203,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 60,
+    "top": [
+     {
+      "nct": "NCT01842581",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2013-01-08"
+     },
+     {
+      "nct": "NCT02342639",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2015-06"
+     },
+     {
+      "nct": "NCT03219528",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2018-02-13"
+     },
+     {
+      "nct": "NCT03729271",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2020-01-09"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 26,
+    "top": [
+     {
+      "nct": "NCT02068482",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2010-11"
+     },
+     {
+      "nct": "NCT01769040",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2012-11"
+     },
+     {
+      "nct": "NCT01946906",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2013-10"
+     },
+     {
+      "nct": "NCT04073290",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2020-01-21"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 16,
+    "top": [
+     {
+      "nct": "NCT03077217",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-05-01"
+     },
+     {
+      "nct": "NCT02074280",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2013-10"
+     },
+     {
+      "nct": "NCT02190357",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2014-08"
+     },
+     {
+      "nct": "NCT04074421",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2020-05-10"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04118699",
+      "phase": "PHASE2",
+      "status": "UNKNOWN",
+      "start": "2019-12-25"
+     }
+    ]
+   }
+  }
+ },
+ "row": 216
+}

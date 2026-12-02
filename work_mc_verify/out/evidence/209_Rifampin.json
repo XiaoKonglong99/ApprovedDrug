@@ -1,0 +1,1848 @@
+{
+ "name": "Rifampin",
+ "chembl": "CHEMBL374478",
+ "dc": [
+  {
+   "id": "2377",
+   "name": "rifampicin",
+   "fda_date": "1971-05-21",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "rifampicin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Rifampin",
+   "table_name"
+  ],
+  [
+   "Rifampicin",
+   "round1-3"
+  ],
+  [
+   "Abrifam",
+   "chembl"
+  ],
+  [
+   "BA 41166/E",
+   "chembl"
+  ],
+  [
+   "BA 411661E",
+   "chembl"
+  ],
+  [
+   "BA-41166E",
+   "chembl"
+  ],
+  [
+   "Eremfat",
+   "chembl"
+  ],
+  [
+   "L-5103",
+   "chembl"
+  ],
+  [
+   "L-5103 LEPETIT",
+   "chembl"
+  ],
+  [
+   "NIH-10782",
+   "chembl"
+  ],
+  [
+   "NSC-113926",
+   "chembl"
+  ],
+  [
+   "Rifa",
+   "chembl"
+  ],
+  [
+   "Rifadin",
+   "chembl"
+  ],
+  [
+   "Rifadine",
+   "chembl"
+  ],
+  [
+   "Rifaldazine",
+   "chembl"
+  ],
+  [
+   "Rifaldin",
+   "chembl"
+  ],
+  [
+   "Rifampicina",
+   "chembl"
+  ],
+  [
+   "Rifampicine",
+   "chembl"
+  ],
+  [
+   "Rifampicinum",
+   "chembl"
+  ],
+  [
+   "Rifampin component of rifamate",
+   "chembl"
+  ],
+  [
+   "Rifampin component of rifater",
+   "chembl"
+  ],
+  [
+   "Rifamycin amp",
+   "chembl"
+  ],
+  [
+   "Rifapiam",
+   "chembl"
+  ],
+  [
+   "Rifaprodin",
+   "chembl"
+  ],
+  [
+   "Rifoldin",
+   "chembl"
+  ],
+  [
+   "Rimactan",
+   "chembl"
+  ],
+  [
+   "Rimactane",
+   "chembl"
+  ],
+  [
+   "refampicin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1971",
+  "EMA": "Stage 4",
+  "EU_National": "1968",
+  "NMPA": "Approved",
+  "PMDA": "Approved",
+  "ANVISA": "Approved"
+ },
+ "fda": [
+  {
+   "appl": "ANDA061884",
+   "brand": "RIFAMATE",
+   "ap": "19750711",
+   "status": "Discontinued",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  },
+  {
+   "appl": "ANDA065502",
+   "brand": "RIFAMPIN",
+   "ap": "20100921",
+   "status": "Prescription",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  },
+  {
+   "appl": "NDA050429",
+   "brand": "RIMACTANE",
+   "ap": "19710521",
+   "status": "Prescription",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  },
+  {
+   "appl": "NDA050627",
+   "brand": "RIFADIN",
+   "ap": "19890525",
+   "status": "Prescription",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  },
+  {
+   "appl": "ANDA065221",
+   "brand": "RIFAMPIN AND ISONIAZID",
+   "ap": "20050729",
+   "status": "Discontinued",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  },
+  {
+   "appl": "ANDA206736",
+   "brand": "RIFAMPIN",
+   "ap": "20160119",
+   "status": "Discontinued",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  },
+  {
+   "appl": "ANDA064150",
+   "brand": "RIFAMPIN",
+   "ap": "19970528",
+   "status": "Prescription",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  },
+  {
+   "appl": "ANDA064217",
+   "brand": "RIFAMPIN",
+   "ap": "19991029",
+   "status": "Prescription",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  },
+  {
+   "appl": "ANDA065390",
+   "brand": "RIFAMPIN",
+   "ap": "20080328",
+   "status": "Prescription",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  },
+  {
+   "appl": "ANDA091181",
+   "brand": "RIFAMPIN",
+   "ap": "20140821",
+   "status": "Prescription",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  },
+  {
+   "appl": "ANDA204101",
+   "brand": "RIFAMPIN",
+   "ap": "20140818",
+   "status": "Discontinued",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  },
+  {
+   "appl": "ANDA065028",
+   "brand": "RIFAMPIN",
+   "ap": "20010314",
+   "status": "Discontinued",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  },
+  {
+   "appl": "ANDA090034",
+   "brand": "RIFAMPIN",
+   "ap": "20130821",
+   "status": "Prescription",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  },
+  {
+   "appl": "ANDA205039",
+   "brand": "RIFAMPIN",
+   "ap": "20160303",
+   "status": "Prescription",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  },
+  {
+   "appl": "ANDA219918",
+   "brand": "RIFAMPIN",
+   "ap": "20260629",
+   "status": "Prescription",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  },
+  {
+   "appl": "NDA050420",
+   "brand": "RIFADIN",
+   "ap": "19710521",
+   "status": "Discontinued",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  },
+  {
+   "appl": "NDA050705",
+   "brand": "RIFATER",
+   "ap": "19940531",
+   "status": "Discontinued",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  },
+  {
+   "appl": "ANDA065421",
+   "brand": "RIFAMPIN",
+   "ap": "20080522",
+   "status": "Prescription",
+   "ingredient": "RIFAMPIN",
+   "matched": "rifampin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Rifampin",
+   "EU_National": "1968",
+   "FR_year": "1981",
+   "ES_year": "1968",
+   "A57_countries": "Austria; Belgium; Bulgaria; Croatia; Cyprus; Czech Republic; Denmark; Finland; France; Germany; Greece; Hungary; Iceland; Ireland; Italy; Latvia; Lithuania; Luxembourg; Malta; Netherlands; Norway; Poland; Portugal; Romania; Slovakia; Slovenia; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "63096551",
+   "name": "RIFADINE IV 600 mg, poudre et solvant pour solution pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "21/05/1981",
+   "matched": "rifampicine sodique"
+  },
+  {
+   "cis": "63898512",
+   "name": "RIFINAH 300 mg/150 mg, comprimé enrobé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "22/04/1987",
+   "matched": "rifampicine"
+  },
+  {
+   "cis": "64085981",
+   "name": "RIFADINE 2 POUR CENT, suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "15/05/1991",
+   "matched": "rifampicine"
+  },
+  {
+   "cis": "64208131",
+   "name": "RIFATER, comprimé enrobé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "09/10/1987",
+   "matched": "rifampicine"
+  },
+  {
+   "cis": "66404004",
+   "name": "RIMACTAN 300 mg, gélule",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "17/04/1991",
+   "matched": "rifampicine"
+  },
+  {
+   "cis": "67876901",
+   "name": "RIFADINE 300 mg, gélule",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "15/05/1991",
+   "matched": "rifampicine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "49034",
+   "name": "RIMACTAN 300 mg CAPSULAS DURAS",
+   "aut": "1970-04-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "rifampicina"
+  },
+  {
+   "nreg": "65904",
+   "name": "RIMSTAR COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "2004-02-16",
+   "ema": false,
+   "comerc": true,
+   "matched": "rifampicina"
+  },
+  {
+   "nreg": "46028",
+   "name": "RIFALDIN 20 mg/ml SUSPENSION ORAL",
+   "aut": "1968-06-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "rifampicina"
+  },
+  {
+   "nreg": "46029",
+   "name": "RIFALDIN 300 mg CAPSULAS",
+   "aut": "1968-06-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "rifampicina"
+  },
+  {
+   "nreg": "56487",
+   "name": "RIFALDIN 600 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION",
+   "aut": "1986-03-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "rifampicina"
+  },
+  {
+   "nreg": "58299",
+   "name": "RIFATER COMPRIMIDOS RECUBIERTOS",
+   "aut": "1989-04-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "rifampicina"
+  },
+  {
+   "nreg": "54213",
+   "name": "RIFINAH 300 MG/150 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA",
+   "aut": "1978-09-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "rifampicina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H21023575",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-05-30",
+   "maker": "沈阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H36020789",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-04",
+   "maker": "江西制药有限责任公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H20103325",
+   "zh": "异福片",
+   "en": "Rifampin and Isoniazid Tablets",
+   "date": "2015-06-04",
+   "maker": "沈阳红旗制药有限公司",
+   "type": "domestic",
+   "matched": "rifampin"
+  },
+  {
+   "no": "国药准字H62020954",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-06-08",
+   "maker": "兰州佛慈制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H35020511",
+   "zh": "利福平片",
+   "en": "Rifampicin Tablets",
+   "date": "2015-06-09",
+   "maker": "福州海王福药制药有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H35020481",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-09",
+   "maker": "福建东瑞制药有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H36020790",
+   "zh": "利福平片",
+   "en": "Rifampicin Tablets",
+   "date": "2015-06-09",
+   "maker": "江西制药有限责任公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H36020788",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-09",
+   "maker": "江西制药有限责任公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H35021565",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-06-09",
+   "maker": "福建华海药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H23022252",
+   "zh": "利福平片",
+   "en": "Rifampicin Tablets",
+   "date": "2015-06-10",
+   "maker": "黑龙江省地纳制药有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H51021000",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-11",
+   "maker": "四川省旺林堂药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H41021983",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-15",
+   "maker": "英资迈世通(鹤壁)药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H41020525",
+   "zh": "利福平片",
+   "en": "Rifampicin Tablets",
+   "date": "2015-06-15",
+   "maker": "郑州永和制药有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H14022617",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-15",
+   "maker": "山西仟源医药集团股份有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H14023637",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2015-06-15",
+   "maker": "山西仟源医药集团股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H44024443",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-06-16",
+   "maker": "特一药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H44023719",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-18",
+   "maker": "广州迈特兴华制药厂有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H44022579",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-18",
+   "maker": "东莞市亚洲制药有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H44024216",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-06-18",
+   "maker": "广东邦民制药厂有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H36020098",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-19",
+   "maker": "江西青春康源制药有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H41022114",
+   "zh": "利福平片",
+   "en": "Rifampicin Tablets",
+   "date": "2015-06-26",
+   "maker": "上海现代哈森(商丘)药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H41022113",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-26",
+   "maker": "上海现代哈森(商丘)药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H36020006",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-29",
+   "maker": "江西华太药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H20050725",
+   "zh": "利福平注射液",
+   "en": "Rifampicin Injection",
+   "date": "2015-06-30",
+   "maker": "沈阳双鼎制药有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H21021652",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-30",
+   "maker": "沈阳绿洲制药有限责任公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H21021651",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-30",
+   "maker": "沈阳绿洲制药有限责任公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H21023360",
+   "zh": "利福平胶囊(Ⅱ)",
+   "en": "Rifampicin Capsules (Ⅱ)",
+   "date": "2015-06-30",
+   "maker": "沈阳红旗制药有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H21022450",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-30",
+   "maker": "沈阳红旗制药有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H42021463",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-30",
+   "maker": "武汉东信医药科技有限责任公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H42021282",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-30",
+   "maker": "湖北恒安芙林药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H42021340",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-30",
+   "maker": "湖北民康制药有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H36020416",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-30",
+   "maker": "江西天之海药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H21021905",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-06-30",
+   "maker": "沈阳红旗制药有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H21023354",
+   "zh": "异福胶囊",
+   "en": "Rifampin and Isoniazid Capsules",
+   "date": "2015-06-30",
+   "maker": "沈阳红旗制药有限公司",
+   "type": "domestic",
+   "matched": "rifampin"
+  },
+  {
+   "no": "国药准字H20020465",
+   "zh": "异福酰胺胶囊",
+   "en": "Rifampin Isoniazid and Pyrazinamide Capsules",
+   "date": "2015-06-30",
+   "maker": "沈阳红旗制药有限公司",
+   "type": "domestic",
+   "matched": "rifampin"
+  },
+  {
+   "no": "国药准字H23022528",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-06-30",
+   "maker": "哈药集团制药总厂",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H42022551",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-06-30",
+   "maker": "湖北民康制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H31021268",
+   "zh": "利福平胶囊",
+   "en": "",
+   "date": "2015-06-30",
+   "maker": "上海通用药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H43020072",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-01",
+   "maker": "岳阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H44023720",
+   "zh": "利福平片",
+   "en": "Rifampicin Tablets",
+   "date": "2015-07-01",
+   "maker": "广州迈特兴华制药厂有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H44020493",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-01",
+   "maker": "广州花城药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H44024882",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-03",
+   "maker": "广东联康药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H51022169",
+   "zh": "利福平片",
+   "en": "Rifampicin Tablets",
+   "date": "2015-07-03",
+   "maker": "成都利尔药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H51022167",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-03",
+   "maker": "成都利尔药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H51022168",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-03",
+   "maker": "成都利尔药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H23022026",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-06",
+   "maker": "哈尔滨凯程制药有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H43020505",
+   "zh": "利福平片",
+   "en": "Rifampicin Tablets",
+   "date": "2015-07-06",
+   "maker": "湖南湘泉药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H36021181",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-07",
+   "maker": "江西海尔思药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H36020269",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-07",
+   "maker": "江西海尔思药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H34020552",
+   "zh": "利福平片",
+   "en": "Rifampicin Tablets",
+   "date": "2015-07-07",
+   "maker": "安徽仁和药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H34023726",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-07-07",
+   "maker": "上海宝龙安庆药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H36022311",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-07-07",
+   "maker": "江西海尔思药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H34021456",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-08",
+   "maker": "淮南佳盟药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H23021989",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-09",
+   "maker": "黑龙江鼎恒升药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H34021429",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-13",
+   "maker": "黄山中皇制药有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H34021535",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-16",
+   "maker": "安徽国森药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H33021526",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-16",
+   "maker": "浙江泰康药业集团有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H34020685",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-16",
+   "maker": "安徽济人药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H34021880",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-16",
+   "maker": "上海宝龙安庆药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H34022174",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-07-16",
+   "maker": "安徽国森药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H41020589",
+   "zh": "利福平片",
+   "en": "Rifampicin Tablets",
+   "date": "2015-07-17",
+   "maker": "上海寿如松药业泌阳制药有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H41020086",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-17",
+   "maker": "河南双鹤华利药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H36020097",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-17",
+   "maker": "江西青春康源制药有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H41020085",
+   "zh": "利福平片",
+   "en": "Rifampicin Tablets",
+   "date": "2015-07-17",
+   "maker": "河南双鹤华利药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H36022197",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-07-17",
+   "maker": "江西青春康源制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H23020285",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-20",
+   "maker": "多多药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H23021269",
+   "zh": "利福平片",
+   "en": "Rifampicin Tablets",
+   "date": "2015-07-20",
+   "maker": "哈高科白天鹅药业集团有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H23021062",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-20",
+   "maker": "黑龙江百泰药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H32023916",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-20",
+   "maker": "南通久和药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H15020427",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-20",
+   "maker": "内蒙古宇航人药业有限责任公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H32020550",
+   "zh": "利福平片",
+   "en": "Rifampicin Tablets",
+   "date": "2015-07-20",
+   "maker": "盖天力医药控股集团制药股份有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H33020951",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-20",
+   "maker": "浙江金立源药业有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H23022901",
+   "zh": "利福定胶囊",
+   "en": "Rifandin Capsules",
+   "date": "2015-07-20",
+   "maker": "黑龙江百泰药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H32026325",
+   "zh": "利福定胶囊",
+   "en": "Rifandine Capsules",
+   "date": "2015-07-20",
+   "maker": "南通久和药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H23023209",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-21",
+   "maker": "牡丹江友搏药业有限责任公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H44023775",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-22",
+   "maker": "广东沙溪制药有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H62020734",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-22",
+   "maker": "陇药皇甫谧制药股份有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H44022187",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-22",
+   "maker": "台山市化学制药有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H34020450",
+   "zh": "利福平片",
+   "en": "Rifampicin Tablets",
+   "date": "2015-07-24",
+   "maker": "安徽国正药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  },
+  {
+   "no": "国药准字H32020973",
+   "zh": "利福平胶囊",
+   "en": "Rifampicin Capsules",
+   "date": "2015-07-24",
+   "maker": "山东华信制药集团股份有限公司",
+   "type": "domestic",
+   "matched": "rifampicin"
+  }
+ ],
+ "nmpa_n": 820,
+ "nmpa_zh": [
+  "利福定",
+  "利福平",
+  "利福平软"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "110390166",
+   "name": "FURP - ISONIAZIDA + RIFAMPICINA",
+   "date": "08/09/1982",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "110390166",
+   "name": "FURP - ISONIAZIDA + RIFAMPICINA",
+   "date": "08/09/1982",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "110390166",
+   "name": "FURP - ISONIAZIDA + RIFAMPICINA",
+   "date": "08/09/1982",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "110390166",
+   "name": "FURP - ISONIAZIDA + RIFAMPICINA",
+   "date": "08/09/1982",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "110390166",
+   "name": "FURP - ISONIAZIDA + RIFAMPICINA",
+   "date": "08/09/1982",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "108580246",
+   "name": "RIFAZOMIDA",
+   "date": "11/03/1992",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "51603488000182 - PRODOTTI LABORATÓRIO FARMACÊUTICO LTDA.",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "101830005",
+   "name": "LAFEPE- ISONIAZIDA + RIFAMPICINA",
+   "date": "05/07/1993",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "10877926000113 - LABORATORIO FARMACEUTICO DO ESTADO DE PERNA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "104070071",
+   "name": "RIFAMPICINA IVB",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "30064034000100 - INSTITUTO VITAL BRAZIL S/A",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "102980166",
+   "name": "PAUCIBACILAR",
+   "date": "30/08/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "rifampina"
+  },
+  {
+   "reg": "104080045",
+   "name": "RIFADAL",
+   "date": "23/12/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "104080045",
+   "name": "RIFADAL",
+   "date": "23/12/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "104080045",
+   "name": "RIFADAL",
+   "date": "23/12/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "108840299",
+   "name": "IQUEGO-ISONIAZIDA + RIFAMPICINA",
+   "date": "30/12/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "01541283000141 - INDÚSTRIA QUÍMICA DO ESTADO DE GOIÁS S/A - ",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "102980167",
+   "name": "MULTIBACILAR",
+   "date": "30/08/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "104080045",
+   "name": "RIFADAL",
+   "date": "23/12/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "112060007",
+   "name": "NUPLAM - ISONIAZIDA + RIFAMPICINA",
+   "date": "29/04/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "24365710000183 - UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "112060007",
+   "name": "NUPLAM - ISONIAZIDA + RIFAMPICINA",
+   "date": "29/04/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "24365710000183 - UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "103110054",
+   "name": "ISOFAN",
+   "date": "30/08/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "01571702000198 - HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "108840299",
+   "name": "IQUEGO-ISONIAZIDA + RIFAMPICINA",
+   "date": "30/12/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "01541283000141 - INDÚSTRIA QUÍMICA DO ESTADO DE GOIÁS S/A - ",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "113050032",
+   "name": "RIFANSIL COMPOSTO",
+   "date": "14/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "53461158000125 - LUMA INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "104080051",
+   "name": "RIFANTEX",
+   "date": "11/03/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "113050033",
+   "name": "RIFANSIL",
+   "date": "06/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "53461158000125 - LUMA INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "113050033",
+   "name": "RIFANSIL",
+   "date": "06/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "53461158000125 - LUMA INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "113050033",
+   "name": "RIFANSIL",
+   "date": "06/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "53461158000125 - LUMA INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "113050033",
+   "name": "RIFANSIL",
+   "date": "06/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "53461158000125 - LUMA INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "104080051",
+   "name": "RIFANTEX",
+   "date": "11/03/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "110500021",
+   "name": "LIFAL RIFAMPICINA",
+   "date": "22/08/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "12343158000143 - LAB INDL FTCO ALAGOAS SA - LIFAL",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "113050033",
+   "name": "RIFANSIL",
+   "date": "06/10/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "53461158000125 - LUMA INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "101830094",
+   "name": "LAFEPE- ISONIAZIDA + RIFAMPICINA",
+   "date": "06/02/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "10877926000113 - LABORATORIO FARMACEUTICO DO ESTADO DE PERNA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "104080051",
+   "name": "RIFANTEX",
+   "date": "11/03/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "104080051",
+   "name": "RIFANTEX",
+   "date": "11/03/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "101830094",
+   "name": "LAFEPE- ISONIAZIDA + RIFAMPICINA",
+   "date": "06/02/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "10877926000113 - LABORATORIO FARMACEUTICO DO ESTADO DE PERNA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "104070077",
+   "name": "ISONIAZIDA + RIFAMPICINA",
+   "date": "13/03/1998",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "30064034000100 - INSTITUTO VITAL BRAZIL S/A",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "104070077",
+   "name": "ISONIAZIDA + RIFAMPICINA",
+   "date": "13/03/1998",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "30064034000100 - INSTITUTO VITAL BRAZIL S/A",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "104070077",
+   "name": "ISONIAZIDA + RIFAMPICINA",
+   "date": "13/03/1998",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "30064034000100 - INSTITUTO VITAL BRAZIL S/A",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "104070077",
+   "name": "ISONIAZIDA + RIFAMPICINA",
+   "date": "13/03/1998",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "30064034000100 - INSTITUTO VITAL BRAZIL S/A",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "112060019",
+   "name": "NUPLAM - RIFAMPICINA",
+   "date": "04/01/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "24365710000183 - UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "102350324",
+   "name": "RIFAMISON",
+   "date": "06/08/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "112080026",
+   "name": "RIFAMPICINA",
+   "date": "12/11/1999",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "00394452000103 - LABORATÓRIO QUÍMICO FARMACÊUTICO DO EXÉRCIT",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "120190002",
+   "name": "RIFONDIL",
+   "date": "10/10/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33408105000133 - GREENPHARMA QUÍMICA E FARMACÊUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "120190002",
+   "name": "RIFONDIL",
+   "date": "10/10/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33408105000133 - GREENPHARMA QUÍMICA E FARMACÊUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "101830009",
+   "name": "LAFEPE - RIFAMPICINA",
+   "date": "23/11/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "10877926000113 - LABORATORIO FARMACEUTICO DO ESTADO DE PERNA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "120190002",
+   "name": "RIFONDIL",
+   "date": "10/10/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33408105000133 - GREENPHARMA QUÍMICA E FARMACÊUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "102980246",
+   "name": "RIFAMPICINA",
+   "date": "03/11/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "101830009",
+   "name": "LAFEPE - RIFAMPICINA",
+   "date": "23/11/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "10877926000113 - LABORATORIO FARMACEUTICO DO ESTADO DE PERNA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "102980246",
+   "name": "RIFAMPICINA",
+   "date": "03/11/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "103920111",
+   "name": "RIFANPTIL",
+   "date": "15/12/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "103920111",
+   "name": "RIFANPTIL",
+   "date": "15/12/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "102980246",
+   "name": "RIFAMPICINA",
+   "date": "03/11/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "120190002",
+   "name": "RIFONDIL",
+   "date": "10/10/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33408105000133 - GREENPHARMA QUÍMICA E FARMACÊUTICA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "107140101",
+   "name": "ISONIATON",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61068755000708 - SANVAL COMERCIO E INDUSTRIA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "107140101",
+   "name": "ISONIATON",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61068755000708 - SANVAL COMERCIO E INDUSTRIA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "107140100",
+   "name": "MONICIL",
+   "date": "11/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61068755000708 - SANVAL COMERCIO E INDUSTRIA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "107140100",
+   "name": "MONICIL",
+   "date": "11/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61068755000708 - SANVAL COMERCIO E INDUSTRIA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "110630079",
+   "name": "FARMANGUINHOS - ISONIAZIDA + RIFAMPICINA",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33781055000135 - FUNDAÇÃO OSWALDO CRUZ",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "107140100",
+   "name": "MONICIL",
+   "date": "11/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61068755000708 - SANVAL COMERCIO E INDUSTRIA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "107140101",
+   "name": "ISONIATON",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61068755000708 - SANVAL COMERCIO E INDUSTRIA LTDA",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "110630075",
+   "name": "FARMANGUINHOS - RIFAMPICINA",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33781055000135 - FUNDAÇÃO OSWALDO CRUZ",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "110630079",
+   "name": "FARMANGUINHOS - ISONIAZIDA + RIFAMPICINA",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33781055000135 - FUNDAÇÃO OSWALDO CRUZ",
+   "ingredient": "rifampicina"
+  },
+  {
+   "reg": "107140101",
+   "name": "ISONIATON",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61068755000708 - SANVAL COMERCIO E INDUSTRIA LTDA",
+   "ingredient": "rifampicina"
+  }
+ ],
+ "anvisa_n": 89,
+ "trials": {
+  "terms": [
+   "Rifampin",
+   "Rifampicin",
+   "Abrifam",
+   "BA 41166/E",
+   "BA 411661E",
+   "BA-41166E",
+   "Eremfat",
+   "L-5103",
+   "L-5103 LEPETIT",
+   "NIH-10782",
+   "NSC-113926",
+   "Rifa",
+   "Rifadin",
+   "Rifadine",
+   "Rifaldazine",
+   "Rifaldin",
+   "Rifampicina",
+   "Rifampicine",
+   "Rifampicinum",
+   "Rifampin component of rifamate",
+   "Rifampin component of rifater",
+   "Rifamycin amp",
+   "Rifapiam",
+   "Rifaprodin",
+   "Rifoldin"
+  ],
+  "n_raw": 728,
+  "n_kept": 535,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 142,
+    "top": [
+     {
+      "nct": "NCT00598962",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1994-12"
+     },
+     {
+      "nct": "NCT00304811",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2006-01"
+     },
+     {
+      "nct": "NCT03012529",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2018-01-22"
+     },
+     {
+      "nct": "NCT04029584",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2019-04-25"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 68,
+    "top": [
+     {
+      "nct": "NCT00402610",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1994-01"
+     },
+     {
+      "nct": "NCT00402454",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1994-01"
+     },
+     {
+      "nct": "NCT02123628",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2007-06"
+     },
+     {
+      "nct": "NCT00985270",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-09"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 76,
+    "top": [
+     {
+      "nct": "NCT04006353",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2019-07-11"
+     },
+     {
+      "nct": "NCT06403943",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2023-05-29"
+     },
+     {
+      "nct": "NCT07084402",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2025-07-24"
+     },
+     {
+      "nct": "NCT07213765",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2025-07-24"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 2/3",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT04630145",
+      "phase": "PHASE2|PHASE3",
+      "status": "COMPLETED",
+      "start": "2021-01-08"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 22,
+    "top": [
+     {
+      "nct": "NCT00669643",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2007-02"
+     },
+     {
+      "nct": "NCT00771498",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-11"
+     },
+     {
+      "nct": "NCT01380080",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-10"
+     },
+     {
+      "nct": "NCT00533390",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2007-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 209
+}

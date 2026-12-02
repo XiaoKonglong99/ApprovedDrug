@@ -1,0 +1,60 @@
+{
+ "name": "LS301",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "LS301",
+   "table_name"
+  ],
+  [
+   "LS 301",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1/2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "LS301",
+   "LS 301"
+  ],
+  "n_raw": 5,
+  "n_kept": 5,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT07276789",
+      "phase": "PHASE2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2025-12-08"
+     }
+    ]
+   }
+  }
+ },
+ "row": 139
+}

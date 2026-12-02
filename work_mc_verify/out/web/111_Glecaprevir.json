@@ -1,0 +1,13 @@
+{
+ "row": 111,
+ "name": "Glecaprevir",
+ "cells": {
+  "NMPA": {
+   "value": "2019",
+   "source": "NMPA import registration H20190035 格卡瑞韦哌仑他韦片 (艾诺全/Maviret, AbbVie), approved 2019-05-15; NMPA news on approval of Maviret (May 2019). https://www.nmpa.gov.cn",
+   "note": "changed Stage 3 -> 2019: Maviret (glecaprevir/pibrentasvir) approved in China in May 2019; a genuine first approval, not a 1998-2003 re-registration"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

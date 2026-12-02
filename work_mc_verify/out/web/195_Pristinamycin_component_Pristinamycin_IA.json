@@ -1,0 +1,18 @@
+{
+ "row": 195,
+ "name": "Pristinamycin component: Pristinamycin IA",
+ "checked": "2026-12-02",
+ "cells": {
+  "EU_National": {
+   "value": "1973",
+   "source": "France BDPM CIS 63728481 PYOSTACINE 500 mg (pristinamycine, Sanofi Winthrop Industrie), procedure nationale; header date 17/01/1983, SmPC sec. 9 first authorisation 24/01/1978, CIP 313 585-8 marketed since 19/01/1973 https://base-donnees-publique.medicaments.gouv.fr/medicament/63728481/extrait",
+   "note": "1983 -> 1973: 1983 is a later re-authorisation date; the same BDPM record shows first AMM 1978 and commercialisation declared 1973 (earliest documented year; mixture product counted)"
+  },
+  "ANVISA": {
+   "value": "Approved",
+   "source": "No ANVISA registration, Brazilian bula or product found for pristinamicina/Pyostacine (web searches incl. bula sites)",
+   "note": "unconfirmed: no Brazilian registration found; table value kept, consider NA if not supported by the original source"
+  }
+ },
+ "note": "mixture row: values follow the pristinamycin product (Pyostacine)"
+}

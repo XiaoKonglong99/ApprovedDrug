@@ -1,0 +1,322 @@
+[
+ {
+  "row": 5,
+  "name": "Adrabetadex",
+  "all_current_cells": {
+   "FDA": "2026",
+   "EMA": "Stage 3",
+   "EU_National": "Stage 3",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "Stage 3"
+  },
+  "to_check": [
+   {
+    "regulator": "EMA",
+    "status": "keep",
+    "table_value": "Stage 3",
+    "proposed": "Stage 3",
+    "why": "trial evidence only Stage 2/3 (table Stage 3)",
+    "evidence_so_far": "ClinicalTrials.gov: NCT02534844 (Ph2|Ph3, completed), NCT04958642 (Ph2|Ph3, terminated)"
+   },
+   {
+    "regulator": "EU_National",
+    "status": "keep",
+    "table_value": "Stage 3",
+    "proposed": "Stage 3",
+    "why": "trial evidence only Stage 2/3 (table Stage 3)",
+    "evidence_so_far": "ClinicalTrials.gov: NCT02534844 (Ph2|Ph3, completed), NCT04958642 (Ph2|Ph3, terminated)"
+   },
+   {
+    "regulator": "ANVISA",
+    "status": "keep",
+    "table_value": "Stage 3",
+    "proposed": "Stage 3",
+    "why": "no matching trial found (table Stage 3)",
+    "evidence_so_far": ""
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 11,
+  "name": "Amcipatricin",
+  "all_current_cells": {
+   "FDA": "NA",
+   "EMA": "Stage 3",
+   "EU_National": "Stage 3",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "EMA",
+    "status": "keep",
+    "table_value": "Stage 3",
+    "proposed": "Stage 3",
+    "why": "no matching trial found (table Stage 3)",
+    "evidence_so_far": ""
+   },
+   {
+    "regulator": "EU_National",
+    "status": "keep",
+    "table_value": "Stage 3",
+    "proposed": "Stage 3",
+    "why": "no matching trial found (table Stage 3)",
+    "evidence_so_far": ""
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 18,
+  "name": "Azd-5991",
+  "all_current_cells": {
+   "FDA": "Stage 3",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "keep",
+    "table_value": "Stage 3",
+    "proposed": "Stage 3",
+    "why": "trial evidence only Stage 2/3 (table Stage 3)",
+    "evidence_so_far": "ClinicalTrials.gov: NCT03013998 (Ph2|Ph3, recruiting)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 63,
+  "name": "Daraxonrasib",
+  "all_current_cells": {
+   "FDA": "2026",
+   "EMA": "2026",
+   "EU_National": "NA",
+   "NMPA": "Stage 2",
+   "PMDA": "Stage 3",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "ANVISA",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 3",
+    "why": "trial evidence Stage 3 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT07491445 (Ph3, recruiting)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 111,
+  "name": "Glecaprevir",
+  "all_current_cells": {
+   "FDA": "2017",
+   "EMA": "2017",
+   "EU_National": "Approved",
+   "NMPA": "Stage 3",
+   "PMDA": "2017",
+   "ANVISA": "2018"
+  },
+  "to_check": [
+   {
+    "regulator": "NMPA",
+    "status": "web",
+    "table_value": "Stage 3",
+    "proposed": "Approved",
+    "why": "table says Stage 3 but local approval record found (no year)",
+    "evidence_so_far": "NMPA 药品数据库 (1 record(s)): H20190035 格卡瑞韦哌仑他韦片 (2019-05-15, AbbVie Corporation) | ClinicalTrials.gov: NCT02939989 (Ph3, completed), NCT03235349 (Ph3, completed), NCT03222583 (Ph3, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 119,
+  "name": "Hynic-TOC",
+  "all_current_cells": {
+   "FDA": "NA",
+   "EMA": "NA",
+   "EU_National": "2016",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "EU_National",
+    "status": "web",
+    "table_value": "2016",
+    "proposed": "2016",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": ""
+   },
+   {
+    "regulator": "ANVISA",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 2",
+    "why": "trial evidence Stage 2 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT02691078 (Ph2, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 157,
+  "name": "Motexafin",
+  "all_current_cells": {
+   "FDA": "Stage 1",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "update",
+    "table_value": "Stage 1",
+    "proposed": "Stage 3",
+    "why": "trial evidence Stage 3 > table Stage 1",
+    "evidence_so_far": "ClinicalTrials.gov: NCT00054795 (Ph3, completed)"
+   },
+   {
+    "regulator": "EMA",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 3",
+    "why": "trial evidence Stage 3 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT00054795 (Ph3, completed)"
+   },
+   {
+    "regulator": "EU_National",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 3",
+    "why": "trial evidence Stage 3 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT00054795 (Ph3, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 171,
+  "name": "Nystatin",
+  "all_current_cells": {
+   "FDA": "1964",
+   "EMA": "Stage 4",
+   "EU_National": "1957",
+   "NMPA": "Approved",
+   "PMDA": "NA",
+   "ANVISA": "Approved"
+  },
+  "to_check": [
+   {
+    "regulator": "ANVISA",
+    "status": "web",
+    "table_value": "Approved",
+    "proposed": "Approved",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": "ClinicalTrials.gov: NCT02642900 (Ph4, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 207,
+  "name": "Rifamdin",
+  "all_current_cells": {
+   "FDA": "NA",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "Approved",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [],
+  "identity_question": "Rifamdin / Rifandin / Rifandine look like 3 spellings of the same Chinese drug 利福定 (rifandin). Rifamdin SMILES has the CH=N-N(piperazinyl) hydrazone; Rifandin/Rifandine attach the piperazine N directly to the ring (no CH=N). Check the true structure of rifandin (PubChem) and say which row(s) have the correct SMILES."
+ },
+ {
+  "row": 211,
+  "name": "Rifandin",
+  "all_current_cells": {
+   "FDA": "NA",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "Approved",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [],
+  "identity_question": "see Rifamdin (same drug family check)"
+ },
+ {
+  "row": 212,
+  "name": "Rifandine",
+  "all_current_cells": {
+   "FDA": "NA",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "Approved",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [],
+  "identity_question": "see Rifamdin (same drug family check)"
+ },
+ {
+  "row": 221,
+  "name": "Romidepsin",
+  "all_current_cells": {
+   "FDA": "2009",
+   "EMA": "Stage 3",
+   "EU_National": "Stage 3",
+   "NMPA": "NA",
+   "PMDA": "2017",
+   "ANVISA": "Stage 3"
+  },
+  "to_check": [
+   {
+    "regulator": "EMA",
+    "status": "web",
+    "table_value": "Stage 3",
+    "proposed": "Stage 3",
+    "why": "EMA record (application/refused/withdrawn?) to check",
+    "evidence_so_far": "EMA: Istodax EMEA/H/C/002122 (Refused) https://www.ema.europa.eu/en/medicines/human/EPAR/istodax | ClinicalTrials.gov: NCT01482962 (Ph3, completed), NCT01796002 (Ph3, completed), NCT03593018 (Ph3, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 249,
+  "name": "Temoporfin",
+  "all_current_cells": {
+   "FDA": "Stage 2",
+   "EMA": "2001",
+   "EU_National": "Approved",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "EU_National",
+    "status": "web",
+    "table_value": "Approved",
+    "proposed": "Approved",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": "ClinicalTrials.gov: NCT01016002 (Ph2, unknown)"
+   }
+  ],
+  "identity_question": ""
+ }
+]

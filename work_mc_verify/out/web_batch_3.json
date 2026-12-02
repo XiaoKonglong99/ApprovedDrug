@@ -1,0 +1,405 @@
+[
+ {
+  "row": 30,
+  "name": "Bq-123",
+  "all_current_cells": {
+   "FDA": "Stage 2",
+   "EMA": "Stage 3",
+   "EU_National": "Stage 3",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "update",
+    "table_value": "Stage 2",
+    "proposed": "Stage 4",
+    "why": "trial evidence Stage 4 > table Stage 2",
+    "evidence_so_far": "ClinicalTrials.gov: NCT01395329 (Ph4, completed)"
+   },
+   {
+    "regulator": "EMA",
+    "status": "keep",
+    "table_value": "Stage 3",
+    "proposed": "Stage 3",
+    "why": "trial evidence only Stage 2 (table Stage 3)",
+    "evidence_so_far": "ClinicalTrials.gov: NCT00502528 (Ph2, completed), NCT01658410 (Ph2, unknown)"
+   },
+   {
+    "regulator": "EU_National",
+    "status": "keep",
+    "table_value": "Stage 3",
+    "proposed": "Stage 3",
+    "why": "trial evidence only Stage 2 (table Stage 3)",
+    "evidence_so_far": "ClinicalTrials.gov: NCT00502528 (Ph2, completed), NCT01658410 (Ph2, unknown)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 49,
+  "name": "Clarithromycin",
+  "all_current_cells": {
+   "FDA": "1991",
+   "EMA": "Stage 3",
+   "EU_National": "1991",
+   "NMPA": "Approved",
+   "PMDA": "Approved",
+   "ANVISA": "1991"
+  },
+  "to_check": [
+   {
+    "regulator": "EMA",
+    "status": "update",
+    "table_value": "Stage 3",
+    "proposed": "Stage 4",
+    "why": "trial evidence Stage 4 > table Stage 3",
+    "evidence_so_far": "ClinicalTrials.gov: NCT00297674 (Ph4, completed), NCT01207739 (Ph4, completed), NCT01273441 (Ph4, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 50,
+  "name": "Cobamamide",
+  "all_current_cells": {
+   "FDA": "Stage 2",
+   "EMA": "NA",
+   "EU_National": "Approved",
+   "NMPA": "Approved",
+   "PMDA": "Approved",
+   "ANVISA": "1989"
+  },
+  "to_check": [
+   {
+    "regulator": "EU_National",
+    "status": "web",
+    "table_value": "Approved",
+    "proposed": "Approved",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": ""
+   },
+   {
+    "regulator": "ANVISA",
+    "status": "web",
+    "table_value": "1989",
+    "proposed": "1989",
+    "why": "year mismatch: table 1989, local evidence 1983",
+    "evidence_so_far": "ANVISA registro 102350257 COMBEVIT (Similar, processo 15/08/1983, Inativo); 35 record(s), 5 active in sample; active e.g. 115600070 COBAPETIT"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 55,
+  "name": "Cyanocobalamin",
+  "all_current_cells": {
+   "FDA": "1949",
+   "EMA": "2007",
+   "EU_National": "NA",
+   "NMPA": "Approved",
+   "PMDA": "NA",
+   "ANVISA": "Approved"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "web",
+    "table_value": "1949",
+    "proposed": "1949",
+    "why": "year mismatch: table 1949, local evidence 1947",
+    "evidence_so_far": "Drugs@FDA: NDA006071 BEROCCA PN (Discontinued; ORIG AP 1947-07-28); NDA007012 VI-TWEL (Discontinued; ORIG AP 1949-09-15); NDA007085 CYANOCOBALAMIN (Discontinued; ORIG AP 1949-12-06); +59 more applications; DrugCentral FDA 1949-09-15"
+   },
+   {
+    "regulator": "EMA",
+    "status": "web",
+    "table_value": "2007",
+    "proposed": "2007",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": ""
+   },
+   {
+    "regulator": "NMPA",
+    "status": "web",
+    "table_value": "Approved",
+    "proposed": "Approved",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": ""
+   },
+   {
+    "regulator": "PMDA",
+    "status": "web",
+    "table_value": "NA",
+    "proposed": "Approved",
+    "why": "table says NA but local approval record found (no year)",
+    "evidence_so_far": "KEGG Japanese drug list (br08301): D00166 Cyanocobalamin (JP19/USP/INN)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 85,
+  "name": "Eptifibatide",
+  "all_current_cells": {
+   "FDA": "1998",
+   "EMA": "1999",
+   "EU_National": "Approved",
+   "NMPA": "2012",
+   "PMDA": "NA",
+   "ANVISA": "1998"
+  },
+  "to_check": [
+   {
+    "regulator": "EU_National",
+    "status": "web",
+    "table_value": "Approved",
+    "proposed": "Approved",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": "ClinicalTrials.gov: NCT01863134 (Ph4, completed), NCT01454440 (Ph4, terminated)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 97,
+  "name": "Flotegatide",
+  "all_current_cells": {
+   "FDA": "Stage 2",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "EMA",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 2",
+    "why": "trial evidence Stage 2 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT02490891 (Ph2, completed)"
+   },
+   {
+    "regulator": "EU_National",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 2",
+    "why": "trial evidence Stage 2 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT02490891 (Ph2, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 135,
+  "name": "Linaclotide",
+  "all_current_cells": {
+   "FDA": "2012",
+   "EMA": "2012",
+   "EU_National": "Approved",
+   "NMPA": "2019",
+   "PMDA": "2016",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "EU_National",
+    "status": "web",
+    "table_value": "Approved",
+    "proposed": "Approved",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": "ClinicalTrials.gov: NCT04026113 (Ph3, completed), NCT04166058 (Ph3, completed), NCT05652205 (Ph3, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 146,
+  "name": "Mecobalamin",
+  "all_current_cells": {
+   "FDA": "Stage 2/3",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "Approved",
+   "PMDA": "Stage 3",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "update",
+    "table_value": "Stage 2/3",
+    "proposed": "Stage 3",
+    "why": "trial evidence Stage 3 > table Stage 2/3",
+    "evidence_so_far": "ClinicalTrials.gov: NCT07475546 (Ph3, completed)"
+   },
+   {
+    "regulator": "EMA",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 1/2",
+    "why": "trial evidence Stage 1/2 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT05008042 (Ph1|Ph2, completed)"
+   },
+   {
+    "regulator": "EU_National",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 1/2",
+    "why": "trial evidence Stage 1/2 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT05008042 (Ph1|Ph2, completed)"
+   },
+   {
+    "regulator": "PMDA",
+    "status": "web",
+    "table_value": "Stage 3",
+    "proposed": "Approved",
+    "why": "table says Stage 3 but local approval record found (no year)",
+    "evidence_so_far": "KEGG Japanese drug list (br08301): D03246 Mecobalamin (JP19/USAN) | ClinicalTrials.gov: NCT03548311 (Ph3, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 192,
+  "name": "Plitidepsin",
+  "all_current_cells": {
+   "FDA": "Stage 3",
+   "EMA": "Stage 3",
+   "EU_National": "Stage 3",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "Stage 3"
+  },
+  "to_check": [
+   {
+    "regulator": "EMA",
+    "status": "web",
+    "table_value": "Stage 3",
+    "proposed": "Stage 3",
+    "why": "EMA record (application/refused/withdrawn?) to check",
+    "evidence_so_far": "EMA: Aplidin EMEA/H/C/004354 (Application withdrawn) https://www.ema.europa.eu/en/medicines/human/EPAR/aplidin | ClinicalTrials.gov: NCT01102426 (Ph3, completed), NCT04784559 (Ph3, terminated)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 226,
+  "name": "Satoreotide Trizoxetan",
+  "all_current_cells": {
+   "FDA": "Stage 1/2",
+   "EMA": "Stage 2",
+   "EU_National": "Stage 2",
+   "NMPA": "Stage 0/1",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "update",
+    "table_value": "Stage 1/2",
+    "proposed": "Stage 2",
+    "why": "trial evidence Stage 2 > table Stage 1/2",
+    "evidence_so_far": "ClinicalTrials.gov: NCT03220217 (Ph2, completed)"
+   },
+   {
+    "regulator": "NMPA",
+    "status": "update",
+    "table_value": "Stage 0/1",
+    "proposed": "Stage 2",
+    "why": "trial evidence Stage 2 > table Stage 0/1",
+    "evidence_so_far": "ClinicalTrials.gov: NCT04491851 (Ph2, unknown)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 233,
+  "name": "Solithromycin",
+  "all_current_cells": {
+   "FDA": "Stage 3",
+   "EMA": "Stage 3",
+   "EU_National": "Stage 3",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "EMA",
+    "status": "web",
+    "table_value": "Stage 3",
+    "proposed": "Stage 3",
+    "why": "EMA record (application/refused/withdrawn?) to check",
+    "evidence_so_far": "EMA: Solithromycin Triskel EU Services EMEA/H/C/004179 (Application withdrawn) https://www.ema.europa.eu/en/medicines/human/EPAR/solithromycin-triskel-eu-services | ClinicalTrials.gov: NCT01756339 (Ph3, completed), NCT01968733 (Ph3, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 235,
+  "name": "Somatostatin",
+  "all_current_cells": {
+   "FDA": "Stage 2/3",
+   "EMA": "Stage 3",
+   "EU_National": "1993",
+   "NMPA": "Approved",
+   "PMDA": "NA",
+   "ANVISA": "1988"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "update",
+    "table_value": "Stage 2/3",
+    "proposed": "Stage 4",
+    "why": "trial evidence Stage 4 > table Stage 2/3",
+    "evidence_so_far": "ClinicalTrials.gov: NCT04081701 (Ph4, recruiting)"
+   },
+   {
+    "regulator": "EMA",
+    "status": "update",
+    "table_value": "Stage 3",
+    "proposed": "Stage 4",
+    "why": "trial evidence Stage 4 > table Stage 3",
+    "evidence_so_far": "ClinicalTrials.gov: NCT00595140 (Ph4, completed), NCT01618513 (Ph4, completed), NCT05701241 (Ph4, recruiting)"
+   },
+   {
+    "regulator": "ANVISA",
+    "status": "web",
+    "table_value": "1988",
+    "proposed": "1988",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": "ClinicalTrials.gov: NCT02354508 (Ph3, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 272,
+  "name": "Voclosporin",
+  "all_current_cells": {
+   "FDA": "2021",
+   "EMA": "2022",
+   "EU_National": "Approved",
+   "NMPA": "Stage 3",
+   "PMDA": "2024",
+   "ANVISA": "Stage 3"
+  },
+  "to_check": [
+   {
+    "regulator": "EU_National",
+    "status": "web",
+    "table_value": "Approved",
+    "proposed": "Approved",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": "ClinicalTrials.gov: NCT07760480 (Ph4, recruiting)"
+   }
+  ],
+  "identity_question": ""
+ }
+]

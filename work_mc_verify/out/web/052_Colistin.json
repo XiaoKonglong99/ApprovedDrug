@@ -1,0 +1,13 @@
+{
+ "row": 52,
+ "name": "Colistin",
+ "cells": {
+  "EU_National": {
+   "value": "Approved",
+   "source": "AEMPS CIMA (colistimetato de sodio, 20 national products): nº 66292 Colistimetato de sodio Altan (aut. 2004-08-30), nº 66387 Promixin (2004-09-28), nº 75706 Colfinair (2014) https://cima.aemps.es/cima/publico/lista.html",
+   "note": "confirmed; nationally authorised colistimethate (colistin prodrug) products in Spain; colistin in EU national use since the 1960s (e.g. FR Colimycine), so no reliable first-approval year -> Approved"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

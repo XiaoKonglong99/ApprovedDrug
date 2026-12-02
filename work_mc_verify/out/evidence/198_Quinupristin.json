@@ -1,0 +1,186 @@
+{
+ "name": "Quinupristin",
+ "chembl": "CHEMBL1200649",
+ "dc": [
+  {
+   "id": "2349",
+   "name": "quinupristin",
+   "fda_date": "1999-09-21",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "quinupristin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Quinupristin",
+   "table_name"
+  ],
+  [
+   "QUINUPRISTIN/DALFOPRISTIN",
+   "mc_rescue"
+  ],
+  [
+   "Synercid",
+   "mc_rescue"
+  ],
+  [
+   "Quinupristin component of synercid",
+   "chembl"
+  ],
+  [
+   "Quinupristina",
+   "chembl"
+  ],
+  [
+   "Quinupristine",
+   "chembl"
+  ],
+  [
+   "RP 57669",
+   "chembl"
+  ],
+  [
+   "quinupristin mesylate",
+   "drugcentral"
+  ],
+  [
+   "quinupristin mesilate",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1999",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "Approved",
+  "ANVISA": "2001"
+ },
+ "fda": [
+  {
+   "appl": "NDA050748",
+   "brand": "SYNERCID",
+   "ap": "19990921",
+   "status": "Discontinued",
+   "ingredient": "QUINUPRISTIN",
+   "matched": "quinupristin"
+  },
+  {
+   "appl": "NDA050747",
+   "brand": "SYNERCID",
+   "ap": "19990921",
+   "status": "Prescription",
+   "ingredient": "QUINUPRISTIN",
+   "matched": "quinupristin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "113000316",
+   "name": "SYNERCID",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "quinupristina"
+  },
+  {
+   "reg": "113000316",
+   "name": "SYNERCID",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "quinupristina"
+  },
+  {
+   "reg": "113000316",
+   "name": "SYNERCID",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "quinupristina"
+  },
+  {
+   "reg": "113000316",
+   "name": "SYNERCID",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "quinupristina"
+  },
+  {
+   "reg": "113000316",
+   "name": "SYNERCID",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "quinupristina"
+  },
+  {
+   "reg": "113000316",
+   "name": "SYNERCID",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "quinupristina"
+  },
+  {
+   "reg": "113000316",
+   "name": "SYNERCID",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "quinupristina"
+  }
+ ],
+ "anvisa_n": 7,
+ "trials": {
+  "terms": [
+   "Quinupristin",
+   "QUINUPRISTIN/DALFOPRISTIN",
+   "Synercid",
+   "Quinupristin component of synercid",
+   "Quinupristina",
+   "Quinupristine",
+   "RP 57669",
+   "quinupristin mesylate",
+   "quinupristin mesilate"
+  ],
+  "n_raw": 2,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT00240747",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2000-06"
+     }
+    ]
+   }
+  }
+ },
+ "row": 198
+}

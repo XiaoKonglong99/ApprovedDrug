@@ -1,0 +1,81 @@
+{
+ "name": "Demoxytocin",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Demoxytocin",
+   "table_name"
+  ],
+  [
+   "1-deaminooxytocin",
+   "mc_rescue"
+  ],
+  [
+   "Deaminooxytocin",
+   "mc_rescue"
+  ],
+  [
+   "Demoxitocina",
+   "mc_rescue"
+  ],
+  [
+   "Demoxytocine",
+   "mc_rescue"
+  ],
+  [
+   "Desaminooxytocin",
+   "mc_rescue"
+  ],
+  [
+   "ODA 914",
+   "mc_rescue"
+  ],
+  [
+   "Oxytocin, deamino-",
+   "mc_rescue"
+  ],
+  [
+   "Sandopart",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "Approved",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Demoxytocin",
+   "1-deaminooxytocin",
+   "Deaminooxytocin",
+   "Demoxitocina",
+   "Demoxytocine",
+   "Desaminooxytocin",
+   "ODA 914",
+   "Sandopart"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 65
+}

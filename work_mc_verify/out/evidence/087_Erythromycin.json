@@ -1,0 +1,2803 @@
+{
+ "name": "Erythromycin",
+ "chembl": "CHEMBL532",
+ "dc": [
+  {
+   "id": "1048",
+   "name": "erythromycin",
+   "fda_date": "1964-06-24",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "erythromycin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Erythromycin",
+   "table_name"
+  ],
+  [
+   "A/t/s",
+   "chembl"
+  ],
+  [
+   "Akne-mycin",
+   "chembl"
+  ],
+  [
+   "Aknemycin plus",
+   "chembl"
+  ],
+  [
+   "C-solve-2",
+   "chembl"
+  ],
+  [
+   "E-base",
+   "chembl"
+  ],
+  [
+   "E-glades",
+   "chembl"
+  ],
+  [
+   "E-mycin",
+   "chembl"
+  ],
+  [
+   "E-solve 2",
+   "chembl"
+  ],
+  [
+   "Emgel",
+   "chembl"
+  ],
+  [
+   "Eritromicina",
+   "chembl"
+  ],
+  [
+   "Ery-tab",
+   "chembl"
+  ],
+  [
+   "Eryacne 2",
+   "chembl"
+  ],
+  [
+   "Eryacne 4",
+   "chembl"
+  ],
+  [
+   "Eryc",
+   "chembl"
+  ],
+  [
+   "Eryc 125",
+   "chembl"
+  ],
+  [
+   "Eryc sprinkles",
+   "chembl"
+  ],
+  [
+   "Erycette",
+   "chembl"
+  ],
+  [
+   "Eryderm",
+   "chembl"
+  ],
+  [
+   "Erygel",
+   "chembl"
+  ],
+  [
+   "Erymax",
+   "chembl"
+  ],
+  [
+   "Erymax sprinkle",
+   "chembl"
+  ],
+  [
+   "Erythra-derm",
+   "chembl"
+  ],
+  [
+   "Erythro 200",
+   "chembl"
+  ],
+  [
+   "Erythro-statin",
+   "chembl"
+  ],
+  [
+   "Erythromycin component of aktipak",
+   "chembl"
+  ],
+  [
+   "Erythromycin component of benzamycin",
+   "chembl"
+  ],
+  [
+   "Erythromycin estolate impurity, free erythromycin-",
+   "chembl"
+  ],
+  [
+   "Erythromycine",
+   "chembl"
+  ],
+  [
+   "Gallimycin",
+   "chembl"
+  ],
+  [
+   "Ilotycin",
+   "chembl"
+  ],
+  [
+   "Isotrexin",
+   "chembl"
+  ],
+  [
+   "J01FA01",
+   "chembl"
+  ],
+  [
+   "Kerymax",
+   "chembl"
+  ],
+  [
+   "NSC-55929",
+   "chembl"
+  ],
+  [
+   "Oftalmolosa cusi eritromicina",
+   "chembl"
+  ],
+  [
+   "Paediathrocin",
+   "chembl"
+  ],
+  [
+   "Pce (erythromycin)",
+   "chembl"
+  ],
+  [
+   "R-p mycin",
+   "chembl"
+  ],
+  [
+   "Retcin",
+   "chembl"
+  ],
+  [
+   "Robimycin",
+   "chembl"
+  ],
+  [
+   "Rommix 250 ec",
+   "chembl"
+  ],
+  [
+   "Rommix 500 ec",
+   "chembl"
+  ],
+  [
+   "Sansac",
+   "chembl"
+  ],
+  [
+   "Staticin",
+   "chembl"
+  ],
+  [
+   "Stiemycin",
+   "chembl"
+  ],
+  [
+   "T-stat",
+   "chembl"
+  ],
+  [
+   "Tiloryth",
+   "chembl"
+  ],
+  [
+   "Zineryt",
+   "chembl"
+  ],
+  [
+   "Erythromycin A",
+   "drugcentral"
+  ],
+  [
+   "erythromycin stearate",
+   "drugcentral"
+  ],
+  [
+   "erythromycin lactobionate",
+   "drugcentral"
+  ],
+  [
+   "erythromycin phosphate",
+   "drugcentral"
+  ],
+  [
+   "erythromycin thiocyanate",
+   "drugcentral"
+  ],
+  [
+   "erythromycin gluceptate",
+   "drugcentral"
+  ],
+  [
+   "erythrocin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1964",
+  "EMA": "Stage 3",
+  "EU_National": "1956",
+  "NMPA": "Approved",
+  "PMDA": "Approved",
+  "ANVISA": "Approved"
+ },
+ "fda": [
+  {
+   "appl": "ANDA214549",
+   "brand": "ERYTHROMYCIN",
+   "ap": "20210211",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062481",
+   "brand": "ERYTHROMYCIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062957",
+   "brand": "ERYTHROMYCIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA064039",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19940127",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA065009",
+   "brand": "E-GLADES",
+   "ap": "20020318",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA211975",
+   "brand": "ERYTHROMYCIN",
+   "ap": "20210726",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062485",
+   "brand": "ERYTHROMYCIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062751",
+   "brand": "C-SOLVE-2",
+   "ap": "19930730",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA063107",
+   "brand": "EMGEL",
+   "ap": "19910823",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA064030",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19960718",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA064187",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19970930",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA210954",
+   "brand": "ERYTHROMYCIN",
+   "ap": "20190702",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "NDA050532",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19800603",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062326",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19820419",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062405",
+   "brand": "A/T/S",
+   "ap": "19821118",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062618",
+   "brand": "ERYC",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062687",
+   "brand": "ERYTHRA-DERM",
+   "ap": "19880205",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062748",
+   "brand": "T-STAT",
+   "ap": "19870723",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA215440",
+   "brand": "ERYTHROMYCIN",
+   "ap": "20230831",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA219691",
+   "brand": "ERYTHROMYCIN",
+   "ap": "20250923",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "NDA050593",
+   "brand": "ERYC SPRINKLES",
+   "ap": "19850722",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "NDA050617",
+   "brand": "ERYGEL",
+   "ap": "19871021",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062446",
+   "brand": "ERYTHROMYCIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062447",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19830926",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062467",
+   "brand": "E-SOLVE 2",
+   "ap": "19850703",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062546",
+   "brand": "ERYC",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062825",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19871023",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA064101",
+   "brand": "ERYTHRO-STATIN",
+   "ap": "19961022",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA208154",
+   "brand": "ERYTHROMYCIN",
+   "ap": "20170719",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA212693",
+   "brand": "ERYTHROMYCIN",
+   "ap": "20230307",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA216066",
+   "brand": "ERYTHROMYCIN",
+   "ap": "20220713",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "NDA050594",
+   "brand": "ERYCETTE",
+   "ap": "19850215",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "NDA050769",
+   "brand": "AKTIPAK",
+   "ap": "20001127",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA060272",
+   "brand": "E-MYCIN",
+   "ap": "19810623",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062746",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19861222",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA063038",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19910111",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "NDA050368",
+   "brand": "ILOTYCIN",
+   "ap": "19640629",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "NDA050536",
+   "brand": "ERYC",
+   "ap": "19810126",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA061910",
+   "brand": "ILOTYCIN",
+   "ap": "19750227",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062342",
+   "brand": "ERYTHROMYCIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062436",
+   "brand": "T-STAT",
+   "ap": "19830309",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA063086",
+   "brand": "E-BASE",
+   "ap": "19900515",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA061659",
+   "brand": "R-P MYCIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062328",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19820419",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062338",
+   "brand": "ERYC",
+   "ap": "19810522",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062522",
+   "brand": "SANSAC",
+   "ap": "19850124",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062616",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19850725",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062648",
+   "brand": "ERYC 125",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062999",
+   "brand": "E-BASE",
+   "ap": "19881125",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA064126",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19960703",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA064127",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19970214",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA213628",
+   "brand": "ERYTHROMYCIN",
+   "ap": "20210628",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA215661",
+   "brand": "ERYTHROMYCIN",
+   "ap": "20230824",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "NDA050526",
+   "brand": "STATICIN",
+   "ap": "19800603",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "NDA050611",
+   "brand": "PCE",
+   "ap": "19860909",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA061633",
+   "brand": "ROBIMYCIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062327",
+   "brand": "ERYTHROMYCIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062468",
+   "brand": "C-SOLVE-2",
+   "ap": "19850703",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062508",
+   "brand": "ERYMAX",
+   "ap": "19850711",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA063098",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19890504",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA065385",
+   "brand": "ERYTHROMYCIN AND BENZOYL PEROXIDE",
+   "ap": "20150918",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA208100",
+   "brand": "ERYTHROMYCIN",
+   "ap": "20171120",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA212015",
+   "brand": "ERYTHROMYCIN",
+   "ap": "20200706",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062290",
+   "brand": "ERYDERM",
+   "ap": "19801008",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA062298",
+   "brand": "ERY-TAB",
+   "ap": "19820329",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA063211",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19930129",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA064067",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19940729",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA065320",
+   "brand": "ERYTHROMYCIN",
+   "ap": "20060725",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA090215",
+   "brand": "ERYTHROMYCIN",
+   "ap": "20100512",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA209720",
+   "brand": "ERYTHROMYCIN",
+   "ap": "20180309",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "NDA050557",
+   "brand": "BENZAMYCIN",
+   "ap": "19841026",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "NDA050584",
+   "brand": "AKNE-MYCIN",
+   "ap": "19850110",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "NDA050610",
+   "brand": "ERYTHROMYCIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA061621",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19720711",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA063028",
+   "brand": "E-BASE",
+   "ap": "19900515",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA064128",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19960703",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA064184",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19970930",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "ANDA065112",
+   "brand": "ERYTHROMYCIN AND BENZOYL PEROXIDE",
+   "ap": "20040329",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN",
+   "matched": "erythromycin"
+  },
+  {
+   "appl": "NDA050370",
+   "brand": "ILOTYCIN GLUCEPTATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN GLUCEPTATE",
+   "matched": "erythromycin gluceptate"
+  },
+  {
+   "appl": "ANDA215290",
+   "brand": "ERYTHROMYCIN LACTOBIONATE",
+   "ap": "20220214",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN LACTOBIONATE",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "appl": "NDA050609",
+   "brand": "ERYTHROCIN",
+   "ap": "19860924",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN LACTOBIONATE",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "appl": "NDA050609",
+   "brand": "ERYTHROCIN",
+   "ap": "19860924",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN LACTOBIONATE",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "appl": "ANDA062563",
+   "brand": "ERYTHROMYCIN",
+   "ap": "19850328",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN LACTOBIONATE",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "appl": "ANDA062993",
+   "brand": "ERYTHROMYCIN LACTOBIONATE",
+   "ap": "19890509",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN LACTOBIONATE",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "appl": "ANDA062660",
+   "brand": "ERYTHROMYCIN LACTOBIONATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN LACTOBIONATE",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "appl": "ANDA063253",
+   "brand": "ERYTHROMYCIN LACTOBIONATE",
+   "ap": "19930730",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN LACTOBIONATE",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "appl": "ANDA062586",
+   "brand": "ERYTHROCIN",
+   "ap": "19880104",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN LACTOBIONATE",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "appl": "ANDA062604",
+   "brand": "ERYTHROMYCIN LACTOBIONATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN LACTOBIONATE",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "appl": "ANDA216761",
+   "brand": "ERYTHROMYCIN LACTOBIONATE",
+   "ap": "20241119",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN LACTOBIONATE",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "appl": "ANDA062638",
+   "brand": "ERYTHROCIN",
+   "ap": "19861031",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN LACTOBIONATE",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "appl": "ANDA062638",
+   "brand": "ERYTHROCIN",
+   "ap": "19861031",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN LACTOBIONATE",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "appl": "ANDA211086",
+   "brand": "ERYTHROMYCIN LACTOBIONATE",
+   "ap": "20200917",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN LACTOBIONATE",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "appl": "NDA050182",
+   "brand": "ERYTHROCIN",
+   "ap": "19640625",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN LACTOBIONATE",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "appl": "ANDA061675",
+   "brand": "WYAMYCIN S",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN STEARATE",
+   "matched": "erythromycin stearate"
+  },
+  {
+   "appl": "ANDA062121",
+   "brand": "ERYTHROMYCIN STEARATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN STEARATE",
+   "matched": "erythromycin stearate"
+  },
+  {
+   "appl": "ANDA061304",
+   "brand": "BRISTAMYCIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN STEARATE",
+   "matched": "erythromycin stearate"
+  },
+  {
+   "appl": "ANDA061605",
+   "brand": "ETHRIL 250",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN STEARATE",
+   "matched": "erythromycin stearate"
+  },
+  {
+   "appl": "ANDA061605",
+   "brand": "ETHRIL 500",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN STEARATE",
+   "matched": "erythromycin stearate"
+  },
+  {
+   "appl": "ANDA062089",
+   "brand": "ERYTHROMYCIN STEARATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN STEARATE",
+   "matched": "erythromycin stearate"
+  },
+  {
+   "appl": "ANDA061461",
+   "brand": "ERYTHROMYCIN STEARATE",
+   "ap": "19800411",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN STEARATE",
+   "matched": "erythromycin stearate"
+  },
+  {
+   "appl": "ANDA062032",
+   "brand": "ERYPAR",
+   "ap": "19770824",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN STEARATE",
+   "matched": "erythromycin stearate"
+  },
+  {
+   "appl": "ANDA063179",
+   "brand": "ERYTHROMYCIN STEARATE",
+   "ap": "19900515",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN STEARATE",
+   "matched": "erythromycin stearate"
+  },
+  {
+   "appl": "ANDA061505",
+   "brand": "ERYTHROMYCIN STEARATE",
+   "ap": "19730116",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN STEARATE",
+   "matched": "erythromycin stearate"
+  },
+  {
+   "appl": "ANDA062322",
+   "brand": "ERYPAR",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN STEARATE",
+   "matched": "erythromycin stearate"
+  },
+  {
+   "appl": "ANDA060359",
+   "brand": "ERYTHROCIN STEARATE",
+   "ap": "19640624",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN STEARATE",
+   "matched": "erythromycin stearate"
+  },
+  {
+   "appl": "ANDA061591",
+   "brand": "ERYTHROMYCIN STEARATE",
+   "ap": "19720908",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN STEARATE",
+   "matched": "erythromycin stearate"
+  },
+  {
+   "appl": "ANDA061743",
+   "brand": "ERYTHROMYCIN STEARATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN STEARATE",
+   "matched": "erythromycin stearate"
+  },
+  {
+   "appl": "ANDA061791",
+   "brand": "PFIZER-E",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN STEARATE",
+   "matched": "erythromycin stearate"
+  },
+  {
+   "appl": "ANDA061887",
+   "brand": "BRISTAMYCIN",
+   "ap": "19741205",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN STEARATE",
+   "matched": "erythromycin stearate"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Erythromycin",
+   "EU_National": "1956",
+   "FR_year": "1981",
+   "ES_year": "1956",
+   "A57_countries": "Austria; Belgium; Bulgaria; Croatia; Cyprus; Czech Republic; Denmark; Finland; France; Germany; Greece; Hungary; Ireland; Italy; Latvia; Lithuania; Luxembourg; Malta; Netherlands; Norway; Poland; Portugal; Romania; Slovakia; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "61096983",
+   "name": "ERYFLUID, lotion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "26/10/1983",
+   "matched": "erythromycine"
+  },
+  {
+   "cis": "61381765",
+   "name": "ERYLIK, gel pour application cutanée",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "19/02/1997",
+   "matched": "erythromycine"
+  },
+  {
+   "cis": "61572941",
+   "name": "ERY 500 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "29/07/1985",
+   "matched": "erythromycine"
+  },
+  {
+   "cis": "62856453",
+   "name": "ERYTHROMYCINE BAILLEUL 4 %, solution pour application cutanée",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "27/07/1988",
+   "matched": "erythromycine"
+  },
+  {
+   "cis": "62936337",
+   "name": "ERY ENFANTS 250 mg, granulés en sachet",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "16/02/1981",
+   "matched": "erythromycine"
+  },
+  {
+   "cis": "62936337",
+   "name": "ERY ENFANTS 250 mg, granulés en sachet",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "16/02/1981",
+   "matched": "erythromycine"
+  },
+  {
+   "cis": "63485296",
+   "name": "ERYTHROCINE 500 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "03/03/1992",
+   "matched": "erythromycine"
+  },
+  {
+   "cis": "64620665",
+   "name": "ERYTHROCINE 1 g, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "27/03/1981",
+   "matched": "erythromycine"
+  },
+  {
+   "cis": "64620665",
+   "name": "ERYTHROCINE 1 g, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "27/03/1981",
+   "matched": "erythromycine"
+  },
+  {
+   "cis": "65256289",
+   "name": "ERYTHROGEL 4 %, gel pour application cutanée",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "26/10/1983",
+   "matched": "erythromycine"
+  },
+  {
+   "cis": "65371633",
+   "name": "ERY NOURRISSONS 125 mg, granulés en sachet",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "16/02/1981",
+   "matched": "erythromycine"
+  },
+  {
+   "cis": "65371633",
+   "name": "ERY NOURRISSONS 125 mg, granulés en sachet",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "16/02/1981",
+   "matched": "erythromycine"
+  },
+  {
+   "cis": "68664794",
+   "name": "ERYTHROMYCINE PANPHARMA 500 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "02/12/2016",
+   "matched": "erythromycine"
+  },
+  {
+   "cis": "69820901",
+   "name": "ERYTHROMYCINE PANPHARMA 1 g, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "02/12/2016",
+   "matched": "erythromycine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "39690",
+   "name": "ERITROMICINA NORMON 500 MG COMPRIMIDOS RECUBIERTOS",
+   "aut": "1964-05-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "eritromicina"
+  },
+  {
+   "nreg": "25412",
+   "name": "OFTALMOLOSA CUSI ERITROMICINA 5 MG/G POMADA OFTÁLMICA",
+   "aut": "1956-02-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "eritromicina"
+  },
+  {
+   "nreg": "79380",
+   "name": "ERITROMICINA PANPHARMA 1 G POLVO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2017-05-03",
+   "ema": false,
+   "comerc": true,
+   "matched": "eritromicina"
+  },
+  {
+   "nreg": "55771",
+   "name": "PANTOMICINA 1G POLVO PARA SOLUCIÓN PARA PERFUSIÓN",
+   "aut": "1982-05-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "eritromicina"
+  },
+  {
+   "nreg": "58767",
+   "name": "PANTOMICINA 100mg/ml GRANULADO PARA SUSPENSION ORAL",
+   "aut": "1990-07-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "eritromicina"
+  },
+  {
+   "nreg": "58126",
+   "name": "PANTOMICINA 1000 mg GRANULADO PARA SUSPENSION ORAL EN SOBRES",
+   "aut": "1988-12-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "eritromicina"
+  },
+  {
+   "nreg": "41000",
+   "name": "PANTOMICINA 250 mg GRANULADO PARA SUSPENSION ORAL EN SOBRES",
+   "aut": "1965-05-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "eritromicina"
+  },
+  {
+   "nreg": "57474",
+   "name": "PANTOMICINA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "1987-07-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "eritromicina"
+  },
+  {
+   "nreg": "57473",
+   "name": "PANTOMICINA 500 mg GRANULADO PARA SUSPENSION ORAL EN SOBRES",
+   "aut": "1987-07-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "eritromicina"
+  },
+  {
+   "nreg": "62133",
+   "name": "ZINERYT 40 MG/ML + 12 MG/ML POLVO Y DISOLVENTE PARA SOLUCIÓN CUTÁNEA",
+   "aut": "1999-06-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "eritromicina"
+  },
+  {
+   "nreg": "59340",
+   "name": "DERIPIL GEL",
+   "aut": "1993-02-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "eritromicina"
+  },
+  {
+   "nreg": "57686",
+   "name": "DERIPIL SOLUCION",
+   "aut": "1988-09-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "eritromicina"
+  },
+  {
+   "nreg": "59470",
+   "name": "ERIDOSIS, TOALLITAS",
+   "aut": "1993-05-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "eritromicina"
+  },
+  {
+   "nreg": "45268",
+   "name": "ERITROMICINA ESTEDI 250 mg CAPSULAS",
+   "aut": "1968-01-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "eritromicina"
+  },
+  {
+   "nreg": "56857",
+   "name": "LODERM",
+   "aut": "1986-02-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "eritromicina"
+  },
+  {
+   "nreg": "58854",
+   "name": "LODERM GEL",
+   "aut": "1990-09-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "eritromicina"
+  },
+  {
+   "nreg": "46-2002-89-C",
+   "name": "ZINERYT 40 MG/ML + 12 MG/ML POLVO Y DISOLVENTE PARA SOLUCION CUTANEA",
+   "aut": "2017-12-14",
+   "ema": false,
+   "comerc": false,
+   "matched": "eritromicina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H42021316",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-05-28",
+   "maker": "马应龙药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H53020908",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-05-28",
+   "maker": "云南省曲靖药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H53020907",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-05-28",
+   "maker": "云南省曲靖药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H21021800",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-05-30",
+   "maker": "辽宁可济药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H21023245",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-05-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H21022355",
+   "zh": "红霉素眼膏",
+   "en": "Erythromycin Eye Ointment",
+   "date": "2015-05-30",
+   "maker": "沈阳兴齐眼药股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H21021899",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-05-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H44020921",
+   "zh": "红霉素软膏",
+   "en": "Erythromycin Ointment",
+   "date": "2015-06-02",
+   "maker": "广东众生药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H43020130",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-03",
+   "maker": "湖南湘泉药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H43020129",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-03",
+   "maker": "湖南湘泉药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H34021774",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-05",
+   "maker": "安徽环球药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H44020481",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-06-05",
+   "maker": "广州花城药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H34020597",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-05",
+   "maker": "安徽环球药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H34020756",
+   "zh": "依托红霉素颗粒",
+   "en": "Erythromycin Estolate Granules",
+   "date": "2015-06-08",
+   "maker": "黄山盛基药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H34020757",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-06-08",
+   "maker": "黄山盛基药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H44022844",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-08",
+   "maker": "广东邦民制药厂有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H35020645",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-09",
+   "maker": "福建延年药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H35020646",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-09",
+   "maker": "福建延年药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H35021538",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-06-09",
+   "maker": "福建华海药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H35020346",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-06-09",
+   "maker": "福州海王金象中药制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H35020347",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-06-09",
+   "maker": "福州海王金象中药制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H35020636",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-06-09",
+   "maker": "福建延年药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H35020084",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-06-09",
+   "maker": "福建古田药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H35020092",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-09",
+   "maker": "福建古田药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H33022279",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-06-09",
+   "maker": "赛诺菲(杭州)制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H51020717",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-09",
+   "maker": "四川省长征药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H35020348",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-06-09",
+   "maker": "福州海王金象中药制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H33022278",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-06-10",
+   "maker": "赛诺菲(杭州)制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H14021911",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-06-15",
+   "maker": "山西仟源医药集团股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H14021912",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-06-15",
+   "maker": "山西仟源医药集团股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H14022379",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-15",
+   "maker": "山西仟源医药集团股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H44024888",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-06-15",
+   "maker": "广东联康药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H14023786",
+   "zh": "红霉素栓",
+   "en": "Erythromycin Suppositories",
+   "date": "2015-06-15",
+   "maker": "山西仟源医药集团股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H43020061",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-06-15",
+   "maker": "岳阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H42022013",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-15",
+   "maker": "武汉第六制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H44023358",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-15",
+   "maker": "国药集团广东环球制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H23022251",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-15",
+   "maker": "黑龙江省地纳制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H41020398",
+   "zh": "红霉素软膏",
+   "en": "Erythromycin Ointment",
+   "date": "2015-06-16",
+   "maker": "鼎复康药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H12020640",
+   "zh": "红霉素软膏",
+   "en": "ERYTHROMYCIN OINTMENT",
+   "date": "2015-06-17",
+   "maker": "天津金耀药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H44022843",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-18",
+   "maker": "广东邦民制药厂有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H44021859",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-06-18",
+   "maker": "广东邦民制药厂有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H44022576",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-18",
+   "maker": "东莞市亚洲制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H44022267",
+   "zh": "硬脂酸红霉素片",
+   "en": "Erythromycin Stearate Tablets",
+   "date": "2015-06-18",
+   "maker": "广东邦民制药厂有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H12020903",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-18",
+   "maker": "天津金世制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H44022267",
+   "zh": "硬脂酸红霉素片",
+   "en": "Erythromycin Stearate Tablets",
+   "date": "2015-06-18",
+   "maker": "广东邦民制药厂有限公司",
+   "type": "domestic",
+   "matched": "erythromycin stearate"
+  },
+  {
+   "no": "国药准字H23020188",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-20",
+   "maker": "哈药集团制药六厂",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H23020187",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-20",
+   "maker": "哈药集团制药六厂",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H37021716",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-23",
+   "maker": "青岛百洋制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H37021715",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-23",
+   "maker": "青岛百洋制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H53020223",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-06-24",
+   "maker": "云南玉药生物制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H41025182",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-26",
+   "maker": "上海现代哈森(商丘)药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H41022111",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-26",
+   "maker": "上海现代哈森(商丘)药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H34021342",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-28",
+   "maker": "宿州亿帆药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H34023541",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-28",
+   "maker": "宿州亿帆药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H32023909",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-29",
+   "maker": "江苏神龙药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H32020181",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-06-29",
+   "maker": "江苏神龙药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H32023908",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-29",
+   "maker": "江苏神龙药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H23021983",
+   "zh": "红霉素栓",
+   "en": "Erythromycin Suppositories",
+   "date": "2015-06-30",
+   "maker": "哈药集团制药总厂",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H21022426",
+   "zh": "注射用乳糖酸红霉素",
+   "en": "Erythromycin Lactobionate for Injection",
+   "date": "2015-06-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H23021982",
+   "zh": "红霉素栓",
+   "en": "Erythromycin Suppositories",
+   "date": "2015-06-30",
+   "maker": "哈药集团制药总厂",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H19991413",
+   "zh": "红霉素肠溶微丸胶囊",
+   "en": "Erythromycin Enteric-Pellets Capsules",
+   "date": "2015-06-30",
+   "maker": "湖北明和药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H42021726",
+   "zh": "红霉素软膏",
+   "en": "Erythromycin Ointment",
+   "date": "2015-06-30",
+   "maker": "马应龙药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H21022197",
+   "zh": "注射用乳糖酸红霉素",
+   "en": "Erythromycin Lactobionate for Injection",
+   "date": "2015-06-30",
+   "maker": "辽宁药联制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H42022485",
+   "zh": "红霉素软膏",
+   "en": "Erythromycin Ointment",
+   "date": "2015-06-30",
+   "maker": "湖北恒安芙林药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H42021308",
+   "zh": "红霉素眼膏",
+   "en": "Erythromycin Eye Ointment",
+   "date": "2015-06-30",
+   "maker": "马应龙药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H42020826",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-30",
+   "maker": "湖北中佳药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H21022427",
+   "zh": "注射用乳糖酸红霉素",
+   "en": "Erythromycin Lactobionate for Injection",
+   "date": "2015-06-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H42020736",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-30",
+   "maker": "湖北绿金子药业有限责任公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H42021759",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-06-30",
+   "maker": "远大医药(中国)有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H21022426",
+   "zh": "注射用乳糖酸红霉素",
+   "en": "Erythromycin Lactobionate for Injection",
+   "date": "2015-06-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "no": "国药准字H21022197",
+   "zh": "注射用乳糖酸红霉素",
+   "en": "Erythromycin Lactobionate for Injection",
+   "date": "2015-06-30",
+   "maker": "辽宁药联制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "no": "国药准字H21022427",
+   "zh": "注射用乳糖酸红霉素",
+   "en": "Erythromycin Lactobionate for Injection",
+   "date": "2015-06-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "no": "国药准字H44020486",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-01",
+   "maker": "广州花城药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H43020057",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-07-01",
+   "maker": "岳阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H43020056",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-07-01",
+   "maker": "岳阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H43021288",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-07-01",
+   "maker": "湖南新汇制药股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H43020071",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-01",
+   "maker": "岳阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H43021287",
+   "zh": "红霉素肠溶片",
+   "en": "Erythromycin Enteric-coated Tablets",
+   "date": "2015-07-01",
+   "maker": "湖南新汇制药股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H44022084",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-07-03",
+   "maker": "广东九连山药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin"
+  },
+  {
+   "no": "国药准字H44024947",
+   "zh": "红霉素栓",
+   "en": "",
+   "date": "2015-07-03",
+   "maker": "广州白云山医药集团股份有限公司白云山何济公制药厂",
+   "type": "domestic",
+   "matched": "zh"
+  }
+ ],
+ "nmpa_n": 1511,
+ "nmpa_zh": [
+  "乳糖酸红霉素",
+  "硬脂酸红霉素",
+  "红霉素",
+  "红霉素肠溶"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D00140",
+   "name": "Erythromycin (JP19/USP/INN)",
+   "matched": "erythromycin"
+  },
+  {
+   "kegg": "D02009",
+   "name": "Erythromycin lactobionate (JP19/USP)",
+   "matched": "erythromycin lactobionate"
+  },
+  {
+   "kegg": "D02184",
+   "name": "Erythromycin stearate (JP19/USP)",
+   "matched": "erythromycin stearate"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105730026",
+   "name": "ERITREX",
+   "date": "19/03/1971",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105350037",
+   "name": "ERIMICINA",
+   "date": "17/03/1975",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17115437000173 - LABORATÓRIO GLOBO SA",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105350037",
+   "name": "ERIMICINA",
+   "date": "17/03/1975",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17115437000173 - LABORATÓRIO GLOBO SA",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105350037",
+   "name": "ERIMICINA",
+   "date": "17/03/1975",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17115437000173 - LABORATÓRIO GLOBO SA",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "113870020",
+   "name": "ERITROMICINA",
+   "date": "18/08/1980",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "53931002000160 - CIMED INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "113870020",
+   "name": "ERITROMICINA",
+   "date": "18/08/1980",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "53931002000160 - CIMED INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "100870064",
+   "name": "ERITROSIMA",
+   "date": "08/10/1981",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33034349000101 - QUIMIOTERAPICA BRASILEIRA LTDA",
+   "ingredient": "estolato de eritromicina"
+  },
+  {
+   "reg": "112090002",
+   "name": "FUNED - ERITROMICINA",
+   "date": "19/10/1984",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17503475000101 - FUNDAÇÃO EZEQUIEL DIAS - FUNED",
+   "ingredient": "estearato de eritromicina"
+  },
+  {
+   "reg": "112090002",
+   "name": "FUNED - ERITROMICINA",
+   "date": "19/10/1984",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17503475000101 - FUNDAÇÃO EZEQUIEL DIAS - FUNED",
+   "ingredient": "estearato de eritromicina"
+  },
+  {
+   "reg": "105530048",
+   "name": "PANTOMICINA",
+   "date": "08/03/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "estearato de eritromicina"
+  },
+  {
+   "reg": "105530048",
+   "name": "PANTOMICINA",
+   "date": "08/03/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "estearato de eritromicina"
+  },
+  {
+   "reg": "105530048",
+   "name": "PANTOMICINA",
+   "date": "08/03/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "estearato de eritromicina"
+  },
+  {
+   "reg": "105530048",
+   "name": "PANTOMICINA",
+   "date": "08/03/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "estearato de eritromicina"
+  },
+  {
+   "reg": "105530048",
+   "name": "PANTOMICINA",
+   "date": "08/03/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "estearato de eritromicina"
+  },
+  {
+   "reg": "105530048",
+   "name": "PANTOMICINA",
+   "date": "08/03/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "estearato de eritromicina"
+  },
+  {
+   "reg": "105530048",
+   "name": "PANTOMICINA",
+   "date": "08/03/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "estearato de eritromicina"
+  },
+  {
+   "reg": "105530048",
+   "name": "PANTOMICINA",
+   "date": "08/03/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "estearato de eritromicina"
+  },
+  {
+   "reg": "105530048",
+   "name": "PANTOMICINA",
+   "date": "08/03/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "estearato de eritromicina"
+  },
+  {
+   "reg": "105530048",
+   "name": "PANTOMICINA",
+   "date": "08/03/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105530048",
+   "name": "PANTOMICINA",
+   "date": "08/03/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105530048",
+   "name": "PANTOMICINA",
+   "date": "08/03/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105530048",
+   "name": "PANTOMICINA",
+   "date": "08/03/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105530048",
+   "name": "PANTOMICINA",
+   "date": "08/03/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105530048",
+   "name": "PANTOMICINA",
+   "date": "08/03/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "eritromicina"
+  },
+  {
+   "reg": "105530048",
+   "name": "PANTOMICINA",
+   "date": "08/03/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "eritromicina"
+  }
+ ],
+ "anvisa_n": 441,
+ "trials": {
+  "terms": [
+   "Erythromycin",
+   "A/t/s",
+   "Akne-mycin",
+   "Aknemycin plus",
+   "C-solve-2",
+   "E-base",
+   "E-glades",
+   "E-mycin",
+   "E-solve 2",
+   "Emgel",
+   "Eritromicina",
+   "Ery-tab",
+   "Eryacne 2",
+   "Eryacne 4",
+   "Eryc",
+   "Eryc 125",
+   "Eryc sprinkles",
+   "Erycette",
+   "Eryderm",
+   "Erygel",
+   "Erymax",
+   "Erymax sprinkle",
+   "Erythra-derm",
+   "Erythro 200",
+   "Erythro-statin"
+  ],
+  "n_raw": 1012,
+  "n_kept": 97,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 24,
+    "top": [
+     {
+      "nct": "NCT00318201",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2006-04"
+     },
+     {
+      "nct": "NCT01478256",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-08"
+     },
+     {
+      "nct": "NCT03199911",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-10-02"
+     },
+     {
+      "nct": "NCT06396078",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2024-07-18"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 11,
+    "top": [
+     {
+      "nct": "NCT03883269",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2018-03-20"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT00648726",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2003-01"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 1/2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT05579366",
+      "phase": "PHASE1|PHASE2",
+      "status": "RECRUITING",
+      "start": "2022-12-07"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT00718315",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2009-04"
+     }
+    ]
+   }
+  }
+ },
+ "row": 87
+}

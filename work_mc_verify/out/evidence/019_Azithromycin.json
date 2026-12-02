@@ -1,0 +1,2926 @@
+{
+ "name": "Azithromycin",
+ "chembl": "CHEMBL529",
+ "dc": [
+  {
+   "id": "276",
+   "name": "azithromycin",
+   "fda_date": "1991-11-01",
+   "ema_date": "",
+   "pmda_date": "2000-03-10",
+   "cfda_date": "",
+   "matched": "azithromycin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Azithromycin",
+   "table_name"
+  ],
+  [
+   "Anhydrous azithromycin",
+   "chembl"
+  ],
+  [
+   "Aruzilina",
+   "chembl"
+  ],
+  [
+   "Azasite",
+   "chembl"
+  ],
+  [
+   "Aziromycin",
+   "chembl"
+  ],
+  [
+   "Azithrocin",
+   "chembl"
+  ],
+  [
+   "Azithromycin anhydrous",
+   "chembl"
+  ],
+  [
+   "Azithromycin dihydrate",
+   "chembl"
+  ],
+  [
+   "Azithromycin hydrate",
+   "chembl"
+  ],
+  [
+   "Azithromycin, unspecified",
+   "chembl"
+  ],
+  [
+   "Azithromycin, unspecified form",
+   "chembl"
+  ],
+  [
+   "Azithromycine",
+   "chembl"
+  ],
+  [
+   "Azitromicina",
+   "chembl"
+  ],
+  [
+   "Aziwin",
+   "chembl"
+  ],
+  [
+   "Azyter",
+   "chembl"
+  ],
+  [
+   "CP 62993",
+   "chembl"
+  ],
+  [
+   "CP-62,993",
+   "chembl"
+  ],
+  [
+   "Clamelle",
+   "chembl"
+  ],
+  [
+   "Durasite",
+   "chembl"
+  ],
+  [
+   "Hemomycin",
+   "chembl"
+  ],
+  [
+   "Macrozit",
+   "chembl"
+  ],
+  [
+   "NSC-758625",
+   "chembl"
+  ],
+  [
+   "Sumamed",
+   "chembl"
+  ],
+  [
+   "Sunamed",
+   "chembl"
+  ],
+  [
+   "Trozocina",
+   "chembl"
+  ],
+  [
+   "XZ 405",
+   "chembl"
+  ],
+  [
+   "XZ 450",
+   "chembl"
+  ],
+  [
+   "Xithrone",
+   "chembl"
+  ],
+  [
+   "Zithromac",
+   "chembl"
+  ],
+  [
+   "Zithromax",
+   "chembl"
+  ],
+  [
+   "Zythromax",
+   "chembl"
+  ],
+  [
+   "azithromycin monohydrate",
+   "drugcentral"
+  ],
+  [
+   "Azithromycin A",
+   "drugcentral"
+  ],
+  [
+   "arzomicin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1991",
+  "EMA": "Stage 4",
+  "EU_National": "1992",
+  "NMPA": "Approved",
+  "PMDA": "Approved",
+  "ANVISA": "1994"
+ },
+ "fda": [
+  {
+   "appl": "ANDA209045",
+   "brand": "AZITHROMYCIN",
+   "ap": "20181207",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA210001",
+   "brand": "AZITHROMYCIN",
+   "ap": "20190226",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065246",
+   "brand": "AZITHROMYCIN",
+   "ap": "20060706",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065297",
+   "brand": "AZITHROMYCIN",
+   "ap": "20060918",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065400",
+   "brand": "AZITHROMYCIN",
+   "ap": "20150515",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065500",
+   "brand": "AZITHROMYCIN",
+   "ap": "20090626",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA209044",
+   "brand": "AZITHROMYCIN",
+   "ap": "20181207",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA215773",
+   "brand": "AZITHROMYCIN",
+   "ap": "20220712",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065193",
+   "brand": "AZITHROMYCIN",
+   "ap": "20051114",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065399",
+   "brand": "AZITHROMYCIN",
+   "ap": "20150515",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065488",
+   "brand": "AZITHROMYCIN",
+   "ap": "20150515",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA203294",
+   "brand": "AZITHROMYCIN",
+   "ap": "20150619",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA204732",
+   "brand": "AZITHROMYCIN",
+   "ap": "20170126",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA205666",
+   "brand": "AZITHROMYCIN",
+   "ap": "20180719",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA207531",
+   "brand": "AZITHROMYCIN",
+   "ap": "20180409",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA208250",
+   "brand": "AZITHROMYCIN",
+   "ap": "20190417",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA213275",
+   "brand": "AZITHROMYCIN",
+   "ap": "20230411",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "NDA050693",
+   "brand": "ZITHROMAX",
+   "ap": "19940928",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065209",
+   "brand": "AZITHROMYCIN",
+   "ap": "20051114",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065218",
+   "brand": "AZITHROMYCIN",
+   "ap": "20051114",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065225",
+   "brand": "AZITHROMYCIN",
+   "ap": "20051114",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065404",
+   "brand": "AZITHROMYCIN",
+   "ap": "20080211",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065509",
+   "brand": "AZITHROMYCIN",
+   "ap": "20110713",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA207398",
+   "brand": "AZITHROMYCIN",
+   "ap": "20180705",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA209043",
+   "brand": "AZITHROMYCIN",
+   "ap": "20181206",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA209999",
+   "brand": "AZITHROMYCIN",
+   "ap": "20181226",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA211068",
+   "brand": "AZITHROMYCIN",
+   "ap": "20200508",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA211318",
+   "brand": "AZITHROMYCIN",
+   "ap": "20210317",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA211793",
+   "brand": "AZITHROMYCIN",
+   "ap": "20200127",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "NDA050810",
+   "brand": "AZASITE",
+   "ap": "20070427",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA207566",
+   "brand": "AZITHROMYCIN",
+   "ap": "20180924",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA211792",
+   "brand": "AZITHROMYCIN",
+   "ap": "20200128",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "NDA050670",
+   "brand": "ZITHROMAX",
+   "ap": "19911101",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "NDA050710",
+   "brand": "ZITHROMAX",
+   "ap": "19951019",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "NDA050730",
+   "brand": "ZITHROMAX",
+   "ap": "19960612",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065211",
+   "brand": "AZITHROMYCIN",
+   "ap": "20051114",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065265",
+   "brand": "AZITHROMYCIN",
+   "ap": "20070118",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065405",
+   "brand": "AZITHROMYCIN",
+   "ap": "20080211",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065507",
+   "brand": "AZITHROMYCIN",
+   "ap": "20110713",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA209201",
+   "brand": "AZITHROMYCIN",
+   "ap": "20181009",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "NDA050762",
+   "brand": "TROVAN/ZITHROMAX COMPLIANCE PAK",
+   "ap": "19981218",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN DIHYDRATE",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065150",
+   "brand": "AZITHROMYCIN",
+   "ap": "20051114",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065179",
+   "brand": "AZITHROMYCIN",
+   "ap": "20051213",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065366",
+   "brand": "AZITHROMYCIN",
+   "ap": "20070530",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065419",
+   "brand": "AZITHROMYCIN",
+   "ap": "20080624",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA090923",
+   "brand": "AZITHROMYCIN",
+   "ap": "20130402",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA211521",
+   "brand": "AZITHROMYCIN",
+   "ap": "20191211",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA215772",
+   "brand": "AZITHROMYCIN",
+   "ap": "20220715",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "NDA050797",
+   "brand": "ZMAX",
+   "ap": "20050610",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065212",
+   "brand": "AZITHROMYCIN",
+   "ap": "20051114",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065511",
+   "brand": "AZITHROMYCIN",
+   "ap": "20090626",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA202793",
+   "brand": "AZITHROMYCIN",
+   "ap": null,
+   "status": "None (Tentative Approval)",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA208249",
+   "brand": "AZITHROMYCIN",
+   "ap": "20181025",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA210000",
+   "brand": "AZITHROMYCIN",
+   "ap": "20190226",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA217036",
+   "brand": "AZITHROMYCIN",
+   "ap": "20230727",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065223",
+   "brand": "AZITHROMYCIN",
+   "ap": "20051114",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065398",
+   "brand": "AZITHROMYCIN",
+   "ap": "20150515",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA207370",
+   "brand": "AZITHROMYCIN",
+   "ap": "20180705",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA211317",
+   "brand": "AZITHROMYCIN",
+   "ap": "20220726",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA211791",
+   "brand": "AZITHROMYCIN",
+   "ap": "20200128",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "NDA050809",
+   "brand": "AZITHROMYCIN",
+   "ap": "20061219",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065153",
+   "brand": "AZITHROMYCIN",
+   "ap": "20051114",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065302",
+   "brand": "AZITHROMYCIN",
+   "ap": "20080211",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065360",
+   "brand": "AZITHROMYCIN",
+   "ap": "20070108",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065501",
+   "brand": "AZITHROMYCIN",
+   "ap": "20091109",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065506",
+   "brand": "AZITHROMYCIN",
+   "ap": "20090324",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065508",
+   "brand": "AZITHROMYCIN",
+   "ap": "20110713",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA202308",
+   "brand": "AZITHROMYCIN",
+   "ap": null,
+   "status": "None (Tentative Approval)",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA203412",
+   "brand": "AZITHROMYCIN",
+   "ap": "20181009",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA211147",
+   "brand": "AZITHROMYCIN",
+   "ap": "20180731",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA213056",
+   "brand": "AZITHROMYCIN",
+   "ap": "20230407",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "NDA050711",
+   "brand": "ZITHROMAX",
+   "ap": "19960718",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "NDA050733",
+   "brand": "ZITHROMAX",
+   "ap": "19970130",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "NDA050784",
+   "brand": "ZITHROMAX",
+   "ap": "20020524",
+   "status": "Prescription",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  },
+  {
+   "appl": "ANDA065365",
+   "brand": "AZITHROMYCIN",
+   "ap": "20070530",
+   "status": "Discontinued",
+   "ingredient": "AZITHROMYCIN",
+   "matched": "azithromycin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Azithromycin",
+   "EU_National": "1992",
+   "FR_year": "1997",
+   "ES_year": "1992",
+   "A57_countries": "Austria; Belgium; Bulgaria; Croatia; Cyprus; Czech Republic; Denmark; Estonia; Finland; France; Germany; Greece; Hungary; Iceland; Ireland; Italy; Latvia; Lithuania; Luxembourg; Malta; Netherlands; Norway; Poland; Portugal; Romania; Slovakia; Slovenia; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "62059468",
+   "name": "ZITHROMAX MONODOSE 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "28/06/1999",
+   "matched": "azithromycine anhydre"
+  },
+  {
+   "cis": "62953322",
+   "name": "AZITHROMYCINE BIOGARAN 250 mg, comprimé pelliculé",
+   "status": "Autorisation archivée",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "26/01/2007",
+   "matched": "azithromycine anhydre"
+  },
+  {
+   "cis": "64784981",
+   "name": "AZITHROMYCINE ARROW 250 mg, comprimé pelliculé",
+   "status": "Autorisation archivée",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "22/02/2008",
+   "matched": "azithromycine anhydre"
+  },
+  {
+   "cis": "65740799",
+   "name": "ZITHROMAX 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "28/06/1999",
+   "matched": "azithromycine anhydre"
+  },
+  {
+   "cis": "67287098",
+   "name": "ZITHROMAX 40 mg/ml ENFANTS, poudre pour suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "12/04/2001",
+   "matched": "azithromycine anhydre"
+  },
+  {
+   "cis": "67637794",
+   "name": "AZITHROMYCINE PFIZER 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "28/06/1999",
+   "matched": "azithromycine anhydre"
+  },
+  {
+   "cis": "68175764",
+   "name": "ZITHROMAX 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Autorisation d'importation parallèle",
+   "comm": "Commercialisée",
+   "date": "14/12/2016",
+   "matched": "azithromycine anhydre"
+  },
+  {
+   "cis": "68654914",
+   "name": "AZITHROMYCINE TEVA 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "28/09/2006",
+   "matched": "azithromycine anhydre"
+  },
+  {
+   "cis": "60514878",
+   "name": "AZITHROMYCINE CRISTERS PHARMA 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "21/05/2007",
+   "matched": "azithromycine"
+  },
+  {
+   "cis": "61765641",
+   "name": "AZITHROMYCINE MONODOSE SANDOZ 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "31/07/2008",
+   "matched": "azithromycine"
+  },
+  {
+   "cis": "62293332",
+   "name": "AZITHROMYCINE VIATRIS 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "28/03/2007",
+   "matched": "azithromycine"
+  },
+  {
+   "cis": "62295625",
+   "name": "AZITHROMYCINE KRKA 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "26/03/2014",
+   "matched": "azithromycine"
+  },
+  {
+   "cis": "62514713",
+   "name": "AZITHROMYCINE CRISTERS 250 mg, comprimé pelliculé",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "29/05/2009",
+   "matched": "azithromycine"
+  },
+  {
+   "cis": "62930042",
+   "name": "AZITHROMYCINE BGR 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "18/11/2021",
+   "matched": "azithromycine"
+  },
+  {
+   "cis": "63269291",
+   "name": "AZITHROMYCINE EG 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "28/03/2007",
+   "matched": "azithromycine"
+  },
+  {
+   "cis": "64150906",
+   "name": "AZITHROMYCINE ZYDUS 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "30/10/2007",
+   "matched": "azithromycine"
+  },
+  {
+   "cis": "64350928",
+   "name": "AZITHROMYCINE ARROW LAB 500 mg, comprimé pelliculé sécable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "29/10/2019",
+   "matched": "azithromycine"
+  },
+  {
+   "cis": "65714530",
+   "name": "AZADOSE 600 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "29/05/1997",
+   "matched": "azithromycine"
+  },
+  {
+   "cis": "66028705",
+   "name": "AZITHROMYCINE EVOLUGEN 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "06/04/2010",
+   "matched": "azithromycine"
+  },
+  {
+   "cis": "67769625",
+   "name": "AZITHROMYCINE SANDOZ 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "20/03/2007",
+   "matched": "azithromycine"
+  },
+  {
+   "cis": "68133135",
+   "name": "AZITHROMYCINE ARROW LAB 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "01/07/2019",
+   "matched": "azithromycine"
+  },
+  {
+   "cis": "69326767",
+   "name": "AZYTER 15 mg/g, collyre en solution en récipient unidose",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "24/10/2007",
+   "matched": "azithromycine"
+  },
+  {
+   "cis": "69627877",
+   "name": "ORDIPHA 500 mg, comprimé dispersible sécable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "17/06/2009",
+   "matched": "azithromycine"
+  },
+  {
+   "cis": "69801139",
+   "name": "AZITHROMYCINE ZENTIVA 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "13/03/2009",
+   "matched": "azithromycine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "65600",
+   "name": "AZITROMICINA CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2003-09-15",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65601",
+   "name": "AZITROMICINA CINFA 500 mg POLVO PARA SUSPENSION ORAL EFG",
+   "aut": "2003-09-15",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "66065",
+   "name": "AZITROMICINA NORMON 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2004-05-06",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "66068",
+   "name": "AZITROMICINA NORMON 500 mg POLVO PARA SUSPENSION ORAL EN SOBRE EFG",
+   "aut": "2004-05-06",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "71180",
+   "name": "AZITROMICINA SANDOZ 200 MG/5 ML POLVO PARA SUSPENSIÓN ORAL EFG",
+   "aut": "2010-04-20",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65637",
+   "name": "AZITROMICINA SANDOZ 250 MG POLVO PARA SUSPENSIÓN ORAL EN SOBRE EFG",
+   "aut": "2003-09-23",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65638",
+   "name": "AZITROMICINA SANDOZ 500 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG",
+   "aut": "2003-09-26",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65636",
+   "name": "AZITROMICINA SANDOZ 500 MG POLVO PARA SUSPENSIÓN ORAL EN SOBRE EFG",
+   "aut": "2003-09-22",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65548",
+   "name": "AZITROMICINA STADA 200 mg/ 5 ml POLVO PARA SUSPESION ORAL EFG",
+   "aut": "2003-09-08",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65547",
+   "name": "AZITROMICINA STADA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2003-09-10",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65617",
+   "name": "AZITROMICINA TARBIS 40 mg/ml POLVO PARA SUSPENSION ORAL EN FRASCO EFG",
+   "aut": "2003-09-18",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65616",
+   "name": "AZITROMICINA TARBIS 500 mg POLVO PARA SUSPENSION ORAL EN SOBRE EFG",
+   "aut": "2003-09-18",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "72906",
+   "name": "AZITROMICINA TECNIGEN 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2010-10-22",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "85006",
+   "name": "AZITROMICINA TECNIGEN 500 MG POLVO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-04-13",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65562",
+   "name": "AZITROMICINA VIATRIS 200 MG/5 ML POLVO PARA SUSPENSION ORAL EFG",
+   "aut": "2003-09-10",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65557",
+   "name": "AZITROMICINA VIATRIS 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2003-09-08",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "69522",
+   "name": "AZYDROP 15mg/g, COLIRIO EN SOLUCION EN ENVASE UNIDOSIS",
+   "aut": "2008-01-17",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "60065",
+   "name": "ZITROMAX 1000 mg POLVO PARA SUSPENSION ORAL EN SOBRE",
+   "aut": "1993-07-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "59615",
+   "name": "ZITROMAX 200 mg/5 ml POLVO PARA SUSPENSION ORAL EN FRASCO",
+   "aut": "1992-12-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "59616",
+   "name": "ZITROMAX 250 mg CAPSULAS DURAS",
+   "aut": "1992-12-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "61272",
+   "name": "ZITROMAX 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "1996-09-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "64834",
+   "name": "ZITROMAX 500 mg POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION",
+   "aut": "2002-06-12",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "60066",
+   "name": "ZITROMAX 500 mg POLVO PARA SUSPENSION ORAL EN SOBRE",
+   "aut": "1993-07-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65643",
+   "name": "ARATRO 200 mg/5 ml POLVO PARA SUSPENSION ORAL EN FRASCO EFG",
+   "aut": "2003-10-03",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65642",
+   "name": "ARATRO 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2003-09-24",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65640",
+   "name": "ARATRO 500 mg POLVO PARA SUSPENSION ORAL EN SOBRE EFG",
+   "aut": "2003-09-26",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "72909",
+   "name": "AZITROMICINA ALMUS 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2010-10-22",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "73962",
+   "name": "AZITROMICINA ALTAN 500 mg POLVO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2011-04-27",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65752",
+   "name": "AZITROMICINA ALTER 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2003-10-29",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65753",
+   "name": "AZITROMICINA ALTER 500 mg GRANULADO PARA SUSPENSION ORAL EFG",
+   "aut": "2003-10-31",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "77692",
+   "name": "AZITROMICINA ARISTO 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2013-07-04",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "81428",
+   "name": "AZITROMICINA AUROVITAS 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2018-05-03",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65606",
+   "name": "AZITROMICINA AUXIL 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2003-09-16",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65556",
+   "name": "AZITROMICINA BENEL 200 mg/5 ml POLVO PARA SUSPENSION ORAL EN FRASCO EFG",
+   "aut": "2003-09-10",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65553",
+   "name": "AZITROMICINA BENEL 250 mg POLVO PARA SUSPENSION ORAL EN SOBRE EFG",
+   "aut": "2003-09-10",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65555",
+   "name": "AZITROMICINA BENEL 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2003-09-10",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65554",
+   "name": "AZITROMICINA BENEL 500 mg POLVO PARA SUSPENSION ORAL EN SOBRE EFG",
+   "aut": "2003-09-08",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "88811",
+   "name": "AZITROMICINA BLUEPHARMA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2023-04-25",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "76718",
+   "name": "AZITROMICINA COMBIX 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2012-11-02",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "91649",
+   "name": "AZITROMICINA GUFIC 500 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2026-10-09",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "73597",
+   "name": "AZITROMICINA JUBILANT 500 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG",
+   "aut": "2013-05-16",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65549",
+   "name": "AZITROMICINA KERN PHARMA 200 mg/5 ml POLVO PARA SUSPENSION ORAL EFG",
+   "aut": "2003-09-10",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65544",
+   "name": "AZITROMICINA KERN PHARMA 250 mg POLVO PARA SUSPENSION ORAL EN SOBRE EFG",
+   "aut": "2003-09-05",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65546",
+   "name": "AZITROMICINA KERN PHARMA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2003-09-10",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65550",
+   "name": "AZITROMICINA KERN PHARMA 500 mg POLVO PARA SUSPENSION ORAL EN SOBRE EFG",
+   "aut": "2003-09-10",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "78906",
+   "name": "AZITROMICINA KRKA 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2014-07-16",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "78907",
+   "name": "AZITROMICINA KRKA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2014-07-16",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65634",
+   "name": "AZITROMICINA MABO 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2003-09-23",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65561",
+   "name": "AZITROMICINA MYLAN 500 mg POLVO PARA SUSPENSION ORAL EN SOBRE EFG",
+   "aut": "2003-09-08",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "78030",
+   "name": "AZITROMICINA PENSA PHARMA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2013-10-04",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65748",
+   "name": "AZITROMICINA PENSA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2003-10-31",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65749",
+   "name": "AZITROMICINA PENSA 500 mg GRANULADO PARA SUSPENSION ORAL EFG",
+   "aut": "2003-10-31",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "70534",
+   "name": "AZITROMICINA QUALIGEN 200 mg/ 5 ml POLVO PARA SUSPENSION ORAL EFG",
+   "aut": "2009-02-17",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "70533",
+   "name": "AZITROMICINA QUALIGEN 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2009-02-17",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "77508",
+   "name": "AZITROMICINA RATIO 200 MG/5 ML POLVO PARA SUSPENSION ORAL EN FRASCO EFG",
+   "aut": "2013-06-20",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "77507",
+   "name": "AZITROMICINA RATIO 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2013-06-10",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "70190",
+   "name": "AZITROMICINA SUN 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2008-10-28",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65618",
+   "name": "AZITROMICINA TARBIS 250 mg POLVO PARA SUSPENSION ORAL EN SOBRE EFG",
+   "aut": "2003-09-19",
+   "ema": false,
+   "comerc": false,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "65615",
+   "name": "AZITROMICINA TARBIS 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2003-09-18",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  },
+  {
+   "nreg": "69516",
+   "name": "AZITROMICINA TEVA 200 mg/5ml POLVO PARA SUSPENSIÓN ORAL EFG",
+   "aut": "2008-01-10",
+   "ema": false,
+   "comerc": true,
+   "matched": "azitromicina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "H20150105",
+   "zh": "阿奇霉素",
+   "en": "Azithromycin",
+   "brand": "",
+   "date": "2015-02-13",
+   "maker": "Pfizer Inc.",
+   "country": "美国",
+   "type": "imported",
+   "form": "原料药",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20056667",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-05-29",
+   "maker": "广东万方制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20000196",
+   "zh": "乳糖酸阿奇霉素",
+   "en": "Azithromycin Lactobionate",
+   "date": "2015-05-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20103493",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-06-04",
+   "maker": "丹东医创药业有限责任公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20046432",
+   "zh": "阿奇霉素胶囊",
+   "en": "Azithromycin Capsules",
+   "date": "2015-06-15",
+   "maker": "广东粤龙药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20020540",
+   "zh": "注射用阿奇霉素磷酸二氢钠",
+   "en": "Azithromycin Sodium Dihydrogen Phosphate for Injection",
+   "date": "2015-06-23",
+   "maker": "齐鲁制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20050924",
+   "zh": "注射用阿奇霉素磷酸二氢钠",
+   "en": "Azithromycin Sodium Dihydrogen Phosphate for Injection",
+   "date": "2015-06-23",
+   "maker": "齐鲁制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20010188",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-06-30",
+   "maker": "美罗药业股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20000115",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-06-30",
+   "maker": "湖北潜龙药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20053195",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-06-30",
+   "maker": "湖北潜龙药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20057591",
+   "zh": "阿奇霉素干混悬剂",
+   "en": "Azithromycin for Suspension",
+   "date": "2015-06-30",
+   "maker": "宜昌东阳光长江药业股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20057924",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-06-30",
+   "maker": "宜昌东阳光长江药业股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20073106",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-06-30",
+   "maker": "沈阳圣元药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20041421",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-06-30",
+   "maker": "美罗药业股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20054869",
+   "zh": "阿奇霉素胶囊",
+   "en": "Azithromycin Capsules",
+   "date": "2015-06-30",
+   "maker": "宜昌东阳光长江药业股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20064211",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-07-08",
+   "maker": "湖北恒安芙林药业股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20023871",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-07-14",
+   "maker": "江西汇仁药业股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H10970041",
+   "zh": "阿奇霉素",
+   "en": "Azithromycin",
+   "date": "2015-07-20",
+   "maker": "浙江奥托康制药集团股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20043505",
+   "zh": "阿奇霉素",
+   "en": "Azithromycin",
+   "date": "2015-07-22",
+   "maker": "浙江耐司康药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20058662",
+   "zh": "阿奇霉素",
+   "en": "Azithromycin",
+   "date": "2015-07-24",
+   "maker": "菏泽市方明制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20010808",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-07-28",
+   "maker": "海南通用同盟药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20000087",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-07-28",
+   "maker": "海南通用同盟药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20000157",
+   "zh": "门冬氨酸阿奇霉素",
+   "en": "Azithromycin Aspartate",
+   "date": "2015-07-29",
+   "maker": "海南斯达制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20057521",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-07-29",
+   "maker": "海口奇力制药股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20057520",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-07-29",
+   "maker": "海口奇力制药股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H19990097",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-07-30",
+   "maker": "沈阳圣元药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20000564",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-07-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20040167",
+   "zh": "阿奇霉素葡萄糖注射液",
+   "en": "Azithromycin and Glucose Injection",
+   "date": "2015-07-30",
+   "maker": "辽宁海神联盛制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20058341",
+   "zh": "阿奇霉素颗粒",
+   "en": "Azithromycin Granules",
+   "date": "2015-07-30",
+   "maker": "沈阳东星医药科技有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20041884",
+   "zh": "阿奇霉素葡萄糖注射液",
+   "en": "Azithromycin and Glucose Injection",
+   "date": "2015-07-30",
+   "maker": "辽宁海神联盛制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20050278",
+   "zh": "阿奇霉素葡萄糖注射液",
+   "en": "Azithromycin and Glucose Injection",
+   "date": "2015-07-30",
+   "maker": "辽宁海神联盛制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20030983",
+   "zh": "阿奇霉素颗粒(Ⅱ)",
+   "en": "Azithromycin Granules(Ⅱ)",
+   "date": "2015-07-30",
+   "maker": "沈阳金龙药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20058287",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-07-30",
+   "maker": "江西山香药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20057519",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-07-31",
+   "maker": "海口奇力制药股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20103400",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-08-04",
+   "maker": "武汉生物化学制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20040538",
+   "zh": "阿奇霉素葡萄糖注射液",
+   "en": "Azithromycin and Gluoese Injection",
+   "date": "2015-08-04",
+   "maker": "海南康龙药业有限公司制药厂",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20000130",
+   "zh": "阿奇霉素颗粒",
+   "en": "Azihromycin Granules",
+   "date": "2015-08-04",
+   "maker": "广西大海阳光药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20046314",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-08-07",
+   "maker": "海南海力制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H10980123",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-10",
+   "maker": "安康正大制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H19990136",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-11",
+   "maker": "湖北潜龙药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20044560",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-11",
+   "maker": "湖北潜龙药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20000358",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-11",
+   "maker": "湖北潜龙药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20000153",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-11",
+   "maker": "国药集团武汉中联四药药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20044550",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-11",
+   "maker": "湖北潜龙药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20054511",
+   "zh": "阿奇霉素胶囊",
+   "en": "Azithromycin Capsules",
+   "date": "2015-08-11",
+   "maker": "海南全星制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20056926",
+   "zh": "阿奇霉素",
+   "en": "Azithromycin",
+   "date": "2015-08-12",
+   "maker": "台山市化学制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "H20150450",
+   "zh": "阿奇霉素胶囊",
+   "en": "Azithromycin Capsules",
+   "brand": "Sumamed",
+   "date": "2015-08-14",
+   "maker": "Pliva Croatia Ltd.",
+   "country": "克罗地亚",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20053294",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-15",
+   "maker": "辽宁新高制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H19991388",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-15",
+   "maker": "辽宁新高制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20057688",
+   "zh": "阿奇霉素干混悬剂",
+   "en": "Azithromycin for Suspension",
+   "date": "2015-08-15",
+   "maker": "大连天宇制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20000197",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-15",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20020120",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-15",
+   "maker": "沈阳新马药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20057713",
+   "zh": "阿奇霉素干混悬剂",
+   "en": "Azithromycin for Suspension",
+   "date": "2015-08-15",
+   "maker": "辽宁新高制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20040081",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-15",
+   "maker": "辽宁天龙药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20020121",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-15",
+   "maker": "沈阳新马药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20020550",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-15",
+   "maker": "辽宁天龙药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20000426",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-15",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20030297",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-15",
+   "maker": "美罗药业股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20056048",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-08-15",
+   "maker": "美罗药业股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20057699",
+   "zh": "阿奇霉素胶囊",
+   "en": "Azithromycin Capsules",
+   "date": "2015-08-15",
+   "maker": "大连天宇制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H19991366",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-17",
+   "maker": "广西天天乐药业股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20000174",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-17",
+   "maker": "广西天天乐药业股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20030121",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-17",
+   "maker": "浙江金华康恩贝生物制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20056360",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-17",
+   "maker": "江苏黄河药业股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20056361",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-17",
+   "maker": "江苏黄河药业股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20041281",
+   "zh": "阿奇霉素干混悬剂",
+   "en": "",
+   "date": "2015-08-17",
+   "maker": "上海现代制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20020292",
+   "zh": "马来酸阿奇霉素",
+   "en": "Azithromycin Maleate",
+   "date": "2015-08-21",
+   "maker": "天津生物化学制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20020502",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-24",
+   "maker": "国药集团武汉中联四药药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20058873",
+   "zh": "阿奇霉素胶囊",
+   "en": "Azithromycin Capsules",
+   "date": "2015-08-24",
+   "maker": "武汉双龙药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20010554",
+   "zh": "阿奇霉素注射液",
+   "en": "Azithromycin Injection",
+   "date": "2015-08-31",
+   "maker": "亚宝药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20103502",
+   "zh": "阿奇霉素颗粒",
+   "en": "Azithromycin Granules",
+   "date": "2015-08-31",
+   "maker": "武汉福星生物药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20059209",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-08-31",
+   "maker": "山西华元医药生物技术有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20057649",
+   "zh": "阿奇霉素干混悬剂",
+   "en": "Azithromycin for Suspension",
+   "date": "2015-09-01",
+   "maker": "海南全星制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20073412",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-09-02",
+   "maker": "海南全星制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20074239",
+   "zh": "阿奇霉素干混悬剂",
+   "en": "Azithromycin for Suspension",
+   "date": "2015-09-02",
+   "maker": "海南全星制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20030794",
+   "zh": "阿奇霉素葡萄糖注射液",
+   "en": "Azithromycin and Glucose Injection",
+   "date": "2015-09-02",
+   "maker": "陕西必康制药集团控股有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20073194",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-09-02",
+   "maker": "海南全星制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20060081",
+   "zh": "盐酸阿奇霉素注射液",
+   "en": "Azithromycin Hydrochloride Injection",
+   "date": "2015-09-02",
+   "maker": "江苏神龙药业有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20074238",
+   "zh": "阿奇霉素干混悬剂",
+   "en": "Azithromycin for Suspension",
+   "date": "2015-09-02",
+   "maker": "海南全星制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  },
+  {
+   "no": "国药准字H20057531",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-09-02",
+   "maker": "海南全星制药有限公司",
+   "type": "domestic",
+   "matched": "azithromycin"
+  }
+ ],
+ "nmpa_n": 626,
+ "nmpa_zh": [
+  "盐酸阿奇霉素",
+  "阿奇霉素",
+  "阿奇霉素肠溶"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D02134",
+   "name": "Azithromycin hydrate (JP19)",
+   "matched": "azithromycin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "103940086",
+   "name": "AZITROMICINA",
+   "date": "22/04/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61150819000120 - LABORATÓRIO AMERICANO DE FARMACOTERAPIA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103900094",
+   "name": "AZITRAX",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33349473000158 - FARMOQUÍMICA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103940086",
+   "name": "AZITROMICINA",
+   "date": "22/04/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61150819000120 - LABORATÓRIO AMERICANO DE FARMACOTERAPIA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103940086",
+   "name": "AZITROMICINA",
+   "date": "22/04/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61150819000120 - LABORATÓRIO AMERICANO DE FARMACOTERAPIA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103900094",
+   "name": "AZITRAX",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33349473000158 - FARMOQUÍMICA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103900094",
+   "name": "AZITRAX",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33349473000158 - FARMOQUÍMICA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103900094",
+   "name": "AZITRAX",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33349473000158 - FARMOQUÍMICA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103900094",
+   "name": "AZITRAX",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33349473000158 - FARMOQUÍMICA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103900094",
+   "name": "AZITRAX",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33349473000158 - FARMOQUÍMICA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103940086",
+   "name": "AZITROMICINA",
+   "date": "22/04/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61150819000120 - LABORATÓRIO AMERICANO DE FARMACOTERAPIA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103900094",
+   "name": "AZITRAX",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33349473000158 - FARMOQUÍMICA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103900094",
+   "name": "AZITRAX",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33349473000158 - FARMOQUÍMICA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103900094",
+   "name": "AZITRAX",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33349473000158 - FARMOQUÍMICA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103900094",
+   "name": "AZITRAX",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33349473000158 - FARMOQUÍMICA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103900094",
+   "name": "AZITRAX",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33349473000158 - FARMOQUÍMICA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103900094",
+   "name": "AZITRAX",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33349473000158 - FARMOQUÍMICA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103900094",
+   "name": "AZITRAX",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33349473000158 - FARMOQUÍMICA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103940086",
+   "name": "AZITROMICINA",
+   "date": "22/04/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61150819000120 - LABORATÓRIO AMERICANO DE FARMACOTERAPIA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103900094",
+   "name": "AZITRAX",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33349473000158 - FARMOQUÍMICA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "103900094",
+   "name": "AZITRAX",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33349473000158 - FARMOQUÍMICA S/A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "107140147",
+   "name": "SIDAMICIN",
+   "date": "13/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61068755000708 - SANVAL COMERCIO E INDUSTRIA LTDA",
+   "ingredient": "azitromicina"
+  },
+  {
+   "reg": "100330067",
+   "name": "SELIMAX",
+   "date": "05/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "100330067",
+   "name": "SELIMAX",
+   "date": "05/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "105730224",
+   "name": "NOVATREX",
+   "date": "19/04/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "104080032",
+   "name": "AZIDROMIC",
+   "date": "18/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "105730224",
+   "name": "NOVATREX",
+   "date": "19/04/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "104080032",
+   "name": "AZIDROMIC",
+   "date": "18/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "105730224",
+   "name": "NOVATREX",
+   "date": "19/04/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "100330067",
+   "name": "SELIMAX",
+   "date": "05/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "104080032",
+   "name": "AZIDROMIC",
+   "date": "18/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "104080032",
+   "name": "AZIDROMIC",
+   "date": "18/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "104080032",
+   "name": "AZIDROMIC",
+   "date": "18/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "100330067",
+   "name": "SELIMAX",
+   "date": "05/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "100330067",
+   "name": "SELIMAX",
+   "date": "05/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "104080032",
+   "name": "AZIDROMIC",
+   "date": "18/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "104080032",
+   "name": "AZIDROMIC",
+   "date": "18/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "100330164",
+   "name": "SELIMAX PULSO",
+   "date": "06/07/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "100330067",
+   "name": "SELIMAX",
+   "date": "05/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "105730224",
+   "name": "NOVATREX",
+   "date": "19/04/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "118610032",
+   "name": "AZIMIX",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64088172000141 - ATIVUS FARMACÊUTICA LTDA",
+   "ingredient": "azitromicina di-hidratada"
+  },
+  {
+   "reg": "105730224",
+   "name": "NOVATREX",
+   "date": "19/04/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "azitromicina di-hidratada"
+  }
+ ],
+ "anvisa_n": 1215,
+ "trials": {
+  "terms": [
+   "Azithromycin",
+   "Anhydrous azithromycin",
+   "Aruzilina",
+   "Azasite",
+   "Aziromycin",
+   "Azithrocin",
+   "Azithromycin anhydrous",
+   "Azithromycin dihydrate",
+   "Azithromycin hydrate",
+   "Azithromycine",
+   "Azitromicina",
+   "Aziwin",
+   "Azyter",
+   "CP 62993",
+   "Clamelle",
+   "Durasite",
+   "Hemomycin",
+   "Macrozit",
+   "NSC-758625",
+   "Sumamed",
+   "Sunamed",
+   "Trozocina",
+   "XZ 405",
+   "XZ 450",
+   "Xithrone"
+  ],
+  "n_raw": 719,
+  "n_kept": 603,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 160,
+    "top": [
+     {
+      "nct": "NCT00599079",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1993-02"
+     },
+     {
+      "nct": "NCT00598962",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1994-12"
+     },
+     {
+      "nct": "NCT00035347",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2001-01"
+     },
+     {
+      "nct": "NCT00347776",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2001-08"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 75,
+    "top": [
+     {
+      "nct": "NCT00035347",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2001-01"
+     },
+     {
+      "nct": "NCT00643539",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2002-12"
+     },
+     {
+      "nct": "NCT01009619",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2005-09"
+     },
+     {
+      "nct": "NCT00411736",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-05"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 11,
+    "top": [
+     {
+      "nct": "NCT06149117",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2022-11-16"
+     },
+     {
+      "nct": "NCT07213765",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2025-07-24"
+     },
+     {
+      "nct": "NCT02913118",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2016-07"
+     },
+     {
+      "nct": "NCT05596721",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2023-01-01"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 7,
+    "top": [
+     {
+      "nct": "NCT00360295",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2006-09"
+     },
+     {
+      "nct": "NCT00360464",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2006-10"
+     },
+     {
+      "nct": "NCT00393835",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2006-11"
+     },
+     {
+      "nct": "NCT00809328",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2009-02"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 9,
+    "top": [
+     {
+      "nct": "NCT02215460",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2012-04"
+     }
+    ]
+   }
+  }
+ },
+ "row": 19
+}

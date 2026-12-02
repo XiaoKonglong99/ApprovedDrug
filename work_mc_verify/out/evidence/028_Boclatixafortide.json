@@ -1,0 +1,109 @@
+{
+ "name": "Boclatixafortide",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Boclatixafortide",
+   "table_name"
+  ],
+  [
+   "68Ga-Pentixafor",
+   "mc_rescue"
+  ],
+  [
+   "CPCR4-2",
+   "mc_rescue"
+  ],
+  [
+   "Ga-PentixaFor",
+   "mc_rescue"
+  ],
+  [
+   "Gallium Ga 68 boclatixafortide",
+   "mc_rescue"
+  ],
+  [
+   "Gallium Ga 68 pentixafor",
+   "mc_rescue"
+  ],
+  [
+   "Pentixafor",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "Stage 1/2",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Boclatixafortide",
+   "68Ga-Pentixafor",
+   "CPCR4-2",
+   "Ga-PentixaFor",
+   "Gallium Ga 68 boclatixafortide",
+   "Gallium Ga 68 pentixafor",
+   "Pentixafor"
+  ],
+  "n_raw": 40,
+  "n_kept": 33,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT06246357",
+      "phase": "PHASE2",
+      "status": "RECRUITING",
+      "start": "2024-09-23"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT06125028",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2024-05-20"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 2/3",
+    "n_trials": 7,
+    "top": [
+     {
+      "nct": "NCT04859959",
+      "phase": "PHASE2|PHASE3",
+      "status": "UNKNOWN",
+      "start": "2018-07-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 28
+}

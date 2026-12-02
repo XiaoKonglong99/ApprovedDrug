@@ -1,0 +1,77 @@
+{
+ "name": "Rifalazil",
+ "chembl": "CHEMBL236297",
+ "dc": [],
+ "preferred": "RIFALAZIL",
+ "aliases": [
+  [
+   "Rifalazil",
+   "table_name"
+  ],
+  [
+   "KRM-1648",
+   "chembl"
+  ],
+  [
+   "Rifalazilo",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "Stage 3"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Rifalazil",
+   "KRM-1648",
+   "Rifalazilo"
+  ],
+  "n_raw": 3,
+  "n_kept": 3,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT00251849",
+      "phase": "PHASE3",
+      "status": "UNKNOWN",
+      "start": "2005-11"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT00251849",
+      "phase": "PHASE3",
+      "status": "UNKNOWN",
+      "start": "2005-11"
+     }
+    ]
+   }
+  }
+ },
+ "row": 206
+}

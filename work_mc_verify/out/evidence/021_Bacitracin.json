@@ -1,0 +1,595 @@
+{
+ "name": "Bacitracin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "281",
+   "name": "bacitracin",
+   "fda_date": "1948-07-29",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "bacitracin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Bacitracin",
+   "table_name"
+  ],
+  [
+   "Albac 50",
+   "mc_rescue"
+  ],
+  [
+   "BACITRACIN ZINC",
+   "mc_rescue"
+  ],
+  [
+   "Baci-rx",
+   "mc_rescue"
+  ],
+  [
+   "Bacifarmin",
+   "mc_rescue"
+  ],
+  [
+   "Baciferm 50",
+   "mc_rescue"
+  ],
+  [
+   "Baciguent",
+   "mc_rescue"
+  ],
+  [
+   "Baciim",
+   "mc_rescue"
+  ],
+  [
+   "Bacilliquin",
+   "mc_rescue"
+  ],
+  [
+   "Bacitracin component of lanabiotic",
+   "mc_rescue"
+  ],
+  [
+   "Bacitracin component of mycitracin",
+   "mc_rescue"
+  ],
+  [
+   "Bacitracin zinc component of cortisporin",
+   "mc_rescue"
+  ],
+  [
+   "Bacitracin zinc component of lanabiotic",
+   "mc_rescue"
+  ],
+  [
+   "Bacitracin zinc component of neo-polycin",
+   "mc_rescue"
+  ],
+  [
+   "Bacitracin zinc component of ocumycin",
+   "mc_rescue"
+  ],
+  [
+   "Bacitracin zinc component of polysporin",
+   "mc_rescue"
+  ],
+  [
+   "Bacitracin, sterile",
+   "mc_rescue"
+  ],
+  [
+   "Bacitracina",
+   "mc_rescue"
+  ],
+  [
+   "Bacitracine",
+   "mc_rescue"
+  ],
+  [
+   "Bacitracins zinc complex",
+   "mc_rescue"
+  ],
+  [
+   "Bacitracinum",
+   "mc_rescue"
+  ],
+  [
+   "Bacitracinum zincum",
+   "mc_rescue"
+  ],
+  [
+   "E700",
+   "mc_rescue"
+  ],
+  [
+   "Fortracin",
+   "mc_rescue"
+  ],
+  [
+   "NSC-755905",
+   "mc_rescue"
+  ],
+  [
+   "Noptracin",
+   "mc_rescue"
+  ],
+  [
+   "Parentracin",
+   "mc_rescue"
+  ],
+  [
+   "Penitracin",
+   "mc_rescue"
+  ],
+  [
+   "Topitracin",
+   "mc_rescue"
+  ],
+  [
+   "Tropitracin",
+   "mc_rescue"
+  ],
+  [
+   "Ziba-rx",
+   "mc_rescue"
+  ],
+  [
+   "Zinc bacitracin",
+   "mc_rescue"
+  ],
+  [
+   "Zutracin",
+   "mc_rescue"
+  ],
+  [
+   "bacitracin methylene disalicylate",
+   "drugcentral"
+  ],
+  [
+   "bacillichin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1948",
+  "EMA": "NA",
+  "EU_National": "1956",
+  "NMPA": "2008",
+  "PMDA": "NA",
+  "ANVISA": "Approved"
+ },
+ "fda": [
+  {
+   "appl": "ANDA061048",
+   "brand": "MYCITRACIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN",
+   "matched": "bacitracin"
+  },
+  {
+   "appl": "ANDA062453",
+   "brand": "BACITRACIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN",
+   "matched": "bacitracin"
+  },
+  {
+   "appl": "ANDA061212",
+   "brand": "BACITRACIN",
+   "ap": "19711109",
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN",
+   "matched": "bacitracin"
+  },
+  {
+   "appl": "NDA050598",
+   "brand": "LANABIOTIC",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN",
+   "matched": "bacitracin"
+  },
+  {
+   "appl": "ANDA062456",
+   "brand": "BACITRACIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN",
+   "matched": "bacitracin"
+  },
+  {
+   "appl": "ANDA061580",
+   "brand": "BACI-RX",
+   "ap": "19720106",
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN",
+   "matched": "bacitracin"
+  },
+  {
+   "appl": "ANDA062696",
+   "brand": "BACITRACIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN",
+   "matched": "bacitracin"
+  },
+  {
+   "appl": "ANDA062799",
+   "brand": "BACITRACIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN",
+   "matched": "bacitracin"
+  },
+  {
+   "appl": "ANDA062857",
+   "brand": "BACITRACIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN",
+   "matched": "bacitracin"
+  },
+  {
+   "appl": "ANDA060687",
+   "brand": "BACITRACIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN",
+   "matched": "bacitracin"
+  },
+  {
+   "appl": "ANDA060734",
+   "brand": "BACIGUENT",
+   "ap": "19480908",
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN",
+   "matched": "bacitracin"
+  },
+  {
+   "appl": "ANDA061699",
+   "brand": "BACITRACIN",
+   "ap": "19721221",
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN",
+   "matched": "bacitracin"
+  },
+  {
+   "appl": "ANDA062158",
+   "brand": "BACITRACIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN",
+   "matched": "bacitracin"
+  },
+  {
+   "appl": "ANDA060731",
+   "brand": "BACITRACIN-NEOMYCIN-POLYMYXIN W/ HYDROCORTISONE ACETATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN",
+   "matched": "bacitracin"
+  },
+  {
+   "appl": "NDA050416",
+   "brand": "CORTISPORIN",
+   "ap": "19710510",
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA062381",
+   "brand": "NEOMYCIN & POLYMYXIN B SULFATES & BACITRACIN ZINC & HYDROCORTISONE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA064064",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND BACITRACIN ZINC",
+   "ap": "19951030",
+   "status": "Prescription",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA062386",
+   "brand": "BACITRACIN ZINC-NEOMYCIN SULFATE-POLYMYXIN B SULFATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA065088",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND BACITRACIN ZINC",
+   "ap": "20040206",
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA065213",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES, BACITRACIN ZINC AND HYDROCORTISONE",
+   "ap": "20120725",
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "NDA050417",
+   "brand": "LUMI-SPORYN",
+   "ap": "19710510",
+   "status": "Prescription",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA060764",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES AND BACITRACIN ZINC",
+   "ap": "19810122",
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA064028",
+   "brand": "BACITRACIN ZINC AND POLYMYXIN B SULFATE",
+   "ap": "19950130",
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA062167",
+   "brand": "BACITRACIN-NEOMYCIN-POLYMYXIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA062499",
+   "brand": "LANABIOTIC",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA062389",
+   "brand": "ZINC BACITRACIN,NEOMYCIN SULFATE,POLYMYXIN B SULFATE & HYDROCORTISONE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA064046",
+   "brand": "BACITRACIN ZINC AND POLYMYXIN B SULFATE",
+   "ap": "19950126",
+   "status": "Prescription",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA064068",
+   "brand": "NEOMYCIN AND POLYMYXIN B SULFATES, BACITRACIN ZINC AND HYDROCORTISONE",
+   "ap": "19951030",
+   "status": "Prescription",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "NDA050167",
+   "brand": "POLYSPORIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA061229",
+   "brand": "POLYSPORIN",
+   "ap": "19740416",
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA062166",
+   "brand": "BACITRACIN-NEOMYCIN-POLYMYXIN W/ HYDROCORTISONE ACETATE",
+   "ap": "19810414",
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA061737",
+   "brand": "ZIBA-RX",
+   "ap": "19730426",
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA062833",
+   "brand": "BACITRACIN ZINC-NEOMYCIN SULFATE-POLYMYXIN B SULFATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "NDA050168",
+   "brand": "CORTISPORIN",
+   "ap": "19570326",
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA060647",
+   "brand": "NEO-POLYCIN",
+   "ap": "19540419",
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA062430",
+   "brand": "OCUMYCIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA062849",
+   "brand": "BACITRACIN ZINC-POLYMYXIN B SULFATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  },
+  {
+   "appl": "ANDA065022",
+   "brand": "BACITRACIN ZINC AND POLYMYXIN B SULFATE",
+   "ap": "20020227",
+   "status": "Discontinued",
+   "ingredient": "BACITRACIN ZINC",
+   "matched": "bacitracin zinc"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "64835493",
+   "name": "TRUE TEST 36, patch pour test épicutané",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "23/04/2020",
+   "matched": "bacitracine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "25490",
+   "name": "DERMO-HUBBER 10 MG/G + 3,5 MG/G + 600 UI/G POMADA",
+   "aut": "1956-03-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "bacitracina"
+  },
+  {
+   "nreg": "39071",
+   "name": "PHONAL COMPRIMIDOS PARA CHUPAR",
+   "aut": "1963-04-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "bacitracina"
+  },
+  {
+   "nreg": "45656",
+   "name": "POMADA ANTIBIOTICA LIADE",
+   "aut": "1968-03-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "bacitracina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H20084397",
+   "zh": "杆菌肽",
+   "en": "Bacitracin",
+   "date": "2018-05-02",
+   "maker": "华北制药华胜有限公司",
+   "type": "domestic",
+   "matched": "bacitracin"
+  }
+ ],
+ "nmpa_n": 1,
+ "nmpa_zh": [
+  "杆菌肽"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Bacitracin",
+   "Albac 50",
+   "BACITRACIN ZINC",
+   "Baci-rx",
+   "Bacifarmin",
+   "Baciferm 50",
+   "Baciguent",
+   "Baciim",
+   "Bacilliquin",
+   "Bacitracin component of lanabiotic",
+   "Bacitracin component of mycitracin",
+   "Bacitracin zinc component of cortisporin",
+   "Bacitracin zinc component of lanabiotic",
+   "Bacitracin zinc component of neo-polycin",
+   "Bacitracin zinc component of ocumycin",
+   "Bacitracin zinc component of polysporin",
+   "Bacitracina",
+   "Bacitracine",
+   "Bacitracins zinc complex",
+   "Bacitracinum",
+   "Bacitracinum zincum",
+   "E700",
+   "Fortracin",
+   "NSC-755905",
+   "Noptracin"
+  ],
+  "n_raw": 55,
+  "n_kept": 31,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 15,
+    "top": [
+     {
+      "nct": "NCT00695578",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2006-10"
+     },
+     {
+      "nct": "NCT01668030",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2012-02"
+     },
+     {
+      "nct": "NCT02106962",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-04"
+     },
+     {
+      "nct": "NCT03199911",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-10-02"
+     }
+    ]
+   }
+  }
+ },
+ "row": 21
+}

@@ -1,0 +1,92 @@
+{
+ "name": "Certepetide",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Certepetide",
+   "table_name"
+  ],
+  [
+   "CEND 1",
+   "mc_rescue"
+  ],
+  [
+   "Certepetida",
+   "mc_rescue"
+  ],
+  [
+   "LSTA-1",
+   "mc_rescue"
+  ],
+  [
+   "LSTA1",
+   "mc_rescue"
+  ],
+  [
+   "iRGD",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Stage 2",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Certepetide",
+   "CEND 1",
+   "Certepetida",
+   "LSTA-1",
+   "LSTA1",
+   "iRGD"
+  ],
+  "n_raw": 10,
+  "n_kept": 9,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT05712356",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2023-05-13"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT06261359",
+      "phase": "PHASE2",
+      "status": "UNKNOWN",
+      "start": "2024-03-19"
+     }
+    ]
+   }
+  }
+ },
+ "row": 43
+}

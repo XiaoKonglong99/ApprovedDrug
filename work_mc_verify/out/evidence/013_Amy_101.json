@@ -1,0 +1,65 @@
+{
+ "name": "Amy-101",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Amy-101",
+   "table_name"
+  ],
+  [
+   "Compstatin 40",
+   "mc_rescue"
+  ],
+  [
+   "Compstatin analog peptide cp40",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1/2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Amy-101",
+   "Compstatin 40",
+   "Compstatin analog peptide cp40"
+  ],
+  "n_raw": 3,
+  "n_kept": 3,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1/2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT03694444",
+      "phase": "PHASE1|PHASE2",
+      "status": "COMPLETED",
+      "start": "2019-07-22"
+     }
+    ]
+   }
+  }
+ },
+ "row": 13
+}

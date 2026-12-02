@@ -1,0 +1,18 @@
+{
+ "row": 226,
+ "name": "Satoreotide Trizoxetan",
+ "cells": {
+  "FDA": {
+   "value": "Stage 2",
+   "source": "CT.gov NCT03220217 (Ph2, completed; sites US, DK, AT; 68Ga-OPS202 = satoreotide trizoxetan dose-finding PET); https://clinicaltrials.gov/study/NCT03220217",
+   "note": "Stage 1/2 -> Stage 2: confirmed US site"
+  },
+  "NMPA": {
+   "value": "Stage 2",
+   "source": "CT.gov NCT04491851 (Ph2, China, status unknown; arm 68Ga-NODAGA-LM3 vs 68Ga-NODAGA-JR11 PET/CT); https://clinicaltrials.gov/study/NCT04491851",
+   "note": "Stage 0/1 -> Stage 2: 68Ga-NODAGA-JR11 is Ga-68 satoreotide trizoxetan (trizoxetan = NODAGA, satoreotide = JR11); investigator-initiated Phase 2 in China"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

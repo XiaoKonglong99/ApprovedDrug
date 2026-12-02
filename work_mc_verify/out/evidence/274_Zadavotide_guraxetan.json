@@ -1,0 +1,210 @@
+{
+ "name": "Zadavotide guraxetan",
+ "chembl": "CHEMBL5314936",
+ "dc": [],
+ "preferred": "LUTETIUM LU 177 ZADAVOTIDE GURAXETAN",
+ "aliases": [
+  [
+   "Zadavotide guraxetan",
+   "table_name"
+  ],
+  [
+   "177 Lu-PSMA-I&T",
+   "mc_rescue"
+  ],
+  [
+   "177Lu-PNT2002",
+   "mc_rescue"
+  ],
+  [
+   "177Lu-PSMA-I&T",
+   "mc_rescue"
+  ],
+  [
+   "177Lu-labeled PNT2002",
+   "mc_rescue"
+  ],
+  [
+   "64Cu-PSMA-I&T",
+   "mc_rescue"
+  ],
+  [
+   "Ac225-PSMA I&T",
+   "mc_rescue"
+  ],
+  [
+   "Lutetium Lu 177 zadavotide guraxetan",
+   "mc_rescue"
+  ],
+  [
+   "Lutetium-177 PSMA-I&T",
+   "mc_rescue"
+  ],
+  [
+   "PNT-2002",
+   "mc_rescue"
+  ],
+  [
+   "PNT2002",
+   "mc_rescue"
+  ],
+  [
+   "PSMA I&T",
+   "mc_rescue"
+  ],
+  [
+   "[Lu-177]-PNT2002",
+   "mc_rescue"
+  ],
+  [
+   "[Lu-177]-PNT2002 Injection",
+   "mc_rescue"
+  ],
+  [
+   "[Lu-177]-PSMA-I&T",
+   "mc_rescue"
+  ],
+  [
+   "Pnt2002 lu-177",
+   "chembl"
+  ],
+  [
+   "Zadavotide guraxetan lutetium lu-177",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "Stage 2",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Zadavotide guraxetan",
+   "177 Lu-PSMA-I&T",
+   "177Lu-PNT2002",
+   "177Lu-PSMA-I&T",
+   "177Lu-labeled PNT2002",
+   "64Cu-PSMA-I&T",
+   "Ac225-PSMA I&T",
+   "Lutetium Lu 177 zadavotide guraxetan",
+   "Lutetium-177 PSMA-I&T",
+   "PNT-2002",
+   "PNT2002",
+   "PSMA I&T",
+   "Pnt2002 lu-177",
+   "Zadavotide guraxetan lutetium lu-177"
+  ],
+  "n_raw": 40,
+  "n_kept": 34,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 11,
+    "top": [
+     {
+      "nct": "NCT04647526",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2021-02-25"
+     },
+     {
+      "nct": "NCT05204927",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2022-02-14"
+     },
+     {
+      "nct": "NCT06235099",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2024-04-01"
+     },
+     {
+      "nct": "NCT06235151",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2024-04-01"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 11,
+    "top": [
+     {
+      "nct": "NCT04647526",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2021-02-25"
+     },
+     {
+      "nct": "NCT05204927",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2022-02-14"
+     },
+     {
+      "nct": "NCT07611110",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2026-05-04"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT07611110",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2026-05-04"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT07611110",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2026-05-04"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT07611110",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2026-05-04"
+     }
+    ]
+   }
+  }
+ },
+ "row": 274
+}

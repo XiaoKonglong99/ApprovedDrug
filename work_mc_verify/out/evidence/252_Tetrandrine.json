@@ -1,0 +1,174 @@
+{
+ "name": "Tetrandrine",
+ "chembl": "CHEMBL504757",
+ "dc": [],
+ "preferred": "ISOTETRANDRINE",
+ "aliases": [
+  [
+   "Tetrandrine",
+   "table_name"
+  ],
+  [
+   "ISOTETRANDRINE",
+   "chembl"
+  ],
+  [
+   "1-isotetrandrine",
+   "chembl"
+  ],
+  [
+   "Isosinomenin a",
+   "chembl"
+  ],
+  [
+   "Isosinomenine a",
+   "chembl"
+  ],
+  [
+   "NSC-97338",
+   "chembl"
+  ],
+  [
+   "O,o'-dimethylobamegine",
+   "chembl"
+  ],
+  [
+   "O,o'-dimethylstepholine",
+   "chembl"
+  ],
+  [
+   "O-methylberbamine",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Approved",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H20063332",
+   "zh": "汉防己甲素片",
+   "en": "Tetrandrine Tablets",
+   "date": "2015-09-30",
+   "maker": "广西大海阳光药业有限公司",
+   "type": "domestic",
+   "matched": "tetrandrine"
+  },
+  {
+   "no": "国药准字H20053840",
+   "zh": "汉防己甲素注射液",
+   "en": "Tetrandrine Hydrochloride Injection",
+   "date": "2015-11-26",
+   "maker": "江西银涛药业有限公司",
+   "type": "domestic",
+   "matched": "tetrandrine"
+  },
+  {
+   "no": "国药准字H20066189",
+   "zh": "汉防己甲素",
+   "en": "Tetrandrine",
+   "date": "2016-07-29",
+   "maker": "通辽市华邦药业有限公司",
+   "type": "domestic",
+   "matched": "tetrandrine"
+  },
+  {
+   "no": "国药准字H33022628",
+   "zh": "汉防己甲素",
+   "en": "Tetrandrine",
+   "date": "2019-05-22",
+   "maker": "浙江金华康恩贝生物制药有限公司",
+   "type": "domestic",
+   "matched": "tetrandrine"
+  },
+  {
+   "no": "国药准字H33022163",
+   "zh": "汉防己甲素片",
+   "en": "Tetrandrine Tablets",
+   "date": "2019-12-16",
+   "maker": "浙江华润三九众益制药有限公司",
+   "type": "domestic",
+   "matched": "tetrandrine"
+  },
+  {
+   "no": "国药准字H33022075",
+   "zh": "汉防己甲素片",
+   "en": "Tetrandrine Tablets",
+   "date": "2020-06-03",
+   "maker": "浙江金华康恩贝生物制药有限公司",
+   "type": "domestic",
+   "matched": "tetrandrine"
+  },
+  {
+   "no": "国药准字H20066570",
+   "zh": "汉防己甲素注射液",
+   "en": "Tetrandrine Injection",
+   "date": "2020-07-15",
+   "maker": "海南制药厂有限公司制药二厂",
+   "type": "domestic",
+   "matched": "tetrandrine"
+  },
+  {
+   "no": "国药准字H36022392",
+   "zh": "汉防己甲素",
+   "en": "Tetrandrine",
+   "date": "2020-07-24",
+   "maker": "石药集团江西金芙蓉药业股份有限公司",
+   "type": "domestic",
+   "matched": "tetrandrine"
+  }
+ ],
+ "nmpa_n": 8,
+ "nmpa_zh": [
+  "汉防己甲素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Tetrandrine",
+   "ISOTETRANDRINE",
+   "1-isotetrandrine",
+   "Isosinomenin a",
+   "Isosinomenine a",
+   "NSC-97338",
+   "O-methylberbamine"
+  ],
+  "n_raw": 4,
+  "n_kept": 4,
+  "regions": {
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT07319598",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2023-11-02"
+     },
+     {
+      "nct": "NCT04308317",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2020-03-05"
+     }
+    ]
+   }
+  }
+ },
+ "row": 252
+}

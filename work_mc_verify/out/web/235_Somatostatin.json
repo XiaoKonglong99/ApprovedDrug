@@ -1,0 +1,23 @@
+{
+ "row": 235,
+ "name": "Somatostatin",
+ "cells": {
+  "FDA": {
+   "value": "Stage 2",
+   "source": "CT.gov NCT00786825 (Ph2, US, completed; somatostatin infusion); only higher US records are NCT03998709 / NCT03998293 (Ph4, withdrawn, never enrolled); https://clinicaltrials.gov/study/NCT00786825",
+   "note": "Stage 2/3 -> Stage 2: proposed Stage 4 rejected, NCT04081701 tests 68Ga-DOTATATE, not somatostatin; no US Ph2/3 trial of native somatostatin found"
+  },
+  "EMA": {
+   "value": "Stage 3",
+   "source": "CT.gov NCT02799212 (Ph3, France, somatostatin infusion after hepatectomy, completed), NCT01060826 (Ph3, Spain, somatostatin for post-ERCP pancreatitis); https://clinicaltrials.gov/study/NCT02799212",
+   "note": "kept Stage 3: proposed Stage 4 rejected, NCT00595140 / NCT01618513 / NCT05701241 test somatostatin analogues (octreotide, lanreotide), not somatostatin; no EPAR"
+  },
+  "ANVISA": {
+   "value": "1988",
+   "source": "ANVISA open data: registro 111240181 STILAMIN (somatostatina), Serono, Novo, DATA_FINALIZACAO_PROCESSO 09/03/1988, Inativo; later 100890382 STILAMIN (Merck) 2015",
+   "note": "confirmed 1988"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

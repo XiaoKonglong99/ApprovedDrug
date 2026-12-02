@@ -1,0 +1,251 @@
+{
+ "name": "Pimecrolimus",
+ "chembl": "CHEMBL1200686",
+ "dc": [
+  {
+   "id": "2168",
+   "name": "pimecrolimus",
+   "fda_date": "2001-12-13",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "pimecrolimus"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Pimecrolimus",
+   "table_name"
+  ],
+  [
+   "Elidel",
+   "chembl"
+  ],
+  [
+   "SDZ ASM 981",
+   "chembl"
+  ],
+  [
+   "picrolimus",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2001",
+  "EMA": "Stage 4",
+  "EU_National": "2002",
+  "NMPA": "2017",
+  "PMDA": "Stage 3",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA021302",
+   "brand": "ELIDEL",
+   "ap": "20011213",
+   "status": "Prescription",
+   "ingredient": "PIMECROLIMUS",
+   "matched": "pimecrolimus"
+  },
+  {
+   "appl": "ANDA209345",
+   "brand": "PIMECROLIMUS",
+   "ap": "20181227",
+   "status": "Prescription",
+   "ingredient": "PIMECROLIMUS",
+   "matched": "pimecrolimus"
+  },
+  {
+   "appl": "ANDA211769",
+   "brand": "PIMECROLIMUS",
+   "ap": "20190829",
+   "status": "Prescription",
+   "ingredient": "PIMECROLIMUS",
+   "matched": "pimecrolimus"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Pimecrolimus",
+   "EU_National": "2002",
+   "FR_year": "",
+   "ES_year": "2002",
+   "A57_countries": "Austria; Belgium; Bulgaria; Croatia; Cyprus; Czech Republic; Denmark; Estonia; Finland; Germany; Greece; Hungary; Iceland; Italy; Latvia; Lithuania; Luxembourg; Malta; Netherlands; Norway; Poland; Portugal; Romania; Slovakia; Slovenia; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [],
+ "es": [
+  {
+   "nreg": "65029",
+   "name": "ELIDEL 10 mg/g CREMA",
+   "aut": "2002-10-09",
+   "ema": false,
+   "comerc": true,
+   "matched": "pimecrolimus"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "H20170003",
+   "zh": "吡美莫司乳膏",
+   "en": "Pimecrolimus Cream",
+   "brand": "Elidel",
+   "date": "2017-01-16",
+   "maker": "MEDA Pharma GmbH & Co. KG",
+   "country": "德国",
+   "type": "imported",
+   "form": "乳膏剂",
+   "matched": "pimecrolimus"
+  },
+  {
+   "no": "H20170004",
+   "zh": "吡美莫司乳膏",
+   "en": "Pimecrolimus Cream",
+   "brand": "Elidel",
+   "date": "2017-01-16",
+   "maker": "MEDA Pharma GmbH & Co. KG",
+   "country": "德国",
+   "type": "imported",
+   "form": "乳膏剂",
+   "matched": "pimecrolimus"
+  }
+ ],
+ "nmpa_n": 2,
+ "nmpa_zh": [
+  "吡美莫司"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Pimecrolimus",
+   "Elidel",
+   "SDZ ASM 981",
+   "picrolimus"
+  ],
+  "n_raw": 75,
+  "n_kept": 73,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 24,
+    "top": [
+     {
+      "nct": "NCT00666302",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2002-10"
+     },
+     {
+      "nct": "NCT00667160",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2002-12"
+     },
+     {
+      "nct": "NCT00666159",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2002-12"
+     },
+     {
+      "nct": "NCT00117377",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-04"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 18,
+    "top": [
+     {
+      "nct": "NCT00925730",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-03"
+     },
+     {
+      "nct": "NCT00510003",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-12"
+     },
+     {
+      "nct": "NCT00180141",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2005-04"
+     },
+     {
+      "nct": "NCT00367393",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2006-03"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT06241118",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2024-02-29"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT00231998",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2004-05"
+     },
+     {
+      "nct": "NCT00232011",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2004-05"
+     },
+     {
+      "nct": "NCT06241118",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2024-02-29"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT06241118",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2024-02-29"
+     },
+     {
+      "nct": "NCT00322543",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2006-05"
+     }
+    ]
+   }
+  }
+ },
+ "row": 187
+}

@@ -1,0 +1,485 @@
+{
+ "name": "Gadobutrol",
+ "chembl": "CHEMBL2218860",
+ "dc": [
+  {
+   "id": "4179",
+   "name": "gadobutrol",
+   "fda_date": "2011-03-14",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "gadobutrol"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Gadobutrol",
+   "table_name"
+  ],
+  [
+   "BAY86-4875",
+   "chembl"
+  ],
+  [
+   "Gadavist",
+   "chembl"
+  ],
+  [
+   "Gadograf",
+   "chembl"
+  ],
+  [
+   "Gadovist",
+   "chembl"
+  ],
+  [
+   "Protovist",
+   "chembl"
+  ],
+  [
+   "ZK 135079",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "2011",
+  "EMA": "Stage 4",
+  "EU_National": "Stage 4",
+  "NMPA": "2014",
+  "PMDA": "Stage 3",
+  "ANVISA": "2010"
+ },
+ "fda": [
+  {
+   "appl": "ANDA215957",
+   "brand": "PIXXOSCAN",
+   "ap": "20260629",
+   "status": "Prescription",
+   "ingredient": "GADOBUTROL",
+   "matched": "gadobutrol"
+  },
+  {
+   "appl": "ANDA219146",
+   "brand": "GADOBUTROL",
+   "ap": "20260608",
+   "status": "Prescription",
+   "ingredient": "GADOBUTROL",
+   "matched": "gadobutrol"
+  },
+  {
+   "appl": "ANDA219287",
+   "brand": "GADOBUTROL",
+   "ap": "20260611",
+   "status": "Prescription",
+   "ingredient": "GADOBUTROL",
+   "matched": "gadobutrol"
+  },
+  {
+   "appl": "ANDA215061",
+   "brand": "GADOBUTROL",
+   "ap": "20221117",
+   "status": "Prescription",
+   "ingredient": "GADOBUTROL",
+   "matched": "gadobutrol"
+  },
+  {
+   "appl": "NDA201277",
+   "brand": "GADAVIST",
+   "ap": "20110314",
+   "status": "Prescription",
+   "ingredient": "GADOBUTROL",
+   "matched": "gadobutrol"
+  },
+  {
+   "appl": "ANDA216081",
+   "brand": "GADOBUTROL",
+   "ap": "20230908",
+   "status": "Discontinued",
+   "ingredient": "GADOBUTROL",
+   "matched": "gadobutrol"
+  },
+  {
+   "appl": "ANDA216081",
+   "brand": "GADOBUTROL",
+   "ap": "20230908",
+   "status": "Prescription",
+   "ingredient": "GADOBUTROL",
+   "matched": "gadobutrol"
+  },
+  {
+   "appl": "ANDA217480",
+   "brand": "GADOBUTROL",
+   "ap": "20230315",
+   "status": "Prescription",
+   "ingredient": "GADOBUTROL",
+   "matched": "gadobutrol"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "62143724",
+   "name": "GADOVISTAUTO 1,0 mmol/mL, solution injectable en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "25/10/2018",
+   "matched": "gadobutrol"
+  },
+  {
+   "cis": "62409751",
+   "name": "GADOVIST 1,0 mmol/mL, solution injectable en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "12/02/2003",
+   "matched": "gadobutrol"
+  },
+  {
+   "cis": "64755150",
+   "name": "GADOVIST 1,0 mmol/mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "27/11/2000",
+   "matched": "gadobutrol"
+  },
+  {
+   "cis": "67259654",
+   "name": "GADOVISTMANUEL 1,0 mmol/mL, solution injectable en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "25/10/2018",
+   "matched": "gadobutrol"
+  },
+  {
+   "cis": "68968929",
+   "name": "PIXCYCLIC 1,0 mmol/mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "14/04/2023",
+   "matched": "gadobutrol"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "63898",
+   "name": "GADOVIST 1 mmol/ml SOLUCION INYECTABLE EN JERINGA PRECARGADA/ CARTUCHO PRECARGADO",
+   "aut": "2001-05-29",
+   "ema": false,
+   "comerc": true,
+   "matched": "gadobutrol"
+  },
+  {
+   "nreg": "63535",
+   "name": "GADOVIST 1 mmol/ml SOLUCION INYECTABLE EN VIAL",
+   "aut": "2001-01-16",
+   "ema": false,
+   "comerc": true,
+   "matched": "gadobutrol"
+  },
+  {
+   "nreg": "90747",
+   "name": "GADOBUTROL FARMAK 1 MMOL/ML SOLUCION INYECTABLE EFG",
+   "aut": "2026-02-23",
+   "ema": false,
+   "comerc": true,
+   "matched": "gadobutrol"
+  },
+  {
+   "nreg": "90748",
+   "name": "GADOBUTROL FARMAK 1 MMOL/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG",
+   "aut": "2026-02-23",
+   "ema": false,
+   "comerc": false,
+   "matched": "gadobutrol"
+  },
+  {
+   "nreg": "84575",
+   "name": "GADOGRAF 1,0 MMOL/ML SOLUCION INYECTABLE",
+   "aut": "2019-10-22",
+   "ema": false,
+   "comerc": false,
+   "matched": "gadobutrol"
+  },
+  {
+   "nreg": "84574",
+   "name": "GADOGRAF 1,0 MMOL/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA",
+   "aut": "2019-10-22",
+   "ema": false,
+   "comerc": false,
+   "matched": "gadobutrol"
+  },
+  {
+   "nreg": "89013",
+   "name": "PIXXOSCAN 1,0 MMOL/ML SOLUCION INYECTABLE EFG",
+   "aut": "2023-08-11",
+   "ema": false,
+   "comerc": true,
+   "matched": "gadobutrol"
+  },
+  {
+   "nreg": "89012",
+   "name": "PIXXOSCAN 1,0 MMOL/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG",
+   "aut": "2023-08-11",
+   "ema": false,
+   "comerc": true,
+   "matched": "gadobutrol"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "H20140516",
+   "zh": "钆布醇注射液",
+   "en": "Gadobutrol Injection",
+   "brand": "Gadovist",
+   "date": "2018-10-19",
+   "maker": "Bayer Vital GmbH",
+   "country": "德国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadobutrol"
+  },
+  {
+   "no": "H20140515",
+   "zh": "钆布醇注射液",
+   "en": "Gadobutrol Injection",
+   "brand": "Gadovist",
+   "date": "2018-10-19",
+   "maker": "Bayer Vital GmbH",
+   "country": "德国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadobutrol"
+  },
+  {
+   "no": "H20140514",
+   "zh": "钆布醇注射液",
+   "en": "Gadobutrol Injection",
+   "brand": "Gadovist",
+   "date": "2018-10-19",
+   "maker": "Bayer Vital GmbH",
+   "country": "德国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadobutrol"
+  },
+  {
+   "no": "H20140513",
+   "zh": "钆布醇注射液",
+   "en": "Gadobutrol Injection",
+   "brand": "Gadovist",
+   "date": "2018-10-19",
+   "maker": "Bayer Vital GmbH",
+   "country": "德国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadobutrol"
+  }
+ ],
+ "nmpa_n": 4,
+ "nmpa_zh": [
+  "钆布醇"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D07420",
+   "name": "Gadobutrol (JAN/USAN/INN)",
+   "matched": "gadobutrol"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "170560051",
+   "name": "GADOVIST",
+   "date": "17/02/2010",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "18459628000115 - BAYER S.A.",
+   "ingredient": "gadobutrol"
+  },
+  {
+   "reg": "170560051",
+   "name": "GADOVIST",
+   "date": "17/02/2010",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "18459628000115 - BAYER S.A.",
+   "ingredient": "gadobutrol"
+  },
+  {
+   "reg": "170560051",
+   "name": "GADOVIST",
+   "date": "17/02/2010",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "18459628000115 - BAYER S.A.",
+   "ingredient": "gadobutrol"
+  },
+  {
+   "reg": "170560051",
+   "name": "GADOVIST",
+   "date": "17/02/2010",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "18459628000115 - BAYER S.A.",
+   "ingredient": "gadobutrol"
+  }
+ ],
+ "anvisa_n": 4,
+ "trials": {
+  "terms": [
+   "Gadobutrol",
+   "BAY86-4875",
+   "Gadavist",
+   "Gadograf",
+   "Gadovist",
+   "Protovist",
+   "ZK 135079"
+  ],
+  "n_raw": 116,
+  "n_kept": 84,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 30,
+    "top": [
+     {
+      "nct": "NCT01613417",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2012-08"
+     },
+     {
+      "nct": "NCT02034708",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-06"
+     },
+     {
+      "nct": "NCT03602339",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2018-11-14"
+     },
+     {
+      "nct": "NCT05215132",
+      "phase": "PHASE4",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2019-12-19"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 22,
+    "top": [
+     {
+      "nct": "NCT00764387",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-03"
+     },
+     {
+      "nct": "NCT00828737",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-12"
+     },
+     {
+      "nct": "NCT00955617",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-07"
+     },
+     {
+      "nct": "NCT01026389",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-10"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 10,
+    "top": [
+     {
+      "nct": "NCT00395460",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2006-09"
+     },
+     {
+      "nct": "NCT00395733",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2006-10"
+     },
+     {
+      "nct": "NCT00623467",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2007-12"
+     },
+     {
+      "nct": "NCT01050829",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2010-01"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 8,
+    "top": [
+     {
+      "nct": "NCT00522951",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2007-08"
+     },
+     {
+      "nct": "NCT00709852",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2008-06"
+     },
+     {
+      "nct": "NCT01050829",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2010-01"
+     },
+     {
+      "nct": "NCT01660841",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2012-09"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT04373564",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2021-03-24"
+     }
+    ]
+   }
+  }
+ },
+ "row": 103
+}

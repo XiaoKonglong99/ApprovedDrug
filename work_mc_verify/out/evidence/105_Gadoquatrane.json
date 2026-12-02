@@ -1,0 +1,159 @@
+{
+ "name": "Gadoquatrane",
+ "chembl": "CHEMBL6068450",
+ "dc": [],
+ "preferred": "GADOQUATRANE",
+ "aliases": [
+  [
+   "Gadoquatrane",
+   "table_name"
+  ],
+  [
+   "BAY 1747846",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "2026",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "Stage 3",
+  "PMDA": "Stage 3",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA219627",
+   "brand": "AMBELVIST",
+   "ap": "20260612",
+   "status": "Prescription",
+   "ingredient": "GADOQUATRANE",
+   "matched": "gadoquatrane"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D12906",
+   "name": "Gadoquatrane hydrate (JAN)",
+   "matched": "gadoquatrane"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Gadoquatrane",
+   "BAY 1747846"
+  ],
+  "n_raw": 7,
+  "n_kept": 6,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT05915728",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-07-24"
+     },
+     {
+      "nct": "NCT05915702",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-07-24"
+     },
+     {
+      "nct": "NCT05915026",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-08-16"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT05915728",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-07-24"
+     },
+     {
+      "nct": "NCT05915702",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-07-24"
+     },
+     {
+      "nct": "NCT05915026",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-08-16"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT05915728",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-07-24"
+     },
+     {
+      "nct": "NCT05915702",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-07-24"
+     },
+     {
+      "nct": "NCT05915026",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-08-16"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT05915728",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-07-24"
+     },
+     {
+      "nct": "NCT05915702",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-07-24"
+     },
+     {
+      "nct": "NCT05915026",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-08-16"
+     }
+    ]
+   }
+  }
+ },
+ "row": 105
+}

@@ -1,0 +1,13 @@
+{
+ "row": 155,
+ "name": "Mitemcinal",
+ "checked": "2026-12-02",
+ "cells": {
+  "FDA": {
+   "value": "Stage 2",
+   "source": "NCT00050882 Ph2 GM-611 (mitemcinal fumarate, Chugai) in diabetic gastroparesis, completed, US sites. https://clinicaltrials.gov/study/NCT00050882",
+   "note": "confirmed (trial under code GM-611)"
+  }
+ },
+ "note": ""
+}

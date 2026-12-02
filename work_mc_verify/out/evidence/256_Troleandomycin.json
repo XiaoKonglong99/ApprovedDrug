@@ -1,0 +1,136 @@
+{
+ "name": "Troleandomycin",
+ "chembl": "CHEMBL564085",
+ "dc": [
+  {
+   "id": "2769",
+   "name": "troleandomycin",
+   "fda_date": "1969-05-27",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "troleandomycin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Troleandomycin",
+   "table_name"
+  ],
+  [
+   "Acetyloleandomycin",
+   "chembl"
+  ],
+  [
+   "NSC-108166",
+   "chembl"
+  ],
+  [
+   "Oleandomycin (as troleandomycin)",
+   "chembl"
+  ],
+  [
+   "Oleandomycin triacetate ester",
+   "chembl"
+  ],
+  [
+   "Triacetyloleandomycin",
+   "chembl"
+  ],
+  [
+   "Troleandomicina",
+   "chembl"
+  ],
+  [
+   "Troleandomycine",
+   "chembl"
+  ],
+  [
+   "evramycin",
+   "drugcentral"
+  ],
+  [
+   "oleomycin",
+   "drugcentral"
+  ],
+  [
+   "evramicina",
+   "drugcentral"
+  ],
+  [
+   "oleandomycin triacetate",
+   "drugcentral"
+  ],
+  [
+   "cyclamycin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1969",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA050336",
+   "brand": "TAO",
+   "ap": "19690527",
+   "status": "Discontinued",
+   "ingredient": "TROLEANDOMYCIN",
+   "matched": "troleandomycin"
+  },
+  {
+   "appl": "NDA050332",
+   "brand": "TAO",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "TROLEANDOMYCIN",
+   "matched": "troleandomycin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Oleandomycin",
+   "EU_National": "Approved",
+   "FR_year": "",
+   "ES_year": "",
+   "A57_countries": "Bulgaria"
+  }
+ ],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Troleandomycin",
+   "Acetyloleandomycin",
+   "NSC-108166",
+   "Oleandomycin triacetate ester",
+   "Triacetyloleandomycin",
+   "Troleandomicina",
+   "Troleandomycine",
+   "evramycin",
+   "oleomycin",
+   "evramicina",
+   "oleandomycin triacetate",
+   "cyclamycin"
+  ],
+  "n_raw": 2,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 256
+}

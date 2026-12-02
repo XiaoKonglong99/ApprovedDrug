@@ -1,0 +1,120 @@
+{
+ "name": "FAPI-46",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "FAPI-46",
+   "table_name"
+  ],
+  [
+   "(68ga)ga-fapi-46",
+   "mc_rescue"
+  ],
+  [
+   "68Ga-FAPI-46",
+   "mc_rescue"
+  ],
+  [
+   "FAPI-46 GA-68",
+   "mc_rescue"
+  ],
+  [
+   "Ga-68 FAPI-46",
+   "mc_rescue"
+  ],
+  [
+   "Gallium Ga 68 FAPI-46",
+   "mc_rescue"
+  ],
+  [
+   "Gallium-68-fapi-46",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "FAPI-46",
+   "68Ga-FAPI-46",
+   "FAPI-46 GA-68",
+   "Ga-68 FAPI-46",
+   "Gallium Ga 68 FAPI-46",
+   "Gallium-68-fapi-46"
+  ],
+  "n_raw": 57,
+  "n_kept": 44,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 10,
+    "top": [
+     {
+      "nct": "NCT05262855",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2022-05-02"
+     },
+     {
+      "nct": "NCT05518903",
+      "phase": "PHASE2",
+      "status": "RECRUITING",
+      "start": "2022-11-15"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 15,
+    "top": [
+     {
+      "nct": "NCT05160051",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2021-12-01"
+     },
+     {
+      "nct": "NCT07629609",
+      "phase": "PHASE2",
+      "status": "RECRUITING",
+      "start": "2024-01-16"
+     },
+     {
+      "nct": "NCT05898854",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2024-02-15"
+     },
+     {
+      "nct": "NCT06175390",
+      "phase": "PHASE2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2024-03-27"
+     }
+    ]
+   }
+  }
+ },
+ "row": 93
+}

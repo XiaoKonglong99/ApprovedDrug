@@ -1,0 +1,13 @@
+{
+ "row": 221,
+ "name": "Romidepsin",
+ "cells": {
+  "EMA": {
+   "value": "Stage 3",
+   "source": "EMA Istodax EMEA/H/C/002122 refused (CHMP negative 19-Jul-2012, confirmed on re-exam 15-Nov-2012, refusal 12-Feb-2013) https://www.ema.europa.eu/en/medicines/human/EPAR/istodax; NCT01796002 Ph3 Ro-CHOP vs CHOP, sites FR/DE/BE/ES/IT/PT",
+   "note": "confirmed: EU MAA was refused, so not approved; highest EU trial stage Ph3 (NCT01796002)"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

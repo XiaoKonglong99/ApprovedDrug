@@ -1,0 +1,213 @@
+{
+ "name": "Gadopiclenol",
+ "chembl": "CHEMBL4297634",
+ "dc": [
+  {
+   "id": "5681",
+   "name": "gadopiclenol",
+   "fda_date": "2022-09-21",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "gadopiclenol"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Gadopiclenol",
+   "table_name"
+  ],
+  [
+   "Elucirem",
+   "chembl"
+  ],
+  [
+   "P-03277",
+   "chembl"
+  ],
+  [
+   "P03277",
+   "chembl"
+  ],
+  [
+   "Vueway",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "2022",
+  "EMA": "2023",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "Stage 3",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA216986",
+   "brand": "ELUCIREM",
+   "ap": "20220921",
+   "status": "Prescription",
+   "ingredient": "GADOPICLENOL",
+   "matched": "gadopiclenol"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Elucirem",
+   "no": "EMEA/H/C/005626",
+   "status": "Authorised",
+   "ec_date": "22/01/2026",
+   "ma_date": "07/12/2023",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elucirem",
+   "opinion": "",
+   "matched": "gadopiclenol"
+  },
+  {
+   "name": "Vueway",
+   "no": "EMEA/H/C/006172",
+   "status": "Authorised",
+   "ec_date": "22/01/2026",
+   "ma_date": "07/12/2023",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vueway",
+   "opinion": "",
+   "matched": "gadopiclenol"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "64960721",
+   "name": "VUEWAY 0,5 mmol/ml, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "07/12/2023",
+   "matched": "gadopiclenol"
+  },
+  {
+   "cis": "69770042",
+   "name": "ELUCIREM 0,5 mmol/mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "07/12/2023",
+   "matched": "gadopiclenol"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "1231772002",
+   "name": "ELUCIREM 0,5 MMOL/ML SOLUCION INYECTABLE",
+   "aut": "2024-02-05",
+   "ema": true,
+   "comerc": true,
+   "matched": "gadopiclenol"
+  },
+  {
+   "nreg": "1231772011",
+   "name": "ELUCIREM 0,5 MMOL/ML SOLUCION INYECTABLE",
+   "aut": "2024-02-05",
+   "ema": true,
+   "comerc": true,
+   "matched": "gadopiclenol"
+  },
+  {
+   "nreg": "1231773001",
+   "name": "VUEWAY 0,5 MMOL/ML SOLUCION INYECTABLE",
+   "aut": "2024-02-23",
+   "ema": true,
+   "comerc": true,
+   "matched": "gadopiclenol"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Gadopiclenol",
+   "Elucirem",
+   "P-03277",
+   "P03277",
+   "Vueway"
+  ],
+  "n_raw": 27,
+  "n_kept": 25,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 10,
+    "top": [
+     {
+      "nct": "NCT06846853",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2025-03-25"
+     },
+     {
+      "nct": "NCT05954559",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2025-08-01"
+     },
+     {
+      "nct": "NCT06226129",
+      "phase": "PHASE4",
+      "status": "SUSPENDED",
+      "start": "2024-02-14"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 11,
+    "top": [
+     {
+      "nct": "NCT03996447",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2019-06-03"
+     },
+     {
+      "nct": "NCT03986138",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2019-08-27"
+     },
+     {
+      "nct": "NCT06057168",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-09-07"
+     },
+     {
+      "nct": "NCT07348640",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2026-07-28"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT06010173",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-07-21"
+     }
+    ]
+   }
+  }
+ },
+ "row": 104
+}

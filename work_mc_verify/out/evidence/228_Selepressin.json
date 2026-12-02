@@ -1,0 +1,87 @@
+{
+ "name": "Selepressin",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Selepressin",
+   "table_name"
+  ],
+  [
+   "FE 202158",
+   "mc_rescue"
+  ],
+  [
+   "FE202158",
+   "mc_rescue"
+  ],
+  [
+   "Selepresina",
+   "mc_rescue"
+  ],
+  [
+   "Selepressine",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2/3",
+  "EMA": "Stage 2/3",
+  "EU_National": "Stage 2/3",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Selepressin",
+   "FE 202158",
+   "FE202158",
+   "Selepresina",
+   "Selepressine"
+  ],
+  "n_raw": 3,
+  "n_kept": 3,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2/3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT02508649",
+      "phase": "PHASE2|PHASE3",
+      "status": "TERMINATED",
+      "start": "2015-07"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2/3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT02508649",
+      "phase": "PHASE2|PHASE3",
+      "status": "TERMINATED",
+      "start": "2015-07"
+     }
+    ]
+   }
+  }
+ },
+ "row": 228
+}

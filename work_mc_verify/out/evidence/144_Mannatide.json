@@ -1,0 +1,571 @@
+{
+ "name": "Mannatide",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Mannatide",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Approved",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H21022747",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Solution",
+   "date": "2015-05-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H21022765",
+   "zh": "甘露聚糖肽片",
+   "en": "Mannatide Tablets",
+   "date": "2015-05-30",
+   "maker": "辽宁鑫善源药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H35021347",
+   "zh": "甘露聚糖肽片",
+   "en": "Mannatide Tablets",
+   "date": "2015-06-09",
+   "maker": "泉州中侨药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003679",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "",
+   "date": "2015-06-10",
+   "maker": "上海益生源药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20003557",
+   "zh": "甘露聚糖肽片",
+   "en": "Mannatide Tablets",
+   "date": "2015-06-23",
+   "maker": "青岛百洋制药有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H21021025",
+   "zh": "甘露聚糖肽注射液",
+   "en": "Mannatide Injection",
+   "date": "2015-07-30",
+   "maker": "沈阳新马药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003495",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Solution",
+   "date": "2015-08-06",
+   "maker": "陕西省科学院制药厂",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003682",
+   "zh": "甘露聚糖肽片",
+   "en": "Mannatide Tablets",
+   "date": "2015-08-10",
+   "maker": "海南制药厂有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H21023382",
+   "zh": "甘露聚糖肽片",
+   "en": "Mannatide Tablets",
+   "date": "2015-08-15",
+   "maker": "辽宁新高制药有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H21022748",
+   "zh": "甘露聚糖肽注射液",
+   "en": "Mannatide Injection",
+   "date": "2015-08-15",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003532",
+   "zh": "甘露聚糖肽注射液",
+   "en": "Mannatide Injection",
+   "date": "2015-08-17",
+   "maker": "江苏苏中药业集团生物制药有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20045964",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Solution",
+   "date": "2015-08-31",
+   "maker": "江西青峰药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H51023757",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Solution",
+   "date": "2015-09-06",
+   "maker": "国药集团川抗制药有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003832",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Solution",
+   "date": "2015-09-06",
+   "maker": "海南制药厂有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003362",
+   "zh": "甘露聚糖肽片",
+   "en": "Mannatide Tablets",
+   "date": "2015-09-11",
+   "maker": "华中药业股份有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20046187",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Solution",
+   "date": "2015-09-21",
+   "maker": "金花企业(集团)股份有限公司西安金花制药厂",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003282",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "MannatideOral Solution",
+   "date": "2015-09-23",
+   "maker": "江苏吴中医药集团有限公司苏州制药厂",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20003924",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Koufuye",
+   "date": "2015-09-28",
+   "maker": "三九集团昆明白马制药有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20045334",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Solution",
+   "date": "2015-09-28",
+   "maker": "西安必康制药集团有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003919",
+   "zh": "甘露聚糖肽注射液",
+   "en": "Mannatide Injection",
+   "date": "2015-09-28",
+   "maker": "三九集团昆明白马制药有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H36022246",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Solution",
+   "date": "2015-10-12",
+   "maker": "华润三九(南昌)药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003590",
+   "zh": "甘露聚糖肽",
+   "en": "Mannatide",
+   "date": "2015-11-16",
+   "maker": "西安亨通光华制药有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003591",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide oral Solution",
+   "date": "2015-11-16",
+   "maker": "西安亨通光华制药有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003633",
+   "zh": "甘露聚糖肽注射液",
+   "en": "Mannatide Injection",
+   "date": "2015-12-24",
+   "maker": "成都利尔药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003796",
+   "zh": "甘露聚糖肽片",
+   "en": "Mannatide Tablets",
+   "date": "2016-03-12",
+   "maker": "江苏吴中医药集团有限公司苏州制药厂",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H22024749",
+   "zh": "甘露聚糖肽注射液",
+   "en": "Mannatide Injection",
+   "date": "2016-05-17",
+   "maker": "吉林省博大伟业制药有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20045810",
+   "zh": "甘露聚糖肽注射液",
+   "en": "Mannatide Injection",
+   "date": "2018-10-05",
+   "maker": "吉林金麦通制药有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20083151",
+   "zh": "甘露聚糖肽胶囊",
+   "en": "Mannatide Capsules",
+   "date": "2019-09-06",
+   "maker": "成都利尔药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003716",
+   "zh": "甘露聚糖肽片",
+   "en": "Mannatide Tablets",
+   "date": "2019-09-12",
+   "maker": "广东宏远集团药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H52020862",
+   "zh": "甘露聚糖肽片",
+   "en": "Mannatide Tablets",
+   "date": "2019-09-26",
+   "maker": "贵州神奇药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003198",
+   "zh": "甘露聚糖肽",
+   "en": "Mannatide",
+   "date": "2019-11-08",
+   "maker": "国药集团川抗制药有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003548",
+   "zh": "甘露聚糖肽片",
+   "en": "Mannatide Tablets",
+   "date": "2019-12-19",
+   "maker": "杭州苏泊尔南洋药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003780",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Solution",
+   "date": "2020-01-19",
+   "maker": "成都利尔药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003316",
+   "zh": "甘露聚糖肽片",
+   "en": "Mannatide Tablets",
+   "date": "2020-01-19",
+   "maker": "成都利尔药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H19990029",
+   "zh": "注射用甘露聚糖肽",
+   "en": "Mannatide for injection",
+   "date": "2020-02-19",
+   "maker": "国药一心制药有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H10970426",
+   "zh": "注射用甘露聚糖肽",
+   "en": "Mannatide for injection",
+   "date": "2020-02-19",
+   "maker": "国药一心制药有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003714",
+   "zh": "甘露聚糖肽",
+   "en": "Mannatide",
+   "date": "2020-02-19",
+   "maker": "国药一心制药有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H19990030",
+   "zh": "注射用甘露聚糖肽",
+   "en": "Mannatide for injection",
+   "date": "2020-02-19",
+   "maker": "国药一心制药有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20046445",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Solution",
+   "date": "2020-03-17",
+   "maker": "吉林省通化振国药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H22025244",
+   "zh": "甘露聚糖肽片",
+   "en": "Mannatide Tablets",
+   "date": "2020-03-19",
+   "maker": "吉林万通药业集团梅河药业股份有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H22025243",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Solution",
+   "date": "2020-03-19",
+   "maker": "吉林万通药业集团梅河药业股份有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003081",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Solution",
+   "date": "2020-04-07",
+   "maker": "国药控股星鲨制药(厦门)有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003309",
+   "zh": "甘露聚糖肽片",
+   "en": "Mannatide Tablets",
+   "date": "2020-04-08",
+   "maker": "通化金汇药业股份有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003306",
+   "zh": "甘露聚糖肽注射液",
+   "en": "Mannatide Injection",
+   "date": "2020-04-10",
+   "maker": "通化中盛药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003217",
+   "zh": "甘露聚糖肽",
+   "en": "Mannatide",
+   "date": "2020-04-15",
+   "maker": "成都利尔药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H22024535",
+   "zh": "甘露聚糖肽片",
+   "en": "Mannatide Tablets",
+   "date": "2020-04-19",
+   "maker": "吉林省福尔泰药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003641",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Solution",
+   "date": "2020-04-24",
+   "maker": "杭州苏泊尔南洋药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H33022174",
+   "zh": "甘露聚糖肽片",
+   "en": "Mannatide Tablets",
+   "date": "2020-05-22",
+   "maker": "浙江瑞邦药业股份有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003813",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Solution",
+   "date": "2020-06-19",
+   "maker": "河南全宇制药股份有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003184",
+   "zh": "甘露聚糖肽",
+   "en": "Mannatide",
+   "date": "2020-06-19",
+   "maker": "河南全宇制药股份有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003304",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Solution",
+   "date": "2020-07-13",
+   "maker": "重庆吉斯瑞制药有限责任公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003315",
+   "zh": "甘露聚糖肽胶囊",
+   "en": "Mannatide Capsules",
+   "date": "2020-07-13",
+   "maker": "成都利尔药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003305",
+   "zh": "甘露聚糖肽注射液",
+   "en": "Mannatide Injection",
+   "date": "2020-08-04",
+   "maker": "重庆药友制药有限责任公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003335",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Solution",
+   "date": "2020-08-13",
+   "maker": "",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20046557",
+   "zh": "甘露聚糖肽口服溶液",
+   "en": "Mannatide Oral Solution",
+   "date": "2020-08-14",
+   "maker": "辅仁药业集团有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003845",
+   "zh": "甘露聚糖肽片",
+   "en": "Mannatide tablets",
+   "date": "2020-08-18",
+   "maker": "北京赛而生物药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  },
+  {
+   "no": "国药准字H20003783",
+   "zh": "甘露聚糖肽注射液",
+   "en": "Mannatide Injection",
+   "date": "2020-08-21",
+   "maker": "江苏朗欧药业有限公司",
+   "type": "domestic",
+   "matched": "mannatide"
+  }
+ ],
+ "nmpa_n": 57,
+ "nmpa_zh": [
+  "甘露聚糖肽"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Mannatide"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "NMPA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT07655661",
+      "phase": "PHASE2",
+      "status": "NOT_YET_RECRUITING",
+      "start": "2026-07-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 144
+}

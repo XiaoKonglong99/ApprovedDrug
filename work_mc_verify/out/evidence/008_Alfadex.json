@@ -1,0 +1,130 @@
+{
+ "name": "Alfadex",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Alfadex",
+   "table_name"
+  ],
+  [
+   ".alpha.-cyclodextrin",
+   "mc_rescue"
+  ],
+  [
+   "Alpha-dextrin",
+   "mc_rescue"
+  ],
+  [
+   "Alpha-schardinger dextrin",
+   "mc_rescue"
+  ],
+  [
+   "Cavamax w 6 food",
+   "mc_rescue"
+  ],
+  [
+   "Cavamax w6",
+   "mc_rescue"
+  ],
+  [
+   "Celdex a 100",
+   "mc_rescue"
+  ],
+  [
+   "Cyclohexaamylose",
+   "mc_rescue"
+  ],
+  [
+   "Cyclomaltohexaose",
+   "mc_rescue"
+  ],
+  [
+   "Dexy pearl .alpha.-100",
+   "mc_rescue"
+  ],
+  [
+   "E-457",
+   "mc_rescue"
+  ],
+  [
+   "Ins no.457",
+   "mc_rescue"
+  ],
+  [
+   "Ins-457",
+   "mc_rescue"
+  ],
+  [
+   "NSC-269470",
+   "mc_rescue"
+  ],
+  [
+   "Oristar acd",
+   "mc_rescue"
+  ],
+  [
+   "Ringdex-a",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Alfadex",
+   ".alpha.-cyclodextrin",
+   "Alpha-dextrin",
+   "Alpha-schardinger dextrin",
+   "Cavamax w 6 food",
+   "Cavamax w6",
+   "Celdex a 100",
+   "Cyclohexaamylose",
+   "Cyclomaltohexaose",
+   "Dexy pearl .alpha.-100",
+   "E-457",
+   "Ins no.457",
+   "Ins-457",
+   "NSC-269470",
+   "Oristar acd",
+   "Ringdex-a"
+  ],
+  "n_raw": 7,
+  "n_kept": 6,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT01131299",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2010-03"
+     }
+    ]
+   }
+  }
+ },
+ "row": 8
+}

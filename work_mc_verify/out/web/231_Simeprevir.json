@@ -1,0 +1,13 @@
+{
+ "row": 231,
+ "name": "Simeprevir",
+ "cells": {
+  "PMDA": {
+   "value": "2013",
+   "source": "Sovriad (ソブリアード) カプセル100mg, simeprevir sodium, Janssen Pharma, MHLW approval 2013-09-27, the world's first (https://www.jnj.com/innovativemedicine/japan/press-release/20130927); KEGG D10469",
+   "note": "changed Approved -> 2013 (documented first-approval year). The Japanese Ph3 trials NCT01290731/NCT01288209/NCT01292239 were the registration studies"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

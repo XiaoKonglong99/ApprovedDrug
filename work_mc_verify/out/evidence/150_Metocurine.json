@@ -1,0 +1,109 @@
+{
+ "name": "Metocurine",
+ "chembl": "CHEMBL1259",
+ "dc": [
+  {
+   "id": "908",
+   "name": "dimethyltubocurarinium",
+   "fda_date": "",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "dimethyltubocurarinium"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Metocurine",
+   "table_name"
+  ],
+  [
+   "Dimethyltubocurarinium",
+   "round1-3"
+  ],
+  [
+   "Dimethyl tubocurarine",
+   "chembl"
+  ],
+  [
+   "Metocurine cation",
+   "chembl"
+  ],
+  [
+   "Metocurine ion",
+   "chembl"
+  ],
+  [
+   "metocurine iodide",
+   "drugcentral"
+  ],
+  [
+   "dimethyltubocurarine",
+   "drugcentral"
+  ],
+  [
+   "trimethyltubocurarine iodide",
+   "drugcentral"
+  ],
+  [
+   "dimethyltubocurarinium chloride",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1949",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA006632",
+   "brand": "METUBINE IODIDE",
+   "ap": "19490104",
+   "status": "Discontinued",
+   "ingredient": "METOCURINE IODIDE",
+   "matched": "metocurine"
+  },
+  {
+   "appl": "ANDA089443",
+   "brand": "METOCURINE IODIDE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "METOCURINE IODIDE",
+   "matched": "metocurine"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Metocurine",
+   "Dimethyltubocurarinium",
+   "Dimethyl tubocurarine",
+   "Metocurine cation",
+   "Metocurine ion",
+   "metocurine iodide",
+   "dimethyltubocurarine",
+   "trimethyltubocurarine iodide",
+   "dimethyltubocurarinium chloride"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 150
+}

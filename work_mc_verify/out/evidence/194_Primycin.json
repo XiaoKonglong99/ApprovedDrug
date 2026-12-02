@@ -1,0 +1,75 @@
+{
+ "name": "Primycin",
+ "chembl": "CHEMBL2104433",
+ "dc": [],
+ "preferred": "PRIMYCIN",
+ "aliases": [
+  [
+   "Primycin",
+   "table_name"
+  ],
+  [
+   "Chinopricin",
+   "chembl"
+  ],
+  [
+   "Debrycin",
+   "chembl"
+  ],
+  [
+   "Primicina",
+   "chembl"
+  ],
+  [
+   "Primycin a1",
+   "chembl"
+  ],
+  [
+   "Primycine",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "Approved",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Primycin",
+   "EU_National": "Approved",
+   "FR_year": "",
+   "ES_year": "",
+   "A57_countries": "Hungary"
+  }
+ ],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Primycin",
+   "Chinopricin",
+   "Debrycin",
+   "Primicina",
+   "Primycin a1",
+   "Primycine"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 194
+}

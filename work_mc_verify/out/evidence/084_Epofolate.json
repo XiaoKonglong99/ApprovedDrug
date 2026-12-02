@@ -1,0 +1,83 @@
+{
+ "name": "Epofolate",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Epofolate",
+   "table_name"
+  ],
+  [
+   "BMS 753493",
+   "mc_rescue"
+  ],
+  [
+   "BMS753493",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1/2",
+  "EMA": "Stage 1/2",
+  "EU_National": "Stage 1/2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Epofolate",
+   "BMS 753493",
+   "BMS753493"
+  ],
+  "n_raw": 2,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1/2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT00550017",
+      "phase": "PHASE1|PHASE2",
+      "status": "TERMINATED",
+      "start": "2007-12"
+     },
+     {
+      "nct": "NCT00546247",
+      "phase": "PHASE1|PHASE2",
+      "status": "TERMINATED",
+      "start": "2008-01"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1/2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT00546247",
+      "phase": "PHASE1|PHASE2",
+      "status": "TERMINATED",
+      "start": "2008-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 84
+}

@@ -1,0 +1,65 @@
+{
+ "name": "CID-078",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "CID-078",
+   "table_name"
+  ],
+  [
+   "CID-078 Monotherapy",
+   "mc_rescue"
+  ],
+  [
+   "CID078",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "CID-078",
+   "CID-078 Monotherapy",
+   "CID078"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT06577987",
+      "phase": "PHASE1",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2024-08-14"
+     }
+    ]
+   }
+  }
+ },
+ "row": 47
+}

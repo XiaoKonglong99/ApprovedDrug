@@ -1,0 +1,13 @@
+{
+ "row": 58,
+ "name": "Dactinomycin",
+ "checked": "2026-12-02",
+ "cells": {
+  "PMDA": {
+   "value": "Approved",
+   "source": "PMDA: コスメゲン静注用0.5mg (actinomycin D), Nobelpharma, 承認番号 22000AMX00572000 (2008 re-approval), 販売開始 1969-02; KEGG D00214. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/620095_4233400D1036_3_06",
+   "note": "confirmed; original approval date not shown (marketed since Feb 1969, so first approval <=1969)"
+  }
+ },
+ "note": ""
+}

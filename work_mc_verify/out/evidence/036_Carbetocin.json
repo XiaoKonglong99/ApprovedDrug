@@ -1,0 +1,338 @@
+{
+ "name": "Carbetocin",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Carbetocin",
+   "table_name"
+  ],
+  [
+   "Carbetocina",
+   "mc_rescue"
+  ],
+  [
+   "Carbetocine",
+   "mc_rescue"
+  ],
+  [
+   "Duratocin",
+   "mc_rescue"
+  ],
+  [
+   "Duratocin long acting",
+   "mc_rescue"
+  ],
+  [
+   "FE 992097",
+   "mc_rescue"
+  ],
+  [
+   "LV-101",
+   "mc_rescue"
+  ],
+  [
+   "Pabal",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "Stage 4",
+  "EU_National": "2006",
+  "NMPA": "2009",
+  "PMDA": "NA",
+  "ANVISA": "2003"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "62023123",
+   "name": "PABAL 100 microgrammes/ml, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "06/07/2006",
+   "matched": "carbetocine"
+  },
+  {
+   "cis": "68795345",
+   "name": "CARBETOCINE AGUETTANT 100 microgrammes/ml, solution injectable en seringue pré-remplie",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "24/03/2015",
+   "matched": "carbetocine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "79228",
+   "name": "CARBETOCINA GP-PHARM 100 MICROGRAMOS SOLUCION INYECTABLE EN JERINGA PRECARGADA",
+   "aut": "2014-11-25",
+   "ema": false,
+   "comerc": true,
+   "matched": "carbetocina"
+  },
+  {
+   "nreg": "68550",
+   "name": "DURATOBAL 100 microgramos/ml SOLUCION INYECTABLE",
+   "aut": "2007-02-27",
+   "ema": false,
+   "comerc": true,
+   "matched": "carbetocina"
+  },
+  {
+   "nreg": "91641",
+   "name": "CARBETOCINA EVER PHARMA 100 MICROGRAMOS/ML SOLUCION INYECTABLE EFG",
+   "aut": "2026-10-02",
+   "ema": false,
+   "comerc": false,
+   "matched": "carbetocina"
+  },
+  {
+   "nreg": "91181",
+   "name": "CARBETOCINA FARMAK 100 MICROGRAMOS/ML SOLUCION INYECTABLE EFG",
+   "aut": "2026-04-22",
+   "ema": false,
+   "comerc": false,
+   "matched": "carbetocina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H20163001",
+   "zh": "卡贝缩宫素注射液",
+   "en": "Carbetocin Injection",
+   "date": "2016-01-05",
+   "maker": "成都圣诺生物制药有限公司",
+   "type": "domestic",
+   "matched": "carbetocin"
+  },
+  {
+   "no": "国药准字H20163002",
+   "zh": "卡贝缩宫素",
+   "en": "Carbetocin",
+   "date": "2016-01-05",
+   "maker": "成都圣诺生物制药有限公司",
+   "type": "domestic",
+   "matched": "carbetocin"
+  },
+  {
+   "no": "H20171283",
+   "zh": "卡贝缩宫素",
+   "en": "carbetocin",
+   "brand": "",
+   "date": "2017-11-22",
+   "maker": "PolyPeptide Laboratories France",
+   "country": "法国",
+   "type": "imported",
+   "form": "原料药",
+   "matched": "carbetocin"
+  },
+  {
+   "no": "H20171284",
+   "zh": "卡贝缩宫素",
+   "en": "carbetocin",
+   "brand": "",
+   "date": "2017-11-22",
+   "maker": "PolyPeptide Laboratories France",
+   "country": "法国",
+   "type": "imported",
+   "form": "原料药",
+   "matched": "carbetocin"
+  },
+  {
+   "no": "H20171282",
+   "zh": "卡贝缩宫素",
+   "en": "carbetocin",
+   "brand": "",
+   "date": "2017-11-22",
+   "maker": "PolyPeptide Laboratories France",
+   "country": "法国",
+   "type": "imported",
+   "form": "原料药",
+   "matched": "carbetocin"
+  },
+  {
+   "no": "H20171285",
+   "zh": "卡贝缩宫素",
+   "en": "carbetocin",
+   "brand": "",
+   "date": "2017-11-22",
+   "maker": "PolyPeptide Laboratories France",
+   "country": "法国",
+   "type": "imported",
+   "form": "原料药",
+   "matched": "carbetocin"
+  },
+  {
+   "no": "H20181073",
+   "zh": "卡贝缩宫素注射液",
+   "en": "Carbetocin Injection",
+   "brand": "Duratocin",
+   "date": "2018-02-05",
+   "maker": "Ferring Arzneimittel GmbH",
+   "country": "德国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "carbetocin"
+  },
+  {
+   "no": "国药准字H20093500",
+   "zh": "卡贝缩宫素注射液",
+   "en": "Carbetocin injection",
+   "date": "2018-08-08",
+   "maker": "辉凌制药(中国)有限公司",
+   "type": "domestic",
+   "matched": "carbetocin"
+  },
+  {
+   "no": "国药准字H20193159",
+   "zh": "卡贝缩宫素注射液",
+   "en": "Carbetocin Injection",
+   "date": "2019-05-29",
+   "maker": "南京星银药业集团有限公司",
+   "type": "domestic",
+   "matched": "carbetocin"
+  },
+  {
+   "no": "国药准字H20193373",
+   "zh": "卡贝缩宫素注射液",
+   "en": "Carbetocin Injection",
+   "date": "2019-12-18",
+   "maker": "苏州天马医药集团天吉生物制药有限公司",
+   "type": "domestic",
+   "matched": "carbetocin"
+  },
+  {
+   "no": "国药准字H20163023",
+   "zh": "卡贝缩宫素",
+   "en": "Carbetocin",
+   "date": "2020-09-27",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "carbetocin"
+  },
+  {
+   "no": "国药准字H20163024",
+   "zh": "卡贝缩宫素注射液",
+   "en": "Carbetocin Injection",
+   "date": "2020-09-29",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "carbetocin"
+  }
+ ],
+ "nmpa_n": 12,
+ "nmpa_zh": [
+  "卡贝缩宫素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "128760012",
+   "name": "DURATOCIN",
+   "date": "24/12/2003",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "carbetocina"
+  },
+  {
+   "reg": "128760024",
+   "name": "DURATOCIN",
+   "date": "09/08/2021",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "carbetocina"
+  },
+  {
+   "reg": "128760025",
+   "name": "TOCYNAE",
+   "date": "18/08/2025",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "carbetocina"
+  }
+ ],
+ "anvisa_n": 3,
+ "trials": {
+  "terms": [
+   "Carbetocin",
+   "Carbetocina",
+   "Carbetocine",
+   "Duratocin",
+   "Duratocin long acting",
+   "FE 992097",
+   "LV-101",
+   "Pabal"
+  ],
+  "n_raw": 106,
+  "n_kept": 100,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT03649477",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2018-11-20"
+     },
+     {
+      "nct": "NCT06173531",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-11-27"
+     },
+     {
+      "nct": "NCT06420297",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2024-03-11"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT00977769",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-11"
+     },
+     {
+      "nct": "NCT02528136",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2015-09"
+     },
+     {
+      "nct": "NCT03899961",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2019-04-02"
+     },
+     {
+      "nct": "NCT04300452",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2018-04-05"
+     }
+    ]
+   }
+  }
+ },
+ "row": 36
+}

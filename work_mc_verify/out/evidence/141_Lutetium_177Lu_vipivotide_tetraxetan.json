@@ -1,0 +1,193 @@
+{
+ "name": "Lutetium (177Lu) vipivotide tetraxetan",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "5509",
+   "name": "lutetium (177Lu) vipivotide tetraxetan",
+   "fda_date": "2022-03-23",
+   "ema_date": "2022-12-09",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "lutetium vipivotide tetraxetan"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Lutetium (177Lu) vipivotide tetraxetan",
+   "table_name"
+  ],
+  [
+   "DKFZ-PSMA-617",
+   "mc_rescue"
+  ],
+  [
+   "PSMA-617",
+   "mc_rescue"
+  ],
+  [
+   "PSMA617",
+   "mc_rescue"
+  ],
+  [
+   "VIPIVOTIDE TETRAXETAN",
+   "mc_rescue"
+  ],
+  [
+   "Vipivotida tetraxetan",
+   "mc_rescue"
+  ],
+  [
+   "pluvicto",
+   "drugcentral"
+  ],
+  [
+   "177Lu-PSMA-617",
+   "drugcentral"
+  ],
+  [
+   "JK-218",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2022",
+  "EMA": "2022",
+  "EU_National": "Approved",
+  "NMPA": "Stage 4",
+  "PMDA": "2025",
+  "ANVISA": "Stage 3"
+ },
+ "fda": [],
+ "ema": [
+  {
+   "name": "Pluvicto",
+   "no": "EMEA/H/C/005483",
+   "status": "Authorised",
+   "ec_date": "20/07/2026",
+   "ma_date": "09/12/2022",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pluvicto",
+   "opinion": "",
+   "matched": "lutetium vipivotide tetraxetan"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "DKFZ-PSMA-617",
+   "PSMA-617",
+   "PSMA617",
+   "VIPIVOTIDE TETRAXETAN",
+   "Vipivotida tetraxetan",
+   "pluvicto",
+   "177Lu-PSMA-617",
+   "JK-218"
+  ],
+  "n_raw": 135,
+  "n_kept": 116,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 58,
+    "top": [
+     {
+      "nct": "NCT05803941",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2023-08-14"
+     },
+     {
+      "nct": "NCT06099093",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2024-04-01"
+     },
+     {
+      "nct": "NCT06706921",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2024-12-15"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 24,
+    "top": [
+     {
+      "nct": "NCT05803941",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2023-08-14"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 15,
+    "top": [
+     {
+      "nct": "NCT07677566",
+      "phase": "PHASE4",
+      "status": "NOT_YET_RECRUITING",
+      "start": "2026-07-01"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 7,
+    "top": [
+     {
+      "nct": "NCT04720157",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2021-06-09"
+     },
+     {
+      "nct": "NCT05939414",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2024-03-12"
+     },
+     {
+      "nct": "NCT06855277",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2025-07-01"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT05939414",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2024-03-12"
+     },
+     {
+      "nct": "NCT06855277",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2025-07-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 141
+}

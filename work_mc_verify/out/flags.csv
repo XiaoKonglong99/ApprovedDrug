@@ -1,0 +1,131 @@
+﻿row,Name,Regulator,Status,Current,Proposed,Why,Source_so_far
+3,Acetylspiramycin,EU_National,web,NA,1972,table says NA but local approval record found (1972); trial evidence Stage 3 > table NA,"ANSM BDPM CIS 64212005 ROVAMYCINE 1 500 000 UI, comprimé pelliculé (AMM 1983-03-21, Autorisation active); 27 FR product(s); AEMPS CIMA nº 49735 ROVAMYCINE 1,5 millones de UI COMPRIMIDOS RECUBIERTOS CON PE (aut. 1972-01-01); 3 ES product(s) | ClinicalTrials.gov: NCT01189448 (Ph3, completed)"
+3,Acetylspiramycin,PMDA,web,NA,2018,table says NA but local approval record found (2018),"KEGG Japanese drug list (br08301): D02420 Acetylspiramycin (JP19), D05908 Spiramycin (JAN/USAN/INN); DrugCentral PMDA date 2018-07-02"
+3,Acetylspiramycin,ANVISA,web,NA,1955,table says NA but local approval record found (1955),"ANVISA registro 113000309 ROVAMICINA (Novo, processo 04/10/1955, Inativo); 18 record(s), 1 active in sample; active e.g. 183260363 ROVAMICINA"
+5,Adrabetadex,EMA,keep,Stage 3,Stage 3,trial evidence only Stage 2/3 (table Stage 3),"ClinicalTrials.gov: NCT02534844 (Ph2|Ph3, completed), NCT04958642 (Ph2|Ph3, terminated)"
+5,Adrabetadex,EU_National,keep,Stage 3,Stage 3,trial evidence only Stage 2/3 (table Stage 3),"ClinicalTrials.gov: NCT02534844 (Ph2|Ph3, completed), NCT04958642 (Ph2|Ph3, terminated)"
+5,Adrabetadex,ANVISA,keep,Stage 3,Stage 3,no matching trial found (table Stage 3),
+11,Amcipatricin,EMA,keep,Stage 3,Stage 3,no matching trial found (table Stage 3),
+11,Amcipatricin,EU_National,keep,Stage 3,Stage 3,no matching trial found (table Stage 3),
+18,Azd-5991,FDA,keep,Stage 3,Stage 3,trial evidence only Stage 2/3 (table Stage 3),"ClinicalTrials.gov: NCT03013998 (Ph2|Ph3, recruiting)"
+21,Bacitracin,ANVISA,web,Approved,Approved,approval in table but no approval document found locally,
+29,Bocodepsin,FDA,keep,Stage 2,Stage 2,no matching trial found (table Stage 2),
+30,Bq-123,EMA,keep,Stage 3,Stage 3,trial evidence only Stage 2 (table Stage 3),"ClinicalTrials.gov: NCT00502528 (Ph2, completed), NCT01658410 (Ph2, unknown)"
+30,Bq-123,EU_National,keep,Stage 3,Stage 3,trial evidence only Stage 2 (table Stage 3),"ClinicalTrials.gov: NCT00502528 (Ph2, completed), NCT01658410 (Ph2, unknown)"
+50,Cobamamide,EU_National,web,Approved,Approved,approval in table but no approval document found locally,
+50,Cobamamide,ANVISA,web,1989,1989,"year mismatch: table 1989, local evidence 1983","ANVISA registro 102350257 COMBEVIT (Similar, processo 15/08/1983, Inativo); 35 record(s), 5 active in sample; active e.g. 115600070 COBAPETIT"
+51,Colistimethate sodium,PMDA,web,Approved,Approved,approval in table but no approval document found locally,
+51,Colistimethate sodium,ANVISA,web,2002,2002,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT03894046 (Ph3, completed)"
+52,Colistin,EU_National,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT01400750 (Ph4, completed), NCT01732250 (Ph4, completed), NCT06440304 (Ph4, recruiting)"
+53,Copper dotatate Cu-64,FDA,web,2016,2016,"year mismatch: table 2016, local evidence 2020",Drugs@FDA: NDA213227 DETECTNET (Prescription; ORIG AP 2020-09-03)
+53,Copper dotatate Cu-64,EMA,web,Stage 2,Stage 2,EMA record (application/refused/withdrawn?) to check,"EMA: Deqtynet EMEA/H/C/006608 (Refused, Negative) https://www.ema.europa.eu/en/medicines/human/EPAR/deqtynet | ClinicalTrials.gov: NCT05709171 (Ph2, unknown)"
+53,Copper dotatate Cu-64,EU_National,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT05709171 (Ph2, unknown)"
+55,Cyanocobalamin,FDA,web,1949,1949,"year mismatch: table 1949, local evidence 1947",Drugs@FDA: NDA006071 BEROCCA PN (Discontinued; ORIG AP 1947-07-28); NDA007012 VI-TWEL (Discontinued; ORIG AP 1949-09-15); NDA007085 CYANOCOBALAMIN (Discontinued; ORIG AP 1949-12-06); +59 more applications; DrugCentral FDA 1949-09-15
+55,Cyanocobalamin,EMA,web,2007,2007,approval in table but no approval document found locally,
+55,Cyanocobalamin,NMPA,web,Approved,Approved,approval in table but no approval document found locally,
+55,Cyanocobalamin,PMDA,web,NA,Approved,table says NA but local approval record found (no year),KEGG Japanese drug list (br08301): D00166 Cyanocobalamin (JP19/USP/INN)
+58,Dactinomycin,PMDA,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT01535053 (Ph3, completed)"
+59,Dalbavancin,EMA,web,2014,2014,"year mismatch: table 2014, local evidence 2015","EMA EPAR EMEA/H/C/002840 Xydalba (MA 2015-02-19, Authorised) https://www.ema.europa.eu/en/medicines/human/EPAR/xydalba"
+60,Dalfopristin,PMDA,web,Approved,Approved,approval in table but no approval document found locally,
+64,Dazostinag,FDA,keep,Stage 2,Stage 2,trial evidence only Stage 1/2 (table Stage 2),"ClinicalTrials.gov: NCT04420884 (Ph1|Ph2, completed)"
+64,Dazostinag,EMA,keep,Stage 2,Stage 2,trial evidence only Stage 1/2 (table Stage 2),"ClinicalTrials.gov: NCT04420884 (Ph1|Ph2, completed)"
+64,Dazostinag,EU_National,keep,Stage 2,Stage 2,trial evidence only Stage 1/2 (table Stage 2),"ClinicalTrials.gov: NCT04420884 (Ph1|Ph2, completed)"
+64,Dazostinag,NMPA,keep,Stage 2,Stage 2,trial evidence only Stage 1/2 (table Stage 2),"ClinicalTrials.gov: NCT04420884 (Ph1|Ph2, completed)"
+64,Dazostinag,PMDA,keep,Stage 2,Stage 2,trial evidence only Stage 1/2 (table Stage 2),"ClinicalTrials.gov: NCT04420884 (Ph1|Ph2, completed)"
+65,Demoxytocin,EU_National,web,Approved,Approved,approval in table but no approval document found locally,
+81,Enbezotinib,FDA,keep,Stage 2,Stage 2,trial evidence only Stage 1/2 (table Stage 2),"ClinicalTrials.gov: NCT04161391 (Ph1|Ph2, terminated)"
+83,Enviomycin,PMDA,web,1975,1975,approval in table but no approval document found locally,
+85,Eptifibatide,EU_National,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT01863134 (Ph4, completed), NCT01454440 (Ph4, terminated)"
+86,Eribulin,PMDA,web,2011,2011,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT01454934 (Ph3, completed), NCT02514681 (Ph3, completed), NCT03264547 (Ph3, completed)"
+89,Erythromycin Ethylsuccinate,NMPA,web,NA,Approved,table says NA but local approval record found (no year),"NMPA 药品数据库 (385 record(s)): 国药准字H53020908 琥乙红霉素片 (2015-05-28, 云南省曲靖药业有限公司); 国药准字H53020907 琥乙红霉素片 (2015-05-28, 云南省曲靖药业有限公司)"
+90,Erythromycin Propionate,EMA,keep,Stage 3,Stage 3,no matching trial found (table Stage 3),
+90,Erythromycin Propionate,PMDA,keep,Stage 2,Stage 2,no matching trial found (table Stage 2),
+91,Everolimus,PMDA,web,2007,2007,"year mismatch: table 2007, local evidence 2019",KEGG Japanese drug list (br08301): D02714 Everolimus (JAN/USAN/INN); DrugCentral PMDA date 2019-08-22
+94,Felypressin,EU_National,web,1980,1980,approval in table but no approval document found locally,
+94,Felypressin,PMDA,web,1975,1975,approval in table but no approval document found locally,
+94,Felypressin,ANVISA,web,Approved,Approved,approval in table but no approval document found locally,
+98,Flotufolastat,FDA,web,2023,2023,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT06604442 (Ph4, completed)"
+99,Flotufolastat F 18,NMPA,keep,Stage 1,Stage 1,no matching trial found (table Stage 1),
+103,Gadobutrol,EU_National,web,Stage 4,2000,table says Stage 4 but local approval record found (2000),"ANSM BDPM CIS 64755150 GADOVIST 1,0 mmol/mL, solution injectable (AMM 2000-11-27, Autorisation active); 2 FR product(s); AEMPS CIMA nº 63535 GADOVIST 1 mmol/ml SOLUCION INYECTABLE EN VIAL (aut. 2001-01-16); 8 ES product(s) | ClinicalTrials.gov: NCT00764387 (Ph4, completed), NCT00828737 (Ph4, completed), NCT00955617 (Ph4, completed)"
+103,Gadobutrol,PMDA,web,Stage 3,Approved,table says Stage 3 but local approval record found (no year),"KEGG Japanese drug list (br08301): D07420 Gadobutrol (JAN/USAN/INN) | ClinicalTrials.gov: NCT00522951 (Ph3, completed), NCT00709852 (Ph3, completed), NCT01050829 (Ph3, completed)"
+105,Gadoquatrane,PMDA,web,Stage 3,Approved,table says Stage 3 but local approval record found (no year),"KEGG Japanese drug list (br08301): D12906 Gadoquatrane hydrate (JAN) | ClinicalTrials.gov: NCT05915728 (Ph3, completed), NCT05915702 (Ph3, completed), NCT05915026 (Ph3, completed)"
+106,Gadoteridol,EU_National,web,Stage 4,1994,table says Stage 4 but local approval record found (1994),"ANSM BDPM CIS 69155907 PROHANCE 0,5 mmol/mL, solution injectable (AMM 1994-12-15, Autorisation active); 2 FR product(s); AEMPS CIMA nº 60377 PROHANCE 279,3 mg/ml SOLUCION INYECTABLE (aut. 1998-12-01); 2 ES product(s) | ClinicalTrials.gov: NCT04373564 (Ph4, recruiting)"
+106,Gadoteridol,PMDA,web,Stage 3,Approved,table says Stage 3 but local approval record found (no year),"KEGG Japanese drug list (br08301): D01137 Gadoteridol (JAN/USP/INN) | ClinicalTrials.gov: NCT00522951 (Ph3, completed), NCT00709852 (Ph3, completed), NCT05915728 (Ph3, completed)"
+110,Glasmacinal,EMA,keep,Stage 2,Stage 2,no matching trial found (table Stage 2),
+110,Glasmacinal,EU_National,keep,Stage 2,Stage 2,no matching trial found (table Stage 2),
+111,Glecaprevir,NMPA,web,Stage 3,Approved,table says Stage 3 but local approval record found (no year),"NMPA 药品数据库 (1 record(s)): H20190035 格卡瑞韦哌仑他韦片 (2019-05-15, AbbVie Corporation) | ClinicalTrials.gov: NCT02939989 (Ph3, completed), NCT03235349 (Ph3, completed), NCT03222583 (Ph3, completed)"
+112,Grazoprevir,PMDA,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT03144635 (Ph4, completed), NCT03022006 (Ph4, unknown)"
+117,Hydroxocobalamin,FDA,web,1978,1978,"year mismatch: table 1978, local evidence 1975",Drugs@FDA: ANDA080778 ALPHAREDISOL (Discontinued; ORIG AP 1975-04-18); ANDA085998 HYDROXOCOBALAMIN (Prescription; ORIG AP 1978-08-16); ANDA084629 HYDROXOMIN (Discontinued; ORIG AP 1981-05-01); +3 more applications; DrugCentral FDA 1978-08-16
+117,Hydroxocobalamin,EMA,web,NA,2007,table says NA but local approval record found (2007); trial evidence Stage 4 > table NA,"EMA EPAR EMEA/H/C/000806 Cyanokit (MA 2007-11-23, Authorised) https://www.ema.europa.eu/en/medicines/human/EPAR/cyanokit | ClinicalTrials.gov: NCT02270749 (Ph4, completed)"
+117,Hydroxocobalamin,EU_National,web,NA,1968,table says NA but local approval record found (1968); trial evidence Stage 4 > table NA,"AEMPS CIMA nº 46090 MEGAMILBEDOCE 5.000 MICROGRAMOS/ML SOLUCIÓN INYECTABLE (aut. 1968-06-01); 3 ES product(s) | ClinicalTrials.gov: NCT02270749 (Ph4, completed)"
+117,Hydroxocobalamin,NMPA,web,NA,Approved,table says NA but local approval record found (no year); trial evidence Stage 1 > table NA,"NMPA 药品数据库 (2 record(s)): 国药准字H11021930 盐酸羟钴铵注射液 (2016-05-09, 华润双鹤药业股份有限公司); 国药准字H41024838 盐酸羟钴胺注射液 (2019-03-15, 上海锦帝九州药业(安阳)有限公司) | ClinicalTrials.gov (ChEMBL-linked): NCT01531790 (Ph1, completed)"
+117,Hydroxocobalamin,PMDA,web,NA,Approved,table says NA but local approval record found (no year),KEGG Japanese drug list (br08301): D02707 Hydroxocobalamin acetate (JP19)
+117,Hydroxocobalamin,ANVISA,web,2001,2001,"year mismatch: table 2001, local evidence 0990","ANVISA registro 106030015 FOL SANG B 12 (Específico, processo 05/10/0990, Inativo); 54 record(s), 17 active in sample; active e.g. 104440050 ETNA"
+118,Hydroxocobalamin acetate,FDA,web,1968,1968,"year mismatch: table 1968, local evidence 1975",Drugs@FDA: ANDA080778 ALPHAREDISOL (Discontinued; ORIG AP 1975-04-18); ANDA085998 HYDROXOCOBALAMIN (Prescription; ORIG AP 1978-08-16); ANDA084629 HYDROXOMIN (Discontinued; ORIG AP 1981-05-01); +3 more applications; DrugCentral FDA 1978-08-16
+118,Hydroxocobalamin acetate,EMA,web,Stage 2/3,2007,table says Stage 2/3 but local approval record found (2007); trial evidence Stage 4 > table Stage 2/3,"EMA EPAR EMEA/H/C/000806 Cyanokit (MA 2007-11-23, Authorised) https://www.ema.europa.eu/en/medicines/human/EPAR/cyanokit | ClinicalTrials.gov: NCT02270749 (Ph4, completed)"
+118,Hydroxocobalamin acetate,EU_National,web,Stage 2/3,1968,table says Stage 2/3 but local approval record found (1968); trial evidence Stage 4 > table Stage 2/3,"AEMPS CIMA nº 46090 MEGAMILBEDOCE 5.000 MICROGRAMOS/ML SOLUCIÓN INYECTABLE (aut. 1968-06-01); 3 ES product(s) | ClinicalTrials.gov: NCT02270749 (Ph4, completed)"
+118,Hydroxocobalamin acetate,NMPA,web,Stage 1/2,Approved,table says Stage 1/2 but local approval record found (no year); trial evidence only Stage 1 (table Stage 1/2),"NMPA 药品数据库 (2 record(s)): 国药准字H11021930 盐酸羟钴铵注射液 (2016-05-09, 华润双鹤药业股份有限公司); 国药准字H41024838 盐酸羟钴胺注射液 (2019-03-15, 上海锦帝九州药业(安阳)有限公司) | ClinicalTrials.gov (ChEMBL-linked): NCT01531790 (Ph1, completed)"
+118,Hydroxocobalamin acetate,PMDA,web,NA,Approved,table says NA but local approval record found (no year),KEGG Japanese drug list (br08301): D02707 Hydroxocobalamin acetate (JP19)
+118,Hydroxocobalamin acetate,ANVISA,web,NA,0990,table says NA but local approval record found (0990),"ANVISA registro 106030015 FOL SANG B 12 (Específico, processo 05/10/0990, Inativo); 54 record(s), 17 active in sample; active e.g. 104440050 ETNA"
+119,Hynic-TOC,EU_National,web,2016,2016,approval in table but no approval document found locally,
+121,Icotrokinra,PMDA,web,Stage 3,Approved,table says Stage 3 but local approval record found (no year),"KEGG Japanese drug list (br08301): D13093 Icotrokinra hydrochloride (JAN/USAN) | ClinicalTrials.gov: NCT06807424 (Ph3, active not recruiting), NCT06878404 (Ph3, active not recruiting), NCT07196748 (Ph3, active not recruiting)"
+123,Isotetrandrine,NMPA,web,Stage 4,Approved,table says Stage 4 but local approval record found (no year); no matching trial found (table Stage 4),"NMPA 药品数据库 (8 record(s)): 国药准字H20063332 汉防己甲素片 (2015-09-30, 广西大海阳光药业有限公司); 国药准字H20053840 汉防己甲素注射液 (2015-11-26, 江西银涛药业有限公司)"
+131,Lanreotide,PMDA,web,2012,2012,"year mismatch: table 2012, local evidence 2020",KEGG Japanese drug list (br08301): D04666 Lanreotide acetate (JAN/USAN); DrugCentral PMDA date 2020-12-12
+131,Lanreotide,ANVISA,web,2009,2009,"year mismatch: table 2009, local evidence 2002","ANVISA registro 112130285 SOMATULINE AUTOGEL (Novo, processo 06/03/2002, Inativo); 17 record(s), 3 active in sample; active e.g. 169770002 SOMATULINE AUTOGEL"
+135,Linaclotide,EU_National,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT04026113 (Ph3, completed), NCT04166058 (Ph3, completed), NCT05652205 (Ph3, completed)"
+140,Lutetium (177Lu) oxodotreotide,EU_National,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT01578239 (Ph3, completed), NCT01842165 (Ph3, completed), NCT03972488 (Ph3, active not recruiting)"
+141,Lutetium (177Lu) vipivotide tetraxetan,EU_National,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT05803941 (Ph4, recruiting)"
+141,Lutetium (177Lu) vipivotide tetraxetan,PMDA,web,2025,2025,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT04720157 (Ph3, active not recruiting), NCT05939414 (Ph3, recruiting), NCT06855277 (Ph3, recruiting)"
+146,Mecobalamin,PMDA,web,Stage 3,Approved,table says Stage 3 but local approval record found (no year),"KEGG Japanese drug list (br08301): D03246 Mecobalamin (JP19/USAN) | ClinicalTrials.gov: NCT03548311 (Ph3, completed)"
+148,Mepartricin,EU_National,web,Approved,Approved,approval in table but no approval document found locally,
+148,Mepartricin,ANVISA,web,2000,2000,approval in table but no approval document found locally,
+155,Mitemcinal,FDA,keep,Stage 2,Stage 2,no matching trial found (table Stage 2),
+162,Natamycin,PMDA,web,Approved,Approved,approval in table but no approval document found locally,
+171,Nystatin,ANVISA,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT02642900 (Ph4, completed)"
+183,Paritaprevir,FDA,web,2014,2014,"year mismatch: table 2014, local evidence 2015",Drugs@FDA: NDA207931 TECHNIVIE (Discontinued; ORIG AP 2015-07-24); NDA208624 VIEKIRA XR (Discontinued; ORIG AP 2016-07-22); DrugCentral FDA 2014-12-19
+183,Paritaprevir,EMA,web,2014,2014,"year mismatch: table 2014, local evidence 2015","EMA EPAR EMEA/H/C/003839 Viekirax (MA 2015-01-14, Withdrawn) https://www.ema.europa.eu/en/medicines/human/EPAR/viekirax"
+183,Paritaprevir,EU_National,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT02950870 (Ph4, unknown)"
+183,Paritaprevir,NMPA,keep,Stage 3,Stage 3,trial evidence only Stage 2/3 (table Stage 3),"ClinicalTrials.gov: NCT02555943 (Ph2|Ph3, completed)"
+183,Paritaprevir,PMDA,web,Approved,Approved,approval in table but no approval document found locally,
+184,Pasireotide,EU_National,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT01794793 (Ph4, completed), NCT02060383 (Ph4, completed), NCT02775227 (Ph4, active not recruiting)"
+186,Pentetreotide,FDA,web,1994,1994,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT00944372 (Ph4, terminated)"
+186,Pentetreotide,ANVISA,web,2015,2015,approval in table but no approval document found locally,
+192,Plitidepsin,EMA,web,Stage 3,Stage 3,EMA record (application/refused/withdrawn?) to check,"EMA: Aplidin EMEA/H/C/004354 (Application withdrawn) https://www.ema.europa.eu/en/medicines/human/EPAR/aplidin | ClinicalTrials.gov: NCT01102426 (Ph3, completed), NCT04784559 (Ph3, terminated)"
+193,Polymyxin B,NMPA,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT07004049 (Ph4, recruiting)"
+193,Polymyxin B,PMDA,web,Approved,Approved,approval in table but no approval document found locally,
+193,Polymyxin B,ANVISA,web,2000,2000,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT03725267 (Ph2, terminated)"
+195,Pristinamycin component: Pristinamycin IA,EU_National,web,1983,1983,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT02332577 (Ph4, terminated)"
+195,Pristinamycin component: Pristinamycin IA,ANVISA,web,Approved,Approved,approval in table but no approval document found locally,
+196,Pristinamycin component: Pristinamycin IIA,EU_National,web,1983,1983,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT02332577 (Ph4, terminated)"
+196,Pristinamycin component: Pristinamycin IIA,ANVISA,web,Approved,Approved,approval in table but no approval document found locally,
+198,Quinupristin,PMDA,web,Approved,Approved,approval in table but no approval document found locally,
+201,Repotrectinib,NMPA,web,2024,2024,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT06140836 (Ph3, active not recruiting)"
+209,Rifampin,PMDA,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT04630145 (Ph2|Ph3, completed)"
+221,Romidepsin,EMA,web,Stage 3,Stage 3,EMA record (application/refused/withdrawn?) to check,"EMA: Istodax EMEA/H/C/002122 (Refused) https://www.ema.europa.eu/en/medicines/human/EPAR/istodax | ClinicalTrials.gov: NCT01482962 (Ph3, completed), NCT01796002 (Ph3, completed), NCT03593018 (Ph3, completed)"
+223,Ruboxistaurin,EMA,web,Stage 3,Stage 3,EMA record (application/refused/withdrawn?) to check,"EMA: Arxxant EMEA/H/C/000753 (Application withdrawn) https://www.ema.europa.eu/en/medicines/human/EPAR/arxxant | ClinicalTrials.gov: NCT00044408 (Ph3, completed), NCT00044395 (Ph3, completed), NCT00044421 (Ph3, completed)"
+227,Scy 635,FDA,keep,Stage 2,Stage 2,trial evidence only Stage 1 (table Stage 2),"ClinicalTrials.gov: NCT01290965 (Ph1, completed)"
+230,Setmelanotide,EMA,web,2018,2018,"year mismatch: table 2018, local evidence 2021","EMA EPAR EMEA/H/C/005089 Imcivree (MA 2021-07-16, Authorised) https://www.ema.europa.eu/en/medicines/human/EPAR/imcivree"
+230,Setmelanotide,EU_National,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT07674290 (Ph4, recruiting)"
+231,Simeprevir,PMDA,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT01290731 (Ph3, completed), NCT01288209 (Ph3, completed), NCT01292239 (Ph3, completed)"
+233,Solithromycin,EMA,web,Stage 3,Stage 3,EMA record (application/refused/withdrawn?) to check,"EMA: Solithromycin Triskel EU Services EMEA/H/C/004179 (Application withdrawn) https://www.ema.europa.eu/en/medicines/human/EPAR/solithromycin-triskel-eu-services | ClinicalTrials.gov: NCT01756339 (Ph3, completed), NCT01968733 (Ph3, completed)"
+235,Somatostatin,ANVISA,web,1988,1988,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT02354508 (Ph3, completed)"
+236,Spinosad,PMDA,keep,Stage 2,Stage 2,no matching trial found (table Stage 2),
+237,Spiramycin,EU_National,web,NA,1972,table says NA but local approval record found (1972); trial evidence Stage 3 > table NA,"ANSM BDPM CIS 64212005 ROVAMYCINE 1 500 000 UI, comprimé pelliculé (AMM 1983-03-21, Autorisation active); 27 FR product(s); AEMPS CIMA nº 49735 ROVAMYCINE 1,5 millones de UI COMPRIMIDOS RECUBIERTOS CON PE (aut. 1972-01-01); 3 ES product(s) | ClinicalTrials.gov: NCT01189448 (Ph3, completed)"
+239,Surotomycin,FDA,keep,Stage 2,Stage 2,no matching trial found (table Stage 2),
+240,Tacrolimus,PMDA,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT00319917 (Ph4, completed), NCT01950819 (Ph4, completed)"
+248,Telithromycin,PMDA,web,2003,2003,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT00638534 (Ph3, completed), NCT00638859 (Ph3, completed), NCT00408135 (Ph3, completed)"
+249,Temoporfin,EU_National,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT01016002 (Ph2, unknown)"
+253,Tetraxetan,EU_National,web,Stage 4,1989,table says Stage 4 but local approval record found (1989),"ANSM BDPM CIS 69244971 DOTAREM 0,5 mmol/mL, solution injectable (AMM 1989-03-08, Autorisation active); 6 FR product(s) | ClinicalTrials.gov: NCT00650845 (Ph4, completed), NCT00764387 (Ph4, completed), NCT00955617 (Ph4, completed)"
+256,Troleandomycin,EU_National,web,NA,Approved,table says NA but local approval record found (no year),EMA Art.57 database: authorised in 1 country(ies): Bulgaria
+258,Tubocurarine,EMA,keep,Stage 4,Stage 4,no matching trial found (table Stage 4),
+258,Tubocurarine,EU_National,keep,Stage 4,Stage 4,no matching trial found (table Stage 4),
+259,Tyrothricin component: Tyrocidine A,ANVISA,web,1960,1960,approval in table but no approval document found locally,
+264,Utidelone,EMA,keep,Stage 2,Stage 2,trial evidence only Stage 1/2 (table Stage 2),"ClinicalTrials.gov: NCT00337649 (Ph1|Ph2, completed)"
+264,Utidelone,EU_National,keep,Stage 2,Stage 2,trial evidence only Stage 1/2 (table Stage 2),"ClinicalTrials.gov: NCT00337649 (Ph1|Ph2, completed)"
+272,Voclosporin,EU_National,web,Approved,Approved,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT07760480 (Ph4, recruiting)"
+273,Voxilaprevir,EMA,web,2017,2017,approval in table but no approval document found locally,
+276,Zidesamtinib,EMA,keep,Stage 2,Stage 2,trial evidence only Stage 1/2 (table Stage 2),"ClinicalTrials.gov: NCT05118789 (Ph1|Ph2, recruiting)"
+276,Zidesamtinib,EU_National,keep,Stage 2,Stage 2,trial evidence only Stage 1/2 (table Stage 2),"ClinicalTrials.gov: NCT05118789 (Ph1|Ph2, recruiting)"
+276,Zidesamtinib,PMDA,keep,Stage 2,Stage 2,trial evidence only Stage 1/2 (table Stage 2),"ClinicalTrials.gov: NCT05118789 (Ph1|Ph2, recruiting)"
+279,Zotiraciclib,FDA,keep,Stage 2,Stage 2,trial evidence only Stage 1/2 (table Stage 2),"ClinicalTrials.gov: NCT05588141 (Ph1|Ph2, recruiting), NCT02942264 (Ph1|Ph2, terminated)"
+281,Zurletrectinib,NMPA,web,2025,2025,approval in table but no approval document found locally,"ClinicalTrials.gov: NCT04685226 (Ph1|Ph2, recruiting), NCT05745623 (Ph1|Ph2, recruiting)"

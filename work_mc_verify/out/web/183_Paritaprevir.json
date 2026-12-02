@@ -1,0 +1,8 @@
+{"row": 183, "name": "Paritaprevir", "checked": "2026-12-02",
+ "cells": {
+  "FDA": {"value": "2014", "source": "Drugs@FDA NDA206619 Viekira Pak (ombitasvir/paritaprevir/ritonavir + dasabuvir), AbbVie, approved 2014-12-19 https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2014/206619orig1s000ltr.pdf", "note": "confirmed; 2015 in local evidence was Technivie NDA207931, a later product"},
+  "EMA": {"value": "2015", "source": "EPAR EMEA/H/C/003839 Viekirax, EC marketing authorisation 2015-01-14/15 (CHMP opinion Nov 2014), now withdrawn https://www.ema.europa.eu/en/medicines/human/EPAR/viekirax", "note": "2014 -> 2015: EU authorisation granted Jan 2015; 2014 was only the CHMP opinion"},
+  "EU_National": {"value": "Approved", "source": "No national (MRP/DCP/national) authorisation found; EU supply was via central EPAR EMEA/H/C/003839 Viekirax", "note": "unconfirmed as a national authorisation; left as is per convention for centrally authorised products"},
+  "NMPA": {"value": "2017", "source": "CFDA approved AbbVie Viekirax (维建乐, ombitasvir/paritaprevir/ritonavir) with Exviera 2017-09-20/21 (application JXHS1700014), Pink Sheet 2017 China NDA list https://pink.pharmaintelligence.informa.com/PS122126/2017-A-Takeoff-Year-For-China-Drug-Approvals", "note": "Stage 3 -> 2017: approved in mainland China Sept 2017 (earlier Ph3 ONYX-I NCT02517515 included Chinese sites)"},
+  "PMDA": {"value": "2015", "source": "Viekirax combination tablets (ヴィキラックス配合錠, AbbVie GK) approval 22700AMX01024000, 2015-09-28 https://kyodonewsprwire.jp/release/201509283981", "note": "Approved -> 2015: Japanese approval date documented"}},
+ "note": ""}

@@ -1,0 +1,18 @@
+{
+ "row": 279,
+ "name": "Zotiraciclib",
+ "checked": "2026-12-02",
+ "cells": {
+  "FDA": {
+   "value": "Stage 1/2",
+   "source": "Highest US trials are Phase 1/2: NCT05588141 (zotiraciclib, IDH-mutant gliomas, recruiting), NCT02942264 (TG02 + temozolomide, terminated); other US trials NCT01204164, NCT01699152 Phase 1. https://clinicaltrials.gov/study/NCT05588141",
+   "note": "changed Stage 2 -> Stage 1/2: no pure Phase 2 trial found on CT.gov under zotiraciclib/TG02/SB1317"
+  },
+  "NMPA": {
+   "value": "Stage 1",
+   "source": "NCT03904628: Phase 1, oral TG02 (= zotiraciclib) capsules in recurrent/progressive high-grade glioma, sites in China, status unknown https://clinicaltrials.gov/study/NCT03904628",
+   "note": "changed NA -> Stage 1"
+  }
+ },
+ "note": "TG02 = SB1317 = zotiraciclib (citrate). EU Stage 1 supported by NCT03224104 (EORTC STEAM, Phase 1b, AT/FR/DE/NL/CH)."
+}

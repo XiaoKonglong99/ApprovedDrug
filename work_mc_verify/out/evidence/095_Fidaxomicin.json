@@ -1,0 +1,309 @@
+{
+ "name": "Fidaxomicin",
+ "chembl": "CHEMBL1255800",
+ "dc": [
+  {
+   "id": "4180",
+   "name": "fidaxomicin",
+   "fda_date": "2011-05-27",
+   "ema_date": "",
+   "pmda_date": "2018-07-02",
+   "cfda_date": "",
+   "matched": "fidaxomicin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Fidaxomicin",
+   "table_name"
+  ],
+  [
+   "Dificid",
+   "chembl"
+  ],
+  [
+   "Dificlir",
+   "chembl"
+  ],
+  [
+   "Fidaxomicina",
+   "chembl"
+  ],
+  [
+   "Fidaxomicine",
+   "chembl"
+  ],
+  [
+   "OPT-80",
+   "chembl"
+  ],
+  [
+   "PAR-101",
+   "chembl"
+  ],
+  [
+   "tiacumicin B",
+   "drugcentral"
+  ],
+  [
+   "lipiarmycin",
+   "drugcentral"
+  ],
+  [
+   "lipiarmicin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2011",
+  "EMA": "2011",
+  "EU_National": "2026",
+  "NMPA": "NA",
+  "PMDA": "2018",
+  "ANVISA": "2014"
+ },
+ "fda": [
+  {
+   "appl": "NDA213138",
+   "brand": "DIFICID",
+   "ap": "20200124",
+   "status": "Prescription",
+   "ingredient": "FIDAXOMICIN",
+   "matched": "fidaxomicin"
+  },
+  {
+   "appl": "ANDA220465",
+   "brand": "FIDAXOMICIN",
+   "ap": "20260813",
+   "status": "Prescription",
+   "ingredient": "FIDAXOMICIN",
+   "matched": "fidaxomicin"
+  },
+  {
+   "appl": "ANDA208443",
+   "brand": "FIDAXOMICIN",
+   "ap": "20240116",
+   "status": "Prescription",
+   "ingredient": "FIDAXOMICIN",
+   "matched": "fidaxomicin"
+  },
+  {
+   "appl": "ANDA219559",
+   "brand": "FIDAXOMICIN",
+   "ap": "20260202",
+   "status": "Prescription",
+   "ingredient": "FIDAXOMICIN",
+   "matched": "fidaxomicin"
+  },
+  {
+   "appl": "NDA201699",
+   "brand": "DIFICID",
+   "ap": "20110527",
+   "status": "Prescription",
+   "ingredient": "FIDAXOMICIN",
+   "matched": "fidaxomicin"
+  },
+  {
+   "appl": "ANDA220374",
+   "brand": "FIDAXOMICIN",
+   "ap": "20260127",
+   "status": "Prescription",
+   "ingredient": "FIDAXOMICIN",
+   "matched": "fidaxomicin"
+  },
+  {
+   "appl": "ANDA219737",
+   "brand": "FIDAXOMICIN",
+   "ap": "20261007",
+   "status": "Prescription",
+   "ingredient": "FIDAXOMICIN",
+   "matched": "fidaxomicin"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Dificlir",
+   "no": "EMEA/H/C/002087",
+   "status": "Authorised",
+   "ec_date": "01/12/2023",
+   "ma_date": "05/12/2011",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dificlir",
+   "opinion": "",
+   "matched": "fidaxomicin"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Fidaxomicin",
+   "EU_National": "2026",
+   "FR_year": "",
+   "ES_year": "2026",
+   "A57_countries": "France; Iceland; Liechtenstein; Norway; Poland; Romania; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "61973350",
+   "name": "DIFICLIR 200 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "05/12/2011",
+   "matched": "fidaxomicine"
+  },
+  {
+   "cis": "62629288",
+   "name": "DIFICLIR 40 mg/ml, granulés pour suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "13/02/2020",
+   "matched": "fidaxomicine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "11733004",
+   "name": "DIFICLIR 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "2012-02-22",
+   "ema": true,
+   "comerc": true,
+   "matched": "fidaxomicina"
+  },
+  {
+   "nreg": "1110733005",
+   "name": "DIFICLIR 40 MG/ML GRANULADO PARA SUSPENSION ORAL",
+   "aut": "2020-05-14",
+   "ema": true,
+   "comerc": true,
+   "matched": "fidaxomicina"
+  },
+  {
+   "nreg": "91583",
+   "name": "FIDAXOMICINA SUN 200 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA",
+   "aut": "2026-08-28",
+   "ema": false,
+   "comerc": false,
+   "matched": "fidaxomicina"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D09394",
+   "name": "Fidaxomicin (JAN/USAN)",
+   "matched": "fidaxomicin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "116180248",
+   "name": "DIFICID",
+   "date": "31/03/2014",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "60318797000100 - ASTRAZENECA DO BRASIL LTDA",
+   "ingredient": "fidaxomicina"
+  },
+  {
+   "reg": "116180248",
+   "name": "DIFICID",
+   "date": "31/03/2014",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "60318797000100 - ASTRAZENECA DO BRASIL LTDA",
+   "ingredient": "fidaxomicina"
+  }
+ ],
+ "anvisa_n": 2,
+ "trials": {
+  "terms": [
+   "Fidaxomicin",
+   "Dificid",
+   "Dificlir",
+   "Fidaxomicina",
+   "Fidaxomicine",
+   "OPT-80",
+   "PAR-101",
+   "tiacumicin B",
+   "lipiarmycin",
+   "lipiarmicin"
+  ],
+  "n_raw": 40,
+  "n_kept": 33,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 11,
+    "top": [
+     {
+      "nct": "NCT01818141",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2012-10-17"
+     },
+     {
+      "nct": "NCT02057198",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-06-10"
+     },
+     {
+      "nct": "NCT02692651",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-05-01"
+     },
+     {
+      "nct": "NCT02355938",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2014-02"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 9,
+    "top": [
+     {
+      "nct": "NCT02254967",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-11-06"
+     },
+     {
+      "nct": "NCT02437591",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2015-08-13"
+     },
+     {
+      "nct": "NCT01775397",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2012-11-29"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT02179658",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2014-06-23"
+     }
+    ]
+   }
+  }
+ },
+ "row": 95
+}

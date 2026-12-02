@@ -1,0 +1,94 @@
+{
+ "name": "Ulimorelin",
+ "chembl": "CHEMBL1963249",
+ "dc": [],
+ "preferred": "ULIMORELIN",
+ "aliases": [
+  [
+   "Ulimorelin",
+   "table_name"
+  ],
+  [
+   "TZP-101 FREE BASE",
+   "chembl"
+  ],
+  [
+   "Ulimorelina",
+   "chembl"
+  ],
+  [
+   "Ulimoreline",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Ulimorelin",
+   "TZP-101 FREE BASE",
+   "Ulimorelina",
+   "Ulimoreline"
+  ],
+  "n_raw": 11,
+  "n_kept": 7,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT01285570",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-01"
+     },
+     {
+      "nct": "NCT01296620",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-02"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT01285570",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-01"
+     },
+     {
+      "nct": "NCT01296620",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-02"
+     }
+    ]
+   }
+  }
+ },
+ "row": 263
+}

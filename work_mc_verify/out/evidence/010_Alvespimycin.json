@@ -1,0 +1,88 @@
+{
+ "name": "Alvespimycin",
+ "chembl": "CHEMBL383824",
+ "dc": [],
+ "preferred": "ALVESPIMYCIN",
+ "aliases": [
+  [
+   "Alvespimycin",
+   "table_name"
+  ],
+  [
+   "Alvespimicina",
+   "chembl"
+  ],
+  [
+   "Alvespimycine",
+   "chembl"
+  ],
+  [
+   "NSC-707545",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Alvespimycin",
+   "Alvespimicina",
+   "Alvespimycine",
+   "NSC-707545"
+  ],
+  "n_raw": 7,
+  "n_kept": 7,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT00088868",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2004-06"
+     },
+     {
+      "nct": "NCT00089271",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2004-07"
+     },
+     {
+      "nct": "NCT00089362",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2004-07"
+     },
+     {
+      "nct": "NCT00803556",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2006-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 10
+}

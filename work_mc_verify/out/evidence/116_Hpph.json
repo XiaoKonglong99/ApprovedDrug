@@ -1,0 +1,84 @@
+{
+ "name": "Hpph",
+ "chembl": "CHEMBL500853",
+ "dc": [],
+ "preferred": "HPPH",
+ "aliases": [
+  [
+   "Hpph",
+   "table_name"
+  ],
+  [
+   "Photochlor",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Stage 1",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Hpph",
+   "Photochlor"
+  ],
+  "n_raw": 18,
+  "n_kept": 18,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 15,
+    "top": [
+     {
+      "nct": "NCT00281736",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2004-02"
+     },
+     {
+      "nct": "NCT00528775",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2007-08"
+     },
+     {
+      "nct": "NCT03090412",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2018-03-07"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03757754",
+      "phase": "PHASE1",
+      "status": "UNKNOWN",
+      "start": "2015-06-03"
+     }
+    ]
+   }
+  }
+ },
+ "row": 116
+}

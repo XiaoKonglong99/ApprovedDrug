@@ -1,0 +1,128 @@
+{
+ "name": "Tyrothricin component: Tyrocidine A",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Tyrothricin component: Tyrocidine A",
+   "table_name"
+  ],
+  [
+   "Bactratycin",
+   "mc_rescue"
+  ],
+  [
+   "Coltirot",
+   "mc_rescue"
+  ],
+  [
+   "Dermotricine",
+   "mc_rescue"
+  ],
+  [
+   "Hydrotricine",
+   "mc_rescue"
+  ],
+  [
+   "Martricin",
+   "mc_rescue"
+  ],
+  [
+   "NSC-757363",
+   "mc_rescue"
+  ],
+  [
+   "Solutricine",
+   "mc_rescue"
+  ],
+  [
+   "TYROTHRICIN",
+   "mc_rescue"
+  ],
+  [
+   "Tirotricina",
+   "mc_rescue"
+  ],
+  [
+   "Tyri 10",
+   "mc_rescue"
+  ],
+  [
+   "Tyroderm",
+   "mc_rescue"
+  ],
+  [
+   "Tyrosur",
+   "mc_rescue"
+  ],
+  [
+   "Tyrothricine",
+   "mc_rescue"
+  ],
+  [
+   "Tyrothricin",
+   "parent_product"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "1964",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "1960"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [
+  {
+   "nreg": "46669",
+   "name": "BUCOMETASANA 5 MG/15 MG/1 MG COMPRIMIDOS PARA CHUPAR",
+   "aut": "1968-11-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "tirotricina"
+  },
+  {
+   "nreg": "40353",
+   "name": "COHORTAN RECTAL POMADA",
+   "aut": "1965-01-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "tirotricina"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Tyrothricin component: Tyrocidine A",
+   "Bactratycin",
+   "Coltirot",
+   "Dermotricine",
+   "Hydrotricine",
+   "Martricin",
+   "NSC-757363",
+   "Solutricine",
+   "TYROTHRICIN",
+   "Tirotricina",
+   "Tyri 10",
+   "Tyroderm",
+   "Tyrosur",
+   "Tyrothricine"
+  ],
+  "n_raw": 6,
+  "n_kept": 1,
+  "regions": {}
+ },
+ "row": 259
+}

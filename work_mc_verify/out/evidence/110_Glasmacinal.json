@@ -1,0 +1,47 @@
+{
+ "name": "Glasmacinal",
+ "chembl": "CHEMBL6068055",
+ "dc": [],
+ "preferred": "GLASMACINAL",
+ "aliases": [
+  [
+   "Glasmacinal",
+   "table_name"
+  ],
+  [
+   "EP395 FREE BASE",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Glasmacinal",
+   "EP395 FREE BASE"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 110
+}

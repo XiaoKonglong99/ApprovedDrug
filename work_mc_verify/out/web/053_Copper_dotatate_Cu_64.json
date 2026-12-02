@@ -1,0 +1,23 @@
+{
+ "row": 53,
+ "name": "Copper dotatate Cu-64",
+ "cells": {
+  "FDA": {
+   "value": "2020",
+   "source": "Drugs@FDA NDA213227 DETECTNET (copper Cu 64 dotatate), Curium, original approval 2020-09-03 https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213227",
+   "note": "2016 -> 2020; 2016 is NETSPOT (Ga-68 dotatate, NDA208547), a different molecule; row name is Cu-64 dotatate"
+  },
+  "EMA": {
+   "value": "Stage 2",
+   "source": "Deqtynet (copper (64Cu) oxodotreotide) EMEA/H/C/006608, CIS bio: negative CHMP opinion 2026-05-21, refused 2026-08-03 https://www.ema.europa.eu/en/medicines/human/EPAR/deqtynet; highest EU trial NCT05709171 / EudraCT 2021-005919-30 (Ph2, Denmark)",
+   "note": "kept Stage 2; central MA refused 2026, no EU Ph3 site found (pivotal Ph3 NCT03673943 was US-only)"
+  },
+  "EU_National": {
+   "value": "Stage 2",
+   "source": "No national MA found; EudraCT 2021-005919-30 and 2021-005501-27 (DK) record 64Cu-DOTATATE IMP 'marketing authorisation: No'; Ph2 NCT05709171 (Denmark) https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-005919-30/DK",
+   "note": "Approved -> Stage 2; Rigshospitalet (DK) uses in-house 64Cu-DOTATATE routinely since 2018 (JNM 2024;65:1754) but without a marketing authorisation per its own EudraCT entries; flag for curator"
+  }
+ },
+ "note": "Identity: row is copper Cu-64 dotatate (64Cu-oxodotreotide; Detectnet, FDA 2020-09-03, NDA213227). FDA 2016 belonged to Ga-68 dotatate (NETSPOT), so FDA changed to 2020.",
+ "checked": "2026-12-02"
+}

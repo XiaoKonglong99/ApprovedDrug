@@ -1,0 +1,108 @@
+{
+ "name": "Norvancomycin",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Norvancomycin",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Approved",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H20057443",
+   "zh": "注射用盐酸去甲万古霉素",
+   "en": "Norvancomycin Hydrochloride for Injection",
+   "date": "2015-11-04",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "norvancomycin"
+  },
+  {
+   "no": "国药准字H20023137",
+   "zh": "注射用盐酸去甲万古霉素",
+   "en": "Norvancomycin Hydrochloride for Injection",
+   "date": "2020-04-26",
+   "maker": "浙江浙北药业有限公司",
+   "type": "domestic",
+   "matched": "norvancomycin"
+  },
+  {
+   "no": "国药准字H20033985",
+   "zh": "注射用盐酸去甲万古霉素",
+   "en": "Norvancomycin Hydrochloride for Injection",
+   "date": "2020-04-26",
+   "maker": "浙江浙北药业有限公司",
+   "type": "domestic",
+   "matched": "norvancomycin"
+  },
+  {
+   "no": "国药准字H13020286",
+   "zh": "注射用盐酸去甲万古霉素",
+   "en": "Norvancomycin Hydrochloride for Injection",
+   "date": "2020-06-30",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "norvancomycin"
+  },
+  {
+   "no": "国药准字H13022295",
+   "zh": "盐酸去甲万古霉素",
+   "en": "Norvancomycin Hydrochloride",
+   "date": "2020-07-31",
+   "maker": "华北制药华胜有限公司",
+   "type": "domestic",
+   "matched": "norvancomycin"
+  },
+  {
+   "no": "国药准字H13021999",
+   "zh": "注射用盐酸去甲万古霉素",
+   "en": "Norvancomycin Hydrochloride for Injection",
+   "date": "2020-08-19",
+   "maker": "",
+   "type": "domestic",
+   "matched": "norvancomycin"
+  },
+  {
+   "no": "国药准字H13022028",
+   "zh": "盐酸去甲万古霉素",
+   "en": "Norvancomycin Hydrochloride",
+   "date": "2020-08-19",
+   "maker": "神威药业(张家口)有限公司",
+   "type": "domestic",
+   "matched": "norvancomycin"
+  }
+ ],
+ "nmpa_n": 7,
+ "nmpa_zh": [
+  "盐酸去甲万古霉素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Norvancomycin"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 168
+}

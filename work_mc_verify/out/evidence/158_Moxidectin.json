@@ -1,0 +1,120 @@
+{
+ "name": "Moxidectin",
+ "chembl": "CHEMBL2104415",
+ "dc": [
+  {
+   "id": "5286",
+   "name": "moxidectin",
+   "fda_date": "2018-06-13",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "moxidectin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Moxidectin",
+   "table_name"
+  ],
+  [
+   "CL 301,423",
+   "chembl"
+  ],
+  [
+   "CL-301423",
+   "chembl"
+  ],
+  [
+   "Moxidectin component of advocate",
+   "chembl"
+  ],
+  [
+   "Moxidectin for veterinary use",
+   "chembl"
+  ],
+  [
+   "Moxidectina",
+   "chembl"
+  ],
+  [
+   "Moxidectine",
+   "chembl"
+  ],
+  [
+   "NSC-760424",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "2018",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA210867",
+   "brand": "MOXIDECTIN",
+   "ap": "20180613",
+   "status": "Prescription",
+   "ingredient": "MOXIDECTIN",
+   "matched": "moxidectin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Moxidectin",
+   "CL-301423",
+   "Moxidectin component of advocate",
+   "Moxidectin for veterinary use",
+   "Moxidectina",
+   "Moxidectine",
+   "NSC-760424"
+  ],
+  "n_raw": 25,
+  "n_kept": 24,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT06795165",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2025-02-02"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT03905265",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2020-01-13"
+     }
+    ]
+   }
+  }
+ },
+ "row": 158
+}

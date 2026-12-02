@@ -1,0 +1,13 @@
+{
+ "row": 38,
+ "name": "Carrimycin component: Isovalerylspiramycin II",
+ "checked": "2026-12-02",
+ "cells": {
+  "ANVISA": {
+   "value": "Stage 3",
+   "source": "NCT04672564 Ph3 carrimycin vs placebo, severe COVID-19 (terminated); sites incl. Brazil (Campinas, Sao Jose do Rio Preto). https://clinicaltrials.gov/study/NCT04672564",
+   "note": "NA -> Stage 3: Ph3 trial of the carrimycin mixture with Brazilian sites"
+  }
+ },
+ "note": ""
+}

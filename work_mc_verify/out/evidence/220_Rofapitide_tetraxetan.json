@@ -1,0 +1,125 @@
+{
+ "name": "Rofapitide tetraxetan",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Rofapitide tetraxetan",
+   "table_name"
+  ],
+  [
+   "64Cu-FAP-2286",
+   "mc_rescue"
+  ],
+  [
+   "68Ga-FAP-2286",
+   "mc_rescue"
+  ],
+  [
+   "Copper-64 labeled (64Cu-) FAP-2286",
+   "mc_rescue"
+  ],
+  [
+   "FAP 2286",
+   "mc_rescue"
+  ],
+  [
+   "GALLIUM (68GA) ROFAPITIDE TETRAXETAN",
+   "mc_rescue"
+  ],
+  [
+   "GALLIUM ROFAPITIDEXETAN",
+   "mc_rescue"
+  ],
+  [
+   "Galio (68ga) rofapitida tetraxetan",
+   "mc_rescue"
+  ],
+  [
+   "Gallium Ga 68 FAP-2286",
+   "mc_rescue"
+  ],
+  [
+   "Gallium-68 labelled (68Ga-) FAP-2286",
+   "mc_rescue"
+  ],
+  [
+   "Lutetium rofapitide tetraxetan",
+   "parent_product"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1/2",
+  "EMA": "Stage 1/2",
+  "EU_National": "Stage 1/2",
+  "NMPA": "Stage 1",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Rofapitide tetraxetan",
+   "64Cu-FAP-2286",
+   "68Ga-FAP-2286",
+   "FAP 2286",
+   "GALLIUM ROFAPITIDEXETAN",
+   "Gallium Ga 68 FAP-2286",
+   "Lutetium rofapitide tetraxetan"
+  ],
+  "n_raw": 6,
+  "n_kept": 6,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1/2",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT04939610",
+      "phase": "PHASE1|PHASE2",
+      "status": "RECRUITING",
+      "start": "2021-07-30"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1/2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04939610",
+      "phase": "PHASE1|PHASE2",
+      "status": "RECRUITING",
+      "start": "2021-07-30"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT07144085",
+      "phase": "PHASE1",
+      "status": "RECRUITING",
+      "start": "2025-09-11"
+     }
+    ]
+   }
+  }
+ },
+ "row": 220
+}

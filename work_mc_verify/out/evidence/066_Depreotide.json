@@ -1,0 +1,68 @@
+{
+ "name": "Depreotide",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Depreotide",
+   "table_name"
+  ],
+  [
+   "Depreotida",
+   "mc_rescue"
+  ],
+  [
+   "P-829",
+   "mc_rescue"
+  ],
+  [
+   "P829",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "2000",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [
+  {
+   "name": "NeoSpect",
+   "no": "EMEA/H/C/000263",
+   "status": "Withdrawn",
+   "ec_date": "28/10/2010",
+   "ma_date": "29/11/2000",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/neospect",
+   "opinion": "",
+   "matched": "depreotide"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Depreotide",
+   "Depreotida",
+   "P-829",
+   "P829"
+  ],
+  "n_raw": 2,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 66
+}

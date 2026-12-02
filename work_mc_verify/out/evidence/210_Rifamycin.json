@@ -1,0 +1,976 @@
+{
+ "name": "Rifamycin",
+ "chembl": "CHEMBL437765",
+ "dc": [
+  {
+   "id": "4817",
+   "name": "rifamycin",
+   "fda_date": "2018-11-16",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "rifamycin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Rifamycin",
+   "table_name"
+  ],
+  [
+   "CB-01-11",
+   "chembl"
+  ],
+  [
+   "M-14",
+   "chembl"
+  ],
+  [
+   "Rifamicina",
+   "chembl"
+  ],
+  [
+   "Rifamicine sv",
+   "chembl"
+  ],
+  [
+   "Rifamycine",
+   "chembl"
+  ],
+  [
+   "Rifomycin",
+   "chembl"
+  ],
+  [
+   "Rifomycin sv",
+   "chembl"
+  ],
+  [
+   "rifamycin sodium",
+   "drugcentral"
+  ],
+  [
+   "aemcolo",
+   "drugcentral"
+  ],
+  [
+   "rifacin",
+   "drugcentral"
+  ],
+  [
+   "Rifamycin SV",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2018",
+  "EMA": "Stage 2",
+  "EU_National": "1985",
+  "NMPA": "Approved",
+  "PMDA": "NA",
+  "ANVISA": "Approved"
+ },
+ "fda": [
+  {
+   "appl": "NDA210910",
+   "brand": "AEMCOLO",
+   "ap": "20181116",
+   "status": "Discontinued",
+   "ingredient": "RIFAMYCIN SODIUM",
+   "matched": "rifamycin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Rifamycin",
+   "EU_National": "1985",
+   "FR_year": "1985",
+   "ES_year": "2019",
+   "A57_countries": "Belgium; Bulgaria; Finland; France; Germany; Greece; Hungary; Italy; Luxembourg; Norway; Poland; Portugal; Sweden"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "62494470",
+   "name": "OTOFA, solution auriculaire en gouttes",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "03/06/1985",
+   "matched": "rifamycine"
+  },
+  {
+   "cis": "62494470",
+   "name": "OTOFA, solution auriculaire en gouttes",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "03/06/1985",
+   "matched": "rifamycine sodique"
+  },
+  {
+   "cis": "63828371",
+   "name": "RIFAMYCINE CHIBRET 1000 000 UI POUR CENT, collyre en solution",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "18/12/1997",
+   "matched": "rifamycine sodique"
+  },
+  {
+   "cis": "68760013",
+   "name": "RIFAMYCINE CHIBRET 1 000 000 UI/100 g, pommade ophtalmique",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "18/12/1997",
+   "matched": "rifamycine sodique"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "84120",
+   "name": "RIFAMICINA ADALVO 200 MG COMPRIMIDOS DE LIBERACION MODIFICADA",
+   "aut": "2019-06-28",
+   "ema": false,
+   "comerc": true,
+   "matched": "rifamicina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H21022657",
+   "zh": "利福霉素钠注射液",
+   "en": "Rifamycin Sodium Injection",
+   "date": "2015-06-30",
+   "maker": "沈阳双鼎制药有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20050340",
+   "zh": "注射用利福霉素钠",
+   "en": "Rifamycin Sodium for Injection",
+   "date": "2015-06-30",
+   "maker": "沈阳双鼎制药有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H21022656",
+   "zh": "利福霉素钠",
+   "en": "Rifamycin Sodium",
+   "date": "2015-06-30",
+   "maker": "沈阳双鼎制药有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20046664",
+   "zh": "利福霉素钠注射液",
+   "en": "Rifamycin Sodium Injection",
+   "date": "2015-06-30",
+   "maker": "沈阳双鼎制药有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20055095",
+   "zh": "利福霉素钠注射液",
+   "en": "Rifamycin Sodium Injection",
+   "date": "2015-06-30",
+   "maker": "沈阳双鼎制药有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20050907",
+   "zh": "注射用利福霉素钠",
+   "en": "Rifamycin Sodium for Injection",
+   "date": "2015-07-30",
+   "maker": "丹东医创药业有限责任公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20053169",
+   "zh": "利福霉素钠注射液",
+   "en": "Rifamycin Sodium Injection",
+   "date": "2015-07-30",
+   "maker": "大连华立金港药业有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H21022809",
+   "zh": "利福霉素钠",
+   "en": "Rifamycin Sodium",
+   "date": "2015-07-30",
+   "maker": "沈阳抗生素厂",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20060622",
+   "zh": "注射用利福霉素钠",
+   "en": "Rifamycin Sodium For Injection",
+   "date": "2015-08-27",
+   "maker": "广东星昊药业有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20041633",
+   "zh": "注射用利福霉素钠",
+   "en": "Rifamycin Sodium For Injection",
+   "date": "2015-08-27",
+   "maker": "广东星昊药业有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20050375",
+   "zh": "注射用利福霉素钠",
+   "en": "Rifamycin Sodium for Injection",
+   "date": "2015-09-11",
+   "maker": "江西赣南海欣药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20050507",
+   "zh": "注射用利福霉素钠",
+   "en": "Rifamycin Sodium Injection",
+   "date": "2015-09-24",
+   "maker": "福建省闽东力捷迅药业有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20046749",
+   "zh": "利福霉素钠",
+   "en": "Rjfamycin Sodium",
+   "date": "2015-09-24",
+   "maker": "福建省闽东力捷迅药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20040926",
+   "zh": "注射用利福霉素钠",
+   "en": "Rifamycin Sodium for Injection",
+   "date": "2015-10-23",
+   "maker": "哈尔滨三联药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20050169",
+   "zh": "注射用利福霉素钠",
+   "en": "Rifamycin Sodium for Injection",
+   "date": "2015-10-23",
+   "maker": "哈尔滨医大药业股份有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H51023494",
+   "zh": "利福霉素钠注射液",
+   "en": "Rifamycin Sodium Injection",
+   "date": "2016-01-12",
+   "maker": "成都第一制药有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H51024010",
+   "zh": "利福霉素钠注射液",
+   "en": "Rifamycin Sodium Injection",
+   "date": "2016-01-12",
+   "maker": "成都第一制药有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20068150",
+   "zh": "利福霉素钠注射液",
+   "en": "Rifamycin Sodium Injection",
+   "date": "2016-04-15",
+   "maker": "辅仁药业集团有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H32025722",
+   "zh": "利福霉素钠注射液",
+   "en": "Rifamycin Sodium Injection",
+   "date": "2017-12-11",
+   "maker": "江苏吴中医药集团有限公司苏州制药厂",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20184061",
+   "zh": "注射用利福霉素钠",
+   "en": "Rifamycin Sodium For Injection",
+   "date": "2018-05-04",
+   "maker": "辅仁药业集团有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20059865",
+   "zh": "利福霉素钠",
+   "en": "RIFAMYCIN SODIUM",
+   "date": "2019-12-02",
+   "maker": "开封制药(集团)有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20063707",
+   "zh": "利福霉素钠注射液",
+   "en": "Rifamycin Sodium Injection",
+   "date": "2020-03-27",
+   "maker": "河南辅仁怀庆堂制药有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20063561",
+   "zh": "利福霉素钠注射液",
+   "en": "Rifamycin Sodium Injection",
+   "date": "2020-05-18",
+   "maker": "海南倍特药业有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20063560",
+   "zh": "利福霉素钠注射液",
+   "en": "Rifamycin Sodium Injection",
+   "date": "2020-05-18",
+   "maker": "海南倍特药业有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  },
+  {
+   "no": "国药准字H20050704",
+   "zh": "注射用利福霉素钠",
+   "en": "Rifamycin Sodium for Injection",
+   "date": "2020-06-22",
+   "maker": "晋城海斯制药有限公司",
+   "type": "domestic",
+   "matched": "rifamycin"
+  }
+ ],
+ "nmpa_n": 25,
+ "nmpa_zh": [
+  "利福霉素钠"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "101810209",
+   "name": "RIFOCORT",
+   "date": "02/07/1981",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "50929710000179 - MEDLEY INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "104650244",
+   "name": "RIFAN SPRAY",
+   "date": "20/12/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "29785870000103 - LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRI",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "104650244",
+   "name": "RIFAN SPRAY",
+   "date": "20/12/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "29785870000103 - LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRI",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "104650244",
+   "name": "RIFAN SPRAY",
+   "date": "20/12/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "29785870000103 - LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRI",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "100430023",
+   "name": "RIFAMICINA",
+   "date": "21/11/2003",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "102350667",
+   "name": "RIFAMICINA SV SÓDICA",
+   "date": "17/03/2004",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "105830316",
+   "name": "RIFAMICINA",
+   "date": "11/06/2004",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "135690196",
+   "name": "RIFAMICINA",
+   "date": "26/05/2004",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "00923140000131 - EMS SIGMA PHARMA LTDA",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "102350784",
+   "name": "RIFASAN",
+   "date": "29/08/2005",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "102350784",
+   "name": "RIFASAN",
+   "date": "29/08/2005",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "102350784",
+   "name": "RIFASAN",
+   "date": "29/08/2005",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "102350784",
+   "name": "RIFASAN",
+   "date": "29/08/2005",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "104650416",
+   "name": "RIFAMICINA",
+   "date": "25/07/2005",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "29785870000103 - LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRI",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "104650416",
+   "name": "RIFAMICINA",
+   "date": "25/07/2005",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "29785870000103 - LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRI",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "102350784",
+   "name": "RIFASAN",
+   "date": "29/08/2005",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "104650416",
+   "name": "RIFAMICINA",
+   "date": "25/07/2005",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "29785870000103 - LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRI",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "102350784",
+   "name": "RIFASAN",
+   "date": "29/08/2005",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "104650416",
+   "name": "RIFAMICINA",
+   "date": "25/07/2005",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "29785870000103 - LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRI",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "138410022",
+   "name": "RIFOTRAT",
+   "date": "04/10/2005",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "02456955000183 - NATULAB LABORATORIO S.A",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "138410022",
+   "name": "RIFOTRAT",
+   "date": "04/10/2005",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "02456955000183 - NATULAB LABORATORIO S.A",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "138410022",
+   "name": "RIFOTRAT",
+   "date": "04/10/2005",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "02456955000183 - NATULAB LABORATORIO S.A",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "138410022",
+   "name": "RIFOTRAT",
+   "date": "04/10/2005",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "02456955000183 - NATULAB LABORATORIO S.A",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "138410022",
+   "name": "RIFOTRAT",
+   "date": "04/10/2005",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "02456955000183 - NATULAB LABORATORIO S.A",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "100430964",
+   "name": "ARRIF",
+   "date": "16/04/2007",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "172870272",
+   "name": "RIFAN SPRAY",
+   "date": "17/01/2011",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "02932074000191 - HYPERA S.A.",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "172870289",
+   "name": "RIFAMICINA",
+   "date": "24/01/2011",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "02932074000191 - HYPERA S.A.",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "172870289",
+   "name": "RIFAMICINA",
+   "date": "24/01/2011",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "02932074000191 - HYPERA S.A.",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "172870289",
+   "name": "RIFAMICINA",
+   "date": "24/01/2011",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "02932074000191 - HYPERA S.A.",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "172870289",
+   "name": "RIFAMICINA",
+   "date": "24/01/2011",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "02932074000191 - HYPERA S.A.",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "172870272",
+   "name": "RIFAN SPRAY",
+   "date": "17/01/2011",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "02932074000191 - HYPERA S.A.",
+   "ingredient": "rifamicina sv sódica"
+  },
+  {
+   "reg": "167730293",
+   "name": "RIFAMICINA",
+   "date": "22/02/2011",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "05044984000126 - LEGRAND PHARMA INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "rifamicina"
+  },
+  {
+   "reg": "155840284",
+   "name": "RIFAN SPRAY",
+   "date": "27/02/2012",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "05161069000110 - BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA",
+   "ingredient": "rifamicina sv sódica"
+  }
+ ],
+ "anvisa_n": 76,
+ "trials": {
+  "terms": [
+   "Rifamycin",
+   "CB-01-11",
+   "M-14",
+   "Rifamicina",
+   "Rifamicine sv",
+   "Rifamycine",
+   "Rifomycin",
+   "Rifomycin sv",
+   "rifamycin sodium",
+   "aemcolo",
+   "rifacin",
+   "Rifamycin SV"
+  ],
+  "n_raw": 719,
+  "n_kept": 19,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT04082780",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2019-09-01"
+     },
+     {
+      "nct": "NCT04501380",
+      "phase": "PHASE2",
+      "status": "UNKNOWN",
+      "start": "2020-06-30"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT01847664",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2013-08"
+     },
+     {
+      "nct": "NCT03099785",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2017-12-18"
+     }
+    ]
+   }
+  }
+ },
+ "row": 210
+}

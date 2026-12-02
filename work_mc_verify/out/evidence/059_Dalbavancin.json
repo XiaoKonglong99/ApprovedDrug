@@ -1,0 +1,373 @@
+{
+ "name": "Dalbavancin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "777",
+   "name": "dalbavancin",
+   "fda_date": "2014-05-23",
+   "ema_date": "2014-12-18",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "dalbavancin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Dalbavancin",
+   "table_name"
+  ],
+  [
+   "A-A-1",
+   "mc_rescue"
+  ],
+  [
+   "BI-397",
+   "mc_rescue"
+  ],
+  [
+   "BI397",
+   "mc_rescue"
+  ],
+  [
+   "DALBAVANCIN HYDROCHLORIDE",
+   "mc_rescue"
+  ],
+  [
+   "Dalbavancina",
+   "mc_rescue"
+  ],
+  [
+   "Dalbavancine",
+   "mc_rescue"
+  ],
+  [
+   "Dalvance",
+   "mc_rescue"
+  ],
+  [
+   "MDL 64,397",
+   "mc_rescue"
+  ],
+  [
+   "MDL-64397",
+   "mc_rescue"
+  ],
+  [
+   "VER-001",
+   "mc_rescue"
+  ],
+  [
+   "VER001",
+   "mc_rescue"
+  ],
+  [
+   "VERO001",
+   "mc_rescue"
+  ],
+  [
+   "Xydalba",
+   "mc_rescue"
+  ],
+  [
+   "Zeven",
+   "mc_rescue"
+  ],
+  [
+   "dalbavancin HCl",
+   "drugcentral"
+  ],
+  [
+   "MDL 63,397",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2014",
+  "EMA": "2014",
+  "EU_National": "2024",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "Stage 3"
+ },
+ "fda": [
+  {
+   "appl": "ANDA219604",
+   "brand": "DALBAVANCIN HYDROCHLORIDE",
+   "ap": "20260604",
+   "status": "Prescription",
+   "ingredient": "DALBAVANCIN HYDROCHLORIDE",
+   "matched": "dalbavancin"
+  },
+  {
+   "appl": "ANDA218602",
+   "brand": "DALBAVANCIN HYDROCHLORIDE",
+   "ap": "20260226",
+   "status": "Prescription",
+   "ingredient": "DALBAVANCIN HYDROCHLORIDE",
+   "matched": "dalbavancin"
+  },
+  {
+   "appl": "ANDA218929",
+   "brand": "DALBAVANCIN HYDROCHLORIDE",
+   "ap": "20251126",
+   "status": "Prescription",
+   "ingredient": "DALBAVANCIN HYDROCHLORIDE",
+   "matched": "dalbavancin"
+  },
+  {
+   "appl": "ANDA219465",
+   "brand": "DALBAVANCIN HYDROCHLORIDE",
+   "ap": "20251023",
+   "status": "Prescription",
+   "ingredient": "DALBAVANCIN HYDROCHLORIDE",
+   "matched": "dalbavancin"
+  },
+  {
+   "appl": "NDA021883",
+   "brand": "DALVANCE",
+   "ap": "20140523",
+   "status": "Prescription",
+   "ingredient": "DALBAVANCIN HYDROCHLORIDE",
+   "matched": "dalbavancin"
+  },
+  {
+   "appl": "ANDA217591",
+   "brand": "DALBAVANCIN HYDROCHLORIDE",
+   "ap": "20251110",
+   "status": "Prescription",
+   "ingredient": "DALBAVANCIN HYDROCHLORIDE",
+   "matched": "dalbavancin"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Xydalba",
+   "no": "EMEA/H/C/002840",
+   "status": "Authorised",
+   "ec_date": "20/11/2025",
+   "ma_date": "19/02/2015",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xydalba",
+   "opinion": "",
+   "matched": "dalbavancin"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "61644159",
+   "name": "DALBAVANCINE REIG JOFRE 500 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "08/04/2024",
+   "matched": "dalbavancine"
+  },
+  {
+   "cis": "64813753",
+   "name": "DALBAVANCINE ZENTIVA 500 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "14/08/2025",
+   "matched": "dalbavancine"
+  },
+  {
+   "cis": "65987568",
+   "name": "XYDALBA 500 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "19/02/2015",
+   "matched": "dalbavancine"
+  },
+  {
+   "cis": "68272672",
+   "name": "DALBAVANCINE ACCORD 500 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "08/04/2024",
+   "matched": "dalbavancine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "90523",
+   "name": "DALBAVANCINA ZENTIVA 500 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2025-08-28",
+   "ema": false,
+   "comerc": true,
+   "matched": "dalbavancina"
+  },
+  {
+   "nreg": "89574",
+   "name": "DALBAVANCINA ACCORD 500 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2024-05-17",
+   "ema": false,
+   "comerc": true,
+   "matched": "dalbavancina"
+  },
+  {
+   "nreg": "90493",
+   "name": "DALBAVANCINA ADVANZ PHARMA 500 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2025-11-12",
+   "ema": false,
+   "comerc": true,
+   "matched": "dalbavancina"
+  },
+  {
+   "nreg": "90291",
+   "name": "DALBAVANCINA BAXTER 500 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2025-05-06",
+   "ema": false,
+   "comerc": false,
+   "matched": "dalbavancina"
+  },
+  {
+   "nreg": "91307",
+   "name": "DALBAVANCINA DR. REDDYS 500 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2026-06-03",
+   "ema": false,
+   "comerc": true,
+   "matched": "dalbavancina"
+  },
+  {
+   "nreg": "89545",
+   "name": "DALBAVANCINA SALA 500 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2024-05-07",
+   "ema": false,
+   "comerc": true,
+   "matched": "dalbavancina"
+  },
+  {
+   "nreg": "89988",
+   "name": "DALBAVANCINA TEVA 500 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2025-07-29",
+   "ema": false,
+   "comerc": false,
+   "matched": "dalbavancina"
+  },
+  {
+   "nreg": "91467",
+   "name": "DALBAVANCINA TILLOMED 500 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2026-07-17",
+   "ema": false,
+   "comerc": false,
+   "matched": "dalbavancina"
+  },
+  {
+   "nreg": "114986001",
+   "name": "XYDALBA 500 MG DE POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION",
+   "aut": "2015-06-27",
+   "ema": true,
+   "comerc": true,
+   "matched": "dalbavancina"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Dalbavancin",
+   "A-A-1",
+   "BI-397",
+   "BI397",
+   "DALBAVANCIN HYDROCHLORIDE",
+   "Dalbavancina",
+   "Dalbavancine",
+   "Dalvance",
+   "MDL-64397",
+   "VER-001",
+   "VER001",
+   "VERO001",
+   "Xydalba",
+   "Zeven",
+   "dalbavancin HCl"
+  ],
+  "n_raw": 47,
+  "n_kept": 36,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 20,
+    "top": [
+     {
+      "nct": "NCT02961764",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2016-11-29"
+     },
+     {
+      "nct": "NCT02940730",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-05-01"
+     },
+     {
+      "nct": "NCT03233438",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-07-24"
+     },
+     {
+      "nct": "NCT03426761",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2018-01-25"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 7,
+    "top": [
+     {
+      "nct": "NCT01339091",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-03"
+     },
+     {
+      "nct": "NCT01431339",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-07"
+     },
+     {
+      "nct": "NCT02127970",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2014-04-18"
+     },
+     {
+      "nct": "NCT02814916",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2017-03-30"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT02814916",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2017-03-30"
+     }
+    ]
+   }
+  }
+ },
+ "row": 59
+}

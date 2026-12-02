@@ -1,0 +1,502 @@
+{
+ "name": "Midecamycin acetate",
+ "chembl": "CHEMBL1091024",
+ "dc": [],
+ "preferred": "MIOCAMYCIN",
+ "aliases": [
+  [
+   "Midecamycin acetate",
+   "table_name"
+  ],
+  [
+   "3'',9-diacetylmydecamycin",
+   "chembl"
+  ],
+  [
+   "9,3''-di-o-acetylmidecamycin",
+   "chembl"
+  ],
+  [
+   "Acecamycin",
+   "chembl"
+  ],
+  [
+   "Midecamycin diacetate",
+   "chembl"
+  ],
+  [
+   "Miocamycin",
+   "chembl"
+  ],
+  [
+   "Miokamycin",
+   "chembl"
+  ],
+  [
+   "Ponsinomycin",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Approved",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Midecamycin",
+   "EU_National": "1996",
+   "FR_year": "",
+   "ES_year": "1996",
+   "A57_countries": ""
+  }
+ ],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H10930237",
+   "zh": "麦迪霉素胶囊",
+   "en": "Midecamycin Capsules",
+   "date": "2015-05-30",
+   "maker": "沈阳管城制药有限责任公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930231",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2015-05-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930014",
+   "zh": "麦迪霉素胶囊",
+   "en": "Midecamycin Capsules",
+   "date": "2015-07-06",
+   "maker": "昆药集团股份有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930013",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2015-07-06",
+   "maker": "昆药集团股份有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930012",
+   "zh": "麦迪霉素胶囊",
+   "en": "Midecamycin Capsules",
+   "date": "2015-07-20",
+   "maker": "南通久和药业有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H20040298",
+   "zh": "麦迪霉素胶囊",
+   "en": "Midecamycin Capsules",
+   "date": "2015-07-22",
+   "maker": "金陵药业股份有限公司南京金陵制药厂",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930238",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2015-07-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H20000193",
+   "zh": "乙酰麦迪霉素干混悬剂",
+   "en": "Acetylmidecamycin for Suspension",
+   "date": "2015-07-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H53020009",
+   "zh": "麦迪霉素胶囊",
+   "en": "MIDECAMYCIN CAPSULES",
+   "date": "2015-08-14",
+   "maker": "云南金碧制药有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H46020009",
+   "zh": "麦迪霉素胶囊",
+   "en": "Midecamycin Capsules",
+   "date": "2015-08-19",
+   "maker": "海南制药厂有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930037",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2015-08-24",
+   "maker": "国药集团武汉中联四药药业有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930085",
+   "zh": "麦迪霉素胶囊",
+   "en": "Midecamycin Capsules",
+   "date": "2015-08-27",
+   "maker": "特一药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930234",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2015-08-27",
+   "maker": "三才石岐制药股份有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10950001",
+   "zh": "麦迪霉素胶囊",
+   "en": "CAPSULAE MIDECAMYCINI",
+   "date": "2015-09-07",
+   "maker": "苏州第三制药厂有限责任公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H10930039",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2015-11-03",
+   "maker": "北京赛而生物药业有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930096",
+   "zh": "麦迪霉素胶囊",
+   "en": "Midecamycin Capsules",
+   "date": "2016-01-04",
+   "maker": "地奥集团成都药业股份有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930052",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2019-08-12",
+   "maker": "丽珠集团利民制药厂",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930053",
+   "zh": "麦迪霉素胶囊",
+   "en": "Midecamycin Capsules",
+   "date": "2019-09-25",
+   "maker": "广州白云山明兴制药有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H44021523",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2019-09-25",
+   "maker": "广州白云山医药集团股份有限公司白云山制药总厂",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H20054627",
+   "zh": "麦迪霉素",
+   "en": "Midecamycin",
+   "date": "2019-11-13",
+   "maker": "明治医药(山东)有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930075",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2019-12-18",
+   "maker": "地奥集团成都药业股份有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H19990083",
+   "zh": "乙酰麦迪霉素干混悬剂",
+   "en": "Acetylmidecamycin for Suspension",
+   "date": "2019-12-27",
+   "maker": "汕头经济特区明治医药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20123322",
+   "zh": "乙酰麦迪霉素干混悬剂",
+   "en": "Acetylmidecamycin for Suspension",
+   "date": "2019-12-27",
+   "maker": "汕头经济特区明治医药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H19990082",
+   "zh": "乙酰麦迪霉素干混悬剂",
+   "en": "Acetylmidecamycin for Suspension",
+   "date": "2019-12-27",
+   "maker": "汕头经济特区明治医药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H10930218",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2020-01-16",
+   "maker": "广东香山堂药业有限公司（药品上市许可持有人）",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10950158",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2020-03-27",
+   "maker": "石药集团欧意药业有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10960154",
+   "zh": "乙酰麦迪霉素",
+   "en": "Acetylmidecamycin",
+   "date": "2020-03-27",
+   "maker": "石药集团欧意药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H10960308",
+   "zh": "麦迪霉素",
+   "en": "Midecamycin",
+   "date": "2020-04-08",
+   "maker": "北大医药重庆大新药业股份有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H50021384",
+   "zh": "醋酸麦迪霉素颗粒",
+   "en": "Midecamycin Acetate Granules",
+   "date": "2020-04-08",
+   "maker": "重庆科瑞制药(集团)有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930077",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2020-04-08",
+   "maker": "重庆科瑞制药(集团)有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10960002",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2020-04-09",
+   "maker": "北大医药股份有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930235",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2020-04-16",
+   "maker": "三才石岐制药股份有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H20067915",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2020-04-29",
+   "maker": "广东香山堂制药有限公司(药品上市许可持有人)",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10980003",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2020-05-26",
+   "maker": "山东鲁抗医药股份有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10960222",
+   "zh": "乙酰麦迪霉素颗粒",
+   "en": "Acetylmidecamycin Granules",
+   "date": "2020-06-14",
+   "maker": "石药集团欧意药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H53020505",
+   "zh": "醋酸麦迪霉素颗粒",
+   "en": "Granulae Midecamycini Acetatis",
+   "date": "2020-06-23",
+   "maker": "昆明积大制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H53020504",
+   "zh": "醋酸麦迪霉素颗粒",
+   "en": "Granulae Midecamycini Acetatis",
+   "date": "2020-06-23",
+   "maker": "昆明积大制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H53020089",
+   "zh": "麦迪霉素胶囊",
+   "en": "Midecamycin Capsules",
+   "date": "2020-06-25",
+   "maker": "楚雄老拨云堂药业有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930226",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2020-07-16",
+   "maker": "宜昌人福药业有限责任公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930045",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2020-07-29",
+   "maker": "北京曙光药业有限责任公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H23020724",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2020-08-06",
+   "maker": "多多药业有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10950077",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2020-08-11",
+   "maker": "苏州第壹制药有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10950076",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2020-08-11",
+   "maker": "苏州第壹制药有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10980300",
+   "zh": "乙酰麦迪霉素片",
+   "en": "Acetylmidecamycin Tablets",
+   "date": "2020-08-19",
+   "maker": "石药集团欧意药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H10960221",
+   "zh": "乙酰麦迪霉素颗粒",
+   "en": "Acetylmidecamycin Granules",
+   "date": "2020-08-19",
+   "maker": "石药集团欧意药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20045366",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2020-09-20",
+   "maker": "",
+   "type": "domestic",
+   "matched": "midecamycin"
+  }
+ ],
+ "nmpa_n": 46,
+ "nmpa_zh": [
+  "乙酰麦迪霉素",
+  "醋酸麦迪霉素",
+  "麦迪霉素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Midecamycin acetate",
+   "Acecamycin",
+   "Midecamycin diacetate",
+   "Miocamycin",
+   "Miokamycin",
+   "Ponsinomycin"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 153
+}

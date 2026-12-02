@@ -1,0 +1,139 @@
+{
+ "name": "Plecanatide",
+ "chembl": "CHEMBL2105240",
+ "dc": [
+  {
+   "id": "5208",
+   "name": "plecanatide",
+   "fda_date": "2017-01-19",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "plecanatide"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Plecanatide",
+   "table_name"
+  ],
+  [
+   "Guanilib",
+   "mc_rescue"
+  ],
+  [
+   "Plecanatida",
+   "mc_rescue"
+  ],
+  [
+   "SP-304",
+   "mc_rescue"
+  ],
+  [
+   "Trulance",
+   "mc_rescue"
+  ],
+  [
+   "PIRNABINE",
+   "chembl"
+  ],
+  [
+   "Pirnabin",
+   "chembl"
+  ],
+  [
+   "Pirnabina",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "2017",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Stage 3",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA208745",
+   "brand": "TRULANCE",
+   "ap": "20170119",
+   "status": "Prescription",
+   "ingredient": "PLECANATIDE",
+   "matched": "plecanatide"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Plecanatide",
+   "Guanilib",
+   "Plecanatida",
+   "SP-304",
+   "Trulance",
+   "PIRNABINE",
+   "Pirnabin",
+   "Pirnabina"
+  ],
+  "n_raw": 15,
+  "n_kept": 15,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 13,
+    "top": [
+     {
+      "nct": "NCT01919697",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2013-08"
+     },
+     {
+      "nct": "NCT01982240",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2013-11"
+     },
+     {
+      "nct": "NCT02122471",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2014-04"
+     },
+     {
+      "nct": "NCT02387359",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2014-12"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT05151328",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2022-03-18"
+     }
+    ]
+   }
+  }
+ },
+ "row": 190
+}

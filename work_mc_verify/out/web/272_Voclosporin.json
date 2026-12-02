@@ -1,0 +1,13 @@
+{
+ "row": 272,
+ "name": "Voclosporin",
+ "cells": {
+  "EU_National": {
+   "value": "Approved",
+   "source": "Only centralised Lupkynis (EMEA/H/C/005256) found: AIFA AIC 050355 Procedura Centralizzata; no voclosporin in ANSM BDPM or AEMPS CIMA national lists",
+   "note": "unconfirmed: no national/MRP/DCP authorisation found, only the central product; kept per convention (central-only approval leaves EU_National as is)"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

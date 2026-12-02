@@ -1,0 +1,65 @@
+{
+ "name": "Solnatide",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Solnatide",
+   "table_name"
+  ],
+  [
+   "Solnatida",
+   "mc_rescue"
+  ],
+  [
+   "Solnatide 25 mg powder for reconstitution for solution for inhalation",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Solnatide",
+   "Solnatida",
+   "Solnatide 25 mg powder for reconstitution for solution for inhalation"
+  ],
+  "n_raw": 2,
+  "n_kept": 1,
+  "regions": {
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03567577",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2018-05-23"
+     }
+    ]
+   }
+  }
+ },
+ "row": 234
+}

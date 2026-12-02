@@ -1,0 +1,178 @@
+{
+ "name": "Danoprevir",
+ "chembl": "CHEMBL258734",
+ "dc": [],
+ "preferred": "DANOPREVIR",
+ "aliases": [
+  [
+   "Danoprevir",
+   "table_name"
+  ],
+  [
+   "R-05190591",
+   "chembl"
+  ],
+  [
+   "R05190591",
+   "chembl"
+  ],
+  [
+   "RO-5190591",
+   "chembl"
+  ],
+  [
+   "RO5190591",
+   "chembl"
+  ],
+  [
+   "RO5190591-000",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "2018",
+  "PMDA": "NA",
+  "ANVISA": "Stage 2"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H20180008",
+   "zh": "达诺瑞韦钠片",
+   "en": "Danoprevir Sodium Tablets",
+   "date": "2018-06-08",
+   "maker": "歌礼药业(浙江)有限公司",
+   "type": "domestic",
+   "matched": "danoprevir"
+  }
+ ],
+ "nmpa_n": 1,
+ "nmpa_zh": [
+  "达诺瑞韦钠"
+ ],
+ "nmpa_innov": [
+  {
+   "INN": "danoprevir",
+   "Chinese_name": "达诺瑞韦",
+   "NMPA_year": "2018",
+   "confidence": "high",
+   "source": "background knowledge"
+  }
+ ],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Danoprevir",
+   "R-05190591",
+   "R05190591",
+   "RO-5190591",
+   "RO5190591",
+   "RO5190591-000"
+  ],
+  "n_raw": 36,
+  "n_kept": 34,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 16,
+    "top": [
+     {
+      "nct": "NCT00963885",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2009-08"
+     },
+     {
+      "nct": "NCT01220947",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2010-11"
+     },
+     {
+      "nct": "NCT01278134",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2011-02"
+     },
+     {
+      "nct": "NCT01331850",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2011-05"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 11,
+    "top": [
+     {
+      "nct": "NCT00963885",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2009-08"
+     },
+     {
+      "nct": "NCT01220947",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2010-11"
+     },
+     {
+      "nct": "NCT01278134",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2011-02"
+     },
+     {
+      "nct": "NCT01331850",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2011-05"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT04345276",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2020-03-18"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT01220947",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2010-11"
+     },
+     {
+      "nct": "NCT01331850",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2011-05"
+     }
+    ]
+   }
+  }
+ },
+ "row": 61
+}

@@ -1,0 +1,79 @@
+{
+ "name": "Flotufolastat",
+ "chembl": "CHEMBL5316155",
+ "dc": [],
+ "preferred": "FLOTUFOLASTAT",
+ "aliases": [
+  [
+   "Flotufolastat",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "2023",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Stage 1",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Flotufolastat"
+  ],
+  "n_raw": 25,
+  "n_kept": 23,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 16,
+    "top": [
+     {
+      "nct": "NCT06604442",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2024-12-04"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04186845",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2020-05-04"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT07149831",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2025-06-07"
+     }
+    ]
+   }
+  }
+ },
+ "row": 98
+}

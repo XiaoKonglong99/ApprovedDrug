@@ -1,0 +1,13 @@
+{
+ "row": 192,
+ "name": "Plitidepsin",
+ "cells": {
+  "EMA": {
+   "value": "Stage 3",
+   "source": "EPAR Aplidin EMEA/H/C/004354: CHMP negative opinion (refusal Q&A 23/05/2025), application withdrawn 23/07/2025 during re-examination; EU Ph3 NCT01102426 (ADMYRE; ES, FR, DE, IT etc.); https://www.ema.europa.eu/en/medicines/human/EPAR/aplidin",
+   "note": "confirmed Stage 3: not authorised in the EU (refused, then withdrawn 2025)"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

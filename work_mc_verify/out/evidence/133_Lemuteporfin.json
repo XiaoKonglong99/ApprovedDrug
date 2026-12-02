@@ -1,0 +1,80 @@
+{
+ "name": "Lemuteporfin",
+ "chembl": "CHEMBL2107756",
+ "dc": [],
+ "preferred": "LEMUTEPORFIN",
+ "aliases": [
+  [
+   "Lemuteporfin",
+   "table_name"
+  ],
+  [
+   "EA-6",
+   "chembl"
+  ],
+  [
+   "Lemuteporfina",
+   "chembl"
+  ],
+  [
+   "Lemuteporfine",
+   "chembl"
+  ],
+  [
+   "QLT-0074",
+   "chembl"
+  ],
+  [
+   "QLT0074",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Lemuteporfin",
+   "EA-6",
+   "Lemuteporfina",
+   "Lemuteporfine",
+   "QLT-0074",
+   "QLT0074"
+  ],
+  "n_raw": 3,
+  "n_kept": 3,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT00116571",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2005-05"
+     }
+    ]
+   }
+  }
+ },
+ "row": 133
+}

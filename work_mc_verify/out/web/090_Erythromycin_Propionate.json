@@ -1,0 +1,18 @@
+{
+ "row": 90,
+ "name": "Erythromycin Propionate",
+ "checked": "2026-12-02",
+ "cells": {
+  "EMA": {
+   "value": "NA",
+   "source": "ClinicalTrials.gov intervention search 'erythromycin propionate'/'erythromycin estolate'/'Ilosone': no study testing this ester with EU site; EU CTR search 'erythromycin propionate'/'erythromycin estolate': 0 results; no EPAR.",
+   "note": "Stage 3 -> NA: no trial behind table value found"
+  },
+  "PMDA": {
+   "value": "NA",
+   "source": "ClinicalTrials.gov search 'erythromycin propionate'/'estolate': no study with a Japan site; no jRCT/JapicCTI record found.",
+   "note": "Stage 2 -> NA: no trial behind table value found"
+  }
+ },
+ "note": ""
+}

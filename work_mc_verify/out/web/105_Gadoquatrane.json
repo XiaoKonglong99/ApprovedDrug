@@ -1,0 +1,4 @@
+{"row": 105, "name": "Gadoquatrane", "checked": "2026-12-02",
+ "cells": {"PMDA": {"value": "2026", "source": "MHLW approval March 2026 (Bayer press release 2026-03-23: Ambelvist, first approval worldwide; NHI listing 2026-05-20); KEGG D12906 Gadoquatrane hydrate (JAN), Ambelvist, listed under New drug approvals in Japan. https://www.bayer.com/media/en-us/first-approval-for-bayers-low-dose-mri-contrast-agent-in-japan/", "note": "changed Stage 3 -> 2026: approved in Japan March 2026 (world first)"},
+           "FDA": {"value": "2026", "source": "Drugs@FDA NDA219627 Ambelvist, approval letter 2026 https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219627Orig1s000ltr.pdf", "note": "confirmed (approved June 2026)"}},
+ "note": ""}

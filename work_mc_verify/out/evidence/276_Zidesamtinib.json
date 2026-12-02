@@ -1,0 +1,123 @@
+{
+ "name": "Zidesamtinib",
+ "chembl": "CHEMBL5314497",
+ "dc": [],
+ "preferred": "ZIDESAMTINIB",
+ "aliases": [
+  [
+   "Zidesamtinib",
+   "table_name"
+  ],
+  [
+   "NU-0002362",
+   "chembl"
+  ],
+  [
+   "NU-0002362-006",
+   "chembl"
+  ],
+  [
+   "NU-0002362-009",
+   "chembl"
+  ],
+  [
+   "NU-2362-010",
+   "chembl"
+  ],
+  [
+   "NU-520",
+   "chembl"
+  ],
+  [
+   "NUV-520",
+   "chembl"
+  ],
+  [
+   "NVL-520",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "2026",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "Stage 2",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA220185",
+   "brand": "JIDEYTRO",
+   "ap": "20260722",
+   "status": "Prescription",
+   "ingredient": "ZIDESAMTINIB",
+   "matched": "zidesamtinib"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Zidesamtinib",
+   "NU-0002362",
+   "NU-0002362-006",
+   "NU-0002362-009",
+   "NU-2362-010",
+   "NU-520",
+   "NUV-520",
+   "NVL-520"
+  ],
+  "n_raw": 2,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1/2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT05118789",
+      "phase": "PHASE1|PHASE2",
+      "status": "RECRUITING",
+      "start": "2022-01-04"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1/2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT05118789",
+      "phase": "PHASE1|PHASE2",
+      "status": "RECRUITING",
+      "start": "2022-01-04"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 1/2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT05118789",
+      "phase": "PHASE1|PHASE2",
+      "status": "RECRUITING",
+      "start": "2022-01-04"
+     }
+    ]
+   }
+  }
+ },
+ "row": 276
+}

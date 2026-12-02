@@ -1,0 +1,215 @@
+{
+ "name": "Enlicitide decanoate",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Enlicitide decanoate",
+   "table_name"
+  ],
+  [
+   "Chlorure d'enlicitide",
+   "mc_rescue"
+  ],
+  [
+   "Chloruro de enlicitida",
+   "mc_rescue"
+  ],
+  [
+   "ENLICITIDE",
+   "mc_rescue"
+  ],
+  [
+   "ENLICITIDE CHLORIDE",
+   "mc_rescue"
+  ],
+  [
+   "MK-0616",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "2026",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "Stage 3",
+  "PMDA": "Stage 3",
+  "ANVISA": "Stage 3"
+ },
+ "fda": [
+  {
+   "appl": "NDA220848",
+   "brand": "LIPFENDRA",
+   "ap": "20260715",
+   "status": "Prescription",
+   "ingredient": "ENLICITIDE DECANOATE",
+   "matched": "enlicitide decanoate"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Enlicitide decanoate",
+   "Chlorure d'enlicitide",
+   "Chloruro de enlicitida",
+   "ENLICITIDE",
+   "ENLICITIDE CHLORIDE",
+   "MK-0616"
+  ],
+  "n_raw": 34,
+  "n_kept": 34,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 32,
+    "top": [
+     {
+      "nct": "NCT05952869",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-08-08"
+     },
+     {
+      "nct": "NCT05952856",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-08-10"
+     },
+     {
+      "nct": "NCT06008756",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2023-10-09"
+     },
+     {
+      "nct": "NCT06450366",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2024-07-08"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 9,
+    "top": [
+     {
+      "nct": "NCT05952869",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-08-08"
+     },
+     {
+      "nct": "NCT05952856",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-08-10"
+     },
+     {
+      "nct": "NCT06008756",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2023-10-09"
+     },
+     {
+      "nct": "NCT06450366",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2024-07-08"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT05952856",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-08-10"
+     },
+     {
+      "nct": "NCT06008756",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2023-10-09"
+     },
+     {
+      "nct": "NCT06492291",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2024-08-05"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT05952856",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-08-10"
+     },
+     {
+      "nct": "NCT06008756",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2023-10-09"
+     },
+     {
+      "nct": "NCT06492291",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2024-08-05"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT05952869",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-08-08"
+     },
+     {
+      "nct": "NCT06008756",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2023-10-09"
+     },
+     {
+      "nct": "NCT06492291",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2024-08-05"
+     },
+     {
+      "nct": "NCT07216482",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2025-11-11"
+     }
+    ]
+   }
+  }
+ },
+ "row": 82
+}

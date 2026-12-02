@@ -1,0 +1,23 @@
+{
+ "row": 30,
+ "name": "Bq-123",
+ "checked": "2026-12-02",
+ "cells": {
+  "FDA": {
+   "value": "Stage 2",
+   "source": "CT.gov NCT00586820 (Ph2, US, BQ-123 in NSTEMI PCI), NCT00759408 (Ph2, US, PAH); https://clinicaltrials.gov/study/NCT00586820",
+   "note": "kept Stage 2; proposed Stage 4 rejected: NCT01395329 is a Phase 4 trial of nebivolol, BQ-123 only used as a forearm-infusion probe"
+  },
+  "EMA": {
+   "value": "Stage 2",
+   "source": "EudraCT 2006-006778-11 (=NCT00502528, AT, Phase II) and 2010-023552-90 (=NCT01658410, AT, Phase II); https://www.clinicaltrialsregister.eu/ctr-search/search?query=BQ-123",
+   "note": "Stage 3 -> Stage 2: no Phase 3 trial found; only 2 EU trials, both Phase II (Austria)"
+  },
+  "EU_National": {
+   "value": "Stage 2",
+   "source": "EudraCT 2006-006778-11 and 2010-023552-90 (Austria, Phase II)",
+   "note": "Stage 3 -> Stage 2: no Phase 3 trial found in EU CTR or CT.gov"
+  }
+ },
+ "note": ""
+}

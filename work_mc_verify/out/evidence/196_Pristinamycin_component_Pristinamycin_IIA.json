@@ -1,0 +1,135 @@
+{
+ "name": "Pristinamycin component: Pristinamycin IIA",
+ "chembl": "CHEMBL1236670",
+ "dc": [],
+ "preferred": "VIRGINIAMYCIN FACTOR M1",
+ "aliases": [
+  [
+   "Pristinamycin component: Pristinamycin IIA",
+   "table_name"
+  ],
+  [
+   "Mikamycin A",
+   "mc_rescue"
+  ],
+  [
+   "Ostreogrycin A",
+   "mc_rescue"
+  ],
+  [
+   "Pristinamycin IIA",
+   "mc_rescue"
+  ],
+  [
+   "Staphylomycin M1",
+   "mc_rescue"
+  ],
+  [
+   "Streptogramin A",
+   "mc_rescue"
+  ],
+  [
+   "Virginiamycin M1",
+   "mc_rescue"
+  ],
+  [
+   "Antibiotic pa 114a",
+   "chembl"
+  ],
+  [
+   "Antibiotic pa 114a1",
+   "chembl"
+  ],
+  [
+   "NSC-244426",
+   "chembl"
+  ],
+  [
+   "NSC-87432",
+   "chembl"
+  ],
+  [
+   "PA-114A",
+   "chembl"
+  ],
+  [
+   "RP-12536",
+   "chembl"
+  ],
+  [
+   "Vernamycin a",
+   "chembl"
+  ],
+  [
+   "Virginiamycin factor m1",
+   "chembl"
+  ],
+  [
+   "Pristinamycin",
+   "parent_product"
+  ],
+  [
+   "Pristinamycin; Mikamycin; Virginiamycin",
+   "parent_product"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "Stage 4",
+  "EU_National": "1983",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "Approved"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Pristinamycin component: Pristinamycin IIA",
+   "Mikamycin A",
+   "Ostreogrycin A",
+   "Pristinamycin IIA",
+   "Staphylomycin M1",
+   "Streptogramin A",
+   "Virginiamycin M1",
+   "Antibiotic pa 114a",
+   "Antibiotic pa 114a1",
+   "NSC-244426",
+   "NSC-87432",
+   "PA-114A",
+   "RP-12536",
+   "Vernamycin a",
+   "Virginiamycin factor m1",
+   "Pristinamycin",
+   "Pristinamycin; Mikamycin; Virginiamycin"
+  ],
+  "n_raw": 4,
+  "n_kept": 3,
+  "regions": {
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT02332577",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2015-04-30"
+     }
+    ]
+   }
+  }
+ },
+ "row": 196
+}

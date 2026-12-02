@@ -1,0 +1,2645 @@
+{
+ "name": "Tacrolimus",
+ "chembl": "CHEMBL269732",
+ "dc": [
+  {
+   "id": "2552",
+   "name": "tacrolimus",
+   "fda_date": "1994-04-08",
+   "ema_date": "2002-02-27",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "tacrolimus"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Tacrolimus",
+   "table_name"
+  ],
+  [
+   "Tacrolimus Anhydrous",
+   "round1-3"
+  ],
+  [
+   "104987-11-3",
+   "chembl"
+  ],
+  [
+   "ADOPORT",
+   "chembl"
+  ],
+  [
+   "ADVAGRAF",
+   "chembl"
+  ],
+  [
+   "ANHYDROUS",
+   "chembl"
+  ],
+  [
+   "ANHYDROUS TACROLIMUS",
+   "chembl"
+  ],
+  [
+   "CAPEXION",
+   "chembl"
+  ],
+  [
+   "ENVARSUS",
+   "chembl"
+  ],
+  [
+   "FK 506",
+   "chembl"
+  ],
+  [
+   "FK5",
+   "chembl"
+  ],
+  [
+   "FK506",
+   "chembl"
+  ],
+  [
+   "FR900506",
+   "chembl"
+  ],
+  [
+   "FUJIMYCIN",
+   "chembl"
+  ],
+  [
+   "MODIGRAF",
+   "chembl"
+  ],
+  [
+   "MOLECULAR-GLUE",
+   "chembl"
+  ],
+  [
+   "PERIXIS",
+   "chembl"
+  ],
+  [
+   "PROGRAF",
+   "chembl"
+  ],
+  [
+   "PROGRAPH",
+   "chembl"
+  ],
+  [
+   "TACNI",
+   "chembl"
+  ],
+  [
+   "TACRO",
+   "chembl"
+  ],
+  [
+   "TACROLIMUS HYDRATE",
+   "chembl"
+  ],
+  [
+   "TSUKUBAENOLIDE",
+   "chembl"
+  ],
+  [
+   "VIVADEX",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "1994",
+  "EMA": "2002",
+  "EU_National": "1995",
+  "NMPA": "2008",
+  "PMDA": "Approved",
+  "ANVISA": "1998"
+ },
+ "fda": [
+  {
+   "appl": "ANDA090509",
+   "brand": "TACROLIMUS",
+   "ap": "20100512",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA090687",
+   "brand": "TACROLIMUS",
+   "ap": "20140722",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA065461",
+   "brand": "TACROLIMUS",
+   "ap": "20090810",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA200744",
+   "brand": "TACROLIMUS",
+   "ap": "20140909",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA203740",
+   "brand": "TACROLIMUS",
+   "ap": "20201112",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA203900",
+   "brand": "TACROLIMUS",
+   "ap": "20170825",
+   "status": "Discontinued",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA090802",
+   "brand": "TACROLIMUS",
+   "ap": "20120928",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA211688",
+   "brand": "TACROLIMUS",
+   "ap": "20190131",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA213112",
+   "brand": "TACROLIMUS",
+   "ap": "20201110",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA210929",
+   "brand": "TACROLIMUS",
+   "ap": "20230417",
+   "status": "Discontinued",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA212387",
+   "brand": "TACROLIMUS",
+   "ap": "20231010",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA215012",
+   "brand": "TACROLIMUS",
+   "ap": "20240125",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA090402",
+   "brand": "TACROLIMUS",
+   "ap": "20100701",
+   "status": "Discontinued",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "NDA204096",
+   "brand": "ASTAGRAF XL",
+   "ap": "20130719",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "NDA210115",
+   "brand": "PROGRAF",
+   "ap": "20180524",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA210393",
+   "brand": "TACROLIMUS",
+   "ap": "20180416",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA212297",
+   "brand": "TACROLIMUS",
+   "ap": "20201110",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA217108",
+   "brand": "TACROLIMUS",
+   "ap": "20250212",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "NDA206406",
+   "brand": "ENVARSUS XR",
+   "ap": "20150710",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA206662",
+   "brand": "TACROLIMUS",
+   "ap": "20201110",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA090596",
+   "brand": "TACROLIMUS",
+   "ap": "20100917",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA091195",
+   "brand": "TACROLIMUS",
+   "ap": "20110831",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "ANDA206651",
+   "brand": "TACROLIMUS",
+   "ap": "20171130",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "NDA050709",
+   "brand": "PROGRAF",
+   "ap": "19940408",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "NDA050708",
+   "brand": "PROGRAF",
+   "ap": "19940408",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  },
+  {
+   "appl": "NDA050777",
+   "brand": "PROTOPIC",
+   "ap": "20001208",
+   "status": "Prescription",
+   "ingredient": "TACROLIMUS",
+   "matched": "tacrolimus"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Advagraf",
+   "no": "EMEA/H/C/000712",
+   "status": "Authorised",
+   "ec_date": "12/02/2025",
+   "ma_date": "23/04/2007",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/advagraf",
+   "opinion": "",
+   "matched": "tacrolimus"
+  },
+  {
+   "name": "Protopic",
+   "no": "EMEA/H/C/000374",
+   "status": "Authorised",
+   "ec_date": "02/12/2025",
+   "ma_date": "27/02/2002",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/protopic",
+   "opinion": "",
+   "matched": "tacrolimus"
+  },
+  {
+   "name": "Tacforius",
+   "no": "EMEA/H/C/004435",
+   "status": "Authorised",
+   "ec_date": "08/05/2025",
+   "ma_date": "08/12/2017",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tacforius",
+   "opinion": "",
+   "matched": "tacrolimus"
+  },
+  {
+   "name": "Modigraf",
+   "no": "EMEA/H/C/000954",
+   "status": "Authorised",
+   "ec_date": "12/02/2025",
+   "ma_date": "15/05/2009",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/modigraf",
+   "opinion": "",
+   "matched": "tacrolimus"
+  },
+  {
+   "name": "Envarsus",
+   "no": "EMEA/H/C/002655",
+   "status": "Authorised",
+   "ec_date": "12/02/2025",
+   "ma_date": "18/07/2014",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/envarsus",
+   "opinion": "",
+   "matched": "tacrolimus"
+  },
+  {
+   "name": "Protopy",
+   "no": "EMEA/H/C/000375",
+   "status": "Withdrawn",
+   "ec_date": "03/05/2007",
+   "ma_date": "28/02/2002",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/protopy",
+   "opinion": "",
+   "matched": "tacrolimus"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Tacrolimus Anhydrous",
+   "EU_National": "1995",
+   "FR_year": "1995",
+   "ES_year": "1996",
+   "A57_countries": "Austria; Belgium; Bulgaria; Croatia; Cyprus; Czech Republic; Denmark; Estonia; Finland; France; Germany; Greece; Hungary; Iceland; Ireland; Italy; Latvia; Liechtenstein; Lithuania; Luxembourg; Malta; Netherlands; Norway; Poland; Portugal; Romania; Slovakia; Slovenia; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "60876980",
+   "name": "CONFEROPORT 1 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "01/03/2021",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "60876980",
+   "name": "CONFEROPORT 1 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "01/03/2021",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "61092077",
+   "name": "MODIGRAF 0,2 mg, granulés pour suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "15/05/2009",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "61217812",
+   "name": "PROGRAF 1 mg, gélule",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "21/08/1995",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "61604257",
+   "name": "ADVAGRAF 3 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "27/04/2009",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "61604257",
+   "name": "ADVAGRAF 3 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "27/04/2009",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "61727612",
+   "name": "ADVAGRAF 5 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "23/04/2007",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "61727612",
+   "name": "ADVAGRAF 5 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "23/04/2007",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "61964294",
+   "name": "ADOPORT 5 mg, gélule",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/05/2010",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "61964294",
+   "name": "ADOPORT 5 mg, gélule",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/05/2010",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "62680140",
+   "name": "CONFEROPORT 2 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "01/03/2021",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "62680140",
+   "name": "CONFEROPORT 2 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "01/03/2021",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "62698455",
+   "name": "CONFEROPORT 5 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "01/03/2021",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "62698455",
+   "name": "CONFEROPORT 5 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "01/03/2021",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "63213392",
+   "name": "PROTOPIC 0,1 %, pommade",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "28/02/2002",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "63395596",
+   "name": "PROGRAF 5 mg, gélule",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "21/08/1995",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "63931834",
+   "name": "ADVAGRAF 0,5 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "23/04/2007",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "63931834",
+   "name": "ADVAGRAF 0,5 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "23/04/2007",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "64297436",
+   "name": "ADVAGRAF 1 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "23/04/2007",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "64297436",
+   "name": "ADVAGRAF 1 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "23/04/2007",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "64349915",
+   "name": "ENVARSUS 4 mg, comprimé à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "18/07/2014",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "64349915",
+   "name": "ENVARSUS 4 mg, comprimé à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "18/07/2014",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "65037007",
+   "name": "ENVARSUS 0,75 mg, comprimé à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "18/07/2014",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "65037007",
+   "name": "ENVARSUS 0,75 mg, comprimé à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "18/07/2014",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "66080171",
+   "name": "TAKROZEM 0,1 %, pommade",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "22/03/2018",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "66080171",
+   "name": "TAKROZEM 0,1 %, pommade",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "22/03/2018",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "66737795",
+   "name": "PROGRAF 5 mg/ml, solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "21/08/1995",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "66927104",
+   "name": "ADOPORT 2 mg, gélule",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "02/04/2015",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "66927104",
+   "name": "ADOPORT 2 mg, gélule",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "02/04/2015",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "67015899",
+   "name": "CONFEROPORT 3 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "01/03/2021",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "67015899",
+   "name": "CONFEROPORT 3 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "01/03/2021",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "67798840",
+   "name": "PROTOPIC 0,03 %, pommade",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "28/02/2002",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "68176916",
+   "name": "ADOPORT 1 mg, gélule",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/05/2010",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "68176916",
+   "name": "ADOPORT 1 mg, gélule",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/05/2010",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "68330403",
+   "name": "PROGRAF 0,5 mg, gélule",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "24/02/1998",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "68955248",
+   "name": "ADOPORT 0,5 mg, gélule",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/05/2010",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "68955248",
+   "name": "ADOPORT 0,5 mg, gélule",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/05/2010",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "69208135",
+   "name": "MODIGRAF 1 mg, granulés pour suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "15/05/2009",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "69458135",
+   "name": "CONFEROPORT 0,5 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "01/03/2021",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "69458135",
+   "name": "CONFEROPORT 0,5 mg, gélule à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "01/03/2021",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "69590806",
+   "name": "ENVARSUS 1 mg, comprimé à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "18/07/2014",
+   "matched": "tacrolimus"
+  },
+  {
+   "cis": "69590806",
+   "name": "ENVARSUS 1 mg, comprimé à libération prolongée",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "18/07/2014",
+   "matched": "tacrolimus"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "71673",
+   "name": "ADOPORT 0,5 mg CAPSULAS DURAS EFG",
+   "aut": "2011-03-17",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "71674",
+   "name": "ADOPORT 1 mg CAPSULAS DURAS EFG",
+   "aut": "2011-03-17",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "79456",
+   "name": "ADOPORT 2 MG CAPSULAS DURAS",
+   "aut": "2015-01-30",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "71675",
+   "name": "ADOPORT 5 mg CAPSULAS DURAS EFG",
+   "aut": "2011-03-17",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "07387014",
+   "name": "ADVAGRAF 0,5 MG CAPSULAS DURAS DE LIBERACION PROLONGADA",
+   "aut": "2012-07-24",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "07387017",
+   "name": "ADVAGRAF 1 MG CAPSULAS DURAS DE LIBERACION PROLONGADA",
+   "aut": "2012-07-24",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "07387019",
+   "name": "ADVAGRAF 1 MG CAPSULAS DURAS DE LIBERACION PROLONGADA",
+   "aut": "2012-07-24",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "07387021",
+   "name": "ADVAGRAF 3 MG CAPSULAS DURAS DE LIBERACION PROLONGADA",
+   "aut": "2012-07-24",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "07387024",
+   "name": "ADVAGRAF 5 MG CAPSULAS DURAS DE LIBERACION PROLONGADA",
+   "aut": "2012-07-24",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "84607",
+   "name": "CONFEROPORT 0,5 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG",
+   "aut": "2019-11-12",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "84629",
+   "name": "CONFEROPORT 1 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG",
+   "aut": "2019-11-12",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "84630",
+   "name": "CONFEROPORT 2 MG CAPSULAS DURAS DE LIBERACION PROLONGADA",
+   "aut": "2019-11-12",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "84631",
+   "name": "CONFEROPORT 3 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG",
+   "aut": "2019-11-12",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "84632",
+   "name": "CONFEROPORT 5 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG",
+   "aut": "2019-11-12",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "114935001",
+   "name": "Envarsus 0,75mg comprimidos de liberacion prolongada",
+   "aut": "2015-04-16",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "114935004",
+   "name": "Envarsus 1mg comprimidos de liberacion prolongada",
+   "aut": "2015-04-16",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "114935005",
+   "name": "Envarsus 1mg comprimidos de liberacion prolongada",
+   "aut": "2015-04-16",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "114935007",
+   "name": "Envarsus 4mg comprimidos de liberacion prolongada",
+   "aut": "2015-04-16",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "09523001",
+   "name": "MODIGRAF 0,2 mg GRANULADO PARA SUSPENSION ORAL",
+   "aut": "2009-07-30",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "09523002",
+   "name": "MODIGRAF 1 mg GRANULADO PARA SUSPENSION ORAL",
+   "aut": "2009-07-30",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "63189",
+   "name": "PROGRAF 0,5 mg CAPSULAS DURAS",
+   "aut": "2000-07-12",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "61005",
+   "name": "PROGRAF 5 mg CAPSULAS DURAS",
+   "aut": "1996-07-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "61004",
+   "name": "PROGRAF 5 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION",
+   "aut": "1996-07-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "02201001",
+   "name": "PROTOPIC 0,03% POMADA",
+   "aut": "2002-06-06",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "02201002",
+   "name": "PROTOPIC 0,03% POMADA",
+   "aut": "2002-06-06",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "02201003",
+   "name": "PROTOPIC 0,1% POMADA",
+   "aut": "2002-06-06",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "02201004",
+   "name": "PROTOPIC 0,1% POMADA",
+   "aut": "2002-06-06",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "73744",
+   "name": "TACROLIMUS STADA 0,5 mg CAPSULAS DURAS EFG",
+   "aut": "2011-03-28",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "73745",
+   "name": "TACROLIMUS STADA 1 mg CAPSULAS DURAS EFG",
+   "aut": "2011-03-28",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "88078",
+   "name": "TACROLIMUS STADAFARMA 0,5 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG",
+   "aut": "2022-09-12",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "88079",
+   "name": "TACROLIMUS STADAFARMA 1 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG",
+   "aut": "2022-09-12",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "88080",
+   "name": "TACROLIMUS STADAFARMA 3 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG",
+   "aut": "2022-09-12",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "88081",
+   "name": "TACROLIMUS STADAFARMA 5 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG",
+   "aut": "2022-09-12",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "88431",
+   "name": "CELLMUNE 0,3 MG/G POMADA",
+   "aut": "2022-12-22",
+   "ema": false,
+   "comerc": false,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "82803",
+   "name": "CELLMUNE 1 MG/G POMADA",
+   "aut": "2018-01-17",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "61006",
+   "name": "PROGRAF 1 mg CAPSULAS DURAS",
+   "aut": "1996-07-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "88194",
+   "name": "ROLTISA 0,5 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG",
+   "aut": "2022-10-14",
+   "ema": false,
+   "comerc": false,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "88195",
+   "name": "ROLTISA 1 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG",
+   "aut": "2022-10-14",
+   "ema": false,
+   "comerc": false,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "88196",
+   "name": "ROLTISA 3 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG",
+   "aut": "2022-10-14",
+   "ema": false,
+   "comerc": false,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "88197",
+   "name": "ROLTISA 5 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG",
+   "aut": "2022-10-14",
+   "ema": false,
+   "comerc": false,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "1171244002",
+   "name": "TACFORIUS 0,5 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG",
+   "aut": "2018-04-18",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "1171244008",
+   "name": "TACFORIUS 1 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG",
+   "aut": "2018-04-18",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "1171244016",
+   "name": "TACFORIUS 3 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG",
+   "aut": "2018-04-18",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "1171244022",
+   "name": "TACFORIUS 5 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG",
+   "aut": "2018-04-18",
+   "ema": true,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "91713",
+   "name": "TACGALEN 0,3 MG/G POMADA",
+   "aut": "2026-11-05",
+   "ema": false,
+   "comerc": false,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "91714",
+   "name": "TACGALEN 1 MG/G POMADA",
+   "aut": "2026-11-05",
+   "ema": false,
+   "comerc": false,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "89231",
+   "name": "TACGALEN 1 MG/ML EMULSIÓN CUTÁNEA",
+   "aut": "2024-01-09",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "73278",
+   "name": "TACNI 0,5 mg CAPSULAS DURAS EFG",
+   "aut": "2011-01-13",
+   "ema": false,
+   "comerc": false,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "73276",
+   "name": "TACNI 1 mg CAPSULAS DURAS EFG",
+   "aut": "2011-01-13",
+   "ema": false,
+   "comerc": false,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "73277",
+   "name": "TACNI 5 mg CAPSULAS DURAS EFG",
+   "aut": "2011-01-13",
+   "ema": false,
+   "comerc": false,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "76114",
+   "name": "TACROLIMUS CINFA 0,5 mg CAPSULAS DURAS EFG",
+   "aut": "2012-06-25",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "76115",
+   "name": "TACROLIMUS CINFA 1 mg CAPSULAS DURAS EFG",
+   "aut": "2012-06-25",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "76116",
+   "name": "TACROLIMUS CINFA 5 mg CAPSULAS DURAS EFG",
+   "aut": "2012-06-25",
+   "ema": false,
+   "comerc": true,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "82701",
+   "name": "TAKROZEM 1 MG/G POMADA",
+   "aut": "2018-04-11",
+   "ema": false,
+   "comerc": false,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "91623",
+   "name": "TARNALTEM 0,3 MG/G POMADA",
+   "aut": "2026-09-28",
+   "ema": false,
+   "comerc": false,
+   "matched": "tacrolimus"
+  },
+  {
+   "nreg": "91624",
+   "name": "TARNALTEM 1 MG/G POMADA",
+   "aut": "2026-09-28",
+   "ema": false,
+   "comerc": false,
+   "matched": "tacrolimus"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "H20150198",
+   "zh": "他克莫司胶囊",
+   "en": "Tacrolimus Capsules",
+   "brand": "Prograf",
+   "date": "2015-04-21",
+   "maker": "Astellas Pharma Co.Limited",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "H20150199",
+   "zh": "他克莫司胶囊",
+   "en": "Tacrolimus Capsules",
+   "brand": "Prograf",
+   "date": "2015-04-21",
+   "maker": "Astellas Pharma Co.Limited",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字J20150057",
+   "zh": "他克莫司缓释胶囊",
+   "en": "Tacrolimus Sustained-release Capsules",
+   "brand": "----",
+   "date": "2015-04-21",
+   "maker": "Astellas Pharma Europe B.V.",
+   "country": "荷兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字J20150103",
+   "zh": "他克莫司胶囊",
+   "en": "Tacrolimus Capsules",
+   "brand": "普乐可复",
+   "date": "2015-07-15",
+   "maker": "Astellas Pharma Co.Limited",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20000269",
+   "zh": "无水硫酸钠肠溶胶囊",
+   "en": "Anhydrous Sodium Sulfate Enteric Capsules",
+   "date": "2015-11-27",
+   "maker": "四川光大制药有限公司",
+   "type": "domestic",
+   "matched": "anhydrous"
+  },
+  {
+   "no": "国药准字H10920131",
+   "zh": "无水磺胺嘧啶锌",
+   "en": "Anhydrous Sulfadiazine Zinc",
+   "date": "2015-12-31",
+   "maker": "成都第一制药原料药有限公司",
+   "type": "domestic",
+   "matched": "anhydrous"
+  },
+  {
+   "no": "国药准字H20067866",
+   "zh": "无水碳酸钠",
+   "en": "Anhydrous Sodium Carbonate",
+   "date": "2016-01-07",
+   "maker": "精晶药业股份有限公司",
+   "type": "domestic",
+   "matched": "anhydrous"
+  },
+  {
+   "no": "国药准字H20163053",
+   "zh": "他克莫司",
+   "en": "tacrolimus",
+   "date": "2016-02-26",
+   "maker": "海正药业(杭州)有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20163063",
+   "zh": "他克莫司",
+   "en": "Tacrolimus",
+   "date": "2016-03-08",
+   "maker": "华北制药华胜有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H10973039",
+   "zh": "无水葡萄糖",
+   "en": "Anhydrous Glucose",
+   "date": "2016-07-11",
+   "maker": "精晶药业股份有限公司",
+   "type": "domestic",
+   "matched": "anhydrous"
+  },
+  {
+   "no": "国药准字H20163257",
+   "zh": "他克莫司软膏",
+   "en": "Tacrolimus Ointment",
+   "date": "2016-07-28",
+   "maker": "华北制药秦皇岛有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20070070",
+   "zh": "无水枸橼酸",
+   "en": "Anhydrous Citric Acid",
+   "date": "2016-12-16",
+   "maker": "湖南华日制药有限公司",
+   "type": "domestic",
+   "matched": "anhydrous"
+  },
+  {
+   "no": "国药准字H20173155",
+   "zh": "无水碳酸钠",
+   "en": "Anhydrous Sodium Carbonate",
+   "date": "2017-04-24",
+   "maker": "齐鲁安替制药有限公司",
+   "type": "domestic",
+   "matched": "anhydrous"
+  },
+  {
+   "no": "F20170021",
+   "zh": "无水乳糖",
+   "en": "Anhydrous Lactose",
+   "brand": "",
+   "date": "2017-05-08",
+   "maker": "DMV-Fonterra Excipients GmbH & Co.KG",
+   "country": "德国",
+   "type": "imported",
+   "form": "－－－－",
+   "matched": "anhydrous"
+  },
+  {
+   "no": "F20171011",
+   "zh": "无水乳糖",
+   "en": "Anhydrous lactose",
+   "brand": "",
+   "date": "2017-08-11",
+   "maker": "Kerry Bio-Science",
+   "country": "美国",
+   "type": "imported",
+   "form": "药用辅料",
+   "matched": "anhydrous"
+  },
+  {
+   "no": "国药准字H20173278",
+   "zh": "无水碳酸钠",
+   "en": "Anhydrous Sodium Carbonate",
+   "date": "2017-08-24",
+   "maker": "山东安弘制药有限公司",
+   "type": "domestic",
+   "matched": "anhydrous"
+  },
+  {
+   "no": "国药准字H20123430",
+   "zh": "他克莫司软膏",
+   "en": "Tacrolimus Ointment",
+   "date": "2017-09-19",
+   "maker": "四川明欣药业有限责任公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20173378",
+   "zh": "无水碳酸钠",
+   "en": "Anhydrous Sodium Carbonate",
+   "date": "2017-11-29",
+   "maker": "石药集团中诺药业(石家庄)有限公司",
+   "type": "domestic",
+   "matched": "anhydrous"
+  },
+  {
+   "no": "国药准字H20173372",
+   "zh": "无水碳酸钠",
+   "en": "Anhydrous Sodium Carbonate",
+   "date": "2017-11-29",
+   "maker": "珠海保税区丽珠合成制药有限公司",
+   "type": "domestic",
+   "matched": "anhydrous"
+  },
+  {
+   "no": "国药准字H20080457",
+   "zh": "他克莫司",
+   "en": "Tacrolimus",
+   "date": "2017-12-01",
+   "maker": "国药集团川抗制药有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20083943",
+   "zh": "他克莫司胶囊",
+   "en": "Tacrolimus Capsules",
+   "date": "2017-12-01",
+   "maker": "国药集团川抗制药有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20084386",
+   "zh": "他克莫司胶囊",
+   "en": "Tacrolimus Capsules",
+   "date": "2018-01-12",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20083039",
+   "zh": "他克莫司胶囊",
+   "en": "Tacrolimus Capsules",
+   "date": "2018-01-12",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20133078",
+   "zh": "他克莫司",
+   "en": "Tacrolimus",
+   "date": "2018-02-02",
+   "maker": "福建科瑞药业有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20093265",
+   "zh": "无水碳酸钠",
+   "en": "Anhydrous Sodium Carbonate",
+   "date": "2018-03-22",
+   "maker": "珠海联邦制药股份有限公司",
+   "type": "domestic",
+   "matched": "anhydrous"
+  },
+  {
+   "no": "H20181199",
+   "zh": "他克莫司滴眼液",
+   "en": "Tacrolimus Eye Drops",
+   "brand": "",
+   "date": "2018-04-26",
+   "maker": "Senju Pharmaceutical Co.,Ltd.",
+   "country": "日本",
+   "type": "imported",
+   "form": "滴眼液",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20133244",
+   "zh": "他克莫司软膏",
+   "en": "Tacrolimus Ointment",
+   "date": "2018-08-20",
+   "maker": "浙江万晟药业有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20133243",
+   "zh": "他克莫司软膏",
+   "en": "Tacrolimus Ointment",
+   "date": "2018-08-20",
+   "maker": "浙江万晟药业有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20183376",
+   "zh": "他克莫司软膏",
+   "en": "Tacrolimus Ointment",
+   "date": "2018-08-27",
+   "maker": "湖北人福成田药业有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20183377",
+   "zh": "他克莫司软膏",
+   "en": "Tacrolimus Ointment",
+   "date": "2018-08-27",
+   "maker": "湖北人福成田药业有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20094027",
+   "zh": "他克莫司胶囊",
+   "en": "Tacrolimus Capsules",
+   "date": "2018-10-18",
+   "maker": "杭州中美华东制药有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20084514",
+   "zh": "他克莫司胶囊",
+   "en": "Tacrolimus Capsules",
+   "date": "2018-10-18",
+   "maker": "杭州中美华东制药有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20084522",
+   "zh": "他克莫司胶囊",
+   "en": "Tacrolimus Capsules",
+   "date": "2018-10-23",
+   "maker": "浙江弘盛药业有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20133162",
+   "zh": "他克莫司胶囊",
+   "en": "Tacrolimus Capsules",
+   "date": "2018-10-23",
+   "maker": "浙江弘盛药业有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "H20181015",
+   "zh": "他克莫司软膏",
+   "en": "Tacrolimus Ointment",
+   "brand": "Protopic",
+   "date": "2018-12-29",
+   "maker": "LEO Pharma A/S",
+   "country": "丹麦",
+   "type": "imported",
+   "form": "软膏剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "H20181016",
+   "zh": "他克莫司软膏",
+   "en": "Tacrolimus Ointment",
+   "brand": "Protopic",
+   "date": "2018-12-29",
+   "maker": "LEO Pharma A/S",
+   "country": "丹麦",
+   "type": "imported",
+   "form": "软膏剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "H20181014",
+   "zh": "他克莫司软膏",
+   "en": "Tacrolimus Ointment",
+   "brand": "Protopic",
+   "date": "2018-12-29",
+   "maker": "LEO Pharma A/S",
+   "country": "丹麦",
+   "type": "imported",
+   "form": "软膏剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "H20181013",
+   "zh": "他克莫司软膏",
+   "en": "Tacrolimus Ointment",
+   "brand": "Protopic",
+   "date": "2018-12-29",
+   "maker": "LEO Pharma A/S",
+   "country": "丹麦",
+   "type": "imported",
+   "form": "软膏剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字J20140147",
+   "zh": "他克莫司软膏",
+   "en": "Tacrolimus Ointment",
+   "brand": "普特彼",
+   "date": "2019-04-11",
+   "maker": "LEO Pharma A/S",
+   "country": "丹麦",
+   "type": "imported",
+   "form": "软膏剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字J20140148",
+   "zh": "他克莫司软膏",
+   "en": "Tacrolimus Ointment",
+   "brand": "普特彼",
+   "date": "2019-04-11",
+   "maker": "LEO Pharma A/S",
+   "country": "丹麦",
+   "type": "imported",
+   "form": "软膏剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20193265",
+   "zh": "他克莫司软膏",
+   "en": "Tacrolimus Ointment",
+   "date": "2019-09-17",
+   "maker": "江苏知原药业有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20193421",
+   "zh": "他克莫司软膏",
+   "en": "Tacrolimus Ointment",
+   "date": "2019-12-30",
+   "maker": "齐鲁制药有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20193420",
+   "zh": "他克莫司软膏",
+   "en": "Tacrolimus Ointment",
+   "date": "2019-12-30",
+   "maker": "齐鲁制药有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "H20150195",
+   "zh": "他克莫司胶囊",
+   "en": "Tacrolimus Capsules",
+   "brand": "Prograf",
+   "date": "2020-01-13",
+   "maker": "Astellas Pharma Co.Ltd.",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "H20150197",
+   "zh": "他克莫司胶囊",
+   "en": "Tacrolimus Capsules",
+   "brand": "Prograf",
+   "date": "2020-01-13",
+   "maker": "Astellas Pharma Co.Ltd.",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "H20150194",
+   "zh": "他克莫司胶囊",
+   "en": "Tacrolimus Capsules",
+   "brand": "Prograf",
+   "date": "2020-01-13",
+   "maker": "Astellas Pharma Co.Ltd.",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "H20150196",
+   "zh": "他克莫司胶囊",
+   "en": "Tacrolimus Capsules",
+   "brand": "Prograf",
+   "date": "2020-01-13",
+   "maker": "Astellas Pharma Co.Ltd.",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "H20150183",
+   "zh": "他克莫司注射液",
+   "en": "Tacrolimus Injection",
+   "brand": "Prograf",
+   "date": "2020-01-13",
+   "maker": "Astellas Pharma Co.Ltd.",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "H20150182",
+   "zh": "他克莫司注射液",
+   "en": "Tacrolimus Injection",
+   "brand": "Prograf",
+   "date": "2020-01-13",
+   "maker": "Astellas Pharma Co.Ltd.",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "H20150034",
+   "zh": "他克莫司缓释胶囊",
+   "en": "Tacrolimus Sustained-release Capsules",
+   "brand": "",
+   "date": "2020-01-13",
+   "maker": "Astellas Pharma Europe B.V.",
+   "country": "荷兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "H20150030",
+   "zh": "他克莫司缓释胶囊",
+   "en": "Tacrolimus Sustained-release Capsules",
+   "brand": "",
+   "date": "2020-01-13",
+   "maker": "Astellas Pharma Europe B.V.",
+   "country": "荷兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "H20150032",
+   "zh": "他克莫司缓释胶囊",
+   "en": "Tacrolimus Sustained-release Capsules",
+   "brand": "",
+   "date": "2020-01-13",
+   "maker": "Astellas Pharma Europe B.V.",
+   "country": "荷兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "H20150033",
+   "zh": "他克莫司缓释胶囊",
+   "en": "Tacrolimus Sustained-release Capsules",
+   "brand": "",
+   "date": "2020-01-13",
+   "maker": "Astellas Pharma Europe B.V.",
+   "country": "荷兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "H20150029",
+   "zh": "他克莫司缓释胶囊",
+   "en": "Tacrolimus Sustained-release Capsules",
+   "brand": "",
+   "date": "2020-01-13",
+   "maker": "Astellas Pharma Europe B.V.",
+   "country": "荷兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "H20150031",
+   "zh": "他克莫司缓释胶囊",
+   "en": "Tacrolimus Sustained-release Capsules",
+   "brand": "",
+   "date": "2020-01-13",
+   "maker": "Astellas Pharma Europe B.V.",
+   "country": "荷兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H43020195",
+   "zh": "无水碳酸钠",
+   "en": "Anhydrous Sodium Carbonate",
+   "date": "2020-01-14",
+   "maker": "湖南尔康制药股份有限公司",
+   "type": "domestic",
+   "matched": "anhydrous"
+  },
+  {
+   "no": "国药准字J20150101",
+   "zh": "他克莫司胶囊",
+   "en": "Tacrolimus Capsules",
+   "brand": "普乐可复",
+   "date": "2020-03-05",
+   "maker": "Astellas Pharma Co.Ltd.",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字J20150102",
+   "zh": "他克莫司胶囊",
+   "en": "Tacrolimus Capsules",
+   "brand": "普乐可复",
+   "date": "2020-03-05",
+   "maker": "Astellas Pharma Co.Ltd.",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字J20150100",
+   "zh": "他克莫司注射液",
+   "en": "Tacrolimus Injection",
+   "brand": "普乐可复",
+   "date": "2020-03-05",
+   "maker": "Astellas Pharma Co.Ltd.",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字J20150055",
+   "zh": "他克莫司缓释胶囊",
+   "en": "Tacrolimus Sustained-release Capsules",
+   "brand": "----",
+   "date": "2020-03-05",
+   "maker": "Astellas Pharma Europe B.V.",
+   "country": "荷兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字J20150056",
+   "zh": "他克莫司缓释胶囊",
+   "en": "Tacrolimus Sustained-release Capsules",
+   "brand": "----",
+   "date": "2020-03-05",
+   "maker": "Astellas Pharma Europe B.V.",
+   "country": "荷兰",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H13022457",
+   "zh": "无水葡萄糖",
+   "en": "Anhydrous Glucose",
+   "date": "2020-04-13",
+   "maker": "石药集团圣雪葡萄糖有限责任公司",
+   "type": "domestic",
+   "matched": "anhydrous"
+  },
+  {
+   "no": "国药准字HJ20200034",
+   "zh": "他克莫司颗粒",
+   "en": "Tacrolimus Granules",
+   "brand": "",
+   "date": "2020-08-26",
+   "maker": "",
+   "country": "",
+   "type": "imported",
+   "form": "颗粒剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字HJ20200033",
+   "zh": "他克莫司颗粒",
+   "en": "Tacrolimus Granules",
+   "brand": "",
+   "date": "2020-08-26",
+   "maker": "",
+   "country": "",
+   "type": "imported",
+   "form": "颗粒剂",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20203525",
+   "zh": "他克莫司软膏",
+   "en": "Tacrolimus Ointment",
+   "date": "2020-10-15",
+   "maker": "赤峰万泽药业股份有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  },
+  {
+   "no": "国药准字H20203526",
+   "zh": "他克莫司软膏",
+   "en": "Tacrolimus Ointment",
+   "date": "2020-10-15",
+   "maker": "赤峰万泽药业股份有限公司",
+   "type": "domestic",
+   "matched": "tacrolimus"
+  }
+ ],
+ "nmpa_n": 66,
+ "nmpa_zh": [
+  "他克莫司"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "112363347",
+   "name": "PROGRAF",
+   "date": "18/12/1998",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "51780468000187 - JANSSEN-CILAG FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "112363347",
+   "name": "PROGRAF",
+   "date": "18/12/1998",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "51780468000187 - JANSSEN-CILAG FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "112363347",
+   "name": "PROGRAF",
+   "date": "18/12/1998",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "51780468000187 - JANSSEN-CILAG FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "112363347",
+   "name": "PROGRAF",
+   "date": "18/12/1998",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "51780468000187 - JANSSEN-CILAG FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "112363347",
+   "name": "PROGRAF",
+   "date": "18/12/1998",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "51780468000187 - JANSSEN-CILAG FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "112363347",
+   "name": "PROGRAF",
+   "date": "18/12/1998",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "51780468000187 - JANSSEN-CILAG FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "112363347",
+   "name": "PROGRAF",
+   "date": "18/12/1998",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "51780468000187 - JANSSEN-CILAG FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "112363347",
+   "name": "PROGRAF",
+   "date": "18/12/1998",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "51780468000187 - JANSSEN-CILAG FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "105830271",
+   "name": "FK SIGMA",
+   "date": "12/03/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "105830271",
+   "name": "FK SIGMA",
+   "date": "12/03/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "105830271",
+   "name": "FK SIGMA",
+   "date": "12/03/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "105830271",
+   "name": "FK SIGMA",
+   "date": "12/03/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "105830271",
+   "name": "FK SIGMA",
+   "date": "12/03/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "105830271",
+   "name": "FK SIGMA",
+   "date": "12/03/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "105830271",
+   "name": "FK SIGMA",
+   "date": "12/03/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "110500046",
+   "name": "LIFALTACROLIMUS",
+   "date": "23/01/2004",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "12343158000143 - LAB INDL FTCO ALAGOAS SA - LIFAL",
+   "ingredient": "tacrolimus"
+  },
+  {
+   "reg": "110500046",
+   "name": "LIFALTACROLIMUS",
+   "date": "23/01/2004",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "12343158000143 - LAB INDL FTCO ALAGOAS SA - LIFAL",
+   "ingredient": "tacrolimus"
+  },
+  {
+   "reg": "110500046",
+   "name": "LIFALTACROLIMUS",
+   "date": "23/01/2004",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "12343158000143 - LAB INDL FTCO ALAGOAS SA - LIFAL",
+   "ingredient": "tacrolimus"
+  },
+  {
+   "reg": "110500046",
+   "name": "LIFALTACROLIMUS",
+   "date": "23/01/2004",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "12343158000143 - LAB INDL FTCO ALAGOAS SA - LIFAL",
+   "ingredient": "tacrolimus"
+  },
+  {
+   "reg": "101000634",
+   "name": "PROTOPIC",
+   "date": "23/02/2005",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "33009945000123 - PRODUTOS ROCHE QUÍMICOS E FARMACÊUTICOS S.A",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "101000634",
+   "name": "PROTOPIC",
+   "date": "23/02/2005",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "33009945000123 - PRODUTOS ROCHE QUÍMICOS E FARMACÊUTICOS S.A",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "101000634",
+   "name": "PROTOPIC",
+   "date": "23/02/2005",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "33009945000123 - PRODUTOS ROCHE QUÍMICOS E FARMACÊUTICOS S.A",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "101000634",
+   "name": "PROTOPIC",
+   "date": "23/02/2005",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "33009945000123 - PRODUTOS ROCHE QUÍMICOS E FARMACÊUTICOS S.A",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "123610071",
+   "name": "TACROFORT",
+   "date": "13/10/2009",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64711500000114 - UCB BIOPHARMA LTDA.",
+   "ingredient": "tacrolimo monoidratado"
+  },
+  {
+   "reg": "123610071",
+   "name": "TACROFORT",
+   "date": "13/10/2009",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64711500000114 - UCB BIOPHARMA LTDA.",
+   "ingredient": "tacrolimo monoidratado"
+  },
+  {
+   "reg": "100330160",
+   "name": "TARFIC",
+   "date": "07/10/2011",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo monoidratado"
+  },
+  {
+   "reg": "100330160",
+   "name": "TARFIC",
+   "date": "07/10/2011",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo monoidratado"
+  },
+  {
+   "reg": "102351030",
+   "name": "TACROLIL",
+   "date": "09/05/2011",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "tacrolimo monoidratado"
+  },
+  {
+   "reg": "100330160",
+   "name": "TARFIC",
+   "date": "07/10/2011",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo monoidratado"
+  },
+  {
+   "reg": "100330160",
+   "name": "TARFIC",
+   "date": "07/10/2011",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo monoidratado"
+  },
+  {
+   "reg": "100330160",
+   "name": "TARFIC",
+   "date": "07/10/2011",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo monoidratado"
+  },
+  {
+   "reg": "102351030",
+   "name": "TACROLIL",
+   "date": "09/05/2011",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "tacrolimo monoidratado"
+  },
+  {
+   "reg": "102351030",
+   "name": "TACROLIL",
+   "date": "09/05/2011",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "tacrolimo monoidratado"
+  },
+  {
+   "reg": "102351030",
+   "name": "TACROLIL",
+   "date": "09/05/2011",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "tacrolimo monoidratado"
+  },
+  {
+   "reg": "100330160",
+   "name": "TARFIC",
+   "date": "07/10/2011",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo monoidratado"
+  },
+  {
+   "reg": "110630129",
+   "name": "TACROLIMO",
+   "date": "07/10/2011",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "33781055000135 - FUNDAÇÃO OSWALDO CRUZ",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "100330160",
+   "name": "TARFIC",
+   "date": "07/10/2011",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "110630129",
+   "name": "TACROLIMO",
+   "date": "07/10/2011",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "33781055000135 - FUNDAÇÃO OSWALDO CRUZ",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "100330160",
+   "name": "TARFIC",
+   "date": "07/10/2011",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "102351031",
+   "name": "TACROLIMO",
+   "date": "23/05/2011",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "110500048",
+   "name": "LIFALTACROLIMUS",
+   "date": "09/05/2011",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "12343158000143 - LAB INDL FTCO ALAGOAS SA - LIFAL",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "102351031",
+   "name": "TACROLIMO",
+   "date": "23/05/2011",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "110500048",
+   "name": "LIFALTACROLIMUS",
+   "date": "09/05/2011",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "12343158000143 - LAB INDL FTCO ALAGOAS SA - LIFAL",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "110500049",
+   "name": "TACROLIMO",
+   "date": "09/05/2011",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "12343158000143 - LAB INDL FTCO ALAGOAS SA - LIFAL",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "177170004",
+   "name": "PROTOPIC",
+   "date": "06/06/2011",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "07768134000104 - ASTELLAS FARMA BRASIL IMPORTAÇÃO E DISTRIBU",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "105830729",
+   "name": "TACROLIMO",
+   "date": "04/07/2011",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "100330160",
+   "name": "TARFIC",
+   "date": "07/10/2011",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "100330160",
+   "name": "TARFIC",
+   "date": "07/10/2011",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "110500049",
+   "name": "TACROLIMO",
+   "date": "09/05/2011",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "12343158000143 - LAB INDL FTCO ALAGOAS SA - LIFAL",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "110500048",
+   "name": "LIFALTACROLIMUS",
+   "date": "09/05/2011",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "12343158000143 - LAB INDL FTCO ALAGOAS SA - LIFAL",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "102351031",
+   "name": "TACROLIMO",
+   "date": "23/05/2011",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "100330160",
+   "name": "TARFIC",
+   "date": "07/10/2011",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "102351031",
+   "name": "TACROLIMO",
+   "date": "23/05/2011",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "110500049",
+   "name": "TACROLIMO",
+   "date": "09/05/2011",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "12343158000143 - LAB INDL FTCO ALAGOAS SA - LIFAL",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "110630129",
+   "name": "TACROLIMO",
+   "date": "07/10/2011",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "33781055000135 - FUNDAÇÃO OSWALDO CRUZ",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "105830729",
+   "name": "TACROLIMO",
+   "date": "04/07/2011",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "110500049",
+   "name": "TACROLIMO",
+   "date": "09/05/2011",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "12343158000143 - LAB INDL FTCO ALAGOAS SA - LIFAL",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "110630129",
+   "name": "TACROLIMO",
+   "date": "07/10/2011",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "33781055000135 - FUNDAÇÃO OSWALDO CRUZ",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "110500048",
+   "name": "LIFALTACROLIMUS",
+   "date": "09/05/2011",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "12343158000143 - LAB INDL FTCO ALAGOAS SA - LIFAL",
+   "ingredient": "tacrolimo"
+  },
+  {
+   "reg": "110630129",
+   "name": "TACROLIMO",
+   "date": "07/10/2011",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "33781055000135 - FUNDAÇÃO OSWALDO CRUZ",
+   "ingredient": "tacrolimo"
+  }
+ ],
+ "anvisa_n": 148,
+ "trials": {
+  "terms": [
+   "Tacrolimus",
+   "Tacrolimus Anhydrous",
+   "104987-11-3",
+   "ADOPORT",
+   "ADVAGRAF",
+   "ANHYDROUS",
+   "ANHYDROUS TACROLIMUS",
+   "CAPEXION",
+   "ENVARSUS",
+   "FK 506",
+   "FK506",
+   "FR900506",
+   "FUJIMYCIN",
+   "MODIGRAF",
+   "MOLECULAR-GLUE",
+   "PERIXIS",
+   "PROGRAF",
+   "PROGRAPH",
+   "TACNI",
+   "TACRO",
+   "TACROLIMUS HYDRATE",
+   "TSUKUBAENOLIDE",
+   "VIVADEX"
+  ],
+  "n_raw": 1884,
+  "n_kept": 1305,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 574,
+    "top": [
+     {
+      "nct": "NCT00510913",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1999-02"
+     },
+     {
+      "nct": "NCT00363116",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1999-04"
+     },
+     {
+      "nct": "NCT00650468",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1999-11"
+     },
+     {
+      "nct": "NCT00681213",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2000-05"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 214,
+    "top": [
+     {
+      "nct": "NCT00912678",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2002-03"
+     },
+     {
+      "nct": "NCT00195988",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2002-09"
+     },
+     {
+      "nct": "NCT03582878",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-01-01"
+     },
+     {
+      "nct": "NCT00689832",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-02"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 58,
+    "top": [
+     {
+      "nct": "NCT00371319",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2005-09"
+     },
+     {
+      "nct": "NCT00758602",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-09"
+     },
+     {
+      "nct": "NCT00935298",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-07"
+     },
+     {
+      "nct": "NCT01203709",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2010-08"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 4",
+    "n_trials": 19,
+    "top": [
+     {
+      "nct": "NCT00319917",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2006-04"
+     },
+     {
+      "nct": "NCT01950819",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2013-12-03"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 36,
+    "top": [
+     {
+      "nct": "NCT00195429",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2005-08"
+     },
+     {
+      "nct": "NCT01802268",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-02"
+     },
+     {
+      "nct": "NCT00895583",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-06"
+     },
+     {
+      "nct": "NCT00938860",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-09"
+     }
+    ]
+   }
+  }
+ },
+ "row": 240
+}

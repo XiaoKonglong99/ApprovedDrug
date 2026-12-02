@@ -1,0 +1,77 @@
+{
+ "name": "Recanaclotide",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Recanaclotide",
+   "table_name"
+  ],
+  [
+   "IW-9179",
+   "mc_rescue"
+  ],
+  [
+   "Recanaclotida",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Recanaclotide",
+   "IW-9179",
+   "Recanaclotida"
+  ],
+  "n_raw": 2,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT02289846",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2014-10"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT01712412",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2012-10"
+     }
+    ]
+   }
+  }
+ },
+ "row": 199
+}

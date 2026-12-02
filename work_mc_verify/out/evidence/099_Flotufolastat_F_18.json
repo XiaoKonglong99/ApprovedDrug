@@ -1,0 +1,116 @@
+{
+ "name": "Flotufolastat F 18",
+ "chembl": "CHEMBL5314558",
+ "dc": [
+  {
+   "id": "5732",
+   "name": "flotufolastat f-18 gallium",
+   "fda_date": "2023-05-25",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "flotufolastat f 18 gallium"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Flotufolastat F 18",
+   "table_name"
+  ],
+  [
+   "Flotufolastat f-18 gallium",
+   "round1-3"
+  ],
+  [
+   "Flotufolastat (18f)",
+   "chembl"
+  ],
+  [
+   "Posluma",
+   "chembl"
+  ],
+  [
+   "rhPSMA-7.3C",
+   "chembl"
+  ],
+  [
+   "rhPSMA-7.3",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2023",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "Stage 1",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA216023",
+   "brand": "POSLUMA",
+   "ap": "20230525",
+   "status": "Prescription",
+   "ingredient": "FLOTUFOLASTAT F-18 GALLIUM",
+   "matched": "flotufolastat f 18 gallium"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Flotufolastat F 18",
+   "Flotufolastat f-18 gallium",
+   "Posluma",
+   "rhPSMA-7.3C",
+   "rhPSMA-7.3"
+  ],
+  "n_raw": 32,
+  "n_kept": 32,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 23,
+    "top": [
+     {
+      "nct": "NCT06479187",
+      "phase": "PHASE4",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2024-06-30"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT04186819",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2020-03-02"
+     },
+     {
+      "nct": "NCT04186845",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2020-05-04"
+     }
+    ]
+   }
+  }
+ },
+ "row": 99
+}

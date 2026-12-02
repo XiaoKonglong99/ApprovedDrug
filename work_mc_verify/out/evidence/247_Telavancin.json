@@ -1,0 +1,185 @@
+{
+ "name": "Telavancin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "4116",
+   "name": "telavancin",
+   "fda_date": "2009-09-11",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "telavancin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Telavancin",
+   "table_name"
+  ],
+  [
+   "TD-6424",
+   "mc_rescue"
+  ],
+  [
+   "TELAVANCIN HYDROCHLORIDE",
+   "mc_rescue"
+  ],
+  [
+   "Telavancin hcl",
+   "mc_rescue"
+  ],
+  [
+   "Telavancina",
+   "mc_rescue"
+  ],
+  [
+   "Telavancine",
+   "mc_rescue"
+  ],
+  [
+   "Televancin",
+   "mc_rescue"
+  ],
+  [
+   "Televancin hydrochloride",
+   "mc_rescue"
+  ],
+  [
+   "Vibativ",
+   "mc_rescue"
+  ],
+  [
+   "arbelic",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2009",
+  "EMA": "2011",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA022110",
+   "brand": "VIBATIV",
+   "ap": "20090911",
+   "status": "Discontinued",
+   "ingredient": "TELAVANCIN HYDROCHLORIDE",
+   "matched": "telavancin"
+  },
+  {
+   "appl": "NDA022110",
+   "brand": "VIBATIV",
+   "ap": "20090911",
+   "status": "Prescription",
+   "ingredient": "TELAVANCIN HYDROCHLORIDE",
+   "matched": "telavancin"
+  },
+  {
+   "appl": "NDA022407",
+   "brand": "VIBATIV",
+   "ap": "20130621",
+   "status": "Prescription",
+   "ingredient": "TELAVANCIN",
+   "matched": "telavancin"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Vibativ",
+   "no": "EMEA/H/C/001240",
+   "status": "Withdrawn",
+   "ec_date": "08/09/2017",
+   "ma_date": "02/09/2011",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vibativ-0",
+   "opinion": "",
+   "matched": "telavancin"
+  },
+  {
+   "name": "Vibativ",
+   "no": "EMEA/H/C/000864",
+   "status": "Application withdrawn",
+   "ec_date": "31/12/2009",
+   "ma_date": "",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vibativ",
+   "opinion": "",
+   "matched": "telavancin"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [],
+ "es": [
+  {
+   "nreg": "111705001",
+   "name": "Vibativ 250 mg polvo para concentrado para solucion para perfusion",
+   "aut": "2014-07-22",
+   "ema": true,
+   "comerc": false,
+   "matched": "telavancina"
+  },
+  {
+   "nreg": "111705002",
+   "name": "Vibativ 750 mg polvo para concentrado para solucion para perfusion",
+   "aut": "2014-07-22",
+   "ema": true,
+   "comerc": false,
+   "matched": "telavancina"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Telavancin",
+   "TD-6424",
+   "TELAVANCIN HYDROCHLORIDE",
+   "Telavancin hcl",
+   "Telavancina",
+   "Telavancine",
+   "Televancin",
+   "Televancin hydrochloride",
+   "Vibativ",
+   "arbelic"
+  ],
+  "n_raw": 17,
+  "n_kept": 17,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 14,
+    "top": [
+     {
+      "nct": "NCT02392208",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2015-07"
+     },
+     {
+      "nct": "NCT03172793",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-08-08"
+     },
+     {
+      "nct": "NCT06119061",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2024-07-02"
+     }
+    ]
+   }
+  }
+ },
+ "row": 247
+}

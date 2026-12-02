@@ -1,0 +1,1344 @@
+{
+ "name": "Spiramycin",
+ "chembl": "CHEMBL6195749",
+ "dc": [
+  {
+   "id": "4711",
+   "name": "spiramycin",
+   "fda_date": "",
+   "ema_date": "",
+   "pmda_date": "2018-07-02",
+   "cfda_date": "",
+   "matched": "spiramycin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Spiramycin",
+   "table_name"
+  ],
+  [
+   "Acetylspiramycin",
+   "chembl"
+  ],
+  [
+   "Espiramicina",
+   "chembl"
+  ],
+  [
+   "IL 5902",
+   "chembl"
+  ],
+  [
+   "NSC-55926",
+   "chembl"
+  ],
+  [
+   "NSC-64393",
+   "chembl"
+  ],
+  [
+   "NSC-758472",
+   "chembl"
+  ],
+  [
+   "RP 5337",
+   "chembl"
+  ],
+  [
+   "Rovamicina",
+   "chembl"
+  ],
+  [
+   "Rovamycin",
+   "chembl"
+  ],
+  [
+   "Rovamycine",
+   "chembl"
+  ],
+  [
+   "Rovamycine 250",
+   "chembl"
+  ],
+  [
+   "Selectomycin",
+   "chembl"
+  ],
+  [
+   "Spiramycin i",
+   "chembl"
+  ],
+  [
+   "Spiramycine",
+   "chembl"
+  ],
+  [
+   "foromacidin",
+   "drugcentral"
+  ],
+  [
+   "spiramycins",
+   "drugcentral"
+  ],
+  [
+   "provamycin",
+   "drugcentral"
+  ],
+  [
+   "sequamycin",
+   "drugcentral"
+  ],
+  [
+   "stomamycin",
+   "drugcentral"
+  ],
+  [
+   "espiramicin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Approved",
+  "PMDA": "2018",
+  "ANVISA": "1955"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "61014420",
+   "name": "SPIRAMYCINE/METRONIDAZOLE EG 1,5 M.U.I./250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "24/11/2005",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "61472713",
+   "name": "SPIRAMYCINE/METRONIDAZOLE BIOGARAN 750 000 UI/125 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "22/03/2005",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "61502487",
+   "name": "SPIRAMYCINE/METRONIDAZOLE ARROW 750.000 UI/125 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "24/11/2005",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "61613128",
+   "name": "SPIRAMYCINE/METRONIDAZOLE ZYDUS 1,5 M.U.I./250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "24/11/2005",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "61912415",
+   "name": "SPIRAMYCINE/METRONIDAZOLE TEVA 750.000 UI/125 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "22/03/2005",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "62061907",
+   "name": "SPIRAMYCINE/METRONIDAZOLE ARROW 1,5 M.U.I./250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "24/11/2005",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "62319930",
+   "name": "SPIRAMYCINE METRONIDAZOLE ZENTIVA 1,5 MUI/250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "09/10/2000",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "62793782",
+   "name": "SPIRAMYCINE EG 3 M.U.I., comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "27/06/2006",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "64161144",
+   "name": "SPIRAMYCINE/METRONIDAZOLE VIATRIS 750.000 U.I./125 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "24/11/2005",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "64212005",
+   "name": "ROVAMYCINE 1 500 000 UI, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "21/03/1983",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "64483490",
+   "name": "BIRODOGYL, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "28/10/1998",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "64632646",
+   "name": "SPIRAMYCINE TEVA 3 M.U.I., comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "27/06/2006",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "64809598",
+   "name": "SPIRAMYCINE/METRONIDAZOLE EVOLUGEN 1,5 M.U.I./250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "24/11/2005",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "65311860",
+   "name": "SPIRAMYCINE/METRONIDAZOLE CRISTERS 1,5 MUI/250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "22/07/2010",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "65346765",
+   "name": "BI MISSILOR 1,5 M.U.I./250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "24/11/2005",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "65952065",
+   "name": "ROVAMYCINE 1,5 MILLIONS D'UNITES INTERNATIONALES, lyophilisat pour usage parentéral",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "30/03/1987",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "65952065",
+   "name": "ROVAMYCINE 1,5 MILLIONS D'UNITES INTERNATIONALES, lyophilisat pour usage parentéral",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "30/03/1987",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "66179664",
+   "name": "RODOGYL, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "22/07/1992",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "66951450",
+   "name": "SPIRAMYCINE BIOGARAN 3 M.U.I., comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "29/06/2006",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "67124126",
+   "name": "SPIRAMYCINE/METRONIDAZOLE ALMUS 1,5 M.U.I./250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "22/07/2010",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "67336061",
+   "name": "SPIRAMYCINE/METRONIDAZOLE VIATRIS 1,5 M.U.I./250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "22/03/2005",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "67535280",
+   "name": "ROVAMYCINE 3 MILLIONS UI, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "05/03/1990",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "67949751",
+   "name": "SPIRAMYCINE/METRONIDAZOLE TEVA 1,5 M.U.I./250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "22/03/2005",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "68039643",
+   "name": "SPIRAMYCINE/METRONIDAZOLE BIOGARAN 1,5 M.U.I./250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "22/03/2005",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "68311869",
+   "name": "SPIRAMYCINE CRISTERS 3 M.U.I, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "26/03/2010",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "68872941",
+   "name": "SPIRAMYCINE/METRONIDAZOLE LA COLINA 1,5 M.U.I./250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "24/11/2005",
+   "matched": "spiramycine"
+  },
+  {
+   "cis": "69323454",
+   "name": "SPIRAMYCINE VIATRIS 3 M.U.I, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "26/03/2010",
+   "matched": "spiramycine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "50057",
+   "name": "RHODOGIL 750.000 U.I./125 mg COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "1972-04-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "espiramicina"
+  },
+  {
+   "nreg": "86717",
+   "name": "METRONIDAZOL/ESPIRAMICINA FARMALIDER 250 MG/1,5 MUI COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2022-03-31",
+   "ema": false,
+   "comerc": false,
+   "matched": "espiramicina"
+  },
+  {
+   "nreg": "49735",
+   "name": "ROVAMYCINE 1,5 millones de UI COMPRIMIDOS RECUBIERTOS CON PELÍCULA",
+   "aut": "1972-01-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "espiramicina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H41020999",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-05-21",
+   "maker": "郑州永和制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H42020211",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-05-22",
+   "maker": "武汉同济现代医药科技股份有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H22020074",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-05-26",
+   "maker": "吉林天顺药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H33021621",
+   "zh": "乙酰螺旋霉素片",
+   "en": "ACETYLSPIRAMYCIN TABLETS",
+   "date": "2015-05-26",
+   "maker": "浙江安贝特药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H34020823",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-05-27",
+   "maker": "宿州亿帆药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H44022739",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-05-29",
+   "maker": "一力制药股份有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21020856",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-05-30",
+   "maker": "辽宁可济药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21020813",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-05-30",
+   "maker": "辽宁泰兴生物科技有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21023619",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-05-30",
+   "maker": "辽宁绿丹药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21024119",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-05-30",
+   "maker": "四川德峰药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21020524",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-05-30",
+   "maker": "沈阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21020736",
+   "zh": "乙酰螺旋霉素胶囊",
+   "en": "Acetylspiramycin Capsules",
+   "date": "2015-05-30",
+   "maker": "锦州本天药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21022864",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-05-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H23020145",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-01",
+   "maker": "哈药集团制药六厂",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H33020748",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-05",
+   "maker": "浙江前进药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H22023457",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Yxian Luoxuanmeisu Pian",
+   "date": "2015-06-05",
+   "maker": "长春新安药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H35020486",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-09",
+   "maker": "福建东瑞制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H23022256",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-09",
+   "maker": "黑龙江省地纳制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H35020090",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-09",
+   "maker": "福建古田药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H35020091",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-09",
+   "maker": "福建古田药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H33020196",
+   "zh": "乙酰螺旋霉素",
+   "en": "Acetylspiramycin",
+   "date": "2015-06-10",
+   "maker": "浙江医药股份有限公司新昌制药厂",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H14021150",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-15",
+   "maker": "山西旺龙药业集团有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H43020055",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-15",
+   "maker": "岳阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H12020253",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-18",
+   "maker": "天津中新药业集团股份有限公司新新制药厂",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H44020482",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-18",
+   "maker": "广州花城药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H12020828",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-18",
+   "maker": "天津金世制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H44023048",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-18",
+   "maker": "广东邦民制药厂有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H23022368",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-19",
+   "maker": "龙晖药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H37021731",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-23",
+   "maker": "青岛百洋制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H37020491",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-23",
+   "maker": "烟台鲁银药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H23020144",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-23",
+   "maker": "哈药集团制药六厂",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H34021117",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-28",
+   "maker": "宿州亿帆药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21021326",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-30",
+   "maker": "沈阳绿洲制药有限责任公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H42020645",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-30",
+   "maker": "湖北中佳药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21023612",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-30",
+   "maker": "辽宁华瑞联合制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H42021552",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-30",
+   "maker": "湖北绿金子药业有限责任公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H42021358",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-30",
+   "maker": "湖北民康制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21021325",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-06-30",
+   "maker": "沈阳绿洲制药有限责任公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H43020054",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-01",
+   "maker": "岳阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H44023809",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-01",
+   "maker": "广州迈特兴华制药厂有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H53021386",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-06",
+   "maker": "昆药集团股份有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H23020421",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-10",
+   "maker": "哈尔滨三三药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H46020589",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-10",
+   "maker": "海南制药厂有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H20073282",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-13",
+   "maker": "哈尔滨三乐生物工程有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H34023821",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-16",
+   "maker": "合肥今越制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H34023822",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-16",
+   "maker": "合肥今越制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H53021385",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-17",
+   "maker": "昆药集团股份有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H14024111",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-17",
+   "maker": "晋城海斯制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H41022553",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-17",
+   "maker": "上海寿如松药业泌阳制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H10940015",
+   "zh": "螺旋霉素片",
+   "en": "Spiramycin Tablets",
+   "date": "2015-07-17",
+   "maker": "昆药集团股份有限公司",
+   "type": "domestic",
+   "matched": "spiramycin"
+  },
+  {
+   "no": "国药准字H23021280",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-20",
+   "maker": "哈高科白天鹅药业集团有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H32025223",
+   "zh": "乙酰螺旋霉素胶囊",
+   "en": "Acetylspiramycin Capsules",
+   "date": "2015-07-20",
+   "maker": "江苏亚邦爱普森药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H20045303",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-20",
+   "maker": "江苏亚邦爱普森药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H62020044",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-22",
+   "maker": "陇药皇甫谧制药股份有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H32023158",
+   "zh": "乙酰螺旋霉素胶囊",
+   "en": "Acetylspiramycin Capsules",
+   "date": "2015-07-22",
+   "maker": "金陵药业股份有限公司南京金陵制药厂",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H32023160",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-22",
+   "maker": "金陵药业股份有限公司南京金陵制药厂",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H33020208",
+   "zh": "乙酰螺旋霉素胶囊",
+   "en": "Acetylspiyamycin Capsules",
+   "date": "2015-07-22",
+   "maker": "花园药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H37022744",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-24",
+   "maker": "安丘市鲁安药业有限责任公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H23022225",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-24",
+   "maker": "牡丹江灵泰药业股份有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H37021428",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-24",
+   "maker": "山东威高药业股份有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H34021581",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-24",
+   "maker": "安徽国正药业股份有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H41022595",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-27",
+   "maker": "南阳普康恒福药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H20045713",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-27",
+   "maker": "江西济民可信药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H41023581",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-27",
+   "maker": "上海金不换兰考制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H20045712",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-27",
+   "maker": "江西济民可信药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H34021315",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-27",
+   "maker": "上海庆安药业集团宿州制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H34021290",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-27",
+   "maker": "上海庆安药业集团宿州制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H23020743",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-28",
+   "maker": "葵花药业集团佳木斯鹿灵制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21021250",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-30",
+   "maker": "辽宁华瑞联合制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21022045",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-30",
+   "maker": "丹东医创中药有限责任公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21024475",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-30",
+   "maker": "大连美创药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21021076",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-30",
+   "maker": "丹东医创药业有限责任公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21020136",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-30",
+   "maker": "天津天士力(辽宁)制药有限责任公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21020992",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-30",
+   "maker": "辽宁味邦生物制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21020117",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-30",
+   "maker": "辽宁康泰药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21021057",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-30",
+   "maker": "朝阳龙城制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21020919",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-30",
+   "maker": "丹东医创药业有限责任公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21024033",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-30",
+   "maker": "丹东宏业制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21020855",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-30",
+   "maker": "辽宁可济药业有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "no": "国药准字H21021406",
+   "zh": "乙酰螺旋霉素片",
+   "en": "Acetylspiramycin Tablets",
+   "date": "2015-07-30",
+   "maker": "辽宁丹生生物制药有限公司",
+   "type": "domestic",
+   "matched": "acetylspiramycin"
+  }
+ ],
+ "nmpa_n": 613,
+ "nmpa_zh": [
+  "乙酰螺旋霉素",
+  "螺旋霉素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D02420",
+   "name": "Acetylspiramycin (JP19)",
+   "matched": "acetylspiramycin"
+  },
+  {
+   "kegg": "D05908",
+   "name": "Spiramycin (JAN/USAN/INN)",
+   "matched": "spiramycin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "113000309",
+   "name": "ROVAMICINA",
+   "date": "04/10/1955",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "espiramicina"
+  },
+  {
+   "reg": "113000309",
+   "name": "ROVAMICINA",
+   "date": "04/10/1955",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "espiramicina"
+  },
+  {
+   "reg": "113000309",
+   "name": "ROVAMICINA",
+   "date": "04/10/1955",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "espiramicina"
+  },
+  {
+   "reg": "113000309",
+   "name": "ROVAMICINA",
+   "date": "04/10/1955",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "espiramicina"
+  },
+  {
+   "reg": "113000309",
+   "name": "ROVAMICINA",
+   "date": "04/10/1955",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "espiramicina"
+  },
+  {
+   "reg": "113000309",
+   "name": "ROVAMICINA",
+   "date": "04/10/1955",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "espiramicina"
+  },
+  {
+   "reg": "113000309",
+   "name": "ROVAMICINA",
+   "date": "04/10/1955",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "espiramicina"
+  },
+  {
+   "reg": "113000309",
+   "name": "ROVAMICINA",
+   "date": "04/10/1955",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "espiramicina"
+  },
+  {
+   "reg": "113000309",
+   "name": "ROVAMICINA",
+   "date": "04/10/1955",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "espiramicina"
+  },
+  {
+   "reg": "113000309",
+   "name": "ROVAMICINA",
+   "date": "04/10/1955",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "espiramicina"
+  },
+  {
+   "reg": "113000309",
+   "name": "ROVAMICINA",
+   "date": "04/10/1955",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "espiramicina"
+  },
+  {
+   "reg": "113000309",
+   "name": "ROVAMICINA",
+   "date": "04/10/1955",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "espiramicina"
+  },
+  {
+   "reg": "113000309",
+   "name": "ROVAMICINA",
+   "date": "04/10/1955",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "espiramicina"
+  },
+  {
+   "reg": "113000309",
+   "name": "ROVAMICINA",
+   "date": "04/10/1955",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "espiramicina"
+  },
+  {
+   "reg": "113000317",
+   "name": "PERIODONTIL",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "espiramicina"
+  },
+  {
+   "reg": "113000317",
+   "name": "PERIODONTIL",
+   "date": "25/04/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "espiramicina"
+  },
+  {
+   "reg": "101430061",
+   "name": "ESPIROZOL",
+   "date": "27/11/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33026055000120 - MEGALABS FARMACEUTICA S.A.",
+   "ingredient": "espiramicina"
+  },
+  {
+   "reg": "183260363",
+   "name": "ROVAMICINA",
+   "date": "24/06/2019",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "10588595001092 - SANOFI MEDLEY FARMACÊUTICA LTDA.",
+   "ingredient": "espiramicina"
+  }
+ ],
+ "anvisa_n": 18,
+ "trials": {
+  "terms": [
+   "Spiramycin",
+   "Acetylspiramycin",
+   "Espiramicina",
+   "IL 5902",
+   "NSC-55926",
+   "NSC-64393",
+   "NSC-758472",
+   "RP 5337",
+   "Rovamicina",
+   "Rovamycin",
+   "Rovamycine",
+   "Rovamycine 250",
+   "Selectomycin",
+   "Spiramycin i",
+   "Spiramycine",
+   "foromacidin",
+   "spiramycins",
+   "provamycin",
+   "sequamycin",
+   "stomamycin",
+   "espiramicin"
+  ],
+  "n_raw": 5,
+  "n_kept": 4,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT00004317",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2000-07"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT01189448",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2010-11"
+     }
+    ]
+   }
+  }
+ },
+ "row": 237
+}

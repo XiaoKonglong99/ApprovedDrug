@@ -1,0 +1,285 @@
+{
+ "name": "Rifamide",
+ "chembl": "CHEMBL3989415",
+ "dc": [],
+ "preferred": "RIFAMIDE",
+ "aliases": [
+  [
+   "Rifamide",
+   "table_name"
+  ],
+  [
+   "N,n-diethylrifomycin b amide",
+   "chembl"
+  ],
+  [
+   "NCI-143-418",
+   "chembl"
+  ],
+  [
+   "NSC-133099",
+   "chembl"
+  ],
+  [
+   "NSC-143418",
+   "chembl"
+  ],
+  [
+   "RIFAMYCIN M-14",
+   "chembl"
+  ],
+  [
+   "Rifamida",
+   "chembl"
+  ],
+  [
+   "Rifamycin b diethylamide",
+   "chembl"
+  ],
+  [
+   "Rifamycin diethylamide",
+   "chembl"
+  ],
+  [
+   "Rifomycin m14",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "1996"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "113000198",
+   "name": "RIFOCINA M",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida"
+  },
+  {
+   "reg": "113000198",
+   "name": "RIFOCINA M",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida"
+  },
+  {
+   "reg": "113000198",
+   "name": "RIFOCINA M",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida"
+  },
+  {
+   "reg": "113000198",
+   "name": "RIFOCINA M",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  },
+  {
+   "reg": "113000198",
+   "name": "RIFOCINA M",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  },
+  {
+   "reg": "113000198",
+   "name": "RIFOCINA M",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  },
+  {
+   "reg": "113000198",
+   "name": "RIFOCINA M",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  },
+  {
+   "reg": "113000202",
+   "name": "RIFOCINA SPRAY",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  },
+  {
+   "reg": "113000198",
+   "name": "RIFOCINA M",
+   "date": "02/02/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "rifamida sódica"
+  }
+ ],
+ "anvisa_n": 22,
+ "trials": {
+  "terms": [
+   "Rifamide",
+   "NCI-143-418",
+   "NSC-133099",
+   "NSC-143418",
+   "RIFAMYCIN M-14",
+   "Rifamida",
+   "Rifamycin b diethylamide",
+   "Rifamycin diethylamide",
+   "Rifomycin m14"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 208
+}

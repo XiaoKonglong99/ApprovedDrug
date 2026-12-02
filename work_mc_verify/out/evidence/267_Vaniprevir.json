@@ -1,0 +1,67 @@
+{
+ "name": "Vaniprevir",
+ "chembl": "CHEMBL4525964",
+ "dc": [
+  {
+   "id": "4939",
+   "name": "vaniprevir",
+   "fda_date": "",
+   "ema_date": "",
+   "pmda_date": "2014-09-26",
+   "cfda_date": "",
+   "matched": "vaniprevir"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Vaniprevir",
+   "table_name"
+  ],
+  [
+   "MK-7009",
+   "chembl"
+  ],
+  [
+   "MK7009",
+   "chembl"
+  ],
+  [
+   "vanihep",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "2014",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Vaniprevir",
+   "MK-7009",
+   "MK7009",
+   "vanihep"
+  ],
+  "n_raw": 12,
+  "n_kept": 12,
+  "regions": {}
+ },
+ "row": 267
+}

@@ -1,0 +1,289 @@
+{
+ "name": "Rifabutin",
+ "chembl": "CHEMBL444633",
+ "dc": [
+  {
+   "id": "2376",
+   "name": "rifabutin",
+   "fda_date": "1992-12-23",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "rifabutin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Rifabutin",
+   "table_name"
+  ],
+  [
+   "Ansamycin",
+   "chembl"
+  ],
+  [
+   "LM 427",
+   "chembl"
+  ],
+  [
+   "MYCOBUTIN",
+   "chembl"
+  ],
+  [
+   "Rifabutin component of talicia",
+   "chembl"
+  ],
+  [
+   "Rifabutina",
+   "chembl"
+  ],
+  [
+   "Rifabutine",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "1992",
+  "EMA": "Stage 2/3",
+  "EU_National": "1993",
+  "NMPA": "2007",
+  "PMDA": "Approved",
+  "ANVISA": "2011"
+ },
+ "fda": [
+  {
+   "appl": "ANDA215041",
+   "brand": "RIFABUTIN",
+   "ap": "20211217",
+   "status": "Prescription",
+   "ingredient": "RIFABUTIN",
+   "matched": "rifabutin"
+  },
+  {
+   "appl": "ANDA219519",
+   "brand": "RIFABUTIN",
+   "ap": "20260821",
+   "status": "Prescription",
+   "ingredient": "RIFABUTIN",
+   "matched": "rifabutin"
+  },
+  {
+   "appl": "ANDA212430",
+   "brand": "RIFABUTIN",
+   "ap": "20260319",
+   "status": "Prescription",
+   "ingredient": "RIFABUTIN",
+   "matched": "rifabutin"
+  },
+  {
+   "appl": "NDA213004",
+   "brand": "TALICIA",
+   "ap": "20191101",
+   "status": "Prescription",
+   "ingredient": "RIFABUTIN",
+   "matched": "rifabutin"
+  },
+  {
+   "appl": "NDA050689",
+   "brand": "MYCOBUTIN",
+   "ap": "19921223",
+   "status": "Prescription",
+   "ingredient": "RIFABUTIN",
+   "matched": "rifabutin"
+  },
+  {
+   "appl": "ANDA090033",
+   "brand": "RIFABUTIN",
+   "ap": "20140224",
+   "status": "Discontinued",
+   "ingredient": "RIFABUTIN",
+   "matched": "rifabutin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Rifabutin",
+   "EU_National": "1993",
+   "FR_year": "1993",
+   "ES_year": "1994",
+   "A57_countries": "Austria; Belgium; Czech Republic; Finland; France; Germany; Ireland; Italy; Luxembourg; Netherlands; Portugal; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "67699269",
+   "name": "ANSATIPINE 150 mg, gélule",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "26/02/1993",
+   "matched": "rifabutine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "60228",
+   "name": "ANSATIPIN 150 MG CÁPSULAS DURAS",
+   "aut": "1994-12-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "rifabutina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H20070296",
+   "zh": "利福布汀胶囊",
+   "en": "Rifabutin Capsules",
+   "date": "2017-06-08",
+   "maker": "四川明欣药业有限责任公司",
+   "type": "domestic",
+   "matched": "rifabutin"
+  },
+  {
+   "no": "国药准字H20070294",
+   "zh": "利福布汀",
+   "en": "Rifabutin",
+   "date": "2017-07-12",
+   "maker": "四川明欣药业有限责任公司",
+   "type": "domestic",
+   "matched": "rifabutin"
+  }
+ ],
+ "nmpa_n": 2,
+ "nmpa_zh": [
+  "利福布汀"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D00424",
+   "name": "Rifabutin (JAN/USP/INN)",
+   "matched": "rifabutin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "102160223",
+   "name": "MYCOBUTIN",
+   "date": "13/06/2011",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "46070868003699 - LABORATÓRIOS PFIZER LTDA",
+   "ingredient": "rifabutina"
+  },
+  {
+   "reg": "102160223",
+   "name": "MYCOBUTIN",
+   "date": "13/06/2011",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "46070868003699 - LABORATÓRIOS PFIZER LTDA",
+   "ingredient": "rifabutina"
+  }
+ ],
+ "anvisa_n": 2,
+ "trials": {
+  "terms": [
+   "Rifabutin",
+   "Ansamycin",
+   "LM 427",
+   "MYCOBUTIN",
+   "Rifabutin component of talicia",
+   "Rifabutina",
+   "Rifabutine"
+  ],
+  "n_raw": 95,
+  "n_kept": 75,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 32,
+    "top": [
+     {
+      "nct": "NCT00002343",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": null
+     },
+     {
+      "nct": "NCT00598962",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1994-12"
+     },
+     {
+      "nct": "NCT00598897",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1995-08"
+     },
+     {
+      "nct": "NCT00023400",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2000-02"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 8,
+    "top": [
+     {
+      "nct": "NCT04090021",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2019-09-01"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT05874544",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2023-05-16"
+     },
+     {
+      "nct": "NCT02331823",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2013-06"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 2/3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04630145",
+      "phase": "PHASE2|PHASE3",
+      "status": "COMPLETED",
+      "start": "2021-01-08"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT01601626",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2013-07-13"
+     }
+    ]
+   }
+  }
+ },
+ "row": 205
+}

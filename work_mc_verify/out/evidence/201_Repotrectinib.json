@@ -1,0 +1,162 @@
+{
+ "name": "Repotrectinib",
+ "chembl": "CHEMBL4298138",
+ "dc": [
+  {
+   "id": "5751",
+   "name": "repotrectinib",
+   "fda_date": "2023-11-15",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "repotrectinib"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Repotrectinib",
+   "table_name"
+  ],
+  [
+   "Augtyro",
+   "chembl"
+  ],
+  [
+   "TPX-0005",
+   "chembl"
+  ],
+  [
+   "TRX-0005",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "2023",
+  "EMA": "2025",
+  "EU_National": "Approved",
+  "NMPA": "2024",
+  "PMDA": "2024",
+  "ANVISA": "Stage 3"
+ },
+ "fda": [
+  {
+   "appl": "NDA218213",
+   "brand": "AUGTYRO",
+   "ap": "20231115",
+   "status": "Prescription",
+   "ingredient": "REPOTRECTINIB",
+   "matched": "repotrectinib"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Augtyro",
+   "no": "EMEA/H/C/006005",
+   "status": "Authorised",
+   "ec_date": "13/01/2025",
+   "ma_date": "13/01/2025",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/augtyro",
+   "opinion": "",
+   "matched": "repotrectinib"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Repotrectinib",
+   "EU_National": "Approved",
+   "FR_year": "",
+   "ES_year": "",
+   "A57_countries": "Iceland; Liechtenstein; Norway"
+  }
+ ],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D11454",
+   "name": "Repotrectinib (JAN/USAN)",
+   "matched": "repotrectinib"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Repotrectinib",
+   "Augtyro",
+   "TPX-0005",
+   "TRX-0005"
+  ],
+  "n_raw": 17,
+  "n_kept": 17,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 9,
+    "top": [
+     {
+      "nct": "NCT06140836",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2023-12-21"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT06140836",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2023-12-21"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT06140836",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2023-12-21"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT06140836",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2023-12-21"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT06140836",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2023-12-21"
+     }
+    ]
+   }
+  }
+ },
+ "row": 201
+}

@@ -1,0 +1,86 @@
+{
+ "name": "Cethromycin",
+ "chembl": "CHEMBL3989904",
+ "dc": [],
+ "preferred": "CETHROMYCIN",
+ "aliases": [
+  [
+   "Cethromycin",
+   "table_name"
+  ],
+  [
+   "A-195773",
+   "chembl"
+  ],
+  [
+   "ABBOTT-195773",
+   "chembl"
+  ],
+  [
+   "ABT-773",
+   "chembl"
+  ],
+  [
+   "Cethromycine",
+   "chembl"
+  ],
+  [
+   "Cetromicina",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Cethromycin",
+   "A-195773",
+   "ABBOTT-195773",
+   "ABT-773",
+   "Cethromycine",
+   "Cetromicina"
+  ],
+  "n_raw": 2,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT00336505",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2005-12"
+     },
+     {
+      "nct": "NCT00336544",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2006-06"
+     }
+    ]
+   }
+  }
+ },
+ "row": 44
+}

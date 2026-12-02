@@ -1,0 +1,349 @@
+[
+ {
+  "row": 3,
+  "name": "Acetylspiramycin",
+  "all_current_cells": {
+   "FDA": "NA",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "Approved",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 4",
+    "why": "trial evidence Stage 4 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT00004317 (Ph4, recruiting)"
+   },
+   {
+    "regulator": "EMA",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 3",
+    "why": "trial evidence Stage 3 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT01189448 (Ph3, completed)"
+   },
+   {
+    "regulator": "EU_National",
+    "status": "web",
+    "table_value": "NA",
+    "proposed": "1971",
+    "why": "table says NA but local approval record found (1971); trial evidence Stage 3 > table NA",
+    "evidence_so_far": "ANSM BDPM CIS 64212005 ROVAMYCINE 1 500 000 UI, comprimé pelliculé (AMM 1983-03-21, Autorisation active); 27 FR product(s); AEMPS CIMA nº 49735 ROVAMYCINE 1,5 millones de UI COMPRIMIDOS RECUBIERTOS CON PE (aut. 1971-12-31); 3 ES product(s) | ClinicalTrials.gov: NCT01189448 (Ph3, completed)"
+   },
+   {
+    "regulator": "PMDA",
+    "status": "web",
+    "table_value": "NA",
+    "proposed": "2018",
+    "why": "table says NA but local approval record found (2018)",
+    "evidence_so_far": "KEGG Japanese drug list (br08301): D02420 Acetylspiramycin (JP19), D05908 Spiramycin (JAN/USAN/INN); DrugCentral PMDA date 2018-07-02"
+   },
+   {
+    "regulator": "ANVISA",
+    "status": "web",
+    "table_value": "NA",
+    "proposed": "1955",
+    "why": "table says NA but local approval record found (1955)",
+    "evidence_so_far": "ANVISA registro 113000309 ROVAMICINA (Novo, processo 04/10/1955, Inativo); 18 record(s), 1 active in sample; active e.g. 183260363 ROVAMICINA"
+   }
+  ],
+  "identity_question": "Local matching shared aliases with Spiramycin (same ChEMBL id). Acetylspiramycin (乙酰螺旋霉素) is a Chinese product; check whether any non-China approval or trial really concerns ACETYLspiramycin rather than spiramycin."
+ },
+ {
+  "row": 20,
+  "name": "Azitromycin",
+  "all_current_cells": {
+   "FDA": "NA",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "2009",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [],
+  "identity_question": "Name looks like a misspelling of azithromycin (Chinese source, NMPA 2009). SMILES has no stereo and differs from Azithromycin row (ketone, different ring) — identify what this NMPA record really is and whether the structure is right."
+ },
+ {
+  "row": 29,
+  "name": "Bocodepsin",
+  "all_current_cells": {
+   "FDA": "Stage 2",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "keep",
+    "table_value": "Stage 2",
+    "proposed": "Stage 2",
+    "why": "no matching trial found (table Stage 2)",
+    "evidence_so_far": ""
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 70,
+  "name": "Dota-Noc",
+  "all_current_cells": {
+   "FDA": "NA",
+   "EMA": "Stage 3",
+   "EU_National": "Stage 3",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "EMA",
+    "status": "update",
+    "table_value": "Stage 3",
+    "proposed": "Stage 4",
+    "why": "trial evidence Stage 4 > table Stage 3",
+    "evidence_so_far": "ClinicalTrials.gov: NCT01321996 (Ph4, terminated)"
+   },
+   {
+    "regulator": "EU_National",
+    "status": "update",
+    "table_value": "Stage 3",
+    "proposed": "Stage 4",
+    "why": "trial evidence Stage 4 > table Stage 3",
+    "evidence_so_far": "ClinicalTrials.gov: NCT01321996 (Ph4, terminated)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 83,
+  "name": "Enviomycin",
+  "all_current_cells": {
+   "FDA": "NA",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "NA",
+   "PMDA": "1975",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "PMDA",
+    "status": "web",
+    "table_value": "1975",
+    "proposed": "1975",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": ""
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 123,
+  "name": "Isotetrandrine",
+  "all_current_cells": {
+   "FDA": "NA",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "Stage 4",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "NMPA",
+    "status": "web",
+    "table_value": "Stage 4",
+    "proposed": "Approved",
+    "why": "table says Stage 4 but local approval record found (no year); no matching trial found (table Stage 4)",
+    "evidence_so_far": "NMPA 药品数据库 (8 record(s)): 国药准字H20063332 汉防己甲素片 (2015-09-30, 广西大海阳光药业有限公司); 国药准字H20053840 汉防己甲素注射液 (2015-11-26, 江西银涛药业有限公司)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 148,
+  "name": "Mepartricin",
+  "all_current_cells": {
+   "FDA": "NA",
+   "EMA": "NA",
+   "EU_National": "Approved",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "2000"
+  },
+  "to_check": [
+   {
+    "regulator": "EU_National",
+    "status": "web",
+    "table_value": "Approved",
+    "proposed": "Approved",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": ""
+   },
+   {
+    "regulator": "ANVISA",
+    "status": "web",
+    "table_value": "2000",
+    "proposed": "2000",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": ""
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 187,
+  "name": "Pimecrolimus",
+  "all_current_cells": {
+   "FDA": "2001",
+   "EMA": "Stage 4",
+   "EU_National": "2002",
+   "NMPA": "2017",
+   "PMDA": "Stage 3",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "ANVISA",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 3",
+    "why": "trial evidence Stage 3 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT06241118 (Ph3, active not recruiting), NCT00322543 (Ph3, terminated)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 193,
+  "name": "Polymyxin B",
+  "all_current_cells": {
+   "FDA": "1954",
+   "EMA": "Stage 4",
+   "EU_National": "1953",
+   "NMPA": "Approved",
+   "PMDA": "Approved",
+   "ANVISA": "2000"
+  },
+  "to_check": [
+   {
+    "regulator": "NMPA",
+    "status": "web",
+    "table_value": "Approved",
+    "proposed": "Approved",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": "ClinicalTrials.gov: NCT07004049 (Ph4, recruiting)"
+   },
+   {
+    "regulator": "PMDA",
+    "status": "web",
+    "table_value": "Approved",
+    "proposed": "Approved",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": ""
+   },
+   {
+    "regulator": "ANVISA",
+    "status": "web",
+    "table_value": "2000",
+    "proposed": "2000",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": "ClinicalTrials.gov: NCT03725267 (Ph2, terminated)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 231,
+  "name": "Simeprevir",
+  "all_current_cells": {
+   "FDA": "2013",
+   "EMA": "2014",
+   "EU_National": "NA",
+   "NMPA": "Stage 3",
+   "PMDA": "Approved",
+   "ANVISA": "2015"
+  },
+  "to_check": [
+   {
+    "regulator": "PMDA",
+    "status": "web",
+    "table_value": "Approved",
+    "proposed": "Approved",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": "ClinicalTrials.gov: NCT01290731 (Ph3, completed), NCT01288209 (Ph3, completed), NCT01292239 (Ph3, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 237,
+  "name": "Spiramycin",
+  "all_current_cells": {
+   "FDA": "NA",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "Approved",
+   "PMDA": "2018",
+   "ANVISA": "1955"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 4",
+    "why": "trial evidence Stage 4 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT00004317 (Ph4, recruiting)"
+   },
+   {
+    "regulator": "EMA",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 3",
+    "why": "trial evidence Stage 3 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT01189448 (Ph3, completed)"
+   },
+   {
+    "regulator": "EU_National",
+    "status": "web",
+    "table_value": "NA",
+    "proposed": "1971",
+    "why": "table says NA but local approval record found (1971); trial evidence Stage 3 > table NA",
+    "evidence_so_far": "ANSM BDPM CIS 64212005 ROVAMYCINE 1 500 000 UI, comprimé pelliculé (AMM 1983-03-21, Autorisation active); 27 FR product(s); AEMPS CIMA nº 49735 ROVAMYCINE 1,5 millones de UI COMPRIMIDOS RECUBIERTOS CON PE (aut. 1971-12-31); 3 ES product(s) | ClinicalTrials.gov: NCT01189448 (Ph3, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 259,
+  "name": "Tyrothricin component: Tyrocidine A",
+  "all_current_cells": {
+   "FDA": "NA",
+   "EMA": "NA",
+   "EU_National": "1964",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "1960"
+  },
+  "to_check": [
+   {
+    "regulator": "ANVISA",
+    "status": "web",
+    "table_value": "1960",
+    "proposed": "1960",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": ""
+   }
+  ],
+  "identity_question": ""
+ }
+]

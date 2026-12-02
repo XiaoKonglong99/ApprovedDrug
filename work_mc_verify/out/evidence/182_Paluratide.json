@@ -1,0 +1,82 @@
+{
+ "name": "Paluratide",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Paluratide",
+   "table_name"
+  ],
+  [
+   "LUNA 18",
+   "mc_rescue"
+  ],
+  [
+   "LUNA18",
+   "mc_rescue"
+  ],
+  [
+   "Paluratida",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "Stage 1",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Paluratide",
+   "LUNA 18",
+   "LUNA18",
+   "Paluratida"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT05012618",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2021-10-08"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT05012618",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2021-10-08"
+     }
+    ]
+   }
+  }
+ },
+ "row": 182
+}

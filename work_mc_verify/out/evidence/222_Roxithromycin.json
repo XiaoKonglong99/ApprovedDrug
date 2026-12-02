@@ -1,0 +1,1472 @@
+{
+ "name": "Roxithromycin",
+ "chembl": "CHEMBL1214185",
+ "dc": [],
+ "preferred": "ROXITHROMYCIN",
+ "aliases": [
+  [
+   "Roxithromycin",
+   "table_name"
+  ],
+  [
+   "NSC-758443",
+   "chembl"
+  ],
+  [
+   "RU 28965",
+   "chembl"
+  ],
+  [
+   "RU 965",
+   "chembl"
+  ],
+  [
+   "Roxithromycine",
+   "chembl"
+  ],
+  [
+   "Roxitromicina",
+   "chembl"
+  ],
+  [
+   "Rulid",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "1986",
+  "NMPA": "Approved",
+  "PMDA": "Approved",
+  "ANVISA": "Approved"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Roxithromycin",
+   "EU_National": "1986",
+   "FR_year": "1986",
+   "ES_year": "2002",
+   "A57_countries": "Austria; Bulgaria; Cyprus; Czech Republic; Denmark; Finland; France; Germany; Greece; Hungary; Italy; Malta; Poland; Spain; Sweden"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "60526880",
+   "name": "ROXITHROMYCINE TEVA 150 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "23/01/2003",
+   "matched": "roxithromycine"
+  },
+  {
+   "cis": "61042206",
+   "name": "ROXITHROMYCINE BIOGARAN 150 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "21/01/2003",
+   "matched": "roxithromycine"
+  },
+  {
+   "cis": "63086945",
+   "name": "ROXITHROMYCINE ZYDUS 150 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "16/07/2003",
+   "matched": "roxithromycine"
+  },
+  {
+   "cis": "63659793",
+   "name": "ROXITHROMYCINE TEVA 100 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "24/02/2003",
+   "matched": "roxithromycine"
+  },
+  {
+   "cis": "64026666",
+   "name": "ROXITHROMYCINE SANDOZ 150 mg, comprimé pelliculé sécable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "10/01/2003",
+   "matched": "roxithromycine"
+  },
+  {
+   "cis": "65165035",
+   "name": "ROXITHROMYCINE EG 150 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "16/04/2003",
+   "matched": "roxithromycine"
+  },
+  {
+   "cis": "65250560",
+   "name": "ROXITHROMYCINE ARROW 150 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "10/01/2003",
+   "matched": "roxithromycine"
+  },
+  {
+   "cis": "65393957",
+   "name": "RULID 150 mg, comprimé enrobé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "04/08/1986",
+   "matched": "roxithromycine"
+  },
+  {
+   "cis": "68402767",
+   "name": "ROXITHROMYCINE ZENTIVA 150 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "24/02/2003",
+   "matched": "roxithromycine"
+  },
+  {
+   "cis": "68658161",
+   "name": "RULID 50 mg, comprimé sécable pour suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "04/09/1995",
+   "matched": "roxithromycine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "64803",
+   "name": "ROXITROMICINA SANDOZ 150 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2002-06-03",
+   "ema": false,
+   "comerc": true,
+   "matched": "roxitromicina"
+  },
+  {
+   "nreg": "64815",
+   "name": "ROXITROMICINA SANDOZ 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2002-06-04",
+   "ema": false,
+   "comerc": true,
+   "matched": "roxitromicina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H10970412",
+   "zh": "罗红霉素干混悬剂",
+   "en": "Roxithromycin for Suspension",
+   "date": "2015-05-30",
+   "maker": "沈阳永大制药股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H10970413",
+   "zh": "罗红霉素干混悬剂",
+   "en": "Roxithromycin for Suspension",
+   "date": "2015-05-30",
+   "maker": "沈阳永大制药股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20043950",
+   "zh": "罗红霉素",
+   "en": "Roxithromycin",
+   "date": "2015-06-18",
+   "maker": "天津太平洋化学制药有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20083847",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-06-30",
+   "maker": "沈阳圣元药业有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20058279",
+   "zh": "罗红霉素片",
+   "en": "Roxithromycin Tablets",
+   "date": "2015-06-30",
+   "maker": "沈阳圣元药业有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20055703",
+   "zh": "罗红霉素片",
+   "en": "Roxithromycin Tablets",
+   "date": "2015-06-30",
+   "maker": "宜昌东阳光长江药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H10890050",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-06-30",
+   "maker": "沈阳红旗制药有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20058967",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-06-30",
+   "maker": "湖北恒安芙林药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20073146",
+   "zh": "罗红霉素片",
+   "en": "Roxithromycin Tablets",
+   "date": "2015-06-30",
+   "maker": "沈阳圣元药业有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20083884",
+   "zh": "罗红霉素片",
+   "en": "Roxithromycin Tablets",
+   "date": "2015-06-30",
+   "maker": "沈阳圣元药业有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20020493",
+   "zh": "罗红霉素片",
+   "en": "Roxithromycin Tablets",
+   "date": "2015-07-16",
+   "maker": "吉林省精鑫药业集团有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20020492",
+   "zh": "罗红霉素片",
+   "en": "Roxithromycin Tablets",
+   "date": "2015-07-16",
+   "maker": "吉林省精鑫药业集团有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H10970189",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-07-22",
+   "maker": "浙江亚太药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H10970223",
+   "zh": "罗红霉素胶囊",
+   "en": "",
+   "date": "2015-07-22",
+   "maker": "上海上药信谊药厂有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20023241",
+   "zh": "罗红霉素胶囊",
+   "en": "",
+   "date": "2015-07-22",
+   "maker": "上海上药信谊药厂有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H10970190",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-07-23",
+   "maker": "浙江亚太药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20058691",
+   "zh": "罗红霉素",
+   "en": "Roxithromycin",
+   "date": "2015-07-24",
+   "maker": "菏泽市方明制药有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H21021101",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-07-30",
+   "maker": "沈阳诺亚荣康生物制药技术有限责任公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H21021100",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-07-30",
+   "maker": "沈阳诺亚荣康生物制药技术有限责任公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H21021102",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-07-30",
+   "maker": "沈阳诺亚荣康生物制药技术有限责任公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20030168",
+   "zh": "罗红霉素片",
+   "en": "Roxithromycin Tablets",
+   "date": "2015-07-30",
+   "maker": "沈阳中国医科大学制药有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20057615",
+   "zh": "罗红霉素颗粒",
+   "en": "Roxithromycin Granules",
+   "date": "2015-07-30",
+   "maker": "沈阳东星医药科技有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20000125",
+   "zh": "罗红霉素分散片",
+   "en": "Roxithromycin Dispersible Tablets",
+   "date": "2015-08-04",
+   "maker": "海南惠普森医药生物技术有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20023242",
+   "zh": "罗红霉素胶囊",
+   "en": "",
+   "date": "2015-08-05",
+   "maker": "上海上药信谊药厂有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20033101",
+   "zh": "罗红霉素片",
+   "en": "Roxithromycin Tablets",
+   "date": "2015-08-06",
+   "maker": "江西汇仁药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H10970199",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-08-06",
+   "maker": "南京老山药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20044002",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-08-07",
+   "maker": "山西好医生药业有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20045085",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-08-07",
+   "maker": "海南海力制药有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20067902",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-08-07",
+   "maker": "海南海力制药有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20043810",
+   "zh": "罗红霉素",
+   "en": "Roxithromycin",
+   "date": "2015-08-10",
+   "maker": "湖南南新制药有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20058529",
+   "zh": "罗红霉素",
+   "en": "Roxithromycin",
+   "date": "2015-08-12",
+   "maker": "台山市化学制药有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H10970184",
+   "zh": "罗红霉素",
+   "en": "Roxithromycin",
+   "date": "2015-08-12",
+   "maker": "桂林南药股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H10970396",
+   "zh": "罗红霉素片",
+   "en": "Roxithromycin Tablets",
+   "date": "2015-08-12",
+   "maker": "桂林南药股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H10970094",
+   "zh": "罗红霉素",
+   "en": "Roxithromycin",
+   "date": "2015-08-14",
+   "maker": "北京康蒂尼药业有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20064799",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-08-14",
+   "maker": "陕西新丰禾制药有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20056533",
+   "zh": "罗红霉素干混悬剂",
+   "en": "Roxithromycin for Suspension",
+   "date": "2015-08-15",
+   "maker": "沈阳永大制药股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H19980203",
+   "zh": "罗红霉素干混悬剂",
+   "en": "Roxithromycin for Suspension",
+   "date": "2015-08-15",
+   "maker": "大连天宇制药有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20056534",
+   "zh": "罗红霉素干混悬剂",
+   "en": "Roxithromycin for Suspension",
+   "date": "2015-08-15",
+   "maker": "沈阳永大制药股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H10960116",
+   "zh": "罗红霉素",
+   "en": "Roxithromycin",
+   "date": "2015-08-15",
+   "maker": "美罗药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H10960276",
+   "zh": "罗红霉素片",
+   "en": "Roxithromycin Tablets",
+   "date": "2015-08-15",
+   "maker": "美罗药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20063003",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-08-15",
+   "maker": "沈阳圣元药业有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20000206",
+   "zh": "罗红霉素分散片",
+   "en": "Roxithromycin Dispersible Tablets",
+   "date": "2015-08-15",
+   "maker": "沈阳管城制药有限责任公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20056356",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-08-15",
+   "maker": "大连天宇制药有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H10960277",
+   "zh": "罗红霉素片",
+   "en": "Roxithromycin Tablets",
+   "date": "2015-08-15",
+   "maker": "美罗药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H10960275",
+   "zh": "罗红霉素片",
+   "en": "Roxithromycin Tablets",
+   "date": "2015-08-15",
+   "maker": "美罗药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H10970229",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-08-16",
+   "maker": "海南三叶制药厂有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H19991092",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-08-17",
+   "maker": "江苏黄河药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20055707",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-08-17",
+   "maker": "江苏正大丰海制药有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20000689",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-08-17",
+   "maker": "海南三叶制药厂有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H19991369",
+   "zh": "罗红霉素干混悬剂",
+   "en": "",
+   "date": "2015-08-17",
+   "maker": "上海现代制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H10980215",
+   "zh": "罗红霉素颗粒",
+   "en": "Roxithromycin Granules",
+   "date": "2015-08-19",
+   "maker": "山西立业制药有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H10970268",
+   "zh": "罗红霉素颗粒",
+   "en": "Roxithromycin Granules",
+   "date": "2015-08-31",
+   "maker": "山西仟源医药集团股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20103731",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-08-31",
+   "maker": "湖南金泰制药有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20063145",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-09-01",
+   "maker": "湖南恒生制药股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20064655",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-09-02",
+   "maker": "江苏飞马药业有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20063521",
+   "zh": "罗红霉素片",
+   "en": "Roxithromycin Tables",
+   "date": "2015-09-06",
+   "maker": "长春海外制药集团有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20058028",
+   "zh": "罗红霉素片",
+   "en": "Roxithromycin Tablets",
+   "date": "2015-09-06",
+   "maker": "四川科伦药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20056351",
+   "zh": "罗红霉素片",
+   "en": "Roxithromycin Tablets",
+   "date": "2015-09-07",
+   "maker": "四川科伦药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H10980172",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-09-20",
+   "maker": "广西南宁邕江药业有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H19980135",
+   "zh": "罗红霉素颗粒",
+   "en": "Roxithromycin Granules",
+   "date": "2015-09-22",
+   "maker": "陕西超群制药有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20054410",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-09-29",
+   "maker": "海南葫芦娃药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20065675",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-09-29",
+   "maker": "海南葫芦娃药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20054416",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-09-29",
+   "maker": "海南葫芦娃药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20056352",
+   "zh": "罗红霉素片",
+   "en": "Roxithromycin Tablets",
+   "date": "2015-09-29",
+   "maker": "重庆科瑞制药(集团)有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20000175",
+   "zh": "罗红霉素片",
+   "en": "Roxithromycin Tablets",
+   "date": "2015-10-08",
+   "maker": "天津创新药业有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20103668",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-10-14",
+   "maker": "花园药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20103667",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-10-14",
+   "maker": "花园药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H19980033",
+   "zh": "罗红霉素颗粒",
+   "en": "Roxithromycin Granules",
+   "date": "2015-10-19",
+   "maker": "北京第一生物化学药业有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H10980153",
+   "zh": "罗红霉素",
+   "en": "",
+   "date": "2015-10-20",
+   "maker": "上海上药新亚药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20064182",
+   "zh": "罗红霉素分散片",
+   "en": "Roxithromycin Dispersible Tablets",
+   "date": "2015-11-30",
+   "maker": "四川科伦药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20064183",
+   "zh": "罗红霉素分散片",
+   "en": "Roxithromycin Dispersible Tablets",
+   "date": "2015-11-30",
+   "maker": "四川科伦药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H10970250",
+   "zh": "罗红霉素颗粒",
+   "en": "",
+   "date": "2015-12-03",
+   "maker": "上海中华药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20103781",
+   "zh": "罗红霉素分散片",
+   "en": "Roxithromycin Dispersible Tablets",
+   "date": "2015-12-23",
+   "maker": "迪沙药业集团有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20063474",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-12-23",
+   "maker": "山东淄博新达制药有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20066038",
+   "zh": "罗红霉素颗粒",
+   "en": "Roxithromycin Granule",
+   "date": "2015-12-25",
+   "maker": "万邦德制药集团有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20065444",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2015-12-25",
+   "maker": "万邦德制药集团有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20052711",
+   "zh": "罗红霉素缓释胶囊",
+   "en": "Roxithromycin Sustained Release Capsules",
+   "date": "2015-12-28",
+   "maker": "西安远大德天药业股份有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20059984",
+   "zh": "罗红霉素分散片",
+   "en": "Roxithromycin Dispersible Tablets",
+   "date": "2015-12-31",
+   "maker": "成都恒瑞制药有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20059107",
+   "zh": "罗红霉素胶囊",
+   "en": "Roxithromycin Capsules",
+   "date": "2016-01-04",
+   "maker": "黑龙江诺捷制药有限责任公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  },
+  {
+   "no": "国药准字H20065395",
+   "zh": "罗红霉素颗粒",
+   "en": "Roxithromycin Granules",
+   "date": "2016-01-07",
+   "maker": "葵花药业集团(衡水)得菲尔有限公司",
+   "type": "domestic",
+   "matched": "roxithromycin"
+  }
+ ],
+ "nmpa_n": 276,
+ "nmpa_zh": [
+  "罗红霉素",
+  "罗红霉素软"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D01710",
+   "name": "Roxithromycin (JP19/USAN/INN)",
+   "matched": "roxithromycin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "109740071",
+   "name": "ROXITRON",
+   "date": "03/01/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "113000247",
+   "name": "RULID",
+   "date": "11/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "109740071",
+   "name": "ROXITRON",
+   "date": "03/01/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "109740071",
+   "name": "ROXITRON",
+   "date": "03/01/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "113000247",
+   "name": "RULID",
+   "date": "11/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "113000247",
+   "name": "RULID",
+   "date": "11/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "109740071",
+   "name": "ROXITRON",
+   "date": "03/01/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "113000247",
+   "name": "RULID",
+   "date": "11/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "103850080",
+   "name": "ROKISIL",
+   "date": "01/04/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "83874628000143 - LABORATÓRIO FARMACÊUTICO ELOFAR LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "109740071",
+   "name": "ROXITRON",
+   "date": "03/01/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "113000247",
+   "name": "RULID",
+   "date": "11/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "109740071",
+   "name": "ROXITRON",
+   "date": "03/01/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "113000247",
+   "name": "RULID",
+   "date": "11/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "109740071",
+   "name": "ROXITRON",
+   "date": "03/01/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "109740071",
+   "name": "ROXITRON",
+   "date": "03/01/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "109740071",
+   "name": "ROXITRON",
+   "date": "03/01/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "113000247",
+   "name": "RULID",
+   "date": "11/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "107150132",
+   "name": "ROXINA",
+   "date": "23/12/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "44010437000181 - CAZI QUIMICA FARMACEUTICA INDUSTRIA E COMER",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "109740071",
+   "name": "ROXITRON",
+   "date": "03/01/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "113000247",
+   "name": "RULID",
+   "date": "11/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "109740071",
+   "name": "ROXITRON",
+   "date": "03/01/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "113000247",
+   "name": "RULID",
+   "date": "11/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "109740071",
+   "name": "ROXITRON",
+   "date": "03/01/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "109740071",
+   "name": "ROXITRON",
+   "date": "03/01/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "107150132",
+   "name": "ROXINA",
+   "date": "23/12/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "44010437000181 - CAZI QUIMICA FARMACEUTICA INDUSTRIA E COMER",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "113000247",
+   "name": "RULID",
+   "date": "11/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "109740071",
+   "name": "ROXITRON",
+   "date": "03/01/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "113000247",
+   "name": "RULID",
+   "date": "11/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "109740071",
+   "name": "ROXITRON",
+   "date": "03/01/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "113000247",
+   "name": "RULID",
+   "date": "11/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "113000247",
+   "name": "RULID",
+   "date": "11/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "107150132",
+   "name": "ROXINA",
+   "date": "23/12/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "44010437000181 - CAZI QUIMICA FARMACEUTICA INDUSTRIA E COMER",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "113000247",
+   "name": "RULID",
+   "date": "11/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "107150132",
+   "name": "ROXINA",
+   "date": "23/12/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "44010437000181 - CAZI QUIMICA FARMACEUTICA INDUSTRIA E COMER",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "109740071",
+   "name": "ROXITRON",
+   "date": "03/01/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "104650184",
+   "name": "ROXITRAM",
+   "date": "19/06/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "29785870000103 - LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRI",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "104080053",
+   "name": "ROXIPEN",
+   "date": "11/03/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "104650184",
+   "name": "ROXITRAM",
+   "date": "19/06/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "29785870000103 - LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRI",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "104080053",
+   "name": "ROXIPEN",
+   "date": "11/03/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "104650184",
+   "name": "ROXITRAM",
+   "date": "19/06/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "29785870000103 - LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRI",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "104650184",
+   "name": "ROXITRAM",
+   "date": "19/06/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "29785870000103 - LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRI",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "104650184",
+   "name": "ROXITRAM",
+   "date": "19/06/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "29785870000103 - LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRI",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "104080053",
+   "name": "ROXIPEN",
+   "date": "11/03/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "104650184",
+   "name": "ROXITRAM",
+   "date": "19/06/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "29785870000103 - LABORATÓRIO NEO QUÍMICA COMÉRCIO E INDÚSTRI",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "104080053",
+   "name": "ROXIPEN",
+   "date": "11/03/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "108580195",
+   "name": "PRODOXINA",
+   "date": "20/12/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "51603488000182 - PRODOTTI LABORATÓRIO FARMACÊUTICO LTDA.",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "108580195",
+   "name": "PRODOXINA",
+   "date": "20/12/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "51603488000182 - PRODOTTI LABORATÓRIO FARMACÊUTICO LTDA.",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "108580195",
+   "name": "PRODOXINA",
+   "date": "20/12/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "51603488000182 - PRODOTTI LABORATÓRIO FARMACÊUTICO LTDA.",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "103920097",
+   "name": "RITROXIM",
+   "date": "25/10/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "103920097",
+   "name": "RITROXIM",
+   "date": "25/10/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "103920097",
+   "name": "RITROXIM",
+   "date": "25/10/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "103920097",
+   "name": "RITROXIM",
+   "date": "25/10/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "30222814000131 - VITAMEDIC INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "100470276",
+   "name": "ROXITRICINA",
+   "date": "12/01/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTD",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "100470276",
+   "name": "ROXITRICINA",
+   "date": "12/01/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTD",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "100470276",
+   "name": "ROXITRICINA",
+   "date": "12/01/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTD",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "100470276",
+   "name": "ROXITRICINA",
+   "date": "12/01/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTD",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "100470276",
+   "name": "ROXITRICINA",
+   "date": "12/01/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTD",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "100470276",
+   "name": "ROXITRICINA",
+   "date": "12/01/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTD",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "100470276",
+   "name": "ROXITRICINA",
+   "date": "12/01/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTD",
+   "ingredient": "roxitromicina"
+  },
+  {
+   "reg": "100470276",
+   "name": "ROXITRICINA",
+   "date": "12/01/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTD",
+   "ingredient": "roxitromicina"
+  }
+ ],
+ "anvisa_n": 91,
+ "trials": {
+  "terms": [
+   "Roxithromycin",
+   "NSC-758443",
+   "RU 28965",
+   "RU 965",
+   "Roxithromycine",
+   "Roxitromicina",
+   "Rulid"
+  ],
+  "n_raw": 11,
+  "n_kept": 9,
+  "regions": {
+   "NMPA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT06798051",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2019-06-03"
+     }
+    ]
+   }
+  }
+ },
+ "row": 222
+}

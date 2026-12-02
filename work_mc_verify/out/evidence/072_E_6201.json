@@ -1,0 +1,77 @@
+{
+ "name": "E-6201",
+ "chembl": "CHEMBL1097999",
+ "dc": [],
+ "preferred": "E-6201",
+ "aliases": [
+  [
+   "E-6201",
+   "table_name"
+  ],
+  [
+   "E6201",
+   "chembl"
+  ],
+  [
+   "ER-806201",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "E-6201",
+   "E6201",
+   "ER-806201"
+  ],
+  "n_raw": 6,
+  "n_kept": 6,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT00539929",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2007-09"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT01268527",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2010-03-15"
+     }
+    ]
+   }
+  }
+ },
+ "row": 72
+}

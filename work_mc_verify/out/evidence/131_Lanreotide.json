@@ -1,0 +1,667 @@
+{
+ "name": "Lanreotide",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "1546",
+   "name": "lanreotide",
+   "fda_date": "2007-08-30",
+   "ema_date": "",
+   "pmda_date": "2020-12-12",
+   "cfda_date": "",
+   "matched": "lanreotide"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Lanreotide",
+   "table_name"
+  ],
+  [
+   "Angiopeptin",
+   "mc_rescue"
+  ],
+  [
+   "BIM-23014C",
+   "mc_rescue"
+  ],
+  [
+   "LANREOTIDE ACETATE",
+   "mc_rescue"
+  ],
+  [
+   "Lanreotida",
+   "mc_rescue"
+  ],
+  [
+   "Somatuline",
+   "mc_rescue"
+  ],
+  [
+   "Somatuline autogel",
+   "mc_rescue"
+  ],
+  [
+   "Somatuline depot",
+   "mc_rescue"
+  ],
+  [
+   "Somatuline la",
+   "mc_rescue"
+  ],
+  [
+   "Somatuline lp",
+   "mc_rescue"
+  ],
+  [
+   "lanreotide autogel",
+   "drugcentral"
+  ],
+  [
+   "ipstyl",
+   "drugcentral"
+  ],
+  [
+   "somatulin-autogel",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2007",
+  "EMA": "Stage 4",
+  "EU_National": "1994",
+  "NMPA": "2014",
+  "PMDA": "2012",
+  "ANVISA": "2009"
+ },
+ "fda": [
+  {
+   "appl": "NDA022074",
+   "brand": "SOMATULINE DEPOT",
+   "ap": "20070830",
+   "status": "Prescription",
+   "ingredient": "LANREOTIDE ACETATE",
+   "matched": "lanreotide"
+  },
+  {
+   "appl": "NDA215395",
+   "brand": "LANREOTIDE ACETATE",
+   "ap": "20211217",
+   "status": "Discontinued",
+   "ingredient": "LANREOTIDE ACETATE",
+   "matched": "lanreotide"
+  },
+  {
+   "appl": "ANDA217193",
+   "brand": "LANREOTIDE ACETATE",
+   "ap": "20240521",
+   "status": "Discontinued",
+   "ingredient": "LANREOTIDE ACETATE",
+   "matched": "lanreotide"
+  },
+  {
+   "appl": "ANDA218217",
+   "brand": "LANREOTIDE ACETATE",
+   "ap": "20260918",
+   "status": "Prescription",
+   "ingredient": "LANREOTIDE ACETATE",
+   "matched": "lanreotide"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "61670321",
+   "name": "MYRELEZ L.P. 120 mg, solution injectable à libération prolongée en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "15/04/2021",
+   "matched": "lanreotide"
+  },
+  {
+   "cis": "61670321",
+   "name": "MYRELEZ L.P. 120 mg, solution injectable à libération prolongée en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "15/04/2021",
+   "matched": "lanreotide"
+  },
+  {
+   "cis": "61748503",
+   "name": "MYRELEZ L.P. 60 mg, solution injectable à libération prolongée en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "15/04/2021",
+   "matched": "lanreotide"
+  },
+  {
+   "cis": "61748503",
+   "name": "MYRELEZ L.P. 60 mg, solution injectable à libération prolongée en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "15/04/2021",
+   "matched": "lanreotide"
+  },
+  {
+   "cis": "63787825",
+   "name": "SOMATULINE L.P. 120 mg, solution injectable à libération prolongée en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "24/07/2001",
+   "matched": "lanreotide"
+  },
+  {
+   "cis": "63787825",
+   "name": "SOMATULINE L.P. 120 mg, solution injectable à libération prolongée en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "24/07/2001",
+   "matched": "lanreotide"
+  },
+  {
+   "cis": "63871159",
+   "name": "SOMATULINE L.P. 90 mg, solution injectable à libération prolongée en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "24/07/2001",
+   "matched": "lanreotide"
+  },
+  {
+   "cis": "63871159",
+   "name": "SOMATULINE L.P. 90 mg, solution injectable à libération prolongée en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "24/07/2001",
+   "matched": "lanreotide"
+  },
+  {
+   "cis": "64177223",
+   "name": "MYRELEZ L.P. 90 mg, solution injectable à libération prolongée en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "15/04/2021",
+   "matched": "lanreotide"
+  },
+  {
+   "cis": "64177223",
+   "name": "MYRELEZ L.P. 90 mg, solution injectable à libération prolongée en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "15/04/2021",
+   "matched": "lanreotide"
+  },
+  {
+   "cis": "67919092",
+   "name": "SOMATULINE L.P. 30 mg, poudre et solvant pour suspension injectable (IM) à libération prolongée",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "16/05/1994",
+   "matched": "lanreotide"
+  },
+  {
+   "cis": "67919092",
+   "name": "SOMATULINE L.P. 30 mg, poudre et solvant pour suspension injectable (IM) à libération prolongée",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "16/05/1994",
+   "matched": "lanreotide"
+  },
+  {
+   "cis": "68758076",
+   "name": "SOMATULINE L.P. 60 mg, solution injectable à libération prolongée en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "24/07/2001",
+   "matched": "lanreotide"
+  },
+  {
+   "cis": "68758076",
+   "name": "SOMATULINE L.P. 60 mg, solution injectable à libération prolongée en seringue préremplie",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "24/07/2001",
+   "matched": "lanreotide"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "90111",
+   "name": "LANREOTIDA SUN 120 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG",
+   "aut": "2025-02-03",
+   "ema": false,
+   "comerc": false,
+   "matched": "lanreotida"
+  },
+  {
+   "nreg": "90112",
+   "name": "LANREOTIDA SUN 60 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG",
+   "aut": "2025-02-03",
+   "ema": false,
+   "comerc": false,
+   "matched": "lanreotida"
+  },
+  {
+   "nreg": "90113",
+   "name": "LANREOTIDA SUN 90 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG",
+   "aut": "2025-02-03",
+   "ema": false,
+   "comerc": false,
+   "matched": "lanreotida"
+  },
+  {
+   "nreg": "91221",
+   "name": "LANREOTIDA ZENTIVA 120 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG",
+   "aut": "2026-08-06",
+   "ema": false,
+   "comerc": false,
+   "matched": "lanreotida"
+  },
+  {
+   "nreg": "91222",
+   "name": "LANREOTIDA ZENTIVA 60 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG",
+   "aut": "2026-08-06",
+   "ema": false,
+   "comerc": false,
+   "matched": "lanreotida"
+  },
+  {
+   "nreg": "91220",
+   "name": "LANREOTIDA ZENTIVA 90 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG",
+   "aut": "2026-08-06",
+   "ema": false,
+   "comerc": false,
+   "matched": "lanreotida"
+  },
+  {
+   "nreg": "86174",
+   "name": "MYRELEZ 120 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG",
+   "aut": "2021-08-23",
+   "ema": false,
+   "comerc": true,
+   "matched": "lanreotida"
+  },
+  {
+   "nreg": "86176",
+   "name": "MYRELEZ 60 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG",
+   "aut": "2021-08-23",
+   "ema": false,
+   "comerc": true,
+   "matched": "lanreotida"
+  },
+  {
+   "nreg": "86175",
+   "name": "MYRELEZ 90 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG",
+   "aut": "2021-08-23",
+   "ema": false,
+   "comerc": true,
+   "matched": "lanreotida"
+  },
+  {
+   "nreg": "64839",
+   "name": "SOMATULINA AUTOGEL 120 mg SOLUCION INYECTABLE EN JERINGA PRECARGADA",
+   "aut": "2002-06-13",
+   "ema": false,
+   "comerc": true,
+   "matched": "lanreotida"
+  },
+  {
+   "nreg": "64837",
+   "name": "SOMATULINA AUTOGEL 60 mg SOLUCION INYECTABLE EN JERINGA PRECARGADA",
+   "aut": "2002-06-13",
+   "ema": false,
+   "comerc": true,
+   "matched": "lanreotida"
+  },
+  {
+   "nreg": "64838",
+   "name": "SOMATULINA AUTOGEL 90 mg, SOLUCION INYECTABLE EN JERINGA PRECARGADA",
+   "aut": "2002-06-13",
+   "ema": false,
+   "comerc": true,
+   "matched": "lanreotida"
+  },
+  {
+   "nreg": "60914",
+   "name": "SOMATULINA 30 mg POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA",
+   "aut": "1996-03-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "lanreotida"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "H20140587",
+   "zh": "注射用醋酸兰瑞肽",
+   "en": "Lanreotide acetate for injection",
+   "brand": "Somatuline",
+   "date": "2019-03-21",
+   "maker": "IPSEN PHARMA",
+   "country": "法国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "lanreotide"
+  },
+  {
+   "no": "H20190058",
+   "zh": "醋酸兰瑞肽缓释注射液(预充式)",
+   "en": "Lanreotide acetate sustained-release injection (a pre-filled syringe)",
+   "brand": "",
+   "date": "2019-12-18",
+   "maker": "IPSEN PHARMA",
+   "country": "法国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "lanreotide"
+  },
+  {
+   "no": "H20190059",
+   "zh": "醋酸兰瑞肽缓释注射液(预充式)",
+   "en": "Lanreotide acetate sustained-release injection (a pre-filled syringe)",
+   "brand": "",
+   "date": "2019-12-18",
+   "maker": "IPSEN PHARMA",
+   "country": "法国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "lanreotide"
+  },
+  {
+   "no": "H20190057",
+   "zh": "醋酸兰瑞肽缓释注射液(预充式)",
+   "en": "Lanreotide acetate sustained-release injection (a pre-filled syringe)",
+   "brand": "",
+   "date": "2019-12-18",
+   "maker": "IPSEN PHARMA",
+   "country": "法国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "lanreotide"
+  }
+ ],
+ "nmpa_n": 4,
+ "nmpa_zh": [
+  "醋酸兰瑞肽"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D04666",
+   "name": "Lanreotide acetate (JAN/USAN)",
+   "matched": "lanreotide"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "112130285",
+   "name": "SOMATULINE AUTOGEL",
+   "date": "06/03/2002",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "53162095000106 - BIOSINTÉTICA FARMACÊUTICA LTDA",
+   "ingredient": "lanreotida"
+  },
+  {
+   "reg": "112130285",
+   "name": "SOMATULINE AUTOGEL",
+   "date": "06/03/2002",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "53162095000106 - BIOSINTÉTICA FARMACÊUTICA LTDA",
+   "ingredient": "lanreotida"
+  },
+  {
+   "reg": "112130285",
+   "name": "SOMATULINE AUTOGEL",
+   "date": "06/03/2002",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "53162095000106 - BIOSINTÉTICA FARMACÊUTICA LTDA",
+   "ingredient": "lanreotida"
+  },
+  {
+   "reg": "112130285",
+   "name": "SOMATULINE AUTOGEL",
+   "date": "06/03/2002",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "53162095000106 - BIOSINTÉTICA FARMACÊUTICA LTDA",
+   "ingredient": "lanreotida"
+  },
+  {
+   "reg": "112130285",
+   "name": "SOMATULINE AUTOGEL",
+   "date": "06/03/2002",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "53162095000106 - BIOSINTÉTICA FARMACÊUTICA LTDA",
+   "ingredient": "acetato de lanreotida"
+  },
+  {
+   "reg": "112130285",
+   "name": "SOMATULINE AUTOGEL",
+   "date": "06/03/2002",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "53162095000106 - BIOSINTÉTICA FARMACÊUTICA LTDA",
+   "ingredient": "acetato de lanreotida"
+  },
+  {
+   "reg": "112130285",
+   "name": "SOMATULINE AUTOGEL",
+   "date": "06/03/2002",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "53162095000106 - BIOSINTÉTICA FARMACÊUTICA LTDA",
+   "ingredient": "acetato de lanreotida"
+  },
+  {
+   "reg": "112130285",
+   "name": "SOMATULINE AUTOGEL",
+   "date": "06/03/2002",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "53162095000106 - BIOSINTÉTICA FARMACÊUTICA LTDA",
+   "ingredient": "acetato de lanreotida"
+  },
+  {
+   "reg": "169770002",
+   "name": "SOMATULINE AUTOGEL",
+   "date": "17/08/2009",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "07718721000180 - BEAUFOUR IPSEN FARMACÊUTICA LTDA",
+   "ingredient": "acetato de lanreotida"
+  },
+  {
+   "reg": "169770002",
+   "name": "SOMATULINE AUTOGEL",
+   "date": "17/08/2009",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "07718721000180 - BEAUFOUR IPSEN FARMACÊUTICA LTDA",
+   "ingredient": "acetato de lanreotida"
+  },
+  {
+   "reg": "169770002",
+   "name": "SOMATULINE AUTOGEL",
+   "date": "17/08/2009",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "07718721000180 - BEAUFOUR IPSEN FARMACÊUTICA LTDA",
+   "ingredient": "acetato de lanreotida"
+  },
+  {
+   "reg": "169770002",
+   "name": "SOMATULINE AUTOGEL",
+   "date": "17/08/2009",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "07718721000180 - BEAUFOUR IPSEN FARMACÊUTICA LTDA",
+   "ingredient": "acetato de lanreotida"
+  },
+  {
+   "reg": "169770002",
+   "name": "SOMATULINE AUTOGEL",
+   "date": "17/08/2009",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "07718721000180 - BEAUFOUR IPSEN FARMACÊUTICA LTDA",
+   "ingredient": "acetato de lanreotida"
+  },
+  {
+   "reg": "169770002",
+   "name": "SOMATULINE AUTOGEL",
+   "date": "17/08/2009",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "07718721000180 - BEAUFOUR IPSEN FARMACÊUTICA LTDA",
+   "ingredient": "acetato de lanreotida"
+  },
+  {
+   "reg": "169770002",
+   "name": "SOMATULINE AUTOGEL",
+   "date": "17/08/2009",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "07718721000180 - BEAUFOUR IPSEN FARMACÊUTICA LTDA",
+   "ingredient": "acetato de lanreotida"
+  },
+  {
+   "reg": "169770002",
+   "name": "SOMATULINE AUTOGEL",
+   "date": "17/08/2009",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "07718721000180 - BEAUFOUR IPSEN FARMACÊUTICA LTDA",
+   "ingredient": "acetato de lanreotida"
+  },
+  {
+   "reg": "169770002",
+   "name": "SOMATULINE AUTOGEL",
+   "date": "17/08/2009",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "07718721000180 - BEAUFOUR IPSEN FARMACÊUTICA LTDA",
+   "ingredient": "acetato de lanreotida"
+  }
+ ],
+ "anvisa_n": 17,
+ "trials": {
+  "terms": [
+   "Lanreotide",
+   "Angiopeptin",
+   "BIM-23014C",
+   "LANREOTIDE ACETATE",
+   "Lanreotida",
+   "Somatuline",
+   "Somatuline autogel",
+   "Somatuline depot",
+   "Somatuline la",
+   "Somatuline lp",
+   "lanreotide autogel",
+   "ipstyl",
+   "somatulin-autogel"
+  ],
+  "n_raw": 119,
+  "n_kept": 100,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 20,
+    "top": [
+     {
+      "nct": "NCT03289741",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-09-19"
+     },
+     {
+      "nct": "NCT01861717",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2013-05"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 51,
+    "top": [
+     {
+      "nct": "NCT00145405",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2002-09"
+     },
+     {
+      "nct": "NCT00627796",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2003-01"
+     },
+     {
+      "nct": "NCT00681187",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-06"
+     },
+     {
+      "nct": "NCT00701363",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-10"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT02493517",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2014-10"
+     },
+     {
+      "nct": "NCT04852679",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2021-05-24"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT00701363",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-10"
+     }
+    ]
+   }
+  }
+ },
+ "row": 131
+}

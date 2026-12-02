@@ -1,0 +1,83 @@
+{
+ "name": "BMX-010",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "BMX-010",
+   "table_name"
+  ],
+  [
+   "AEOL-10113",
+   "mc_rescue"
+  ],
+  [
+   "MnTE-2-PyP",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "BMX-010",
+   "AEOL-10113",
+   "MnTE-2-PyP"
+  ],
+  "n_raw": 5,
+  "n_kept": 5,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT03381625",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2018-01-02"
+     },
+     {
+      "nct": "NCT03752242",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2019-01-03"
+     },
+     {
+      "nct": "NCT03756389",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2019-02-20"
+     },
+     {
+      "nct": "NCT05491447",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2023-01-08"
+     }
+    ]
+   }
+  }
+ },
+ "row": 27
+}

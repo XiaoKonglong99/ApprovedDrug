@@ -1,0 +1,33 @@
+{
+ "row": 3,
+ "name": "Acetylspiramycin",
+ "cells": {
+  "FDA": {
+   "value": "NA",
+   "source": "NCT00004317 (https://clinicaltrials.gov/study/NCT00004317) has the intervention 'Spiramycin', not acetylspiramycin",
+   "note": "proposed Stage 4 rejected: the trial tests spiramycin (row 237), not acetylspiramycin; kept NA"
+  },
+  "EMA": {
+   "value": "NA",
+   "source": "NCT01189448 (France, Ph3) has the intervention 'Spiramycine', not acetylspiramycin",
+   "note": "proposed Stage 3 rejected: the trial tests spiramycin; kept NA"
+  },
+  "EU_National": {
+   "value": "NA",
+   "source": "ANSM CIS 64212005 ROVAMYCINE and AEMPS nº 49735 ROVAMYCINE both contain spiramycin, not spiramycin acetate",
+   "note": "proposed 1971 rejected: the approvals are for spiramycin (row 237); kept NA"
+  },
+  "PMDA": {
+   "value": "1967",
+   "source": "PMDA package insert 112268_6142001F1031 アセチルスピラマイシン錠100/200 (JP spiramycin acetate; Kyowa Kirin, now Aspen Japan), approval nos 21800AMX10202/10201, launched 1967-09 (100 mg) and 1968-06; KEGG D02420 (JP19)",
+   "note": "changed NA -> 1967. Acetylspiramycin has its own Japanese product. The year is the launch year from the insert; the original approval number was replaced in 2006 (218xx). DrugCentral 2018 is spiramycin (Spiramycin 'Sanofi', 23000AMX00481), not this molecule"
+  },
+  "ANVISA": {
+   "value": "NA",
+   "source": "ANVISA registro 113000309 / 183260363 ROVAMICINA = spiramycin (Sanofi), not acetylspiramycin",
+   "note": "proposed 1955 rejected: the approval is for spiramycin; kept NA"
+  }
+ },
+ "note": "Identity: acetylspiramycin (spiramycin acetate ester, 乙酰螺旋霉素, JP name スピラマイシン酢酸エステル, KEGG D02420, PubChem CID 7849478) is a different molecule from spiramycin (KEGG D05908). All of the non-China local evidence (US/FR trials, Rovamycine FR/ES, Rovamicina BR) is for spiramycin, so it was rejected. The one real non-China approval is in Japan (Acetylspiramycin tablets, on the market since 1967).",
+ "checked": "2026-12-02"
+}

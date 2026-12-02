@@ -1,0 +1,18 @@
+{
+ "row": 148,
+ "name": "Mepartricin",
+ "cells": {
+  "EU_National": {
+   "value": "Approved",
+   "source": "Italy (AIFA) IPERTROFAN 40 mg compresse gastroresistenti (mepartricina, SPA Società Prodotti Antibiotici), AIC 025412026, SmPC date of first authorisation given as 31/10/1994 (https://www.torrinomedica.it/schede-farmaci/ipertrofan/)",
+   "note": "confirmed approved nationally in Italy. Kept 'Approved' rather than 1994 because AIC series 025412 points to a 1980s registration, so 1994 is likely a renewal date"
+  },
+  "ANVISA": {
+   "value": "2000",
+   "source": "Brazil: TRICANGINE / TRICANGINE-A (mepartricina, Aché), vaginal cream and ovules, Reg. MS 1.0573.0331 per leaflet (bulas.med.br/p/bula/3732/tricangine+a.htm)",
+   "note": "approval confirmed, but the year 2000 is unconfirmed: the ANVISA consultas registry could not be reached, so the table value was kept"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

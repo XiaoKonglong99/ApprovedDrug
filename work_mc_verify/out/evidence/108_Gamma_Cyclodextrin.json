@@ -1,0 +1,100 @@
+{
+ "name": "Gamma-Cyclodextrin",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Gamma-Cyclodextrin",
+   "table_name"
+  ],
+  [
+   "Cavamax w8",
+   "mc_rescue"
+  ],
+  [
+   "Cyclodextrin, gamma-",
+   "mc_rescue"
+  ],
+  [
+   "Cyclomaltooctaose",
+   "mc_rescue"
+  ],
+  [
+   "Cyclooctaamylose",
+   "mc_rescue"
+  ],
+  [
+   "E-458",
+   "mc_rescue"
+  ],
+  [
+   "Ins no.458",
+   "mc_rescue"
+  ],
+  [
+   "Ins-458",
+   "mc_rescue"
+  ],
+  [
+   "Ringdex c",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "Stage 1",
+  "EU_National": "Stage 1",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Gamma-Cyclodextrin",
+   "Cavamax w8",
+   "Cyclomaltooctaose",
+   "Cyclooctaamylose",
+   "E-458",
+   "Ins no.458",
+   "Ins-458",
+   "Ringdex c"
+  ],
+  "n_raw": 4,
+  "n_kept": 2,
+  "regions": {
+   "EMA": {
+    "stage": "Stage 1",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT04932265",
+      "phase": "PHASE1",
+      "status": "SUSPENDED",
+      "start": "2021-09-01"
+     },
+     {
+      "nct": "NCT04918667",
+      "phase": "PHASE1",
+      "status": "NOT_YET_RECRUITING",
+      "start": "2024-09"
+     }
+    ]
+   }
+  }
+ },
+ "row": 108
+}

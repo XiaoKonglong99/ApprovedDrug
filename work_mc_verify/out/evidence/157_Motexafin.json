@@ -1,0 +1,77 @@
+{
+ "name": "Motexafin",
+ "chembl": "CHEMBL2104414",
+ "dc": [],
+ "preferred": "MOTEXAFIN",
+ "aliases": [
+  [
+   "Motexafin",
+   "table_name"
+  ],
+  [
+   "Motexafina",
+   "chembl"
+  ],
+  [
+   "Motexafine",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Motexafin",
+   "Motexafina",
+   "Motexafine"
+  ],
+  "n_raw": 41,
+  "n_kept": 41,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 33,
+    "top": [
+     {
+      "nct": "NCT00054795",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": null
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT00054795",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": null
+     }
+    ]
+   }
+  }
+ },
+ "row": 157
+}

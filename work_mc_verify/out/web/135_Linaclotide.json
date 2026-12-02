@@ -1,0 +1,13 @@
+{
+ "row": 135,
+ "name": "Linaclotide",
+ "cells": {
+  "EU_National": {
+   "value": "Approved",
+   "source": "Only centralised Constella (EMEA/H/C/002490, EU/1/12/801) found: AIFA AIC 042491 Procedura Centralizzata; no linaclotide in ANSM BDPM or AEMPS CIMA national lists",
+   "note": "unconfirmed: no national/MRP/DCP authorisation found, only the central product; kept per convention (central-only approval leaves EU_National as is)"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

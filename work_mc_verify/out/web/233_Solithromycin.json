@@ -1,0 +1,13 @@
+{
+ "row": 233,
+ "name": "Solithromycin",
+ "cells": {
+  "EMA": {
+   "value": "Stage 3",
+   "source": "EMA EMEA/H/C/004179 Solithromycin Triskel EU Services: application withdrawn 27/03/2017 after day-120 list of questions; EU Ph3 NCT01756339 (SOLITAIRE-ORAL; DE, ES, PL...), NCT01968733 (SOLITAIRE-IV); https://www.ema.europa.eu/en/medicines/human/EPAR/solithromycin-triskel-eu-services",
+   "note": "confirmed Stage 3: never authorised in the EU (MAA withdrawn 2017)"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

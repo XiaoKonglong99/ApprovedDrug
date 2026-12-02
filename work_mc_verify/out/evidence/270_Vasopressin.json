@@ -1,0 +1,402 @@
+{
+ "name": "Vasopressin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "2810",
+   "name": "vasopressin",
+   "fda_date": "",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "vasopressin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Vasopressin",
+   "table_name"
+  ],
+  [
+   "Arginine vasopressin",
+   "mc_rescue"
+  ],
+  [
+   "Argipressin or lypressin",
+   "mc_rescue"
+  ],
+  [
+   "Beta-hypophamine",
+   "mc_rescue"
+  ],
+  [
+   "Inyectable de vasopresina",
+   "mc_rescue"
+  ],
+  [
+   "Leiormone",
+   "mc_rescue"
+  ],
+  [
+   "Solute injectable de vasopressine",
+   "mc_rescue"
+  ],
+  [
+   "Vasophysin",
+   "mc_rescue"
+  ],
+  [
+   "Vasopressin component of hbn-1",
+   "mc_rescue"
+  ],
+  [
+   "Vasopressin injection",
+   "mc_rescue"
+  ],
+  [
+   "Vasopressin, unspecified",
+   "mc_rescue"
+  ],
+  [
+   "Vasostrict",
+   "mc_rescue"
+  ],
+  [
+   "antidiuretic hormone",
+   "drugcentral"
+  ],
+  [
+   "synthetic vasopressin",
+   "drugcentral"
+  ],
+  [
+   "pitressin tannate",
+   "drugcentral"
+  ],
+  [
+   "vasopressin tannate",
+   "drugcentral"
+  ],
+  [
+   "8-L-Arginine-vasopressin",
+   "drugcentral"
+  ],
+  [
+   "argipressin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2014",
+  "EMA": "Stage 4",
+  "EU_National": "Stage 4",
+  "NMPA": "Stage 4",
+  "PMDA": "Approved",
+  "ANVISA": "Stage 4"
+ },
+ "fda": [
+  {
+   "appl": "ANDA211538",
+   "brand": "VASOPRESSIN",
+   "ap": "20211215",
+   "status": "Discontinued",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "ANDA213988",
+   "brand": "VASOPRESSIN IN DEXTROSE 5%",
+   "ap": "20240508",
+   "status": "Prescription",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "ANDA213988",
+   "brand": "VASOPRESSIN",
+   "ap": "20240508",
+   "status": "Prescription",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "ANDA214314",
+   "brand": "VASOPRESSIN",
+   "ap": "20220815",
+   "status": "Prescription",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "ANDA217987",
+   "brand": "VASOPRESSIN",
+   "ap": "20231206",
+   "status": "Prescription",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "ANDA213206",
+   "brand": "VASOPRESSIN",
+   "ap": "20230526",
+   "status": "Prescription",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "NDA212593",
+   "brand": "VASOPRESSIN",
+   "ap": "20200803",
+   "status": "Prescription",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "ANDA212069",
+   "brand": "VASOPRESSIN",
+   "ap": "20260506",
+   "status": "Prescription",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "NDA217569",
+   "brand": "VASOPRESSIN IN SODIUM CHLORIDE 0.9%",
+   "ap": "20230929",
+   "status": "Prescription",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "NDA217766",
+   "brand": "VASOPRESSIN IN SODIUM CHLORIDE 0.9%",
+   "ap": "20240711",
+   "status": "Prescription",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "NDA217766",
+   "brand": "VASOPRESSIN IN SODIUM CHLORIDE 0.9%",
+   "ap": "20240711",
+   "status": "Discontinued",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "ANDA212068",
+   "brand": "VASOPRESSIN",
+   "ap": "20260506",
+   "status": "Prescription",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "NDA204485",
+   "brand": "VASOSTRICT",
+   "ap": "20140417",
+   "status": "Discontinued",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "NDA204485",
+   "brand": "VASOSTRICT",
+   "ap": "20140417",
+   "status": "Prescription",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "ANDA211857",
+   "brand": "VASOPRESSIN",
+   "ap": "20220718",
+   "status": "Prescription",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "ANDA216963",
+   "brand": "VASOPRESSIN IN DEXTROSE 5%",
+   "ap": "20240209",
+   "status": "Prescription",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "ANDA216963",
+   "brand": "VASOPRESSIN IN DEXTROSE 5%",
+   "ap": "20240209",
+   "status": "None (Tentative Approval)",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "ANDA216963",
+   "brand": "VASOPRESSIN",
+   "ap": "20240209",
+   "status": "Prescription",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "ANDA212944",
+   "brand": "VASOPRESSIN",
+   "ap": "20220805",
+   "status": "Prescription",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "ANDA212945",
+   "brand": "VASOPRESSIN",
+   "ap": null,
+   "status": "None (Tentative Approval)",
+   "ingredient": "VASOPRESSIN",
+   "matched": "vasopressin"
+  },
+  {
+   "appl": "NDA003402",
+   "brand": "PITRESSIN TANNATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "VASOPRESSIN TANNATE",
+   "matched": "vasopressin tannate"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D00101",
+   "name": "Vasopressin (JP19/USP)",
+   "matched": "vasopressin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Vasopressin",
+   "Arginine vasopressin",
+   "Argipressin or lypressin",
+   "Beta-hypophamine",
+   "Inyectable de vasopresina",
+   "Leiormone",
+   "Solute injectable de vasopressine",
+   "Vasophysin",
+   "Vasopressin component of hbn-1",
+   "Vasopressin injection",
+   "Vasostrict",
+   "antidiuretic hormone",
+   "synthetic vasopressin",
+   "pitressin tannate",
+   "vasopressin tannate",
+   "8-L-Arginine-vasopressin",
+   "argipressin"
+  ],
+  "n_raw": 529,
+  "n_kept": 157,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 35,
+    "top": [
+     {
+      "nct": "NCT00799292",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-01"
+     },
+     {
+      "nct": "NCT01393704",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-07"
+     },
+     {
+      "nct": "NCT05439460",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2012-01"
+     },
+     {
+      "nct": "NCT02118467",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2014-05-15"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 27,
+    "top": [
+     {
+      "nct": "NCT00127907",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-05-02"
+     },
+     {
+      "nct": "NCT00748072",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-08"
+     },
+     {
+      "nct": "NCT01752543",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2013-12"
+     },
+     {
+      "nct": "NCT02675868",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2016-01"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT05886192",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2023-05-01"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 10,
+    "top": [
+     {
+      "nct": "NCT05506319",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2022-05-01"
+     },
+     {
+      "nct": "NCT06934798",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2024-04-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 270
+}

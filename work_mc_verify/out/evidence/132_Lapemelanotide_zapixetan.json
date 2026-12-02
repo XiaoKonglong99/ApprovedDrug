@@ -1,0 +1,82 @@
+{
+ "name": "Lapemelanotide zapixetan",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Lapemelanotide zapixetan",
+   "table_name"
+  ],
+  [
+   "212Pb-VMT01",
+   "mc_rescue"
+  ],
+  [
+   "LEAD (212PB) LAPEMELANOTIDE ZAPIXETAN",
+   "mc_rescue"
+  ],
+  [
+   "Lead Pb 212 lapemelanotide zapixetan",
+   "mc_rescue"
+  ],
+  [
+   "Plomb (212pb) lapemelanotide zapixetan",
+   "mc_rescue"
+  ],
+  [
+   "Plomo (212pb) lapemelanotide zapixetan",
+   "mc_rescue"
+  ],
+  [
+   "VMT01",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1/2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Lapemelanotide zapixetan",
+   "212Pb-VMT01",
+   "Lead Pb 212 lapemelanotide zapixetan",
+   "VMT01"
+  ],
+  "n_raw": 3,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1/2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT05655312",
+      "phase": "PHASE1|PHASE2",
+      "status": "RECRUITING",
+      "start": "2023-06-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 132
+}

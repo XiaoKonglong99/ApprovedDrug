@@ -1,0 +1,1220 @@
+{
+ "name": "Caspofungin",
+ "chembl": "CHEMBL1630575",
+ "dc": [
+  {
+   "id": "2977",
+   "name": "caspofungin",
+   "fda_date": "2001-01-26",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "caspofungin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Caspofungin",
+   "table_name"
+  ],
+  [
+   "Caspofungina",
+   "chembl"
+  ],
+  [
+   "Caspofungine",
+   "chembl"
+  ],
+  [
+   "L-743,872",
+   "chembl"
+  ],
+  [
+   "L-743872",
+   "chembl"
+  ],
+  [
+   "caspofungin acetate",
+   "drugcentral"
+  ],
+  [
+   "cancidas",
+   "drugcentral"
+  ],
+  [
+   "MK-0991",
+   "drugcentral"
+  ],
+  [
+   "caspofungin diacetate",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2001",
+  "EMA": "2001",
+  "EU_National": "2016",
+  "NMPA": "2017",
+  "PMDA": "2012",
+  "ANVISA": "2001"
+ },
+ "fda": [
+  {
+   "appl": "ANDA200833",
+   "brand": "CASPOFUNGIN ACETATE",
+   "ap": "20180628",
+   "status": "Discontinued",
+   "ingredient": "CASPOFUNGIN ACETATE",
+   "matched": "caspofungin"
+  },
+  {
+   "appl": "NDA206110",
+   "brand": "CASPOFUNGIN ACETATE",
+   "ap": "20161230",
+   "status": "Prescription",
+   "ingredient": "CASPOFUNGIN ACETATE",
+   "matched": "caspofungin"
+  },
+  {
+   "appl": "ANDA207650",
+   "brand": "CASPOFUNGIN ACETATE",
+   "ap": "20170929",
+   "status": "Discontinued",
+   "ingredient": "CASPOFUNGIN ACETATE",
+   "matched": "caspofungin"
+  },
+  {
+   "appl": "ANDA216506",
+   "brand": "CASPOFUNGIN ACETATE",
+   "ap": "20250718",
+   "status": "Prescription",
+   "ingredient": "CASPOFUNGIN ACETATE",
+   "matched": "caspofungin"
+  },
+  {
+   "appl": "ANDA205923",
+   "brand": "CASPOFUNGIN ACETATE",
+   "ap": "20180702",
+   "status": "Discontinued",
+   "ingredient": "CASPOFUNGIN ACETATE",
+   "matched": "caspofungin"
+  },
+  {
+   "appl": "ANDA209489",
+   "brand": "CASPOFUNGIN ACETATE",
+   "ap": "20180712",
+   "status": "Discontinued",
+   "ingredient": "CASPOFUNGIN ACETATE",
+   "matched": "caspofungin"
+  },
+  {
+   "appl": "ANDA211263",
+   "brand": "CASPOFUNGIN ACETATE",
+   "ap": "20211001",
+   "status": "Prescription",
+   "ingredient": "CASPOFUNGIN ACETATE",
+   "matched": "caspofungin"
+  },
+  {
+   "appl": "NDA021227",
+   "brand": "CANCIDAS",
+   "ap": "20010126",
+   "status": "Discontinued",
+   "ingredient": "CASPOFUNGIN ACETATE",
+   "matched": "caspofungin"
+  },
+  {
+   "appl": "ANDA207092",
+   "brand": "CASPOFUNGIN ACETATE",
+   "ap": "20170929",
+   "status": "Prescription",
+   "ingredient": "CASPOFUNGIN ACETATE",
+   "matched": "caspofungin"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Cancidas (previously Caspofungin MSD)",
+   "no": "EMEA/H/C/000379",
+   "status": "Authorised",
+   "ec_date": "05/01/2026",
+   "ma_date": "23/10/2001",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cancidas",
+   "opinion": "",
+   "matched": "caspofungin"
+  },
+  {
+   "name": "Caspofungin Accord",
+   "no": "EMEA/H/C/004134",
+   "status": "Expired",
+   "ec_date": "06/02/2020",
+   "ma_date": "11/02/2016",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/caspofungin-accord",
+   "opinion": "",
+   "matched": "caspofungin"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Caspofungin",
+   "EU_National": "2016",
+   "FR_year": "2017",
+   "ES_year": "2016",
+   "A57_countries": "Austria; Belgium; Bulgaria; Croatia; Cyprus; Czech Republic; Denmark; Estonia; Finland; France; Germany; Greece; Hungary; Iceland; Ireland; Italy; Latvia; Liechtenstein; Lithuania; Luxembourg; Malta; Netherlands; Norway; Poland; Portugal; Romania; Slovakia; Slovenia; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "60140010",
+   "name": "CASPOFUNGINE STRAGEN 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "16/03/2017",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "60140010",
+   "name": "CASPOFUNGINE STRAGEN 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "16/03/2017",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "61215042",
+   "name": "CASPOFUNGINE VIATRIS 70 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "08/01/2018",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "61215042",
+   "name": "CASPOFUNGINE VIATRIS 70 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "08/01/2018",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "62080334",
+   "name": "CASPOFUNGINE TEVA SANTE 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "16/03/2017",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "62080334",
+   "name": "CASPOFUNGINE TEVA SANTE 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "16/03/2017",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "62517531",
+   "name": "CASPOFUNGINE FRESENIUS KABI 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "01/12/2017",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "62517531",
+   "name": "CASPOFUNGINE FRESENIUS KABI 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "01/12/2017",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "63197689",
+   "name": "CASPOFUNGINE STRAGEN 70 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "16/03/2017",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "63197689",
+   "name": "CASPOFUNGINE STRAGEN 70 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "16/03/2017",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "63609267",
+   "name": "CASPOFUNGINE TILLOMED 70 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "02/08/2022",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "63609267",
+   "name": "CASPOFUNGINE TILLOMED 70 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "02/08/2022",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "64566502",
+   "name": "CASPOFUNGINE LORIEN 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "23/03/2018",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "64566502",
+   "name": "CASPOFUNGINE LORIEN 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "23/03/2018",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "64960760",
+   "name": "CASPOFUNGINE HIKMA 70 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "12/03/2018",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "64960760",
+   "name": "CASPOFUNGINE HIKMA 70 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "12/03/2018",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "65358970",
+   "name": "CASPOFUNGINE HIKMA 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "12/03/2018",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "65358970",
+   "name": "CASPOFUNGINE HIKMA 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "12/03/2018",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "66400785",
+   "name": "CASPOFUNGINE LORIEN 70 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "23/03/2018",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "66400785",
+   "name": "CASPOFUNGINE LORIEN 70 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "23/03/2018",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "66869238",
+   "name": "CASPOFUNGINE SUN 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "17/03/2017",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "66869238",
+   "name": "CASPOFUNGINE SUN 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "17/03/2017",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "67108093",
+   "name": "CASPOFUNGINE SUN 70 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "17/03/2017",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "67108093",
+   "name": "CASPOFUNGINE SUN 70 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "17/03/2017",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "67987353",
+   "name": "CASPOFUNGINE TILLOMED 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "02/08/2022",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "67987353",
+   "name": "CASPOFUNGINE TILLOMED 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "02/08/2022",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "68718338",
+   "name": "CASPOFUNGINE FRESENIUS KABI 70 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "01/12/2017",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "68718338",
+   "name": "CASPOFUNGINE FRESENIUS KABI 70 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "01/12/2017",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "69061411",
+   "name": "CASPOFUNGINE TEVA SANTE 70 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "16/03/2017",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "69061411",
+   "name": "CASPOFUNGINE TEVA SANTE 70 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "16/03/2017",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "69919835",
+   "name": "CASPOFUNGINE VIATRIS 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "08/01/2018",
+   "matched": "caspofungine"
+  },
+  {
+   "cis": "69919835",
+   "name": "CASPOFUNGINE VIATRIS 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "08/01/2018",
+   "matched": "caspofungine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "01196001",
+   "name": "CANCIDAS 50 mg POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION",
+   "aut": "2002-04-10",
+   "ema": true,
+   "comerc": true,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "01196003",
+   "name": "CANCIDAS 70 mg POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION",
+   "aut": "2002-04-10",
+   "ema": true,
+   "comerc": true,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81526",
+   "name": "CASPOFUNGINA DR. REDDYS 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2016-12-13",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81527",
+   "name": "CASPOFUNGINA DR. REDDYS 70 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2016-12-13",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "82149",
+   "name": "CASPOFUNGINA LORIEN 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2017-06-19",
+   "ema": false,
+   "comerc": true,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "82150",
+   "name": "CASPOFUNGINA LORIEN 70 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2017-06-19",
+   "ema": false,
+   "comerc": true,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "84502",
+   "name": "CASPOFUNGINA NORMON 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2019-10-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "84503",
+   "name": "CASPOFUNGINA NORMON 70 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2019-10-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81412",
+   "name": "CASPOFUNGINA SANDOZ FARMACÉUTICA 50 mg POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2016-11-15",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81413",
+   "name": "CASPOFUNGINA SANDOZ FARMACÉUTICA 70 mg POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2016-11-15",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "85532",
+   "name": "CASPOFUNGINA STADAFARMA 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-10-27",
+   "ema": false,
+   "comerc": true,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "85533",
+   "name": "CASPOFUNGINA STADAFARMA 70 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-10-27",
+   "ema": false,
+   "comerc": true,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "1151081001",
+   "name": "CASPOFUNGINA ACCORD 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2016-09-29",
+   "ema": true,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "1151081002",
+   "name": "CASPOFUNGINA ACCORD 70 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2016-09-30",
+   "ema": true,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "90072",
+   "name": "CASPOFUNGINA DEMO 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2025-01-16",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "90071",
+   "name": "CASPOFUNGINA DEMO 70 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2025-01-16",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81701",
+   "name": "CASPOFUNGINA DR. REDDYS 70 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2018-09-19",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81549",
+   "name": "CASPOFUNGINA FRESENIUS KABI 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2017-04-26",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81550",
+   "name": "CASPOFUNGINA FRESENIUS KABI 70 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2017-04-26",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81762",
+   "name": "CASPOFUNGINA HIKMA 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2018-10-10",
+   "ema": false,
+   "comerc": true,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81763",
+   "name": "CASPOFUNGINA HIKMA 70 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2018-10-10",
+   "ema": false,
+   "comerc": true,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81703",
+   "name": "CASPOFUNGINA MYLAN 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2017-09-25",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81704",
+   "name": "CASPOFUNGINA MYLAN 70 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2017-09-25",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81705",
+   "name": "CASPOFUNGINA OLPHA 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2017-09-27",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81706",
+   "name": "CASPOFUNGINA OLPHA 70 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2017-09-27",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81094",
+   "name": "CASPOFUNGINA STADA 50 mg POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2017-03-07",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81095",
+   "name": "CASPOFUNGINA STADA 70 mg POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2017-03-07",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "82789",
+   "name": "CASPOFUNGINA SUN 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2018-03-22",
+   "ema": false,
+   "comerc": true,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "82790",
+   "name": "CASPOFUNGINA SUN 70 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2018-03-22",
+   "ema": false,
+   "comerc": true,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81708",
+   "name": "CASPOFUNGINA TEVAGEN 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2017-02-03",
+   "ema": false,
+   "comerc": true,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81707",
+   "name": "CASPOFUNGINA TEVAGEN 70 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2017-02-03",
+   "ema": false,
+   "comerc": true,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "89229",
+   "name": "CASPOFUNGINA TILLOMED 50 MG POLVO PARA CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN EFG",
+   "aut": "2024-01-09",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "89230",
+   "name": "CASPOFUNGINA TILLOMED 70 MG POLVO PARA CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN EFG",
+   "aut": "2024-01-09",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81764",
+   "name": "CASPOFUNGINA ARISTO 50 MG POLVO PARA CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN EFG",
+   "aut": "2017-02-16",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81765",
+   "name": "CASPOFUNGINA ARISTO 70 MG POLVO PARA CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN EFG",
+   "aut": "2017-02-16",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  },
+  {
+   "nreg": "81702",
+   "name": "CASPOFUNGINA DR. REDDYS 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2018-09-19",
+   "ema": false,
+   "comerc": false,
+   "matched": "caspofungina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H20170001",
+   "zh": "醋酸卡泊芬净",
+   "en": "Caspofungin Acetate",
+   "date": "2017-01-11",
+   "maker": "江苏恒瑞医药股份有限公司",
+   "type": "domestic",
+   "matched": "caspofungin"
+  },
+  {
+   "no": "国药准字H20173019",
+   "zh": "注射用醋酸卡泊芬净",
+   "en": "Caspofungin Acetate for Injection",
+   "date": "2017-01-11",
+   "maker": "江苏恒瑞医药股份有限公司",
+   "type": "domestic",
+   "matched": "caspofungin"
+  },
+  {
+   "no": "H20171219",
+   "zh": "注射用醋酸卡泊芬净",
+   "en": "Caspofungin Acetate for Injection",
+   "brand": "Cancidas",
+   "date": "2017-09-27",
+   "maker": "Merck Sharp & Dohme Ltd",
+   "country": "英国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "caspofungin"
+  },
+  {
+   "no": "H20171218",
+   "zh": "注射用醋酸卡泊芬净",
+   "en": "Caspofungin Acetate for Injection",
+   "brand": "Cancidas",
+   "date": "2017-09-27",
+   "maker": "Merck Sharp & Dohme Ltd",
+   "country": "英国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "caspofungin"
+  },
+  {
+   "no": "国药准字H20193172",
+   "zh": "注射用醋酸卡泊芬净",
+   "en": "Caspofungin Acetate for Injection",
+   "date": "2019-06-10",
+   "maker": "正大天晴药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "caspofungin"
+  },
+  {
+   "no": "国药准字H20193173",
+   "zh": "注射用醋酸卡泊芬净",
+   "en": "Caspofungin Acetate for Injection",
+   "date": "2019-06-10",
+   "maker": "正大天晴药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "caspofungin"
+  },
+  {
+   "no": "国药准字H20194051",
+   "zh": "注射用醋酸卡泊芬净",
+   "en": "Caspofungin Acetate for Injection",
+   "date": "2019-06-17",
+   "maker": "江苏恒瑞医药股份有限公司",
+   "type": "domestic",
+   "matched": "caspofungin"
+  },
+  {
+   "no": "国药准字H20203002",
+   "zh": "注射用醋酸卡泊芬净",
+   "en": "Caspofungin Acetate for Injection",
+   "date": "2020-01-08",
+   "maker": "博瑞制药(苏州)有限公司",
+   "type": "domestic",
+   "matched": "caspofungin"
+  },
+  {
+   "no": "国药准字H20203001",
+   "zh": "注射用醋酸卡泊芬净",
+   "en": "Caspofungin Acetate for Injection",
+   "date": "2020-01-08",
+   "maker": "博瑞制药(苏州)有限公司",
+   "type": "domestic",
+   "matched": "caspofungin"
+  },
+  {
+   "no": "国药准字H20203401",
+   "zh": "注射用醋酸卡泊芬净",
+   "en": "Caspofungin Acetate for Injection",
+   "date": "2020-08-12",
+   "maker": "辽宁海思科制药有限公司",
+   "type": "domestic",
+   "matched": "caspofungin"
+  }
+ ],
+ "nmpa_n": 10,
+ "nmpa_zh": [
+  "醋酸卡泊芬净"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D02501",
+   "name": "Caspofungin acetate (JAN/USAN)",
+   "matched": "caspofungin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "100290033",
+   "name": "CANCIDAS",
+   "date": "07/05/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "45987013000134 - ORGANON FARMACÊUTICA LTDA.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100290033",
+   "name": "CANCIDAS",
+   "date": "07/05/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "45987013000134 - ORGANON FARMACÊUTICA LTDA.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100290033",
+   "name": "CANCIDAS",
+   "date": "07/05/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "45987013000134 - ORGANON FARMACÊUTICA LTDA.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100290033",
+   "name": "CANCIDAS",
+   "date": "07/05/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "45987013000134 - ORGANON FARMACÊUTICA LTDA.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100431156",
+   "name": "BERK",
+   "date": "31/08/2015",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100431156",
+   "name": "BERK",
+   "date": "31/08/2015",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100431107",
+   "name": "ACETATO DE CASPOFUNGINA",
+   "date": "05/01/2015",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100431156",
+   "name": "BERK",
+   "date": "31/08/2015",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100431156",
+   "name": "BERK",
+   "date": "31/08/2015",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100431107",
+   "name": "ACETATO DE CASPOFUNGINA",
+   "date": "05/01/2015",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100431107",
+   "name": "ACETATO DE CASPOFUNGINA",
+   "date": "05/01/2015",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100431107",
+   "name": "ACETATO DE CASPOFUNGINA",
+   "date": "05/01/2015",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100431107",
+   "name": "ACETATO DE CASPOFUNGINA",
+   "date": "05/01/2015",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100431107",
+   "name": "ACETATO DE CASPOFUNGINA",
+   "date": "05/01/2015",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100431156",
+   "name": "BERK",
+   "date": "31/08/2015",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100431107",
+   "name": "ACETATO DE CASPOFUNGINA",
+   "date": "05/01/2015",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100431156",
+   "name": "BERK",
+   "date": "31/08/2015",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100431107",
+   "name": "ACETATO DE CASPOFUNGINA",
+   "date": "05/01/2015",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100431156",
+   "name": "BERK",
+   "date": "31/08/2015",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "100431156",
+   "name": "BERK",
+   "date": "31/08/2015",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "101710226",
+   "name": "CANCIDAS",
+   "date": "07/02/2022",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "03560974000118 - MERCK SHARP & DOHME FARMACEUTICA LTDA.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "101710226",
+   "name": "CANCIDAS",
+   "date": "07/02/2022",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "03560974000118 - MERCK SHARP & DOHME FARMACEUTICA LTDA.",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "151430076",
+   "name": "KAZFONA",
+   "date": "17/04/2023",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "151430076",
+   "name": "KAZFONA",
+   "date": "17/04/2023",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "151430075",
+   "name": "ACETATO DE CASPOFUNGINA",
+   "date": "27/03/2023",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "acetato de caspofungina"
+  },
+  {
+   "reg": "151430075",
+   "name": "ACETATO DE CASPOFUNGINA",
+   "date": "27/03/2023",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "acetato de caspofungina"
+  }
+ ],
+ "anvisa_n": 26,
+ "trials": {
+  "terms": [
+   "Caspofungin",
+   "Caspofungina",
+   "Caspofungine",
+   "L-743872",
+   "caspofungin acetate",
+   "cancidas",
+   "MK-0991",
+   "caspofungin diacetate"
+  ],
+  "n_raw": 91,
+  "n_kept": 76,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 16,
+    "top": [
+     {
+      "nct": "NCT00520234",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2007-08"
+     },
+     {
+      "nct": "NCT00839540",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-12"
+     },
+     {
+      "nct": "NCT01062165",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2010-02"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 25,
+    "top": [
+     {
+      "nct": "NCT00334412",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-03"
+     },
+     {
+      "nct": "NCT01968395",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2013-09"
+     },
+     {
+      "nct": "NCT01994096",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2013-11"
+     },
+     {
+      "nct": "NCT02805049",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-01-28"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 10,
+    "top": [
+     {
+      "nct": "NCT01499433",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2012-01"
+     },
+     {
+      "nct": "NCT02895529",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2016-11-30"
+     },
+     {
+      "nct": "NCT03978559",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2019-08-14"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT00665639",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2004-06"
+     },
+     {
+      "nct": "NCT00105144",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2004-09"
+     },
+     {
+      "nct": "NCT00413218",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2007-03-08"
+     },
+     {
+      "nct": "NCT05421858",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2024-12-11"
+     }
+    ]
+   }
+  }
+ },
+ "row": 40
+}

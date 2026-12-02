@@ -1,0 +1,262 @@
+{
+ "name": "Natamycin",
+ "chembl": "CHEMBL1200656",
+ "dc": [
+  {
+   "id": "1885",
+   "name": "natamycin",
+   "fda_date": "1978-10-30",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "natamycin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Natamycin",
+   "table_name"
+  ],
+  [
+   "ANTIBIOTIC A-5283",
+   "chembl"
+  ],
+  [
+   "CL 12,625",
+   "chembl"
+  ],
+  [
+   "CL-12625",
+   "chembl"
+  ],
+  [
+   "Delvocid",
+   "chembl"
+  ],
+  [
+   "E-235",
+   "chembl"
+  ],
+  [
+   "E235",
+   "chembl"
+  ],
+  [
+   "INS NO.235",
+   "chembl"
+  ],
+  [
+   "INS-235",
+   "chembl"
+  ],
+  [
+   "Mycophyt",
+   "chembl"
+  ],
+  [
+   "Myprozine",
+   "chembl"
+  ],
+  [
+   "NSC-759167",
+   "chembl"
+  ],
+  [
+   "Natacyn",
+   "chembl"
+  ],
+  [
+   "Natamicina",
+   "chembl"
+  ],
+  [
+   "Natamycine",
+   "chembl"
+  ],
+  [
+   "Pimafucin",
+   "chembl"
+  ],
+  [
+   "Pimaracin",
+   "chembl"
+  ],
+  [
+   "Pimaricin",
+   "chembl"
+  ],
+  [
+   "Synogil",
+   "chembl"
+  ],
+  [
+   "Tennecetin",
+   "chembl"
+  ],
+  [
+   "myuprozine",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1978",
+  "EMA": "NA",
+  "EU_National": "Approved",
+  "NMPA": "2007",
+  "PMDA": "Approved",
+  "ANVISA": "Stage 3"
+ },
+ "fda": [
+  {
+   "appl": "NDA050514",
+   "brand": "NATACYN",
+   "ap": "19781030",
+   "status": "Prescription",
+   "ingredient": "NATAMYCIN",
+   "matched": "natamycin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Natamycin",
+   "EU_National": "Approved",
+   "FR_year": "",
+   "ES_year": "",
+   "A57_countries": "Czech Republic; Finland; Hungary; Netherlands; Poland"
+  }
+ ],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H20083650",
+   "zh": "那他霉素滴眼液",
+   "en": "Natamycin Eye Drops",
+   "date": "2017-07-14",
+   "maker": "永光制药有限公司",
+   "type": "domestic",
+   "matched": "natamycin"
+  },
+  {
+   "no": "国药准字H20073918",
+   "zh": "那他霉素滴眼液",
+   "en": "Natamycin Eye Drops",
+   "date": "2017-07-14",
+   "maker": "永光制药有限公司",
+   "type": "domestic",
+   "matched": "natamycin"
+  },
+  {
+   "no": "H20171229",
+   "zh": "那他霉素滴眼液",
+   "en": "Natamycin Eye Drops",
+   "brand": "Natacyn",
+   "date": "2017-10-03",
+   "maker": "Novartis pharmaceuticals Corporation",
+   "country": "美国",
+   "type": "imported",
+   "form": "滴眼剂",
+   "matched": "natamycin"
+  },
+  {
+   "no": "国药准字H20080157",
+   "zh": "那他霉素",
+   "en": "Natamycin",
+   "date": "2017-12-14",
+   "maker": "北京益民药业有限公司",
+   "type": "domestic",
+   "matched": "natamycin"
+  },
+  {
+   "no": "国药准字H20083292",
+   "zh": "那他霉素滴眼液",
+   "en": "Natamycin Eye Drops",
+   "date": "2018-03-14",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "natamycin"
+  },
+  {
+   "no": "国药准字H20083293",
+   "zh": "那他霉素滴眼液",
+   "en": "Natamycin Eye Drops",
+   "date": "2018-03-16",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "natamycin"
+  },
+  {
+   "no": "国药准字H20080489",
+   "zh": "那他霉素",
+   "en": "Natamycin",
+   "date": "2018-04-12",
+   "maker": "华北制药华胜有限公司",
+   "type": "domestic",
+   "matched": "natamycin"
+  }
+ ],
+ "nmpa_n": 7,
+ "nmpa_zh": [
+  "那他霉素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Natamycin",
+   "ANTIBIOTIC A-5283",
+   "CL-12625",
+   "Delvocid",
+   "E-235",
+   "E235",
+   "INS NO.235",
+   "INS-235",
+   "Mycophyt",
+   "Myprozine",
+   "NSC-759167",
+   "Natacyn",
+   "Natamicina",
+   "Natamycine",
+   "Pimafucin",
+   "Pimaracin",
+   "Pimaricin",
+   "Synogil",
+   "Tennecetin",
+   "myuprozine"
+  ],
+  "n_raw": 16,
+  "n_kept": 12,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT07856680",
+      "phase": "PHASE4",
+      "status": "NOT_YET_RECRUITING",
+      "start": "2026-10"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT05110001",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2022-08-03"
+     }
+    ]
+   }
+  }
+ },
+ "row": 162
+}

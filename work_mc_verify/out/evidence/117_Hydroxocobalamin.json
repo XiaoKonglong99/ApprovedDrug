@@ -1,0 +1,780 @@
+{
+ "name": "Hydroxocobalamin",
+ "chembl": "CHEMBL2103737",
+ "dc": [
+  {
+   "id": "4309",
+   "name": "hydroxocobalamin",
+   "fda_date": "1978-08-16",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "hydroxocobalamin"
+  }
+ ],
+ "preferred": "HYDROXOCOBALAMIN",
+ "aliases": [
+  [
+   "Hydroxocobalamin",
+   "table_name"
+  ],
+  [
+   "Alpharedisol",
+   "chembl"
+  ],
+  [
+   "Cobalin-h",
+   "chembl"
+  ],
+  [
+   "Cyanokit",
+   "chembl"
+  ],
+  [
+   "Hepavit",
+   "chembl"
+  ],
+  [
+   "Hidroxocobalamina",
+   "chembl"
+  ],
+  [
+   "Hydroxocobalamin acetate",
+   "chembl"
+  ],
+  [
+   "Hydroxocobalamin anhydrous",
+   "chembl"
+  ],
+  [
+   "Hydroxocobalamine",
+   "chembl"
+  ],
+  [
+   "Hydroxocobalaminum anhydrous",
+   "chembl"
+  ],
+  [
+   "Hydroxocobemine",
+   "chembl"
+  ],
+  [
+   "Hydroxomin",
+   "chembl"
+  ],
+  [
+   "Hydroxycobalamin",
+   "chembl"
+  ],
+  [
+   "Megamilbedoce",
+   "chembl"
+  ],
+  [
+   "Neo-cytamen",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "1978",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "2001"
+ },
+ "fda": [
+  {
+   "appl": "ANDA085528",
+   "brand": "HYDROXOCOBALAMIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "HYDROXOCOBALAMIN",
+   "matched": "hydroxocobalamin"
+  },
+  {
+   "appl": "ANDA080778",
+   "brand": "ALPHAREDISOL",
+   "ap": "19750418",
+   "status": "Discontinued",
+   "ingredient": "HYDROXOCOBALAMIN",
+   "matched": "hydroxocobalamin"
+  },
+  {
+   "appl": "NDA022041",
+   "brand": "CYANOKIT",
+   "ap": "20061215",
+   "status": "Prescription",
+   "ingredient": "HYDROXOCOBALAMIN",
+   "matched": "hydroxocobalamin"
+  },
+  {
+   "appl": "NDA022041",
+   "brand": "CYANOKIT",
+   "ap": "20061215",
+   "status": "Discontinued",
+   "ingredient": "HYDROXOCOBALAMIN",
+   "matched": "hydroxocobalamin"
+  },
+  {
+   "appl": "ANDA084629",
+   "brand": "HYDROXOMIN",
+   "ap": "19810501",
+   "status": "Discontinued",
+   "ingredient": "HYDROXOCOBALAMIN",
+   "matched": "hydroxocobalamin"
+  },
+  {
+   "appl": "ANDA085998",
+   "brand": "HYDROXOCOBALAMIN",
+   "ap": "19780816",
+   "status": "Prescription",
+   "ingredient": "HYDROXOCOBALAMIN",
+   "matched": "hydroxocobalamin"
+  },
+  {
+   "appl": "ANDA084921",
+   "brand": "HYDROXOCOBALAMIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "HYDROXOCOBALAMIN",
+   "matched": "hydroxocobalamin"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Cyanokit",
+   "no": "EMEA/H/C/000806",
+   "status": "Authorised",
+   "ec_date": "16/12/2025",
+   "ma_date": "23/11/2007",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cyanokit",
+   "opinion": "",
+   "matched": "hydroxocobalamin"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "60232334",
+   "name": "CYANOKIT 5 g, poudre pour solution pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "07/10/2010",
+   "matched": "hydroxocobalamine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "49131",
+   "name": "BESTER COMPLEX CÁPSULAS DURAS",
+   "aut": "1970-11-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "hidroxocobalamina"
+  },
+  {
+   "nreg": "07420001",
+   "name": "CYANOKIT 2,5 g POLVO PARA SOLUCION PARA PERFUSION",
+   "aut": "2008-04-14",
+   "ema": true,
+   "comerc": false,
+   "matched": "hidroxocobalamina"
+  },
+  {
+   "nreg": "07420002",
+   "name": "CYANOKIT 5 g POLVO PARA SOLUCION PARA PERFUSION",
+   "aut": "2010-11-19",
+   "ema": true,
+   "comerc": true,
+   "matched": "hidroxocobalamina"
+  },
+  {
+   "nreg": "88743",
+   "name": "HIDROXOCOBALAMINA BASI 1 MG/ML SOLUCION INYECTABLE",
+   "aut": "2023-03-23",
+   "ema": false,
+   "comerc": true,
+   "matched": "hidroxocobalamina"
+  },
+  {
+   "nreg": "46090",
+   "name": "MEGAMILBEDOCE 5.000 MICROGRAMOS/ML SOLUCIÓN INYECTABLE",
+   "aut": "1968-06-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "hidroxocobalamina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H11021930",
+   "zh": "盐酸羟钴铵注射液",
+   "en": "Hydroxocobalamine Hydrochloride Injection",
+   "date": "2016-05-09",
+   "maker": "华润双鹤药业股份有限公司",
+   "type": "domestic",
+   "matched": "hydroxocobalamine"
+  },
+  {
+   "no": "国药准字H41024838",
+   "zh": "盐酸羟钴胺注射液",
+   "en": "Hydroxocobalamine Hydrochloride Injection",
+   "date": "2019-03-15",
+   "maker": "上海锦帝九州药业(安阳)有限公司",
+   "type": "domestic",
+   "matched": "hydroxocobalamine"
+  }
+ ],
+ "nmpa_n": 2,
+ "nmpa_zh": [
+  "盐酸羟钴胺"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D02707",
+   "name": "Hydroxocobalamin acetate (JP19)",
+   "matched": "hydroxocobalamin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "106030015",
+   "name": "FOL SANG B 12",
+   "date": "05/10/0990",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "33236001000199 - INSTITUTO DE QUÍMICA E BIOLOGIA LTDA",
+   "ingredient": "acetato de hidroxocobalamina"
+  },
+  {
+   "reg": "106030015",
+   "name": "FOL SANG B 12",
+   "date": "05/10/0990",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "33236001000199 - INSTITUTO DE QUÍMICA E BIOLOGIA LTDA",
+   "ingredient": "acetato de hidroxocobalamina"
+  },
+  {
+   "reg": "106030015",
+   "name": "FOL SANG B 12",
+   "date": "05/10/0990",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "33236001000199 - INSTITUTO DE QUÍMICA E BIOLOGIA LTDA",
+   "ingredient": "acetato de hidroxocobalamina"
+  },
+  {
+   "reg": "104440050",
+   "name": "ETNA",
+   "date": "25/04/1974",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33145194000172 - LABORATÓRIO GROSS S. A.",
+   "ingredient": "acetato de hidroxocobalamina"
+  },
+  {
+   "reg": "104440050",
+   "name": "ETNA",
+   "date": "25/04/1974",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "33145194000172 - LABORATÓRIO GROSS S. A.",
+   "ingredient": "acetato de hidroxocobalamina"
+  },
+  {
+   "reg": "104440050",
+   "name": "ETNA",
+   "date": "25/04/1974",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33145194000172 - LABORATÓRIO GROSS S. A.",
+   "ingredient": "acetato de hidroxocobalamina"
+  },
+  {
+   "reg": "104440050",
+   "name": "ETNA",
+   "date": "25/04/1974",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "33145194000172 - LABORATÓRIO GROSS S. A.",
+   "ingredient": "acetato de hidroxocobalamina"
+  },
+  {
+   "reg": "104440050",
+   "name": "ETNA",
+   "date": "25/04/1974",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "33145194000172 - LABORATÓRIO GROSS S. A.",
+   "ingredient": "acetato de hidroxocobalamina"
+  },
+  {
+   "reg": "104440050",
+   "name": "ETNA",
+   "date": "25/04/1974",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "33145194000172 - LABORATÓRIO GROSS S. A.",
+   "ingredient": "acetato de hidroxocobalamina"
+  },
+  {
+   "reg": "104440050",
+   "name": "ETNA",
+   "date": "25/04/1974",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "33145194000172 - LABORATÓRIO GROSS S. A.",
+   "ingredient": "acetato de hidroxocobalamina"
+  },
+  {
+   "reg": "109740008",
+   "name": "CRONOBÊ",
+   "date": "04/12/1974",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "109740008",
+   "name": "CRONOBÊ",
+   "date": "04/12/1974",
+   "status": "Ativo",
+   "cat": "Específico",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "109740008",
+   "name": "CRONOBÊ",
+   "date": "04/12/1974",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "109740008",
+   "name": "CRONOBÊ",
+   "date": "04/12/1974",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "109740008",
+   "name": "CRONOBÊ",
+   "date": "04/12/1974",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "109740008",
+   "name": "CRONOBÊ",
+   "date": "04/12/1974",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "109740008",
+   "name": "CRONOBÊ",
+   "date": "04/12/1974",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "109740083",
+   "name": "DEXA-CRONOBE",
+   "date": "06/02/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "109740083",
+   "name": "DEXA-CRONOBE",
+   "date": "06/02/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "109740083",
+   "name": "DEXA-CRONOBE",
+   "date": "06/02/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "109740083",
+   "name": "DEXA-CRONOBE",
+   "date": "06/02/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "109740083",
+   "name": "DEXA-CRONOBE",
+   "date": "06/02/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "109740083",
+   "name": "DEXA-CRONOBE",
+   "date": "06/02/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "120190108",
+   "name": "COBALAMIN 12",
+   "date": "15/05/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33408105000133 - GREENPHARMA QUÍMICA E FARMACÊUTICA LTDA",
+   "ingredient": "acetato de hidroxocobalamina"
+  },
+  {
+   "reg": "120190108",
+   "name": "COBALAMIN 12",
+   "date": "15/05/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33408105000133 - GREENPHARMA QUÍMICA E FARMACÊUTICA LTDA",
+   "ingredient": "acetato de hidroxocobalamina"
+  },
+  {
+   "reg": "101800063",
+   "name": "RUBRANOVA",
+   "date": "21/11/2001",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "100580014",
+   "name": "FORTEN",
+   "date": "26/03/2001",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "61363032000146 - CHIESI FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "100580014",
+   "name": "FORTEN",
+   "date": "26/03/2001",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "61363032000146 - CHIESI FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "101800063",
+   "name": "RUBRANOVA",
+   "date": "21/11/2001",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "100580014",
+   "name": "FORTEN",
+   "date": "26/03/2001",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "61363032000146 - CHIESI FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "100580014",
+   "name": "FORTEN",
+   "date": "26/03/2001",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "61363032000146 - CHIESI FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "100580014",
+   "name": "FORTEN",
+   "date": "26/03/2001",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "61363032000146 - CHIESI FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "100580014",
+   "name": "FORTEN",
+   "date": "26/03/2001",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "61363032000146 - CHIESI FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "101800063",
+   "name": "RUBRANOVA",
+   "date": "21/11/2001",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "101800063",
+   "name": "RUBRANOVA",
+   "date": "21/11/2001",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "101800063",
+   "name": "RUBRANOVA",
+   "date": "21/11/2001",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "149160005",
+   "name": "BETNEVRAL",
+   "date": "30/01/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "03557772000117 - ZEST FARMACÊUTICA LTDA",
+   "ingredient": "hidroxocobalamina"
+  },
+  {
+   "reg": "100430550",
+   "name": "DEXALGEN",
+   "date": "16/05/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "hidroxocobalamina"
+  },
+  {
+   "reg": "100430550",
+   "name": "DEXALGEN",
+   "date": "16/05/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "hidroxocobalamina"
+  },
+  {
+   "reg": "100430550",
+   "name": "DEXALGEN",
+   "date": "16/05/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "hidroxocobalamina"
+  },
+  {
+   "reg": "100430550",
+   "name": "DEXALGEN",
+   "date": "16/05/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "hidroxocobalamina"
+  },
+  {
+   "reg": "100430550",
+   "name": "DEXALGEN",
+   "date": "16/05/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "hidroxocobalamina"
+  },
+  {
+   "reg": "100430550",
+   "name": "DEXALGEN",
+   "date": "16/05/2002",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "hidroxocobalamina"
+  },
+  {
+   "reg": "100431458",
+   "name": "BEDOZE",
+   "date": "16/11/2022",
+   "status": "Ativo",
+   "cat": "Específico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "100431458",
+   "name": "BEDOZE",
+   "date": "16/11/2022",
+   "status": "Ativo",
+   "cat": "Específico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "100431458",
+   "name": "BEDOZE",
+   "date": "16/11/2022",
+   "status": "Ativo",
+   "cat": "Específico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "100431458",
+   "name": "BEDOZE",
+   "date": "16/11/2022",
+   "status": "Ativo",
+   "cat": "Específico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "100431458",
+   "name": "BEDOZE",
+   "date": "16/11/2022",
+   "status": "Ativo",
+   "cat": "Específico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "100431458",
+   "name": "BEDOZE",
+   "date": "16/11/2022",
+   "status": "Ativo",
+   "cat": "Específico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "100431458",
+   "name": "BEDOZE",
+   "date": "16/11/2022",
+   "status": "Ativo",
+   "cat": "Específico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "100431458",
+   "name": "BEDOZE",
+   "date": "16/11/2022",
+   "status": "Ativo",
+   "cat": "Específico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "100431458",
+   "name": "BEDOZE",
+   "date": "16/11/2022",
+   "status": "Ativo",
+   "cat": "Específico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "100431458",
+   "name": "BEDOZE",
+   "date": "16/11/2022",
+   "status": "Ativo",
+   "cat": "Específico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  },
+  {
+   "reg": "109740383",
+   "name": "VITAMINA B12",
+   "date": "01/09/2025",
+   "status": "Ativo",
+   "cat": "Específico",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "cloridrato de hidroxocobalamina"
+  }
+ ],
+ "anvisa_n": 54,
+ "trials": {
+  "terms": [
+   "Hydroxocobalamin",
+   "Alpharedisol",
+   "Cobalin-h",
+   "Cyanokit",
+   "Hepavit",
+   "Hidroxocobalamina",
+   "Hydroxocobalamin acetate",
+   "Hydroxocobalamin anhydrous",
+   "Hydroxocobalamine",
+   "Hydroxocobalaminum anhydrous",
+   "Hydroxocobemine",
+   "Hydroxomin",
+   "Hydroxycobalamin",
+   "Megamilbedoce",
+   "Neo-cytamen"
+  ],
+  "n_raw": 778,
+  "n_kept": 19,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT04054999",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2019-11-30"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT02270749",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-10"
+     }
+    ]
+   }
+  }
+ },
+ "row": 117
+}

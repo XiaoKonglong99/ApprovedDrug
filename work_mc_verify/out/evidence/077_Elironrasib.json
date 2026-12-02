@@ -1,0 +1,95 @@
+{
+ "name": "Elironrasib",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Elironrasib",
+   "table_name"
+  ],
+  [
+   "RMC 6291",
+   "mc_rescue"
+  ],
+  [
+   "RMC6291",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1/2",
+  "EMA": "Stage 1/2",
+  "EU_National": "Stage 1/2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Elironrasib",
+   "RMC 6291",
+   "RMC6291"
+  ],
+  "n_raw": 4,
+  "n_kept": 4,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1/2",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT06128551",
+      "phase": "PHASE1|PHASE2",
+      "status": "RECRUITING",
+      "start": "2023-11-14"
+     },
+     {
+      "nct": "NCT06162221",
+      "phase": "PHASE1|PHASE2",
+      "status": "RECRUITING",
+      "start": "2024-01-18"
+     },
+     {
+      "nct": "NCT07397338",
+      "phase": "PHASE1|PHASE2",
+      "status": "RECRUITING",
+      "start": "2026-01-30"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1/2",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT06128551",
+      "phase": "PHASE1|PHASE2",
+      "status": "RECRUITING",
+      "start": "2023-11-14"
+     },
+     {
+      "nct": "NCT06162221",
+      "phase": "PHASE1|PHASE2",
+      "status": "RECRUITING",
+      "start": "2024-01-18"
+     }
+    ]
+   }
+  }
+ },
+ "row": 77
+}

@@ -1,0 +1,103 @@
+{
+ "name": "Zosurabalpin",
+ "chembl": "CHEMBL5314563",
+ "dc": [],
+ "preferred": "ZOSURABALPIN",
+ "aliases": [
+  [
+   "Zosurabalpin",
+   "table_name"
+  ],
+  [
+   "RG-6006",
+   "chembl"
+  ],
+  [
+   "RG6006",
+   "chembl"
+  ],
+  [
+   "RO-7223280",
+   "chembl"
+  ],
+  [
+   "RO7223280",
+   "chembl"
+  ],
+  [
+   "Zosurabalpina",
+   "chembl"
+  ],
+  [
+   "Zosurabalpine",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "Stage 1",
+  "EU_National": "Stage 1",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Zosurabalpin",
+   "RG-6006",
+   "RG6006",
+   "RO-7223280",
+   "RO7223280",
+   "Zosurabalpina",
+   "Zosurabalpine"
+  ],
+  "n_raw": 2,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT04605718",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2020-12-07"
+     },
+     {
+      "nct": "NCT05614895",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2022-12-03"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT05614895",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2022-12-03"
+     }
+    ]
+   }
+  }
+ },
+ "row": 278
+}

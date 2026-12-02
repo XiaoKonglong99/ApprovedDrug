@@ -1,0 +1,771 @@
+{
+ "name": "Azitromycin",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Azitromycin",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "2009",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "H20150105",
+   "zh": "阿奇霉素",
+   "en": "Azithromycin",
+   "brand": "",
+   "date": "2015-02-13",
+   "maker": "Pfizer Inc.",
+   "country": "美国",
+   "type": "imported",
+   "form": "原料药",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20056667",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-05-29",
+   "maker": "广东万方制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20103493",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-06-04",
+   "maker": "丹东医创药业有限责任公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20046432",
+   "zh": "阿奇霉素胶囊",
+   "en": "Azithromycin Capsules",
+   "date": "2015-06-15",
+   "maker": "广东粤龙药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20020540",
+   "zh": "注射用阿奇霉素磷酸二氢钠",
+   "en": "Azithromycin Sodium Dihydrogen Phosphate for Injection",
+   "date": "2015-06-23",
+   "maker": "齐鲁制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20050924",
+   "zh": "注射用阿奇霉素磷酸二氢钠",
+   "en": "Azithromycin Sodium Dihydrogen Phosphate for Injection",
+   "date": "2015-06-23",
+   "maker": "齐鲁制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20010188",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-06-30",
+   "maker": "美罗药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20000115",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-06-30",
+   "maker": "湖北潜龙药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20053195",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-06-30",
+   "maker": "湖北潜龙药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20057591",
+   "zh": "阿奇霉素干混悬剂",
+   "en": "Azithromycin for Suspension",
+   "date": "2015-06-30",
+   "maker": "宜昌东阳光长江药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20057924",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-06-30",
+   "maker": "宜昌东阳光长江药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20073106",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-06-30",
+   "maker": "沈阳圣元药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20041421",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-06-30",
+   "maker": "美罗药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20054869",
+   "zh": "阿奇霉素胶囊",
+   "en": "Azithromycin Capsules",
+   "date": "2015-06-30",
+   "maker": "宜昌东阳光长江药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20064211",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-07-08",
+   "maker": "湖北恒安芙林药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20023871",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-07-14",
+   "maker": "江西汇仁药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H10970041",
+   "zh": "阿奇霉素",
+   "en": "Azithromycin",
+   "date": "2015-07-20",
+   "maker": "浙江奥托康制药集团股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20043505",
+   "zh": "阿奇霉素",
+   "en": "Azithromycin",
+   "date": "2015-07-22",
+   "maker": "浙江耐司康药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20058662",
+   "zh": "阿奇霉素",
+   "en": "Azithromycin",
+   "date": "2015-07-24",
+   "maker": "菏泽市方明制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20010808",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-07-28",
+   "maker": "海南通用同盟药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20000087",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-07-28",
+   "maker": "海南通用同盟药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20057521",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-07-29",
+   "maker": "海口奇力制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20057520",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-07-29",
+   "maker": "海口奇力制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H19990097",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-07-30",
+   "maker": "沈阳圣元药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20000564",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-07-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20040167",
+   "zh": "阿奇霉素葡萄糖注射液",
+   "en": "Azithromycin and Glucose Injection",
+   "date": "2015-07-30",
+   "maker": "辽宁海神联盛制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20058341",
+   "zh": "阿奇霉素颗粒",
+   "en": "Azithromycin Granules",
+   "date": "2015-07-30",
+   "maker": "沈阳东星医药科技有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20041884",
+   "zh": "阿奇霉素葡萄糖注射液",
+   "en": "Azithromycin and Glucose Injection",
+   "date": "2015-07-30",
+   "maker": "辽宁海神联盛制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20050278",
+   "zh": "阿奇霉素葡萄糖注射液",
+   "en": "Azithromycin and Glucose Injection",
+   "date": "2015-07-30",
+   "maker": "辽宁海神联盛制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20030983",
+   "zh": "阿奇霉素颗粒(Ⅱ)",
+   "en": "Azithromycin Granules(Ⅱ)",
+   "date": "2015-07-30",
+   "maker": "沈阳金龙药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20058287",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-07-30",
+   "maker": "江西山香药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20057519",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-07-31",
+   "maker": "海口奇力制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20103400",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-08-04",
+   "maker": "武汉生物化学制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20040538",
+   "zh": "阿奇霉素葡萄糖注射液",
+   "en": "Azithromycin and Gluoese Injection",
+   "date": "2015-08-04",
+   "maker": "海南康龙药业有限公司制药厂",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20000130",
+   "zh": "阿奇霉素颗粒",
+   "en": "Azihromycin Granules",
+   "date": "2015-08-04",
+   "maker": "广西大海阳光药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20046314",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-08-07",
+   "maker": "海南海力制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H10980123",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-10",
+   "maker": "安康正大制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H19990136",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-11",
+   "maker": "湖北潜龙药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20044560",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-11",
+   "maker": "湖北潜龙药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20000358",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-11",
+   "maker": "湖北潜龙药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20000153",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-11",
+   "maker": "国药集团武汉中联四药药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20044550",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-11",
+   "maker": "湖北潜龙药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20054511",
+   "zh": "阿奇霉素胶囊",
+   "en": "Azithromycin Capsules",
+   "date": "2015-08-11",
+   "maker": "海南全星制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20056926",
+   "zh": "阿奇霉素",
+   "en": "Azithromycin",
+   "date": "2015-08-12",
+   "maker": "台山市化学制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "H20150450",
+   "zh": "阿奇霉素胶囊",
+   "en": "Azithromycin Capsules",
+   "brand": "Sumamed",
+   "date": "2015-08-14",
+   "maker": "Pliva Croatia Ltd.",
+   "country": "克罗地亚",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20053294",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-15",
+   "maker": "辽宁新高制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H19991388",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-15",
+   "maker": "辽宁新高制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20057688",
+   "zh": "阿奇霉素干混悬剂",
+   "en": "Azithromycin for Suspension",
+   "date": "2015-08-15",
+   "maker": "大连天宇制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20000197",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-15",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20020120",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-15",
+   "maker": "沈阳新马药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20057713",
+   "zh": "阿奇霉素干混悬剂",
+   "en": "Azithromycin for Suspension",
+   "date": "2015-08-15",
+   "maker": "辽宁新高制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20040081",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-15",
+   "maker": "辽宁天龙药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20020121",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-15",
+   "maker": "沈阳新马药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20020550",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-15",
+   "maker": "辽宁天龙药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20000426",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-15",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20030297",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-15",
+   "maker": "美罗药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20056048",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-08-15",
+   "maker": "美罗药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20057699",
+   "zh": "阿奇霉素胶囊",
+   "en": "Azithromycin Capsules",
+   "date": "2015-08-15",
+   "maker": "大连天宇制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H19991366",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-17",
+   "maker": "广西天天乐药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20000174",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-17",
+   "maker": "广西天天乐药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20030121",
+   "zh": "注射用阿奇霉素",
+   "en": "Azithromycin for Injection",
+   "date": "2015-08-17",
+   "maker": "浙江金华康恩贝生物制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20041281",
+   "zh": "阿奇霉素干混悬剂",
+   "en": "",
+   "date": "2015-08-17",
+   "maker": "上海现代制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20056360",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-17",
+   "maker": "江苏黄河药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20056361",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-17",
+   "maker": "江苏黄河药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20020502",
+   "zh": "阿奇霉素分散片",
+   "en": "Azithromycin Dispersible Tablets",
+   "date": "2015-08-24",
+   "maker": "国药集团武汉中联四药药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20058873",
+   "zh": "阿奇霉素胶囊",
+   "en": "Azithromycin Capsules",
+   "date": "2015-08-24",
+   "maker": "武汉双龙药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20010554",
+   "zh": "阿奇霉素注射液",
+   "en": "Azithromycin Injection",
+   "date": "2015-08-31",
+   "maker": "亚宝药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20103502",
+   "zh": "阿奇霉素颗粒",
+   "en": "Azithromycin Granules",
+   "date": "2015-08-31",
+   "maker": "武汉福星生物药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20059209",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-08-31",
+   "maker": "山西华元医药生物技术有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20057649",
+   "zh": "阿奇霉素干混悬剂",
+   "en": "Azithromycin for Suspension",
+   "date": "2015-09-01",
+   "maker": "海南全星制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20073412",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-09-02",
+   "maker": "海南全星制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20074239",
+   "zh": "阿奇霉素干混悬剂",
+   "en": "Azithromycin for Suspension",
+   "date": "2015-09-02",
+   "maker": "海南全星制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20030794",
+   "zh": "阿奇霉素葡萄糖注射液",
+   "en": "Azithromycin and Glucose Injection",
+   "date": "2015-09-02",
+   "maker": "陕西必康制药集团控股有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20073194",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-09-02",
+   "maker": "海南全星制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20074238",
+   "zh": "阿奇霉素干混悬剂",
+   "en": "Azithromycin for Suspension",
+   "date": "2015-09-02",
+   "maker": "海南全星制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20057531",
+   "zh": "阿奇霉素片",
+   "en": "Azithromycin Tablets",
+   "date": "2015-09-02",
+   "maker": "海南全星制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H10970131",
+   "zh": "阿奇霉素颗粒",
+   "en": "Azithromycin Granules",
+   "date": "2015-09-06",
+   "maker": "湖北潜江制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H10970130",
+   "zh": "阿奇霉素颗粒",
+   "en": "Azithromycin Granules",
+   "date": "2015-09-06",
+   "maker": "湖北潜江制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20050648",
+   "zh": "阿奇霉素注射液",
+   "en": "Azithromycin Injection",
+   "date": "2015-09-06",
+   "maker": "湖北潜江制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20065601",
+   "zh": "阿奇霉素颗粒",
+   "en": "Azithromycin Granules",
+   "date": "2015-09-10",
+   "maker": "北京太洋药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  }
+ ],
+ "nmpa_n": 561,
+ "nmpa_zh": [
+  "阿奇霉素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Azitromycin"
+  ],
+  "n_raw": 3,
+  "n_kept": 1,
+  "regions": {}
+ },
+ "row": 20
+}

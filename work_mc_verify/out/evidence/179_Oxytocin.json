@@ -1,0 +1,1085 @@
+{
+ "name": "Oxytocin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "2042",
+   "name": "oxytocin",
+   "fda_date": "1980-04-17",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "oxytocin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Oxytocin",
+   "table_name"
+  ],
+  [
+   "Alpha-hypophamine",
+   "mc_rescue"
+  ],
+  [
+   "Endopituitrina",
+   "mc_rescue"
+  ],
+  [
+   "Intertocine s",
+   "mc_rescue"
+  ],
+  [
+   "Orasthin",
+   "mc_rescue"
+  ],
+  [
+   "Oxitocina",
+   "mc_rescue"
+  ],
+  [
+   "Oxytocine",
+   "mc_rescue"
+  ],
+  [
+   "Oxytocinum",
+   "mc_rescue"
+  ],
+  [
+   "Pitocin",
+   "mc_rescue"
+  ],
+  [
+   "Syntocinon",
+   "mc_rescue"
+  ],
+  [
+   "Syntometrine",
+   "mc_rescue"
+  ],
+  [
+   "TNX-1900",
+   "mc_rescue"
+  ],
+  [
+   "TNX1900",
+   "mc_rescue"
+  ],
+  [
+   "TTA-121",
+   "mc_rescue"
+  ],
+  [
+   "partocon",
+   "drugcentral"
+  ],
+  [
+   "oxystin",
+   "drugcentral"
+  ],
+  [
+   "synthetic oxytocin",
+   "drugcentral"
+  ],
+  [
+   "perlacton",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1980",
+  "EMA": "Stage 4",
+  "EU_National": "1963",
+  "NMPA": "Approved",
+  "PMDA": "Approved",
+  "ANVISA": "Approved"
+ },
+ "fda": [
+  {
+   "appl": "NDA018243",
+   "brand": "OXYTOCIN",
+   "ap": "19800429",
+   "status": "Prescription",
+   "ingredient": "OXYTOCIN",
+   "matched": "oxytocin"
+  },
+  {
+   "appl": "ANDA091676",
+   "brand": "OXYTOCIN",
+   "ap": "20180713",
+   "status": "Prescription",
+   "ingredient": "OXYTOCIN",
+   "matched": "oxytocin"
+  },
+  {
+   "appl": "NDA018261",
+   "brand": "PITOCIN",
+   "ap": "19801119",
+   "status": "Prescription",
+   "ingredient": "OXYTOCIN",
+   "matched": "oxytocin"
+  },
+  {
+   "appl": "ANDA200219",
+   "brand": "OXYTOCIN",
+   "ap": "20130213",
+   "status": "Prescription",
+   "ingredient": "OXYTOCIN",
+   "matched": "oxytocin"
+  },
+  {
+   "appl": "NDA018248",
+   "brand": "OXYTOCIN",
+   "ap": "19800709",
+   "status": "Prescription",
+   "ingredient": "OXYTOCIN",
+   "matched": "oxytocin"
+  },
+  {
+   "appl": "NDA012285",
+   "brand": "SYNTOCINON",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "OXYTOCIN",
+   "matched": "oxytocin"
+  },
+  {
+   "appl": "NDA018245",
+   "brand": "SYNTOCINON",
+   "ap": "19800417",
+   "status": "Discontinued",
+   "ingredient": "OXYTOCIN",
+   "matched": "oxytocin"
+  },
+  {
+   "appl": "NDA019185",
+   "brand": "OXYTOCIN 10 USP UNITS IN DEXTROSE 5%",
+   "ap": "19850329",
+   "status": "Discontinued",
+   "ingredient": "OXYTOCIN",
+   "matched": "oxytocin"
+  },
+  {
+   "appl": "NDA019185",
+   "brand": "OXYTOCIN 5 USP UNITS IN DEXTROSE 5%",
+   "ap": "19850329",
+   "status": "Discontinued",
+   "ingredient": "OXYTOCIN",
+   "matched": "oxytocin"
+  },
+  {
+   "appl": "NDA019185",
+   "brand": "OXYTOCIN 20 USP UNITS IN DEXTROSE 5%",
+   "ap": "19850329",
+   "status": "Discontinued",
+   "ingredient": "OXYTOCIN",
+   "matched": "oxytocin"
+  },
+  {
+   "appl": "ANDA077453",
+   "brand": "OXYTOCIN",
+   "ap": "20080124",
+   "status": "Discontinued",
+   "ingredient": "OXYTOCIN",
+   "matched": "oxytocin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "60613673",
+   "name": "OXYTOCINE PANPHARMA 5 UI/1 ml, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "20/02/2013",
+   "matched": "oxytocine"
+  },
+  {
+   "cis": "63355694",
+   "name": "SYNTOCINON 5 U.I./1 ml, solution injectable en ampoule",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "16/06/1997",
+   "matched": "oxytocine"
+  },
+  {
+   "cis": "65765546",
+   "name": "OXYTOCINE MEDISOL 5 UI/1 ml, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "31/10/2013",
+   "matched": "oxytocine"
+  },
+  {
+   "cis": "66693128",
+   "name": "OXYTOCINE EVER PHARMA 5 UI/1 ml, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "22/03/2007",
+   "matched": "oxytocine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "83282",
+   "name": "OXITOCINA GRINDEKS 10 UI/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2018-11-21",
+   "ema": false,
+   "comerc": true,
+   "matched": "oxitocina"
+  },
+  {
+   "nreg": "83281",
+   "name": "OXITOCINA KABI 5 UI/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2018-11-21",
+   "ema": false,
+   "comerc": false,
+   "matched": "oxitocina"
+  },
+  {
+   "nreg": "39393",
+   "name": "SYNTOCINON 10UI/ML SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN",
+   "aut": "1963-11-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "oxitocina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H31021003",
+   "zh": "缩宫素注射液",
+   "en": "",
+   "date": "2015-07-14",
+   "maker": "上海通用药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H21021497",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2015-07-30",
+   "maker": "卫材(辽宁)制药有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H31020863",
+   "zh": "缩宫素注射液",
+   "en": "",
+   "date": "2015-09-06",
+   "maker": "上海上药第一生化药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H32024725",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2015-09-15",
+   "maker": "格林菲尔德(江苏)药业有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H33021019",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2015-09-18",
+   "maker": "宁波人健药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H32025282",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2015-09-23",
+   "maker": "南京新百药业有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H32025281",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2015-09-23",
+   "maker": "南京新百药业有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H32025280",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2015-09-23",
+   "maker": "南京新百药业有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H50021614",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2015-09-30",
+   "maker": "西南药业股份有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H50021615",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2015-09-30",
+   "maker": "西南药业股份有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H62020713",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2015-10-09",
+   "maker": "酒泉大得利制药股份有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H32024969",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2015-10-12",
+   "maker": "江苏恒新药业有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H34022979",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2015-11-03",
+   "maker": "安徽宏业药业有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H34022980",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2015-11-03",
+   "maker": "安徽宏业药业有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H34022249",
+   "zh": "缩宫素溶液",
+   "en": "Oxytocin",
+   "date": "2015-11-16",
+   "maker": "马鞍山丰原制药有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H34022854",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2015-12-07",
+   "maker": "安徽宏业药业有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H51021983",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2015-12-29",
+   "maker": "成都市海通药业有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H51021982",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2015-12-29",
+   "maker": "成都市海通药业有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H51021981",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2015-12-31",
+   "maker": "成都市海通药业有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H12020487",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2016-06-23",
+   "maker": "天津生物化学制药有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H12020482",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2016-06-23",
+   "maker": "天津生物化学制药有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H20053171",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injcetion",
+   "date": "2016-09-08",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H34020472",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2017-01-22",
+   "maker": "马鞍山丰原制药有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H34020473",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2017-03-01",
+   "maker": "马鞍山丰原制药有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H11020364",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2017-05-09",
+   "maker": "北京赛升药业股份有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H11020363",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2017-05-09",
+   "maker": "北京赛升药业股份有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H43020207",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2019-01-03",
+   "maker": "湖南一格制药有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H43020206",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2019-01-03",
+   "maker": "湖南一格制药有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H43020208",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2019-01-03",
+   "maker": "湖南一格制药有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H43021454",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2019-05-31",
+   "maker": "康普药业股份有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H44025245",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2019-09-16",
+   "maker": "广州白云山明兴制药有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H20053170",
+   "zh": "缩宫素溶液",
+   "en": "Oxytocin Solution",
+   "date": "2020-03-12",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H20059993",
+   "zh": "注射用缩宫素",
+   "en": "Oxytocin for Injection",
+   "date": "2020-03-17",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H31020850",
+   "zh": "缩宫素注射液",
+   "en": "",
+   "date": "2020-03-25",
+   "maker": "上海禾丰制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H19993526",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2020-03-27",
+   "maker": "河南辅仁怀庆堂制药有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H31020862",
+   "zh": "缩宫素注射液",
+   "en": "",
+   "date": "2020-03-27",
+   "maker": "上海上药第一生化药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H34020474",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2020-04-13",
+   "maker": "马鞍山丰原制药有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H20059994",
+   "zh": "注射用缩宫素",
+   "en": "Oxytocin for Injection",
+   "date": "2020-04-15",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H33021893",
+   "zh": "缩宫素溶液",
+   "en": "Oxytocin Solution",
+   "date": "2020-04-17",
+   "maker": "宁波人健药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H44022382",
+   "zh": "缩宫素注射液",
+   "en": "Oxytocin Injection",
+   "date": "2020-05-26",
+   "maker": "广州白云山明兴制药有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H20020045",
+   "zh": "缩宫素鼻喷雾剂",
+   "en": "Oxytocin Nasal Spray",
+   "date": "2020-06-30",
+   "maker": "四川德峰药业有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H10930232",
+   "zh": "注射用缩宫素",
+   "en": "Oxytocin for Injection",
+   "date": "2020-07-21",
+   "maker": "南京新百药业有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  },
+  {
+   "no": "国药准字H10930233",
+   "zh": "注射用缩宫素",
+   "en": "Oxytocin for Injection",
+   "date": "2020-07-21",
+   "maker": "南京新百药业有限公司",
+   "type": "domestic",
+   "matched": "oxytocin"
+  }
+ ],
+ "nmpa_n": 43,
+ "nmpa_zh": [
+  "缩宫素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D00089",
+   "name": "Oxytocin (JP19/USP/INN)",
+   "matched": "oxytocin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "100430105",
+   "name": "NAOX",
+   "date": "17/03/1982",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "100430105",
+   "name": "NAOX",
+   "date": "17/03/1982",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "100430105",
+   "name": "NAOX",
+   "date": "17/03/1982",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "100430105",
+   "name": "NAOX",
+   "date": "17/03/1982",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "104970149",
+   "name": "OXITON",
+   "date": "22/01/1990",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+   "ingredient": "oxitocina"
+  },
+  {
+   "reg": "104970149",
+   "name": "OXITON",
+   "date": "22/01/1990",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+   "ingredient": "oxitocina"
+  },
+  {
+   "reg": "104970149",
+   "name": "OXITON",
+   "date": "22/01/1990",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+   "ingredient": "oxitocina"
+  },
+  {
+   "reg": "104970149",
+   "name": "OXITON",
+   "date": "22/01/1990",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+   "ingredient": "oxitocina"
+  },
+  {
+   "reg": "104970149",
+   "name": "OXITON",
+   "date": "22/01/1990",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "104970149",
+   "name": "OXITON",
+   "date": "22/01/1990",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "104970149",
+   "name": "OXITON",
+   "date": "22/01/1990",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "104970149",
+   "name": "OXITON",
+   "date": "22/01/1990",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "60665981000118 - UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "120190018",
+   "name": "OCITOCINA",
+   "date": "02/08/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33408105000133 - GREENPHARMA QUÍMICA E FARMACÊUTICA LTDA",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "120190018",
+   "name": "OCITOCINA",
+   "date": "02/08/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33408105000133 - GREENPHARMA QUÍMICA E FARMACÊUTICA LTDA",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "124870006",
+   "name": "OXITON",
+   "date": "18/12/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "93721512000128 - PAYAM NEDA",
+   "ingredient": "oxitocina"
+  },
+  {
+   "reg": "110390114",
+   "name": "FURP  OCITOCINA",
+   "date": "12/01/1998",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP",
+   "ingredient": "oxitocina"
+  },
+  {
+   "reg": "110390114",
+   "name": "FURP  OCITOCINA",
+   "date": "12/01/1998",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP",
+   "ingredient": "oxitocina"
+  },
+  {
+   "reg": "102700108",
+   "name": "CITANON",
+   "date": "05/04/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61391769000172 - ARISTON INDS QUIMS FTCAS LTDA",
+   "ingredient": "oxitocina"
+  },
+  {
+   "reg": "103700263",
+   "name": "OBSTECINA",
+   "date": "22/09/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "112830052",
+   "name": "ITACIN",
+   "date": "20/09/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "52208733000110 - LABORATORIO ITAFARMA LTDA",
+   "ingredient": "oxitocina"
+  },
+  {
+   "reg": "100680034",
+   "name": "SYNTOCINON",
+   "date": "08/08/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "100680034",
+   "name": "SYNTOCINON",
+   "date": "08/08/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "100680034",
+   "name": "SYNTOCINON",
+   "date": "08/08/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "100630224",
+   "name": "OCITOC",
+   "date": "18/08/2008",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "100630224",
+   "name": "OCITOC",
+   "date": "18/08/2008",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "100630224",
+   "name": "OCITOC",
+   "date": "18/08/2008",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "100630224",
+   "name": "OCITOC",
+   "date": "18/08/2008",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "116370072",
+   "name": "OCITOCINA",
+   "date": "21/06/2010",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "116370072",
+   "name": "OCITOCINA",
+   "date": "21/06/2010",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "116370072",
+   "name": "OCITOCINA",
+   "date": "21/06/2010",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "116370072",
+   "name": "OCITOCINA",
+   "date": "21/06/2010",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "188300043",
+   "name": "SYNTOCINON",
+   "date": "25/06/2018",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "11643096000122 - VIATRIS FARMACEUTICA DO BRASIL LTDA",
+   "ingredient": "ocitocina"
+  },
+  {
+   "reg": "188300043",
+   "name": "SYNTOCINON",
+   "date": "25/06/2018",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "11643096000122 - VIATRIS FARMACEUTICA DO BRASIL LTDA",
+   "ingredient": "ocitocina"
+  }
+ ],
+ "anvisa_n": 33,
+ "trials": {
+  "terms": [
+   "Oxytocin",
+   "Alpha-hypophamine",
+   "Endopituitrina",
+   "Intertocine s",
+   "Orasthin",
+   "Oxitocina",
+   "Oxytocine",
+   "Oxytocinum",
+   "Pitocin",
+   "Syntocinon",
+   "Syntometrine",
+   "TNX-1900",
+   "TNX1900",
+   "TTA-121",
+   "partocon",
+   "oxystin",
+   "synthetic oxytocin",
+   "perlacton"
+  ],
+  "n_raw": 944,
+  "n_kept": 761,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 171,
+    "top": [
+     {
+      "nct": "NCT00790062",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-11"
+     },
+     {
+      "nct": "NCT00906347",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-12"
+     },
+     {
+      "nct": "NCT01081249",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-12"
+     },
+     {
+      "nct": "NCT00919802",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2010-06"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 73,
+    "top": [
+     {
+      "nct": "NCT00777166",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2005-12"
+     },
+     {
+      "nct": "NCT01216605",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-11"
+     },
+     {
+      "nct": "NCT00977769",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-11"
+     },
+     {
+      "nct": "NCT01673399",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2012-02"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 13,
+    "top": [
+     {
+      "nct": "NCT05823441",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2023-06-03"
+     },
+     {
+      "nct": "NCT02202083",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2014-06"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03466671",
+      "phase": "PHASE2",
+      "status": "UNKNOWN",
+      "start": "2018-02-27"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT01190163",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2010-06"
+     }
+    ]
+   }
+  }
+ },
+ "row": 179
+}

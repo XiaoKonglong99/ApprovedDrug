@@ -1,0 +1,621 @@
+{
+ "name": "Pasireotide",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "4329",
+   "name": "pasireotide",
+   "fda_date": "2012-12-14",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "pasireotide"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Pasireotide",
+   "table_name"
+  ],
+  [
+   "Pasireotide diaspartate",
+   "round1-3"
+  ],
+  [
+   "PASIREOTIDE PAMOATE",
+   "mc_rescue"
+  ],
+  [
+   "Pasireotida",
+   "mc_rescue"
+  ],
+  [
+   "Pasireotide embonate",
+   "mc_rescue"
+  ],
+  [
+   "SOM 230",
+   "mc_rescue"
+  ],
+  [
+   "SOM-230 PAMOATE",
+   "mc_rescue"
+  ],
+  [
+   "SOM230",
+   "mc_rescue"
+  ],
+  [
+   "SOM230 PAMOATE",
+   "mc_rescue"
+  ],
+  [
+   "Signifor",
+   "mc_rescue"
+  ],
+  [
+   "Signifor lar",
+   "mc_rescue"
+  ],
+  [
+   "Signifor lar kit",
+   "mc_rescue"
+  ],
+  [
+   "pasireotide disapartate",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2012",
+  "EMA": "2012",
+  "EU_National": "Approved",
+  "NMPA": "2015",
+  "PMDA": "Approved",
+  "ANVISA": "2017"
+ },
+ "fda": [
+  {
+   "appl": "NDA200677",
+   "brand": "SIGNIFOR",
+   "ap": "20121214",
+   "status": "Prescription",
+   "ingredient": "PASIREOTIDE DIASPARTATE",
+   "matched": "pasireotide diaspartate"
+  },
+  {
+   "appl": "NDA203255",
+   "brand": "SIGNIFOR LAR KIT",
+   "ap": "20141215",
+   "status": "Prescription",
+   "ingredient": "PASIREOTIDE PAMOATE",
+   "matched": "pasireotide pamoate"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Signifor",
+   "no": "EMEA/H/C/002052",
+   "status": "Authorised",
+   "ec_date": "16/12/2024",
+   "ma_date": "24/04/2012",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/signifor",
+   "opinion": "",
+   "matched": "pasireotide"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "60368028",
+   "name": "SIGNIFOR 60 mg, poudre et solvant pour suspension injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "19/11/2014",
+   "matched": "pasireotide"
+  },
+  {
+   "cis": "64400612",
+   "name": "SIGNIFOR 20 mg, poudre et solvant pour suspension injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "19/11/2014",
+   "matched": "pasireotide"
+  },
+  {
+   "cis": "64714278",
+   "name": "SIGNIFOR 10 mg, poudre et solvant pour suspension injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "18/09/2017",
+   "matched": "pasireotide"
+  },
+  {
+   "cis": "66311151",
+   "name": "SIGNIFOR 40 mg, poudre et solvant pour suspension injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "19/11/2014",
+   "matched": "pasireotide"
+  },
+  {
+   "cis": "67724733",
+   "name": "SIGNIFOR 0,9 mg, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "24/04/2012",
+   "matched": "pasireotide"
+  },
+  {
+   "cis": "68045233",
+   "name": "SIGNIFOR 0,3 mg, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "24/04/2012",
+   "matched": "pasireotide"
+  },
+  {
+   "cis": "68990053",
+   "name": "SIGNIFOR 0,6 mg, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "24/04/2012",
+   "matched": "pasireotide"
+  },
+  {
+   "cis": "69935063",
+   "name": "SIGNIFOR 30 mg, poudre et solvant pour suspension injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "18/09/2017",
+   "matched": "pasireotide"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "112753013",
+   "name": "SIGNIFOR 20 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE",
+   "aut": "2015-02-19",
+   "ema": true,
+   "comerc": true,
+   "matched": "pasireotida"
+  },
+  {
+   "nreg": "112753014",
+   "name": "SIGNIFOR 40 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE",
+   "aut": "2015-02-19",
+   "ema": true,
+   "comerc": true,
+   "matched": "pasireotida"
+  },
+  {
+   "nreg": "112753016",
+   "name": "SIGNIFOR 60 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE",
+   "aut": "2015-02-19",
+   "ema": true,
+   "comerc": true,
+   "matched": "pasireotida"
+  },
+  {
+   "nreg": "12753003",
+   "name": "SIGNIFOR 0,3 MG SOLUCION INYECTABLE",
+   "aut": "2012-05-28",
+   "ema": true,
+   "comerc": false,
+   "matched": "pasireotida"
+  },
+  {
+   "nreg": "12753004",
+   "name": "SIGNIFOR 0,3 MG SOLUCION INYECTABLE",
+   "aut": "2012-05-28",
+   "ema": true,
+   "comerc": false,
+   "matched": "pasireotida"
+  },
+  {
+   "nreg": "12753008",
+   "name": "SIGNIFOR 0,6 MG SOLUCION INYECTABLE",
+   "aut": "2012-05-28",
+   "ema": true,
+   "comerc": false,
+   "matched": "pasireotida"
+  },
+  {
+   "nreg": "12753012",
+   "name": "SIGNIFOR 0,9 MG SOLUCION INYECTABLE",
+   "aut": "2012-05-28",
+   "ema": true,
+   "comerc": false,
+   "matched": "pasireotida"
+  },
+  {
+   "nreg": "112753018",
+   "name": "SIGNIFOR 10 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE",
+   "aut": "2018-02-09",
+   "ema": true,
+   "comerc": false,
+   "matched": "pasireotida"
+  },
+  {
+   "nreg": "112753019",
+   "name": "SIGNIFOR 30 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE",
+   "aut": "2018-02-09",
+   "ema": true,
+   "comerc": false,
+   "matched": "pasireotida"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "H20150320",
+   "zh": "门冬氨酸帕瑞肽注射液",
+   "en": "Pasireotide Diaspartate Injection",
+   "brand": "Signifor",
+   "date": "2019-07-03",
+   "maker": "Novartis Europharm Limited",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "pasireotide"
+  },
+  {
+   "no": "H20150317",
+   "zh": "门冬氨酸帕瑞肽注射液",
+   "en": "Pasireotide Diaspartate Injection",
+   "brand": "Signifor",
+   "date": "2019-07-03",
+   "maker": "Novartis Europharm Limited",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "pasireotide"
+  },
+  {
+   "no": "H20150318",
+   "zh": "门冬氨酸帕瑞肽注射液",
+   "en": "Pasireotide Diaspartate Injection",
+   "brand": "Signifor",
+   "date": "2019-07-03",
+   "maker": "Novartis Europharm Limited",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "pasireotide"
+  },
+  {
+   "no": "H20150319",
+   "zh": "门冬氨酸帕瑞肽注射液",
+   "en": "Pasireotide Diaspartate Injection",
+   "brand": "Signifor",
+   "date": "2019-07-03",
+   "maker": "Novartis Europharm Limited",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "pasireotide"
+  },
+  {
+   "no": "H20150315",
+   "zh": "门冬氨酸帕瑞肽注射液",
+   "en": "Pasireotide Diaspartate Injection",
+   "brand": "Signifor",
+   "date": "2019-07-03",
+   "maker": "Novartis Europharm Limited",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "pasireotide"
+  },
+  {
+   "no": "H20150316",
+   "zh": "门冬氨酸帕瑞肽注射液",
+   "en": "Pasireotide Diaspartate Injection",
+   "brand": "Signifor",
+   "date": "2019-07-03",
+   "maker": "Novartis Europharm Limited",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "pasireotide"
+  },
+  {
+   "no": "H20150320",
+   "zh": "门冬氨酸帕瑞肽注射液",
+   "en": "Pasireotide Diaspartate Injection",
+   "brand": "Signifor",
+   "date": "2019-07-03",
+   "maker": "Novartis Europharm Limited",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "pasireotide diaspartate"
+  },
+  {
+   "no": "H20150317",
+   "zh": "门冬氨酸帕瑞肽注射液",
+   "en": "Pasireotide Diaspartate Injection",
+   "brand": "Signifor",
+   "date": "2019-07-03",
+   "maker": "Novartis Europharm Limited",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "pasireotide diaspartate"
+  },
+  {
+   "no": "H20150318",
+   "zh": "门冬氨酸帕瑞肽注射液",
+   "en": "Pasireotide Diaspartate Injection",
+   "brand": "Signifor",
+   "date": "2019-07-03",
+   "maker": "Novartis Europharm Limited",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "pasireotide diaspartate"
+  },
+  {
+   "no": "H20150319",
+   "zh": "门冬氨酸帕瑞肽注射液",
+   "en": "Pasireotide Diaspartate Injection",
+   "brand": "Signifor",
+   "date": "2019-07-03",
+   "maker": "Novartis Europharm Limited",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "pasireotide diaspartate"
+  },
+  {
+   "no": "H20150315",
+   "zh": "门冬氨酸帕瑞肽注射液",
+   "en": "Pasireotide Diaspartate Injection",
+   "brand": "Signifor",
+   "date": "2019-07-03",
+   "maker": "Novartis Europharm Limited",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "pasireotide diaspartate"
+  },
+  {
+   "no": "H20150316",
+   "zh": "门冬氨酸帕瑞肽注射液",
+   "en": "Pasireotide Diaspartate Injection",
+   "brand": "Signifor",
+   "date": "2019-07-03",
+   "maker": "Novartis Europharm Limited",
+   "country": "爱尔兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "pasireotide diaspartate"
+  }
+ ],
+ "nmpa_n": 12,
+ "nmpa_zh": [
+  "门冬氨酸帕瑞肽"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D10566",
+   "name": "Pasireotide pamoate (JAN)",
+   "matched": "pasireotide pamoate"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "100681138",
+   "name": "SIGNIFOR LP",
+   "date": "24/04/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "pamoato de pasireotida"
+  },
+  {
+   "reg": "100681138",
+   "name": "SIGNIFOR LP",
+   "date": "24/04/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "pamoato de pasireotida"
+  },
+  {
+   "reg": "100681138",
+   "name": "SIGNIFOR LP",
+   "date": "24/04/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "pamoato de pasireotida"
+  },
+  {
+   "reg": "100681138",
+   "name": "SIGNIFOR LP",
+   "date": "24/04/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "pamoato de pasireotida"
+  },
+  {
+   "reg": "100681138",
+   "name": "SIGNIFOR LP",
+   "date": "24/04/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "pamoato de pasireotida"
+  },
+  {
+   "reg": "171260005",
+   "name": "SIGNIFOR LP",
+   "date": "17/08/2020",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "53056057000179 - RECORDATI RARE DISEASES COMÉRCIO DE MEDICAM",
+   "ingredient": "pamoato de pasireotida"
+  },
+  {
+   "reg": "171260005",
+   "name": "SIGNIFOR LP",
+   "date": "17/08/2020",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "53056057000179 - RECORDATI RARE DISEASES COMÉRCIO DE MEDICAM",
+   "ingredient": "pamoato de pasireotida"
+  },
+  {
+   "reg": "171260005",
+   "name": "SIGNIFOR LP",
+   "date": "17/08/2020",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "53056057000179 - RECORDATI RARE DISEASES COMÉRCIO DE MEDICAM",
+   "ingredient": "pamoato de pasireotida"
+  },
+  {
+   "reg": "171260005",
+   "name": "SIGNIFOR LP",
+   "date": "17/08/2020",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "53056057000179 - RECORDATI RARE DISEASES COMÉRCIO DE MEDICAM",
+   "ingredient": "pamoato de pasireotida"
+  },
+  {
+   "reg": "171260005",
+   "name": "SIGNIFOR LP",
+   "date": "17/08/2020",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "53056057000179 - RECORDATI RARE DISEASES COMÉRCIO DE MEDICAM",
+   "ingredient": "pamoato de pasireotida"
+  }
+ ],
+ "anvisa_n": 10,
+ "trials": {
+  "terms": [
+   "Pasireotide",
+   "Pasireotide diaspartate",
+   "PASIREOTIDE PAMOATE",
+   "Pasireotida",
+   "Pasireotide embonate",
+   "SOM 230",
+   "SOM-230 PAMOATE",
+   "SOM230",
+   "SOM230 PAMOATE",
+   "Signifor",
+   "Signifor lar",
+   "Signifor lar kit",
+   "pasireotide disapartate"
+  ],
+  "n_raw": 87,
+  "n_kept": 87,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 48,
+    "top": [
+     {
+      "nct": "NCT01794793",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2013-06-10"
+     },
+     {
+      "nct": "NCT02060383",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-05-23"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 40,
+    "top": [
+     {
+      "nct": "NCT01794793",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2013-06-10"
+     },
+     {
+      "nct": "NCT02060383",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-05-23"
+     },
+     {
+      "nct": "NCT02775227",
+      "phase": "PHASE4",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2016-05"
+     },
+     {
+      "nct": "NCT02668172",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2015-08"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT02060383",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-05-23"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 4",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT01794793",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2013-06-10"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 14,
+    "top": [
+     {
+      "nct": "NCT01794793",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2013-06-10"
+     },
+     {
+      "nct": "NCT02060383",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-05-23"
+     }
+    ]
+   }
+  }
+ },
+ "row": 184
+}

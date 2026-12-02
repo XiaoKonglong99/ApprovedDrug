@@ -1,0 +1,72 @@
+{
+ "name": "Barusiban",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Barusiban",
+   "table_name"
+  ],
+  [
+   "Fe-200440",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Barusiban",
+   "Fe-200440"
+  ],
+  "n_raw": 4,
+  "n_kept": 3,
+  "regions": {
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT00587327",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2007-11"
+     },
+     {
+      "nct": "NCT01043120",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2010-02"
+     },
+     {
+      "nct": "NCT01723982",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2012-11"
+     }
+    ]
+   }
+  }
+ },
+ "row": 24
+}

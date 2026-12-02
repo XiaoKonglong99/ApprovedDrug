@@ -1,0 +1,6 @@
+{"row": 186, "name": "Pentetreotide", "checked": "2026-12-02",
+ "cells": {
+  "FDA": {"value": "1994", "source": "Drugs@FDA NDA020314 OctreoScan kit (indium In-111 pentetreotide), Mallinckrodt (now Curium), approved 1994-06-02 https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/020314s012lbl.pdf", "note": "confirmed"},
+  "EMA": {"value": "Stage 3", "source": "NCT02465112 TERAVECT, Ph3 randomized, In-111 pentetreotide metabolic radiotherapy, terminated, sites in France (Bordeaux, Clichy, Lille, Nantes, Paris) https://clinicaltrials.gov/study/NCT02465112", "note": "NA -> Stage 3: no central EPAR (only nationally authorised, EMA PSUSA/00009192); Ph3 of this molecule with EU sites confirmed; no EU Ph4 found"},
+  "ANVISA": {"value": "2015", "source": "OCT-IPEN (pentetreotida-111In), CNEN/IPEN Centro de Radiofarmacia, Registro ANVISA MS 1.8100.0014 https://www.ipen.br/portal_por/conteudo/centro_de_radiofarmacia/bulas/OCT-IPEN_FISPQ.pdf", "note": "registration confirmed; first-registration year 2015 unconfirmed (date not found online), keep table value"}},
+ "note": ""}

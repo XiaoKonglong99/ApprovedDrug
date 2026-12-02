@@ -1,0 +1,133 @@
+{
+ "name": "NeoB",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "NeoB",
+   "table_name"
+  ],
+  [
+   "177Lu-NeoB",
+   "mc_rescue"
+  ],
+  [
+   "68Ga-NeoBOMB1",
+   "mc_rescue"
+  ],
+  [
+   "AAA603",
+   "mc_rescue"
+  ],
+  [
+   "Ga-NeoB",
+   "mc_rescue"
+  ],
+  [
+   "Ga68-NeoBOMB1",
+   "mc_rescue"
+  ],
+  [
+   "Gallium Ga 68 DOTA-NeoBOMB1",
+   "mc_rescue"
+  ],
+  [
+   "Gallium NeoB",
+   "mc_rescue"
+  ],
+  [
+   "Lu-NeoB",
+   "mc_rescue"
+  ],
+  [
+   "Lutetium NeoB",
+   "mc_rescue"
+  ],
+  [
+   "NeoBOMB1",
+   "mc_rescue"
+  ],
+  [
+   "[68Ga]-NeoB",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "Stage 1/2",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "NeoB",
+   "177Lu-NeoB",
+   "68Ga-NeoBOMB1",
+   "AAA603",
+   "Ga-NeoB",
+   "Ga68-NeoBOMB1",
+   "Gallium Ga 68 DOTA-NeoBOMB1",
+   "Gallium NeoB",
+   "Lu-NeoB",
+   "Lutetium NeoB",
+   "NeoBOMB1"
+  ],
+  "n_raw": 9,
+  "n_kept": 9,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT03698370",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2020-12-15"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 7,
+    "top": [
+     {
+      "nct": "NCT03724253",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2018-07-03"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 1/2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT06247995",
+      "phase": "PHASE1|PHASE2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2024-08-14"
+     }
+    ]
+   }
+  }
+ },
+ "row": 165
+}

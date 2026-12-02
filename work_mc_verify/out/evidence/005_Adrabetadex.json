@@ -1,0 +1,102 @@
+{
+ "name": "Adrabetadex",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Adrabetadex",
+   "table_name"
+  ],
+  [
+   "Kleptose hpb",
+   "mc_rescue"
+  ],
+  [
+   "VT-270",
+   "mc_rescue"
+  ],
+  [
+   "VTS-270",
+   "mc_rescue"
+  ],
+  [
+   "Vts270",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "2026",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "Stage 3"
+ },
+ "fda": [
+  {
+   "appl": "NDA220996",
+   "brand": "LEMBAZ",
+   "ap": "20261117",
+   "status": "Prescription",
+   "ingredient": "ADRABETADEX",
+   "matched": "adrabetadex"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Adrabetadex",
+   "Kleptose hpb",
+   "VT-270",
+   "VTS-270",
+   "Vts270"
+  ],
+  "n_raw": 17,
+  "n_kept": 8,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT03643562",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2018-06-18"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2/3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT02534844",
+      "phase": "PHASE2|PHASE3",
+      "status": "COMPLETED",
+      "start": "2015-10"
+     },
+     {
+      "nct": "NCT04958642",
+      "phase": "PHASE2|PHASE3",
+      "status": "TERMINATED",
+      "start": "2015-12-23"
+     }
+    ]
+   }
+  }
+ },
+ "row": 5
+}

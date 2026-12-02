@@ -1,0 +1,13 @@
+{
+ "row": 187,
+ "name": "Pimecrolimus",
+ "cells": {
+  "ANVISA": {
+   "value": "Approved",
+   "source": "ANVISA MS 1.8830.0030 ELIDEL (pimecrolimo) creme 10 mg/g, Mylan Laboratórios Ltda (formerly Novartis); leaflet approved by ANVISA 07/06/2021 (viatris.com .../elidel_bula_profissional_de_saude.pdf)",
+   "note": "changed NA -> Approved. Elidel is registered in Brazil, which outranks the proposed Stage 3 (NCT06241118/NCT00322543 only mention pimecrolimus as background or stent). No first-registration year could be found because the ANVISA consultas portal was not accessible"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

@@ -1,0 +1,675 @@
+{
+ "name": "Atosiban",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "3008",
+   "name": "atosiban",
+   "fda_date": "",
+   "ema_date": "2000-01-20",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "atosiban"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Atosiban",
+   "table_name"
+  ],
+  [
+   "ATOSIBAN ACETATE",
+   "mc_rescue"
+  ],
+  [
+   "Antocile",
+   "mc_rescue"
+  ],
+  [
+   "Antocin",
+   "mc_rescue"
+  ],
+  [
+   "Antocin ii",
+   "mc_rescue"
+  ],
+  [
+   "Atosiban sun",
+   "mc_rescue"
+  ],
+  [
+   "CAP-449",
+   "mc_rescue"
+  ],
+  [
+   "CAP-476",
+   "mc_rescue"
+  ],
+  [
+   "CAP-581",
+   "mc_rescue"
+  ],
+  [
+   "F-314",
+   "mc_rescue"
+  ],
+  [
+   "ORF 22164",
+   "mc_rescue"
+  ],
+  [
+   "RW-22164",
+   "mc_rescue"
+  ],
+  [
+   "RWJ 22164",
+   "mc_rescue"
+  ],
+  [
+   "Tractocil",
+   "mc_rescue"
+  ],
+  [
+   "Tractocile",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "2000",
+  "EU_National": "2013",
+  "NMPA": "2013",
+  "PMDA": "Stage 3",
+  "ANVISA": "2001"
+ },
+ "fda": [],
+ "ema": [
+  {
+   "name": "Atosiban SUN",
+   "no": "EMEA/H/C/002329",
+   "status": "Authorised",
+   "ec_date": "21/03/2024",
+   "ma_date": "31/07/2013",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/atosiban-sun",
+   "opinion": "",
+   "matched": "atosiban"
+  },
+  {
+   "name": "Tractocile",
+   "no": "EMEA/H/C/000253",
+   "status": "Authorised",
+   "ec_date": "30/03/2022",
+   "ma_date": "20/01/2000",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tractocile",
+   "opinion": "",
+   "matched": "atosiban"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "60691177",
+   "name": "ATOSIBAN STRAGEN 37,5 mg/5 ml, solution à diluer pour perfusion",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "27/04/2017",
+   "matched": "atosiban"
+  },
+  {
+   "cis": "61078145",
+   "name": "ATOSIBAN SUN 37,5 mg/5 ml, solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "31/07/2013",
+   "matched": "atosiban"
+  },
+  {
+   "cis": "61710552",
+   "name": "TRACTOCILE 37,5 mg/5 ml, solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "20/01/2000",
+   "matched": "atosiban"
+  },
+  {
+   "cis": "61710552",
+   "name": "TRACTOCILE 37,5 mg/5 ml, solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "20/01/2000",
+   "matched": "atosiban"
+  },
+  {
+   "cis": "61955644",
+   "name": "ATOSIBAN EVER PHARMA 6,75 mg/0,9 mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "02/12/2016",
+   "matched": "atosiban"
+  },
+  {
+   "cis": "62476853",
+   "name": "TRACTOCILE 6,75 mg/0,9 ml, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "20/01/2000",
+   "matched": "atosiban"
+  },
+  {
+   "cis": "62476853",
+   "name": "TRACTOCILE 6,75 mg/0,9 ml, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "20/01/2000",
+   "matched": "atosiban"
+  },
+  {
+   "cis": "62672834",
+   "name": "ATOSIBAN ACCORD 37,5 mg/5 ml, solution à diluer pour perfusion",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "02/12/2016",
+   "matched": "atosiban"
+  },
+  {
+   "cis": "64141049",
+   "name": "ATOSIBAN EVER PHARMA 75 mg/10 mL, solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "29/06/2017",
+   "matched": "atosiban"
+  },
+  {
+   "cis": "64604981",
+   "name": "ATOSIBAN SUN 6,75 mg/0,9 ml, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "31/07/2013",
+   "matched": "atosiban"
+  },
+  {
+   "cis": "67905662",
+   "name": "ATOSIBAN EVER PHARMA 37,5 mg/5 mL, solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "02/12/2016",
+   "matched": "atosiban"
+  },
+  {
+   "cis": "68114697",
+   "name": "ATOSIBAN ALTAN 37,5 mg/5 mL, solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "09/11/2015",
+   "matched": "atosiban"
+  },
+  {
+   "cis": "68389896",
+   "name": "ATOSIBAN ALTAN 6,75 mg/0,9 mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "09/11/2015",
+   "matched": "atosiban"
+  },
+  {
+   "cis": "68712716",
+   "name": "ATOSIBAN ACCORD 6,75 mg/0,9 ml, solution injectable en seringue préremplie",
+   "status": "Autorisation archivée",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "28/12/2018",
+   "matched": "atosiban"
+  },
+  {
+   "cis": "69966888",
+   "name": "ATOSIBAN STRAGEN 6,75 mg/0,9 ml, solution injectable",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "27/04/2017",
+   "matched": "atosiban"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "80606",
+   "name": "ATOSIBAN ACCORD 37,5 MG/5 ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2016-01-27",
+   "ema": false,
+   "comerc": false,
+   "matched": "atosiban"
+  },
+  {
+   "nreg": "76989",
+   "name": "ATOSIBAN NORMON 37,5 MG/5 ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2013-01-16",
+   "ema": false,
+   "comerc": false,
+   "matched": "atosiban"
+  },
+  {
+   "nreg": "76988",
+   "name": "ATOSIBAN NORMON 6,75 MG/0,9 ML SOLUCION INYECTABLE EFG",
+   "aut": "2013-01-16",
+   "ema": false,
+   "comerc": false,
+   "matched": "atosiban"
+  },
+  {
+   "nreg": "99124002",
+   "name": "TRACTOCILE 7,5 mg/ml, CONCENTRADO PARA SOLUCION PARA PERFUSION",
+   "aut": "2000-05-29",
+   "ema": true,
+   "comerc": true,
+   "matched": "atosiban"
+  },
+  {
+   "nreg": "99124001",
+   "name": "TRACTOCILE 7,5 mg/ml, SOLUCION INYECTABLE",
+   "aut": "2000-05-29",
+   "ema": true,
+   "comerc": true,
+   "matched": "atosiban"
+  },
+  {
+   "nreg": "83559",
+   "name": "ATOSIBAN ACCORD 6,75 MG /0,9 ML SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG",
+   "aut": "2018-10-31",
+   "ema": false,
+   "comerc": false,
+   "matched": "atosiban"
+  },
+  {
+   "nreg": "79314",
+   "name": "ATOSIBAN ALTAN 37,5 MG/5 ML CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN EFG",
+   "aut": "2014-12-09",
+   "ema": false,
+   "comerc": true,
+   "matched": "atosiban"
+  },
+  {
+   "nreg": "79315",
+   "name": "ATOSIBAN ALTAN 6.75 MG/0.9 ML SOLUCION INYECTABLE EFG",
+   "aut": "2014-12-09",
+   "ema": false,
+   "comerc": true,
+   "matched": "atosiban"
+  },
+  {
+   "nreg": "81918",
+   "name": "ATOSIBAN EVER PHARMA 37,5 MG/5 ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2017-04-03",
+   "ema": false,
+   "comerc": true,
+   "matched": "atosiban"
+  },
+  {
+   "nreg": "81919",
+   "name": "ATOSIBAN EVER PHARMA 6,75 MG/0,9 ML SOLUCION INYECTABLE EFG",
+   "aut": "2017-04-03",
+   "ema": false,
+   "comerc": true,
+   "matched": "atosiban"
+  },
+  {
+   "nreg": "81920",
+   "name": "ATOSIBAN EVER PHARMA 75 MG/10 ML CONCENTRADO PARA SOLUCION PARA PERFUSION",
+   "aut": "2017-04-03",
+   "ema": false,
+   "comerc": true,
+   "matched": "atosiban"
+  },
+  {
+   "nreg": "84868",
+   "name": "ATOSIBAN HYBIO 37,5 MG/5 ML CONCENTRADO PARA SOLUCCION PARA PERFUSION EFG",
+   "aut": "2020-02-11",
+   "ema": false,
+   "comerc": false,
+   "matched": "atosiban"
+  },
+  {
+   "nreg": "84867",
+   "name": "ATOSIBAN HYBIO 6,75 MG/0,9 ML SOLUCION INYECTABLE EFG",
+   "aut": "2020-02-11",
+   "ema": false,
+   "comerc": false,
+   "matched": "atosiban"
+  },
+  {
+   "nreg": "113852002",
+   "name": "Atosiban SUN 37,5 mg/5 ml concentrado para solucion para perfusion EFG",
+   "aut": "2013-09-24",
+   "ema": true,
+   "comerc": true,
+   "matched": "atosiban"
+  },
+  {
+   "nreg": "113852001",
+   "name": "Atosiban SUN 6,75 mg/0,9 ml solucion inyectable EFG",
+   "aut": "2013-09-24",
+   "ema": true,
+   "comerc": true,
+   "matched": "atosiban"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H20153257",
+   "zh": "醋酸阿托西班注射液",
+   "en": "Atosiban Acetate Injection",
+   "date": "2015-11-09",
+   "maker": "海南中和药业股份有限公司",
+   "type": "domestic",
+   "matched": "atosiban"
+  },
+  {
+   "no": "H20160183",
+   "zh": "醋酸阿托西班注射液",
+   "en": "Atosiban Acetate Injection",
+   "brand": "Tractocile",
+   "date": "2016-03-22",
+   "maker": "Ferring AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "atosiban"
+  },
+  {
+   "no": "H20160182",
+   "zh": "醋酸阿托西班注射液",
+   "en": "Atosiban Acetate Injection",
+   "brand": "Tractocile",
+   "date": "2016-03-22",
+   "maker": "Ferring AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "atosiban"
+  },
+  {
+   "no": "H20160528",
+   "zh": "醋酸阿托西班注射液",
+   "en": "Atosiban Acetate Injection",
+   "brand": "Tractocile",
+   "date": "2016-10-18",
+   "maker": "Ferring AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "atosiban"
+  },
+  {
+   "no": "H20160527",
+   "zh": "醋酸阿托西班注射液",
+   "en": "Atosiban Acetate Injection",
+   "brand": "Tractocile",
+   "date": "2016-10-18",
+   "maker": "Ferring AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "atosiban"
+  },
+  {
+   "no": "国药准字J20170002",
+   "zh": "醋酸阿托西班注射液",
+   "en": "Atosiban Acetate Injection",
+   "brand": "依保",
+   "date": "2017-01-18",
+   "maker": "Ferring AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "atosiban"
+  },
+  {
+   "no": "国药准字J20170003",
+   "zh": "醋酸阿托西班注射液",
+   "en": "Atosiban Acetate Injection",
+   "brand": "依保",
+   "date": "2017-01-18",
+   "maker": "Ferring AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "atosiban"
+  },
+  {
+   "no": "国药准字H20173256",
+   "zh": "醋酸阿托西班注射液",
+   "en": "Atosiban Acetate Injection",
+   "date": "2017-07-26",
+   "maker": "成都圣诺生物制药有限公司",
+   "type": "domestic",
+   "matched": "atosiban"
+  },
+  {
+   "no": "国药准字H20170007",
+   "zh": "醋酸阿托西班",
+   "en": "Atosiban Acetate",
+   "date": "2017-07-26",
+   "maker": "成都圣诺生物制药有限公司",
+   "type": "domestic",
+   "matched": "atosiban"
+  },
+  {
+   "no": "国药准字H20130021",
+   "zh": "醋酸阿托西班",
+   "en": "Atosiban Acetate",
+   "date": "2018-03-22",
+   "maker": "海南中和药业股份有限公司",
+   "type": "domestic",
+   "matched": "atosiban"
+  },
+  {
+   "no": "国药准字H20133112",
+   "zh": "醋酸阿托西班注射液",
+   "en": "Atosiban Acetate Injection",
+   "date": "2018-03-22",
+   "maker": "海南中和药业股份有限公司",
+   "type": "domestic",
+   "matched": "atosiban"
+  },
+  {
+   "no": "国药准字H20184094",
+   "zh": "醋酸阿托西班注射液",
+   "en": "Atosiban Acetate Injection",
+   "date": "2018-06-15",
+   "maker": "成都圣诺生物制药有限公司",
+   "type": "domestic",
+   "matched": "atosiban"
+  },
+  {
+   "no": "国药准字H20193284",
+   "zh": "醋酸阿托西班注射液",
+   "en": "Atosiban Acetate Injection",
+   "date": "2019-09-26",
+   "maker": "扬子江药业集团广州海瑞药业有限公司",
+   "type": "domestic",
+   "matched": "atosiban"
+  },
+  {
+   "no": "国药准字H20193285",
+   "zh": "醋酸阿托西班注射液",
+   "en": "Atosiban Acetate Injection",
+   "date": "2019-09-26",
+   "maker": "扬子江药业集团广州海瑞药业有限公司",
+   "type": "domestic",
+   "matched": "atosiban"
+  },
+  {
+   "no": "国药准字H20193394",
+   "zh": "醋酸阿托西班注射液",
+   "en": "Atosiban Acetate Injection",
+   "date": "2019-12-26",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "atosiban"
+  },
+  {
+   "no": "国药准字H20193395",
+   "zh": "醋酸阿托西班注射液",
+   "en": "Atosiban Acetate Injection",
+   "date": "2019-12-26",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "atosiban"
+  }
+ ],
+ "nmpa_n": 16,
+ "nmpa_zh": [
+  "醋酸阿托西班"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "128760010",
+   "name": "TRACTOCILE",
+   "date": "12/09/2001",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de atosibana"
+  },
+  {
+   "reg": "128760010",
+   "name": "TRACTOCILE",
+   "date": "12/09/2001",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de atosibana"
+  },
+  {
+   "reg": "155370051",
+   "name": "ACETATO DE ATOSIBANA",
+   "date": "17/04/2017",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "acetato de atosibana"
+  },
+  {
+   "reg": "155370058",
+   "name": "ATTOSY",
+   "date": "02/01/2018",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "acetato de atosibana"
+  },
+  {
+   "reg": "128760022",
+   "name": "ACETATO DE ATOSIBANA",
+   "date": "24/09/2018",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de atosibana"
+  },
+  {
+   "reg": "128760022",
+   "name": "ACETATO DE ATOSIBANA",
+   "date": "24/09/2018",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de atosibana"
+  }
+ ],
+ "anvisa_n": 6,
+ "trials": {
+  "terms": [
+   "Atosiban",
+   "ATOSIBAN ACETATE",
+   "Antocile",
+   "Antocin",
+   "Antocin ii",
+   "Atosiban sun",
+   "CAP-449",
+   "CAP-476",
+   "CAP-581",
+   "F-314",
+   "ORF 22164",
+   "RW-22164",
+   "RWJ 22164",
+   "Tractocil",
+   "Tractocile"
+  ],
+  "n_raw": 23,
+  "n_kept": 23,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT02292784",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2015-06-01"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 8,
+    "top": [
+     {
+      "nct": "NCT01673399",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2012-02"
+     },
+     {
+      "nct": "NCT05693688",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-12-01"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT01501214",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-12"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT02292784",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2015-06-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 16
+}

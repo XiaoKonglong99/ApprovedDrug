@@ -1,0 +1,13 @@
+{
+ "row": 123,
+ "name": "Isotetrandrine",
+ "cells": {
+  "NMPA": {
+   "value": "NA",
+   "source": "国药准字H20063332 汉防己甲素片 / H20053840 汉防己甲素注射液: 汉防己甲素 = tetrandrine (PubChem CID 73078), not isotetrandrine; CT.gov 'isotetrandrine' hits NCT07319598, NCT04308317, NCT05697029 are all Tetrandrine Tablets",
+   "note": "changed Stage 4 -> NA. The approvals (proposed 'Approved') and the Phase 4 trials behind the old Stage 4 are all for tetrandrine (row 253). No approval or trial of isotetrandrine was found"
+  }
+ },
+ "note": "Identity: the table SMILES resolves to PubChem CID 5351212 ('Isotetrandrine, (+-)-'), a diastereomer of tetrandrine (CID 73078, InChIKey WVTKBKWTSCPRNU-KYJUHHDHSA-N; row 253) that differs at one benzylic stereocentre. Chinese products named 汉防己甲素 are tetrandrine, so this row should not inherit them. The row probably came from a name or stereo mix-up and may be a candidate for removal.",
+ "checked": "2026-12-02"
+}

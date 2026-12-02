@@ -1,0 +1,217 @@
+{
+ "name": "Ixabepilone",
+ "chembl": "CHEMBL1201752",
+ "dc": [
+  {
+   "id": "1517",
+   "name": "ixabepilone",
+   "fda_date": "2007-10-16",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "ixabepilone"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Ixabepilone",
+   "table_name"
+  ],
+  [
+   "Azaepothilone b",
+   "chembl"
+  ],
+  [
+   "BMS 247550-01",
+   "chembl"
+  ],
+  [
+   "BMS-247550",
+   "chembl"
+  ],
+  [
+   "Ixabepilona",
+   "chembl"
+  ],
+  [
+   "Ixempra",
+   "chembl"
+  ],
+  [
+   "Ixempra kit",
+   "chembl"
+  ],
+  [
+   "NSC-747973",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "2007",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "Stage 3",
+  "PMDA": "Stage 3",
+  "ANVISA": "Stage 3"
+ },
+ "fda": [
+  {
+   "appl": "NDA022065",
+   "brand": "IXEMPRA KIT",
+   "ap": "20071016",
+   "status": "Prescription",
+   "ingredient": "IXABEPILONE",
+   "matched": "ixabepilone"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Ixabepilone",
+   "Azaepothilone b",
+   "BMS 247550-01",
+   "BMS-247550",
+   "Ixabepilona",
+   "Ixempra",
+   "Ixempra kit",
+   "NSC-747973"
+  ],
+  "n_raw": 120,
+  "n_kept": 117,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 96,
+    "top": [
+     {
+      "nct": "NCT00080301",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2003-09"
+     },
+     {
+      "nct": "NCT00082433",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2003-11"
+     },
+     {
+      "nct": "NCT00630032",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2007-09"
+     },
+     {
+      "nct": "NCT00785291",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2008-10-13"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 17,
+    "top": [
+     {
+      "nct": "NCT00080301",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2003-09"
+     },
+     {
+      "nct": "NCT00082433",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2003-11"
+     },
+     {
+      "nct": "NCT00630032",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2007-09"
+     },
+     {
+      "nct": "NCT02915744",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2016-11"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT00080301",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2003-09"
+     },
+     {
+      "nct": "NCT00082433",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2003-11"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 2",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT01027208",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2006-12"
+     },
+     {
+      "nct": "NCT00983801",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2009-11"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT00080301",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2003-09"
+     },
+     {
+      "nct": "NCT00082433",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2003-11"
+     },
+     {
+      "nct": "NCT00883116",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2009-08"
+     }
+    ]
+   }
+  }
+ },
+ "row": 126
+}

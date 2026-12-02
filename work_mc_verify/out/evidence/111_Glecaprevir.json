@@ -1,0 +1,289 @@
+{
+ "name": "Glecaprevir",
+ "chembl": "CHEMBL3545363",
+ "dc": [
+  {
+   "id": "5243",
+   "name": "glecaprevir",
+   "fda_date": "2017-08-03",
+   "ema_date": "2017-07-26",
+   "pmda_date": "2017-09-27",
+   "cfda_date": "",
+   "matched": "glecaprevir"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Glecaprevir",
+   "table_name"
+  ],
+  [
+   "A-1282576",
+   "chembl"
+  ],
+  [
+   "A-1282576.0",
+   "chembl"
+  ],
+  [
+   "A-12825760",
+   "chembl"
+  ],
+  [
+   "ABT-493",
+   "chembl"
+  ],
+  [
+   "Glecaprevir component of mavyret",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "2017",
+  "EMA": "2017",
+  "EU_National": "Approved",
+  "NMPA": "Stage 3",
+  "PMDA": "2017",
+  "ANVISA": "2018"
+ },
+ "fda": [
+  {
+   "appl": "NDA209394",
+   "brand": "MAVYRET",
+   "ap": "20170803",
+   "status": "Prescription",
+   "ingredient": "GLECAPREVIR",
+   "matched": "glecaprevir"
+  },
+  {
+   "appl": "NDA215110",
+   "brand": "MAVYRET",
+   "ap": "20210610",
+   "status": "Prescription",
+   "ingredient": "GLECAPREVIR",
+   "matched": "glecaprevir"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Maviret",
+   "no": "EMEA/H/C/004430",
+   "status": "Authorised",
+   "ec_date": "19/06/2026",
+   "ma_date": "26/07/2017",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/maviret",
+   "opinion": "",
+   "matched": "glecaprevir"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Glecaprevir",
+   "EU_National": "Approved",
+   "FR_year": "",
+   "ES_year": "",
+   "A57_countries": "Iceland; Liechtenstein; Norway; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "62685529",
+   "name": "MAVIRET 50 mg/20 mg, granulés enrobés en sachet",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "21/06/2021",
+   "matched": "glecaprevir"
+  },
+  {
+   "cis": "63052124",
+   "name": "MAVIRET 100 mg/40 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "26/07/2017",
+   "matched": "glecaprevir"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "1171213001",
+   "name": "MAVIRET 100 MG/40 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "2017-08-03",
+   "ema": true,
+   "comerc": true,
+   "matched": "glecaprevir"
+  },
+  {
+   "nreg": "1171213002",
+   "name": "MAVIRET 50 MG/20 MG GRANULOS RECUBIERTOS EN SOBRE",
+   "aut": "2021-12-23",
+   "ema": true,
+   "comerc": true,
+   "matched": "glecaprevir"
+  },
+  {
+   "nreg": "1171213001IP",
+   "name": "MAVIRET 100 MG/40 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "2026-10-20",
+   "ema": true,
+   "comerc": false,
+   "matched": "glecaprevir"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "H20190035",
+   "zh": "格卡瑞韦哌仑他韦片",
+   "en": "Glecaprevir and Pibrentasvir Tablets",
+   "brand": "艾诺全",
+   "date": "2019-05-15",
+   "maker": "AbbVie Corporation",
+   "country": "加拿大",
+   "type": "imported",
+   "form": "片剂",
+   "matched": "glecaprevir"
+  }
+ ],
+ "nmpa_n": 1,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "198600013",
+   "name": "MAVIRET",
+   "date": "16/04/2018",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "15800545000150 - ABBVIE FARMACÊUTICA LTDA.",
+   "ingredient": "glecaprevir hidratado"
+  }
+ ],
+ "anvisa_n": 1,
+ "trials": {
+  "terms": [
+   "Glecaprevir",
+   "A-1282576",
+   "A-1282576.0",
+   "A-12825760",
+   "ABT-493",
+   "Glecaprevir component of mavyret"
+  ],
+  "n_raw": 77,
+  "n_kept": 67,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 27,
+    "top": [
+     {
+      "nct": "NCT03627299",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2018-09-25"
+     },
+     {
+      "nct": "NCT03823911",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2018-11-18"
+     },
+     {
+      "nct": "NCT03781726",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2019-04-10"
+     },
+     {
+      "nct": "NCT04575896",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2020-11-20"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 9,
+    "top": [
+     {
+      "nct": "NCT02939989",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2016-11-21"
+     },
+     {
+      "nct": "NCT02966795",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2017-01-25"
+     },
+     {
+      "nct": "NCT03069365",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2017-03-28"
+     },
+     {
+      "nct": "NCT03089944",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2017-04-28"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT02939989",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2016-11-21"
+     },
+     {
+      "nct": "NCT03235349",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2017-09-29"
+     },
+     {
+      "nct": "NCT03222583",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2017-10-04"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 2/3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03067129",
+      "phase": "PHASE2|PHASE3",
+      "status": "COMPLETED",
+      "start": "2017-03-20"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT03219216",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2018-06-06"
+     }
+    ]
+   }
+  }
+ },
+ "row": 111
+}

@@ -1,0 +1,5 @@
+{"row": 51, "name": "Colistimethate sodium", "checked": "2026-12-02",
+ "cells": {
+  "PMDA": {"value": "Approved", "source": "Ordrev (オルドレブ点滴静注用150mg, GSK) approval 22700AMX00663, 2015-03-26 https://www.pmda.go.jp/drugs/2015/P201500033/340278000_22700AMX00663_A100_1.pdf; older oral granules メタコリマイシン顆粒 (Sun Pharma, now discontinued)", "note": "confirmed approved; Ordrev 2015 is the injectable, but older Japanese colistimethate granules existed with no documented first year, so keep Approved"},
+  "ANVISA": {"value": "2002", "source": "Colis-Tek (colistimetato de sodio 150/300 mg inj., Opem/Hikma) Reg. MS 1.2748.0023; generic Antibioticos do Brasil 1.5562.0039 https://consultaremedios.com.br/colis-tek/bula", "note": "marketed in Brazil confirmed; first-registration year 2002 unconfirmed (registration date not found online), keep table value"}},
+ "note": ""}

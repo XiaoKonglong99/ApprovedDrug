@@ -1,0 +1,84 @@
+{
+ "name": "Murizatoclax",
+ "chembl": "CHEMBL4650225",
+ "dc": [],
+ "preferred": "MURIZATOCLAX",
+ "aliases": [
+  [
+   "Murizatoclax",
+   "table_name"
+  ],
+  [
+   "AMG 397",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "Stage 1",
+  "EU_National": "Stage 1",
+  "NMPA": "NA",
+  "PMDA": "Stage 1",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Murizatoclax",
+   "AMG 397"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03465540",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2018-08-17"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03465540",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2018-08-17"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03465540",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2018-08-17"
+     }
+    ]
+   }
+  }
+ },
+ "row": 160
+}

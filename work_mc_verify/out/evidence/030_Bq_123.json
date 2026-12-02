@@ -1,0 +1,82 @@
+{
+ "name": "Bq-123",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Bq-123",
+   "table_name"
+  ],
+  [
+   "BQ123",
+   "mc_rescue"
+  ],
+  [
+   "Cyclo(d-trp-d-asp-pro-d-val-leu)",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Bq-123",
+   "BQ123"
+  ],
+  "n_raw": 23,
+  "n_kept": 17,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT01395329",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-05"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT00502528",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2007-05"
+     },
+     {
+      "nct": "NCT01658410",
+      "phase": "PHASE2",
+      "status": "UNKNOWN",
+      "start": "2012-07"
+     }
+    ]
+   }
+  }
+ },
+ "row": 30
+}

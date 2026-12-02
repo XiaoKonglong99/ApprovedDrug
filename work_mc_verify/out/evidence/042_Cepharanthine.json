@@ -1,0 +1,81 @@
+{
+ "name": "Cepharanthine",
+ "chembl": "CHEMBL449782",
+ "dc": [
+  {
+   "id": "5375",
+   "name": "cepharanthine",
+   "fda_date": "",
+   "ema_date": "",
+   "pmda_date": "1951-01-01",
+   "cfda_date": "",
+   "matched": "cepharanthine"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Cepharanthine",
+   "table_name"
+  ],
+  [
+   "NSC-623442",
+   "chembl"
+  ],
+  [
+   "cepharanthin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Stage 2",
+  "PMDA": "Approved",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D01035",
+   "name": "Cepharanthine (JAN)",
+   "matched": "cepharanthine"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Cepharanthine",
+   "NSC-623442",
+   "cepharanthin"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "NMPA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT05398705",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2022-05-31"
+     }
+    ]
+   }
+  }
+ },
+ "row": 42
+}

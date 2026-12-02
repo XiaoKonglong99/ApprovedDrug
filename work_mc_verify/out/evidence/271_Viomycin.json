@@ -1,0 +1,86 @@
+{
+ "name": "Viomycin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "2830",
+   "name": "viomycin",
+   "fda_date": "",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "viomycin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Viomycin",
+   "table_name"
+  ],
+  [
+   "florimycin",
+   "drugcentral"
+  ],
+  [
+   "Tuberactinomycin B",
+   "drugcentral"
+  ],
+  [
+   "Vinacetin A",
+   "drugcentral"
+  ],
+  [
+   "viomycin sulfate",
+   "drugcentral"
+  ],
+  [
+   "celiomycin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "Approved",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "ANDA061086",
+   "brand": "VIOCIN SULFATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "VIOMYCIN SULFATE",
+   "matched": "viomycin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Viomycin",
+   "florimycin",
+   "Tuberactinomycin B",
+   "Vinacetin A",
+   "viomycin sulfate",
+   "celiomycin"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 271
+}

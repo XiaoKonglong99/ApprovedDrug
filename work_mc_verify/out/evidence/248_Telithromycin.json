@@ -1,0 +1,265 @@
+{
+ "name": "Telithromycin",
+ "chembl": "CHEMBL1136",
+ "dc": [
+  {
+   "id": "2581",
+   "name": "telithromycin",
+   "fda_date": "2004-04-01",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "telithromycin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Telithromycin",
+   "table_name"
+  ],
+  [
+   "HMR 3647",
+   "chembl"
+  ],
+  [
+   "HMR3647",
+   "chembl"
+  ],
+  [
+   "Ketek",
+   "chembl"
+  ],
+  [
+   "Levviax",
+   "chembl"
+  ],
+  [
+   "NSC-758940",
+   "chembl"
+  ],
+  [
+   "Telithromycine",
+   "chembl"
+  ],
+  [
+   "Telitromicina",
+   "chembl"
+  ],
+  [
+   "RU-66647",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2004",
+  "EMA": "2001",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "2003",
+  "ANVISA": "2001"
+ },
+ "fda": [
+  {
+   "appl": "NDA021144",
+   "brand": "KETEK",
+   "ap": "20040401",
+   "status": "Discontinued",
+   "ingredient": "TELITHROMYCIN",
+   "matched": "telithromycin"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Ketek",
+   "no": "EMEA/H/C/000354",
+   "status": "Withdrawn",
+   "ec_date": "07/02/2017",
+   "ma_date": "09/07/2001",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ketek",
+   "opinion": "",
+   "matched": "telithromycin"
+  },
+  {
+   "name": "Levviax",
+   "no": "EMEA/H/C/000355",
+   "status": "Withdrawn",
+   "ec_date": "31/05/2007",
+   "ma_date": "09/07/2001",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/levviax",
+   "opinion": "",
+   "matched": "telithromycin"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "113000324",
+   "name": "KETEK",
+   "date": "03/10/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "telitromicina"
+  },
+  {
+   "reg": "113000324",
+   "name": "KETEK",
+   "date": "03/10/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "telitromicina"
+  },
+  {
+   "reg": "113000324",
+   "name": "KETEK",
+   "date": "03/10/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "telitromicina"
+  },
+  {
+   "reg": "113000324",
+   "name": "KETEK",
+   "date": "03/10/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "telitromicina"
+  },
+  {
+   "reg": "113000324",
+   "name": "KETEK",
+   "date": "03/10/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "telitromicina"
+  },
+  {
+   "reg": "113000324",
+   "name": "KETEK",
+   "date": "03/10/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "telitromicina"
+  },
+  {
+   "reg": "113000324",
+   "name": "KETEK",
+   "date": "03/10/2001",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "telitromicina"
+  }
+ ],
+ "anvisa_n": 7,
+ "trials": {
+  "terms": [
+   "Telithromycin",
+   "HMR 3647",
+   "HMR3647",
+   "Ketek",
+   "Levviax",
+   "NSC-758940",
+   "Telithromycine",
+   "Telitromicina",
+   "RU-66647"
+  ],
+  "n_raw": 26,
+  "n_kept": 25,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 11,
+    "top": [
+     {
+      "nct": "NCT00132938",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-01"
+     },
+     {
+      "nct": "NCT00132951",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2004-10"
+     },
+     {
+      "nct": "NCT00237445",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2005-11"
+     },
+     {
+      "nct": "NCT00245440",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2005-12"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT00132938",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-01"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT00638534",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2004-02"
+     },
+     {
+      "nct": "NCT00638859",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2004-03"
+     },
+     {
+      "nct": "NCT00408135",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2004-08"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT00315003",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2006-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 248
+}

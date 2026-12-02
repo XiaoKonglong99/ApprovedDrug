@@ -1,0 +1,206 @@
+{
+ "name": "Simeprevir",
+ "chembl": "CHEMBL501849",
+ "dc": [
+  {
+   "id": "4812",
+   "name": "simeprevir",
+   "fda_date": "2013-11-22",
+   "ema_date": "2014-05-14",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "simeprevir"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Simeprevir",
+   "table_name"
+  ],
+  [
+   "TMC 435",
+   "chembl"
+  ],
+  [
+   "TMC 435350",
+   "chembl"
+  ],
+  [
+   "TMC435350",
+   "chembl"
+  ],
+  [
+   "Tmc435",
+   "chembl"
+  ],
+  [
+   "simeprevir sodium",
+   "drugcentral"
+  ],
+  [
+   "olysio",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2013",
+  "EMA": "2014",
+  "EU_National": "NA",
+  "NMPA": "Stage 3",
+  "PMDA": "Approved",
+  "ANVISA": "2015"
+ },
+ "fda": [
+  {
+   "appl": "NDA205123",
+   "brand": "OLYSIO",
+   "ap": "20131122",
+   "status": "Discontinued",
+   "ingredient": "SIMEPREVIR SODIUM",
+   "matched": "simeprevir"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Olysio",
+   "no": "EMEA/H/C/002777",
+   "status": "Withdrawn",
+   "ec_date": "08/02/2018",
+   "ma_date": "14/05/2014",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/olysio",
+   "opinion": "",
+   "matched": "simeprevir"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "112363409",
+   "name": "OLYSIO",
+   "date": "11/03/2015",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "51780468000187 - JANSSEN-CILAG FARMACÊUTICA LTDA",
+   "ingredient": "simeprevir sódico"
+  },
+  {
+   "reg": "112363409",
+   "name": "OLYSIO",
+   "date": "11/03/2015",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "51780468000187 - JANSSEN-CILAG FARMACÊUTICA LTDA",
+   "ingredient": "simeprevir sódico"
+  }
+ ],
+ "anvisa_n": 2,
+ "trials": {
+  "terms": [
+   "Simeprevir",
+   "TMC 435",
+   "TMC 435350",
+   "TMC435350",
+   "Tmc435",
+   "simeprevir sodium",
+   "olysio"
+  ],
+  "n_raw": 111,
+  "n_kept": 99,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 27,
+    "top": [
+     {
+      "nct": "NCT02168361",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2013-12"
+     },
+     {
+      "nct": "NCT02214420",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-10"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 30,
+    "top": [
+     {
+      "nct": "NCT02702739",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2015-01"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT01725529",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2012-11"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 7,
+    "top": [
+     {
+      "nct": "NCT01290731",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-01"
+     },
+     {
+      "nct": "NCT01288209",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-02"
+     },
+     {
+      "nct": "NCT01292239",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-02"
+     },
+     {
+      "nct": "NCT01366638",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-05"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT02624063",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2015-12"
+     }
+    ]
+   }
+  }
+ },
+ "row": 231
+}

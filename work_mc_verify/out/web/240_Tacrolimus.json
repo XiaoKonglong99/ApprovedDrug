@@ -1,0 +1,13 @@
+{
+ "row": 240,
+ "name": "Tacrolimus",
+ "checked": "2026-12-02",
+ "cells": {
+  "PMDA": {
+   "value": "1993",
+   "source": "PMDA review/IF documents: Prograf (プログラフ) capsules 1 mg/5 mg, Fujisawa, approved 1993-04-02 (launch 1993-06); KEGG D00107. https://www.pmda.go.jp/drugs/2000/P200000007/11.pdf",
+   "note": "Approved -> 1993: first Japanese approval year documented (Prograf capsules, 1993-04-02)"
+  }
+ },
+ "note": ""
+}

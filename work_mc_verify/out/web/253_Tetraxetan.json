@@ -1,0 +1,5 @@
+{"row": 253, "name": "Tetraxetan", "checked": "2026-12-02",
+ "cells": {
+  "EU_National": {"value": "1989", "source": "France BDPM CIS 69244971 DOTAREM 0,5 mmol/mL solution injectable (acide gadoterique = Gd-DOTA), Guerbet, procedure nationale, AMM 1989-03-08, statut valide http://base-donnees-publique.medicaments.gouv.fr/medicament/69244971/extrait", "note": "Stage 4 -> 1989: gadoteric acid (Gd-tetraxetan) nationally authorised in France since 1989, consistent with the row's FDA 2013 (Dotarem) basis"},
+  "PMDA": {"value": "2000", "source": "PMDA: ガドテル酸メグルミン (gadoterate meglumine) Magnescope (マグネスコープ, Guerbet Japan), 承認情報 2000-09-22, approval 22300AMX00405 for current syringe, sales from 2001 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/7290411", "note": "extra cell, not in to_check: Stage 3 -> 2000 if gadoterate products count for this row (as FDA/EU/NMPA cells do); Magnescope approved in Japan 2000-09-22"}},
+ "note": "Row is valued on gadoterate (Gd-DOTA) products (Dotarem/Clariscan/Magnescope); PMDA cell looked inconsistent with that convention and was flagged."}

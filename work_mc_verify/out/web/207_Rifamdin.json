@@ -1,0 +1,7 @@
+{
+ "row": 207,
+ "name": "Rifamdin",
+ "cells": {},
+ "note": "Identity: 利福定 (rifandin, R-76-1, 'isobutylpiperazinyl rifamycin SV', China 1983) is the isobutyl analogue of rifampicin (甲哌利福霉素): 3-[(4-isobutylpiperazin-1-yl)iminomethyl]rifamycin SV, C46H64N4O12, MW 865.0, CAS 89499-17-2 = PubChem CID 135754249 (Patsnap Synapse 'Rifandin' C46H64N4O12; Adooq 'Rifamdin'). This row's CH=N-N hydrazone SMILES is the correct one. Rifandin (row 211) and Rifandine (row 212) are the same drug under other spellings but carry PubChem CID 6438469 / 124086 (C45H63N3O12, piperazine on C3 without CH=N, CAS 57184-22-2), which does not match the formula reported for the marketed drug; suggest merging them into this row (or replacing their SMILES). Moderate confidence: no NMPA/pharmacopoeia structure page was reachable.",
+ "checked": "2026-12-02"
+}

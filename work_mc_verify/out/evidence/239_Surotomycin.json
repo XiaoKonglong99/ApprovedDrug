@@ -1,0 +1,61 @@
+{
+ "name": "Surotomycin",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Surotomycin",
+   "table_name"
+  ],
+  [
+   "CB-183,315",
+   "mc_rescue"
+  ],
+  [
+   "CB-183315",
+   "mc_rescue"
+  ],
+  [
+   "Surotomicina",
+   "mc_rescue"
+  ],
+  [
+   "Surotomycine",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Surotomycin",
+   "CB-183315",
+   "Surotomicina",
+   "Surotomycine"
+  ],
+  "n_raw": 4,
+  "n_kept": 4,
+  "regions": {}
+ },
+ "row": 239
+}

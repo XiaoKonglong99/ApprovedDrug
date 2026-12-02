@@ -1,0 +1,13 @@
+{
+ "row": 249,
+ "name": "Temoporfin",
+ "cells": {
+  "EU_National": {
+   "value": "Approved",
+   "source": "AEMPS CIMA only lists FOSCAN nº 01197002-005 (Biolitec) = central EU/1/01/197 (EMEA/H/C/000318, 2001); no temoporfin product in ANSM BDPM; no national/MRP/DCP temoporfin authorisation found. https://cima.aemps.es",
+   "note": "unconfirmed: no national/MRP/DCP authorisation found, only the central Foscan listed in national databases. Kept as is per the 'central only -> leave EU_National unchanged' convention; strictly it would be NA"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

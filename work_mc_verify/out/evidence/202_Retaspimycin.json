@@ -1,0 +1,106 @@
+{
+ "name": "Retaspimycin",
+ "chembl": "CHEMBL1184904",
+ "dc": [],
+ "preferred": "RETASPIMYCIN",
+ "aliases": [
+  [
+   "Retaspimycin",
+   "table_name"
+  ],
+  [
+   "IPI-504",
+   "chembl"
+  ],
+  [
+   "Retaspimicina",
+   "chembl"
+  ],
+  [
+   "Retaspimycine",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Retaspimycin",
+   "IPI-504",
+   "Retaspimicina",
+   "Retaspimycine"
+  ],
+  "n_raw": 52,
+  "n_kept": 13,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 10,
+    "top": [
+     {
+      "nct": "NCT00564928",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2007-11"
+     },
+     {
+      "nct": "NCT01362400",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2011-05"
+     },
+     {
+      "nct": "NCT00627419",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2008-02"
+     },
+     {
+      "nct": "NCT00817362",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2009-03"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT01362400",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2011-05"
+     },
+     {
+      "nct": "NCT00817362",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2009-03"
+     }
+    ]
+   }
+  }
+ },
+ "row": 202
+}

@@ -1,0 +1,75 @@
+{
+ "name": "Otx-008",
+ "chembl": "CHEMBL221186",
+ "dc": [],
+ "preferred": "OTX-008",
+ "aliases": [
+  [
+   "Otx-008",
+   "table_name"
+  ],
+  [
+   "CALIXARENE 0118",
+   "chembl"
+  ],
+  [
+   "KM-0118",
+   "chembl"
+  ],
+  [
+   "OTX008",
+   "chembl"
+  ],
+  [
+   "PTX-008",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "Stage 1",
+  "EU_National": "Stage 1",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Otx-008",
+   "CALIXARENE 0118",
+   "KM-0118",
+   "OTX008",
+   "PTX-008"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "EMA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT01724320",
+      "phase": "PHASE1",
+      "status": "UNKNOWN",
+      "start": "2012-02"
+     }
+    ]
+   }
+  }
+ },
+ "row": 178
+}

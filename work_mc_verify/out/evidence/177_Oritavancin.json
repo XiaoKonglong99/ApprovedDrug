@@ -1,0 +1,213 @@
+{
+ "name": "Oritavancin",
+ "chembl": "CHEMBL1688530",
+ "dc": [
+  {
+   "id": "4678",
+   "name": "oritavancin",
+   "fda_date": "2014-08-06",
+   "ema_date": "2015-03-19",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "oritavancin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Oritavancin",
+   "table_name"
+  ],
+  [
+   "LY-333328",
+   "chembl"
+  ],
+  [
+   "LY333328",
+   "chembl"
+  ],
+  [
+   "Oritavancina",
+   "chembl"
+  ],
+  [
+   "Oritavancine",
+   "chembl"
+  ],
+  [
+   "orbactiv",
+   "drugcentral"
+  ],
+  [
+   "oritavancin diphosphate",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2014",
+  "EMA": "2015",
+  "EU_National": "Approved",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA206334",
+   "brand": "ORBACTIV",
+   "ap": "20140806",
+   "status": "Prescription",
+   "ingredient": "ORITAVANCIN DIPHOSPHATE",
+   "matched": "oritavancin"
+  },
+  {
+   "appl": "NDA214155",
+   "brand": "KIMYRSA",
+   "ap": "20210312",
+   "status": "Prescription",
+   "ingredient": "ORITAVANCIN DIPHOSPHATE",
+   "matched": "oritavancin"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Tenkasi (previously Orbactiv)",
+   "no": "EMEA/H/C/003785",
+   "status": "Authorised",
+   "ec_date": "10/11/2026",
+   "ma_date": "19/03/2015",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tenkasi",
+   "opinion": "",
+   "matched": "oritavancin"
+  },
+  {
+   "name": "Ramvocid",
+   "no": "EMEA/H/C/001025",
+   "status": "Application withdrawn",
+   "ec_date": "31/12/2009",
+   "ma_date": "",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ramvocid",
+   "opinion": "",
+   "matched": "oritavancin"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Oritavancin",
+   "EU_National": "Approved",
+   "FR_year": "",
+   "ES_year": "",
+   "A57_countries": "Iceland; Liechtenstein; Norway"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "67623773",
+   "name": "TENKASI 400 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "19/03/2015",
+   "matched": "oritavancine"
+  },
+  {
+   "cis": "68529070",
+   "name": "TENKASI 1200 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "15/09/2023",
+   "matched": "oritavancine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "115989001",
+   "name": "TENKASI 400 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION",
+   "aut": "2021-05-25",
+   "ema": true,
+   "comerc": true,
+   "matched": "oritavancina"
+  },
+  {
+   "nreg": "115989002",
+   "name": "TENKASI 1200 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION",
+   "aut": "2023-12-05",
+   "ema": true,
+   "comerc": true,
+   "matched": "oritavancina"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Oritavancin",
+   "LY-333328",
+   "LY333328",
+   "Oritavancina",
+   "Oritavancine",
+   "orbactiv",
+   "oritavancin diphosphate"
+  ],
+  "n_raw": 21,
+  "n_kept": 20,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 15,
+    "top": [
+     {
+      "nct": "NCT02452918",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2015-09-29"
+     },
+     {
+      "nct": "NCT02925416",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-01-24"
+     },
+     {
+      "nct": "NCT05977868",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2023-08-04"
+     },
+     {
+      "nct": "NCT05521880",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2024-07-15"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT00514527",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2007-08"
+     },
+     {
+      "nct": "NCT05599295",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2023-06-15"
+     }
+    ]
+   }
+  }
+ },
+ "row": 177
+}

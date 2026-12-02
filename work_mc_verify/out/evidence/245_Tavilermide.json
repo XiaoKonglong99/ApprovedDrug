@@ -1,0 +1,112 @@
+{
+ "name": "Tavilermide",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Tavilermide",
+   "table_name"
+  ],
+  [
+   "D-3",
+   "mc_rescue"
+  ],
+  [
+   "D-3 hydrochloride",
+   "mc_rescue"
+  ],
+  [
+   "MIM D-3 HYDROCHLORIDE",
+   "mc_rescue"
+  ],
+  [
+   "MIM-D3",
+   "mc_rescue"
+  ],
+  [
+   "MIM-D3 hydrochloride",
+   "mc_rescue"
+  ],
+  [
+   "MPS-429",
+   "mc_rescue"
+  ],
+  [
+   "TAVILERMIDE HYDROCHLORIDE",
+   "mc_rescue"
+  ],
+  [
+   "Tavilermida",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Tavilermide",
+   "D-3 hydrochloride",
+   "MIM D-3 HYDROCHLORIDE",
+   "MIM-D3",
+   "MIM-D3 hydrochloride",
+   "MPS-429",
+   "TAVILERMIDE HYDROCHLORIDE",
+   "Tavilermida"
+  ],
+  "n_raw": 6,
+  "n_kept": 6,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT01960010",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2013-10"
+     },
+     {
+      "nct": "NCT02634853",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2015-12"
+     },
+     {
+      "nct": "NCT02665234",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2016-01"
+     },
+     {
+      "nct": "NCT03925727",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2019-03-28"
+     }
+    ]
+   }
+  }
+ },
+ "row": 245
+}

@@ -1,0 +1,94 @@
+{
+ "name": "Balixafortide",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Balixafortide",
+   "table_name"
+  ],
+  [
+   "Balixafortida",
+   "mc_rescue"
+  ],
+  [
+   "POL-6326",
+   "mc_rescue"
+  ],
+  [
+   "POL6326",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "Stage 3"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Balixafortide",
+   "Balixafortida",
+   "POL-6326",
+   "POL6326"
+  ],
+  "n_raw": 9,
+  "n_kept": 8,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT03786094",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2019-05-30"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT03786094",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2019-05-30"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03786094",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2019-05-30"
+     }
+    ]
+   }
+  }
+ },
+ "row": 22
+}

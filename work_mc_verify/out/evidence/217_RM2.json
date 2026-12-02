@@ -1,0 +1,118 @@
+{
+ "name": "RM2",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "RM2",
+   "table_name"
+  ],
+  [
+   "(68ga)ga-rm2",
+   "mc_rescue"
+  ],
+  [
+   "68GA-RM2",
+   "mc_rescue"
+  ],
+  [
+   "BAY 1214952",
+   "mc_rescue"
+  ],
+  [
+   "BAY-86-7548",
+   "mc_rescue"
+  ],
+  [
+   "Ga-68 RM2",
+   "mc_rescue"
+  ],
+  [
+   "RM 2",
+   "mc_rescue"
+  ],
+  [
+   "RM-2 GA-68",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2/3",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "68GA-RM2",
+   "BAY 1214952",
+   "BAY-86-7548",
+   "Ga-68 RM2",
+   "RM 2",
+   "RM-2 GA-68"
+  ],
+  "n_raw": 16,
+  "n_kept": 12,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2/3",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT02624518",
+      "phase": "PHASE2|PHASE3",
+      "status": "COMPLETED",
+      "start": "2015-11-16"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT03604757",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2018-04-25"
+     },
+     {
+      "nct": "NCT03606837",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2019-07-11"
+     },
+     {
+      "nct": "NCT05806853",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2020-06-03"
+     },
+     {
+      "nct": "NCT06484361",
+      "phase": "PHASE2",
+      "status": "UNKNOWN",
+      "start": "2020-09-09"
+     }
+    ]
+   }
+  }
+ },
+ "row": 217
+}

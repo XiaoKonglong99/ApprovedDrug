@@ -1,0 +1,7 @@
+{
+ "row": 20,
+ "name": "Azitromycin",
+ "checked": "2026-12-02",
+ "cells": {},
+ "note": "Identity: 'Azitromycin' is a misspelling of azithromycin. The table SMILES equals PubChem CID 18714863 (synonym 'azitromycin', deposited by ChemSpider/HMDB/patents only), formula C39H74N2O11, an azacyclopentadecan-7-one where the lactone ring O of azithromycin was replaced by CH2. This is a mis-drawn structure, not a real drug. Real azithromycin is CID 447043, C38H72N2O12 (row 19). The NMPA 2009 record is almost certainly an azithromycin (阿奇霉素) product under the misspelled name, so this row duplicates row 19 and has a wrong structure. Suggest merging into row 19 or removing it; do not keep it as a separate macrocycle."
+}

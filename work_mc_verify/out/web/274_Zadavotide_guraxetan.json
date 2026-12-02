@@ -1,0 +1,23 @@
+{
+ "row": 274,
+ "name": "Zadavotide guraxetan",
+ "checked": "2026-12-02",
+ "cells": {
+  "NMPA": {
+   "value": "Stage 3",
+   "source": "NCT07611110 (VECTRA-01, AstraZeneca), Phase 3, recruiting since 2026-05-04: actinium (225Ac) zadavotide guraxetan (AZD2265/FPI-2265, 225Ac-PSMA-I&T) vs SOC in PSMA+ mCRPC https://clinicaltrials.gov/study/NCT07611110; 21 sites in China",
+   "note": "changed Stage 2 -> Stage 3"
+  },
+  "PMDA": {
+   "value": "Stage 3",
+   "source": "NCT07611110 (VECTRA-01, AstraZeneca), Phase 3, recruiting since 2026-05-04: actinium (225Ac) zadavotide guraxetan (AZD2265/FPI-2265, 225Ac-PSMA-I&T) vs SOC in PSMA+ mCRPC https://clinicaltrials.gov/study/NCT07611110; 14 sites in Japan",
+   "note": "changed NA -> Stage 3"
+  },
+  "ANVISA": {
+   "value": "Stage 3",
+   "source": "NCT07611110 (VECTRA-01, AstraZeneca), Phase 3, recruiting since 2026-05-04: actinium (225Ac) zadavotide guraxetan (AZD2265/FPI-2265, 225Ac-PSMA-I&T) vs SOC in PSMA+ mCRPC https://clinicaltrials.gov/study/NCT07611110; 2 sites in Brazil",
+   "note": "changed NA -> Stage 3"
+  }
+ },
+ "note": "Trial tests the 225Ac-labelled form of this ligand (PSMA-I&T); confirmed it is the same molecule, not a similar name."
+}

@@ -1,0 +1,83 @@
+{
+ "name": "Sulanemadlin",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Sulanemadlin",
+   "table_name"
+  ],
+  [
+   "ALRN-6924",
+   "mc_rescue"
+  ],
+  [
+   "ALRN6924",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1/2",
+  "EMA": "Stage 1",
+  "EU_National": "Stage 1",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Sulanemadlin",
+   "ALRN-6924",
+   "ALRN6924"
+  ],
+  "n_raw": 6,
+  "n_kept": 6,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1/2",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT02264613",
+      "phase": "PHASE1|PHASE2",
+      "status": "COMPLETED",
+      "start": "2014-10"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT04022876",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2019-09-03"
+     },
+     {
+      "nct": "NCT05622058",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2023-01-09"
+     }
+    ]
+   }
+  }
+ },
+ "row": 238
+}

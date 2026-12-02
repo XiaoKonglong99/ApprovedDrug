@@ -1,0 +1,65 @@
+{
+ "name": "Oleandomycin",
+ "chembl": "CHEMBL606258",
+ "dc": [],
+ "preferred": "OLEANDOMYCIN",
+ "aliases": [
+  [
+   "Oleandomycin",
+   "table_name"
+  ],
+  [
+   "E704",
+   "chembl"
+  ],
+  [
+   "Oleandomicina",
+   "chembl"
+  ],
+  [
+   "Oleandomycine",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "Approved",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Oleandomycin",
+   "EU_National": "Approved",
+   "FR_year": "",
+   "ES_year": "",
+   "A57_countries": "Bulgaria"
+  }
+ ],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Oleandomycin",
+   "E704",
+   "Oleandomicina",
+   "Oleandomycine"
+  ],
+  "n_raw": 2,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 175
+}

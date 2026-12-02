@@ -1,0 +1,13 @@
+{
+ "row": 63,
+ "name": "Daraxonrasib",
+ "cells": {
+  "ANVISA": {
+   "value": "Stage 3",
+   "source": "NCT07491445 Ph3 (recruiting), daraxonrasib +/- gemcitabine/nab-paclitaxel, 1L metastatic pancreatic cancer, 2 sites in Brazil. https://clinicaltrials.gov/study/NCT07491445",
+   "note": "changed NA -> Stage 3; trial confirmed to test daraxonrasib (RMC-6236) with Brazilian sites"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

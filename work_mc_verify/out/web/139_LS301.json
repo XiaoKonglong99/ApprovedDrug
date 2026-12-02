@@ -1,0 +1,13 @@
+{
+ "row": 139,
+ "name": "LS301",
+ "cells": {
+  "FDA": {
+   "value": "Stage 2",
+   "source": "NCT07276789 (Ph2, Integro Theranostics, LS301-IT intraoperative imaging, lung cancer; US sites Iowa City, Philadelphia, Dallas) https://clinicaltrials.gov/study/NCT07276789",
+   "note": "Stage 1/2 -> Stage 2; Ph2 trial of LS301-IT with US sites confirmed"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

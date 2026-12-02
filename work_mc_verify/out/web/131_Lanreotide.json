@@ -1,0 +1,18 @@
+{
+ "row": 131,
+ "name": "Lanreotide",
+ "cells": {
+  "PMDA": {
+   "value": "2012",
+   "source": "KEGG DRUG New Drug Approvals in Japan: D04666 lanreotide acetate, Somatuline (Teijin Pharma), NME approved 2012/6/29. https://www.kegg.jp/entry/D04666",
+   "note": "confirmed: 2012 is first approval (acromegaly); DrugCentral 2020 date is the later GEP-NET indication."
+  },
+  "ANVISA": {
+   "value": "2002",
+   "source": "ANVISA open data (medicamentos.csv): registro 112130285 SOMATULINE AUTOGEL, Biosintética, categoria Novo, processo 253510060210035 finalised 06/03/2002 (now Inativo); current registro 169770002 Beaufour Ipsen dated 17/08/2009.",
+   "note": "2009 -> 2002: 2009 record is the transfer to Beaufour Ipsen; the original Somatuline Autogel registration (Biosintética) dates from 2002."
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

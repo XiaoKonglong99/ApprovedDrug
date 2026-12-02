@@ -1,0 +1,107 @@
+{
+ "name": "Odalasvir",
+ "chembl": "CHEMBL3544977",
+ "dc": [],
+ "preferred": "ODALASVIR",
+ "aliases": [
+  [
+   "Odalasvir",
+   "table_name"
+  ],
+  [
+   "ACH-0143102",
+   "chembl"
+  ],
+  [
+   "ACH-3102",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "Stage 2",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Odalasvir",
+   "ACH-0143102",
+   "ACH-3102"
+  ],
+  "n_raw": 16,
+  "n_kept": 14,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT02885454",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2016-08"
+     },
+     {
+      "nct": "NCT02889367",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2016-09-12"
+     },
+     {
+      "nct": "NCT02961660",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2016-11-09"
+     },
+     {
+      "nct": "NCT02945020",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2016-11-10"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT02765490",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2016-11-09"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT02993250",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2016-12-21"
+     }
+    ]
+   }
+  }
+ },
+ "row": 174
+}

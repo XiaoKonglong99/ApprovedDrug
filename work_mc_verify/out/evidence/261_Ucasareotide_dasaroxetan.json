@@ -1,0 +1,90 @@
+{
+ "name": "Ucasareotide dasaroxetan",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Ucasareotide dasaroxetan",
+   "table_name"
+  ],
+  [
+   "64Cu-SARTATE",
+   "mc_rescue"
+  ],
+  [
+   "67Cu-SARTATE",
+   "mc_rescue"
+  ],
+  [
+   "Cu-64 SARTATE",
+   "mc_rescue"
+  ],
+  [
+   "Cu-67 SARTATE",
+   "mc_rescue"
+  ],
+  [
+   "MeCOSar-Tyr3-octreotate",
+   "mc_rescue"
+  ],
+  [
+   "SARTATE",
+   "mc_rescue"
+  ],
+  [
+   "Ucasareotida dasaroxetan",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1/2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Ucasareotide dasaroxetan",
+   "64Cu-SARTATE",
+   "67Cu-SARTATE",
+   "Cu-64 SARTATE",
+   "Cu-67 SARTATE",
+   "MeCOSar-Tyr3-octreotate",
+   "SARTATE",
+   "Ucasareotida dasaroxetan"
+  ],
+  "n_raw": 4,
+  "n_kept": 4,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1/2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04023331",
+      "phase": "PHASE1|PHASE2",
+      "status": "TERMINATED",
+      "start": "2020-08-18"
+     }
+    ]
+   }
+  }
+ },
+ "row": 261
+}

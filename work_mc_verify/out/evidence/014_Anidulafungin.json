@@ -1,0 +1,634 @@
+{
+ "name": "Anidulafungin",
+ "chembl": "CHEMBL264241",
+ "dc": [
+  {
+   "id": "4357",
+   "name": "anidulafungin",
+   "fda_date": "2006-02-17",
+   "ema_date": "2007-09-20",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "anidulafungin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Anidulafungin",
+   "table_name"
+  ],
+  [
+   "Anidulafungina",
+   "chembl"
+  ],
+  [
+   "Anidulafungine",
+   "chembl"
+  ],
+  [
+   "D-70013",
+   "chembl"
+  ],
+  [
+   "D70013",
+   "chembl"
+  ],
+  [
+   "Ecalta",
+   "chembl"
+  ],
+  [
+   "Eraxis",
+   "chembl"
+  ],
+  [
+   "LY-303366",
+   "chembl"
+  ],
+  [
+   "LY303366",
+   "chembl"
+  ],
+  [
+   "V-echinocandin",
+   "chembl"
+  ],
+  [
+   "VER-002",
+   "chembl"
+  ],
+  [
+   "VER002",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "2006",
+  "EMA": "2007",
+  "EU_National": "2018",
+  "NMPA": "Stage 3",
+  "PMDA": "NA",
+  "ANVISA": "2008"
+ },
+ "fda": [
+  {
+   "appl": "NDA021632",
+   "brand": "ERAXIS",
+   "ap": "20060217",
+   "status": "Prescription",
+   "ingredient": "ANIDULAFUNGIN",
+   "matched": "anidulafungin"
+  },
+  {
+   "appl": "NDA021948",
+   "brand": "ERAXIS",
+   "ap": "20060217",
+   "status": "Prescription",
+   "ingredient": "ANIDULAFUNGIN",
+   "matched": "anidulafungin"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Ecalta",
+   "no": "EMEA/H/C/000788",
+   "status": "Authorised",
+   "ec_date": "09/09/2025",
+   "ma_date": "20/09/2007",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ecalta",
+   "opinion": "",
+   "matched": "anidulafungin"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Anidulafungin",
+   "EU_National": "2018",
+   "FR_year": "",
+   "ES_year": "2018",
+   "A57_countries": "Austria; Belgium; Bulgaria; Croatia; Czech Republic; Denmark; Estonia; Finland; Germany; Greece; Hungary; Iceland; Ireland; Italy; Liechtenstein; Malta; Netherlands; Norway; Poland; Portugal; Romania; Slovakia; Slovenia; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "60614273",
+   "name": "ECALTA 100 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "23/07/2009",
+   "matched": "anidulafungine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "83990",
+   "name": "ANIDULAFUNGINA NORMON 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2019-04-02",
+   "ema": false,
+   "comerc": true,
+   "matched": "anidulafungina"
+  },
+  {
+   "nreg": "82950",
+   "name": "ANIDULAFUNGINA STADA 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2018-03-14",
+   "ema": false,
+   "comerc": false,
+   "matched": "anidulafungina"
+  },
+  {
+   "nreg": "07416002",
+   "name": "ECALTA 100 mg POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION",
+   "aut": "2009-10-27",
+   "ema": true,
+   "comerc": true,
+   "matched": "anidulafungina"
+  },
+  {
+   "nreg": "83666",
+   "name": "ANIDULAFUNGINA ACCORD 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2018-12-12",
+   "ema": false,
+   "comerc": true,
+   "matched": "anidulafungina"
+  },
+  {
+   "nreg": "84619",
+   "name": "ANIDULAFUNGINA FRESENIUS KABI 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSIÓN EFG",
+   "aut": "2019-11-06",
+   "ema": false,
+   "comerc": false,
+   "matched": "anidulafungina"
+  },
+  {
+   "nreg": "91501",
+   "name": "ANIDULAFUNGINA HIKMA 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2026-07-30",
+   "ema": false,
+   "comerc": false,
+   "matched": "anidulafungina"
+  },
+  {
+   "nreg": "84834",
+   "name": "ANIDULAFUNGINA MYLAN 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-07-06",
+   "ema": false,
+   "comerc": false,
+   "matched": "anidulafungina"
+  },
+  {
+   "nreg": "83849",
+   "name": "ANIDULAFUNGINA NORMOGEN 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2019-02-20",
+   "ema": false,
+   "comerc": false,
+   "matched": "anidulafungina"
+  },
+  {
+   "nreg": "85225",
+   "name": "ANIDULAFUNGINA REIG JOFRE 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-07-02",
+   "ema": false,
+   "comerc": true,
+   "matched": "anidulafungina"
+  },
+  {
+   "nreg": "85815",
+   "name": "ANIDULAFUNGINA SWANPOND INVESTMENTS 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2021-02-26",
+   "ema": false,
+   "comerc": false,
+   "matched": "anidulafungina"
+  },
+  {
+   "nreg": "83018",
+   "name": "ANIDULAFUNGINA TEVA 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2018-04-11",
+   "ema": false,
+   "comerc": false,
+   "matched": "anidulafungina"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "102160219",
+   "name": "ECALTA",
+   "date": "10/11/2008",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "46070868003699 - LABORATÓRIOS PFIZER LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "102160219",
+   "name": "ECALTA",
+   "date": "10/11/2008",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "46070868003699 - LABORATÓRIOS PFIZER LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "102160219",
+   "name": "ECALTA",
+   "date": "10/11/2008",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "46070868003699 - LABORATÓRIOS PFIZER LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "102160219",
+   "name": "ECALTA",
+   "date": "10/11/2008",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "46070868003699 - LABORATÓRIOS PFIZER LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "102160219",
+   "name": "ECALTA",
+   "date": "10/11/2008",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "46070868003699 - LABORATÓRIOS PFIZER LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "102160219",
+   "name": "ECALTA",
+   "date": "10/11/2008",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "46070868003699 - LABORATÓRIOS PFIZER LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "102160219",
+   "name": "ECALTA",
+   "date": "10/11/2008",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "46070868003699 - LABORATÓRIOS PFIZER LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "121100299",
+   "name": "MORFEGIX",
+   "date": "15/10/2012",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "121100299",
+   "name": "MORFEGIX",
+   "date": "15/10/2012",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "121100298",
+   "name": "ANIDULAFUNGINA",
+   "date": "15/10/2012",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "121100298",
+   "name": "ANIDULAFUNGINA",
+   "date": "15/10/2012",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "121100298",
+   "name": "ANIDULAFUNGINA",
+   "date": "15/10/2012",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "121100299",
+   "name": "MORFEGIX",
+   "date": "15/10/2012",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "103700663",
+   "name": "ECASE",
+   "date": "14/12/2015",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "103700663",
+   "name": "ECASE",
+   "date": "14/12/2015",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "103700663",
+   "name": "ECASE",
+   "date": "14/12/2015",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "103700663",
+   "name": "ECASE",
+   "date": "14/12/2015",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "103700663",
+   "name": "ECASE",
+   "date": "14/12/2015",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "103700637",
+   "name": "ANIDULAFUNGINA",
+   "date": "27/07/2015",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "103700663",
+   "name": "ECASE",
+   "date": "14/12/2015",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "103700637",
+   "name": "ANIDULAFUNGINA",
+   "date": "27/07/2015",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "103700663",
+   "name": "ECASE",
+   "date": "14/12/2015",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "103700637",
+   "name": "ANIDULAFUNGINA",
+   "date": "27/07/2015",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "103700637",
+   "name": "ANIDULAFUNGINA",
+   "date": "27/07/2015",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "103700637",
+   "name": "ANIDULAFUNGINA",
+   "date": "27/07/2015",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "103700637",
+   "name": "ANIDULAFUNGINA",
+   "date": "27/07/2015",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "103700637",
+   "name": "ANIDULAFUNGINA",
+   "date": "27/07/2015",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "17159229000176 - LABORATÓRIO TEUTO BRASILEIRO S/A",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "121100431",
+   "name": "ECALTA",
+   "date": "28/08/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "121100431",
+   "name": "ECALTA",
+   "date": "28/08/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "121100431",
+   "name": "ECALTA",
+   "date": "28/08/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "121100431",
+   "name": "ECALTA",
+   "date": "28/08/2017",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "121100431",
+   "name": "ECALTA",
+   "date": "28/08/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "121100431",
+   "name": "ECALTA",
+   "date": "28/08/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "anidulafungina"
+  },
+  {
+   "reg": "121100431",
+   "name": "ECALTA",
+   "date": "28/08/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "anidulafungina"
+  }
+ ],
+ "anvisa_n": 34,
+ "trials": {
+  "terms": [
+   "Anidulafungin",
+   "Anidulafungina",
+   "Anidulafungine",
+   "D-70013",
+   "D70013",
+   "Ecalta",
+   "Eraxis",
+   "LY-303366",
+   "LY303366",
+   "V-echinocandin",
+   "VER-002",
+   "VER002"
+  ],
+  "n_raw": 44,
+  "n_kept": 41,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 17,
+    "top": [
+     {
+      "nct": "NCT00496197",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2007-07"
+     },
+     {
+      "nct": "NCT00940017",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-09"
+     },
+     {
+      "nct": "NCT00841971",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2010-02"
+     },
+     {
+      "nct": "NCT01307930",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-01"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 13,
+    "top": [
+     {
+      "nct": "NCT01303549",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-11"
+     },
+     {
+      "nct": "NCT02021123",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-08"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT01176058",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2010-12"
+     },
+     {
+      "nct": "NCT05178862",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2022-08-03"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT00548262",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-02"
+     },
+     {
+      "nct": "NCT01734525",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2012-11"
+     }
+    ]
+   }
+  }
+ },
+ "row": 14
+}

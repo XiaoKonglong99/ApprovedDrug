@@ -1,0 +1,100 @@
+{
+ "name": "Onzigolide",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Onzigolide",
+   "table_name"
+  ],
+  [
+   "BIM-23A760",
+   "mc_rescue"
+  ],
+  [
+   "Dopastatin",
+   "mc_rescue"
+  ],
+  [
+   "TBR-760",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "Stage 2"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Onzigolide",
+   "BIM-23A760",
+   "Dopastatin",
+   "TBR-760"
+  ],
+  "n_raw": 3,
+  "n_kept": 3,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT00994214",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2009-10"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT00994214",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2009-10"
+     },
+     {
+      "nct": "NCT01018953",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2010-02"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT00994214",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2009-10"
+     }
+    ]
+   }
+  }
+ },
+ "row": 176
+}

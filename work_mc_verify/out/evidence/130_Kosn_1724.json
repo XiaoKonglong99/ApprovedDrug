@@ -1,0 +1,60 @@
+{
+ "name": "Kosn-1724",
+ "chembl": "CHEMBL4297393",
+ "dc": [],
+ "preferred": "KOSN-1724",
+ "aliases": [
+  [
+   "Kosn-1724",
+   "table_name"
+  ],
+  [
+   "Iso-fludelone",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Kosn-1724",
+   "Iso-fludelone"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT01379287",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2011-06-20"
+     }
+    ]
+   }
+  }
+ },
+ "row": 130
+}

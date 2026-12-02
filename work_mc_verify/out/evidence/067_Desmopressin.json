@@ -1,0 +1,1820 @@
+{
+ "name": "Desmopressin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "817",
+   "name": "desmopressin",
+   "fda_date": "1978-02-21",
+   "ema_date": "",
+   "pmda_date": "2019-06-18",
+   "cfda_date": "",
+   "matched": "desmopressin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Desmopressin",
+   "table_name"
+  ],
+  [
+   "Anhydrous desmopressin acetate",
+   "mc_rescue"
+  ],
+  [
+   "Concentraid",
+   "mc_rescue"
+  ],
+  [
+   "DESMOPRESSIN ACETATE",
+   "mc_rescue"
+  ],
+  [
+   "Ddavp",
+   "mc_rescue"
+  ],
+  [
+   "Desmomelt",
+   "mc_rescue"
+  ],
+  [
+   "Desmopresina",
+   "mc_rescue"
+  ],
+  [
+   "Desmopressin acetate anhydrous",
+   "mc_rescue"
+  ],
+  [
+   "Desmopressin acetate hydrate",
+   "mc_rescue"
+  ],
+  [
+   "Desmopressin acetate preservative free",
+   "mc_rescue"
+  ],
+  [
+   "Desmopressin acetate trihydrate",
+   "mc_rescue"
+  ],
+  [
+   "Desmopressine",
+   "mc_rescue"
+  ],
+  [
+   "Desmospray",
+   "mc_rescue"
+  ],
+  [
+   "Desmotabs",
+   "mc_rescue"
+  ],
+  [
+   "H01BA02",
+   "mc_rescue"
+  ],
+  [
+   "Minirin",
+   "mc_rescue"
+  ],
+  [
+   "Nocdurna",
+   "mc_rescue"
+  ],
+  [
+   "Noctiva",
+   "mc_rescue"
+  ],
+  [
+   "Nocutil",
+   "mc_rescue"
+  ],
+  [
+   "Noqdirna",
+   "mc_rescue"
+  ],
+  [
+   "Octim",
+   "mc_rescue"
+  ],
+  [
+   "Octostim",
+   "mc_rescue"
+  ],
+  [
+   "Presinex",
+   "mc_rescue"
+  ],
+  [
+   "Ser-120",
+   "mc_rescue"
+  ],
+  [
+   "Ser120",
+   "mc_rescue"
+  ],
+  [
+   "Stimate",
+   "mc_rescue"
+  ],
+  [
+   "minirinmelt",
+   "drugcentral"
+  ],
+  [
+   "adiuretin",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1978",
+  "EMA": "Stage 4",
+  "EU_National": "1981",
+  "NMPA": "2006",
+  "PMDA": "Approved",
+  "ANVISA": "Approved"
+ },
+ "fda": [
+  {
+   "appl": "ANDA076703",
+   "brand": "DESMOPRESSIN ACETATE (NEEDS NO REFRIGERATION)",
+   "ap": "20050127",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA091374",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20190214",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "NDA019955",
+   "brand": "DDAVP",
+   "ap": "19950906",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA215961",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20220819",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "NDA219873",
+   "brand": "DESMODA",
+   "ap": "20260225",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA074575",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20000218",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA077414",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20060307",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "NDA017922",
+   "brand": "DDAVP (NEEDS NO REFRIGERATION)",
+   "ap": "19780221",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "NDA017922",
+   "brand": "DDAVP",
+   "ap": "19780221",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA208357",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20190606",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA210223",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20200917",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA076470",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20050701",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA207880",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20170526",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "NDA021333",
+   "brand": "MINIRIN",
+   "ap": "20020916",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "NDA022517",
+   "brand": "NOCDURNA",
+   "ap": "20180621",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA077212",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20120412",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA210218",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20200214",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "NDA020355",
+   "brand": "STIMATE",
+   "ap": "19940307",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "NDA020355",
+   "brand": "STIMATE (NEEDS NO REFRIGERATION)",
+   "ap": "19940307",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA074830",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "19990125",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA074888",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "19971015",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "NDA021795",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20080508",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA077122",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20060125",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA091345",
+   "brand": "DESMOPRESSIN ACETATE (NEEDS NO REFRIGERATION)",
+   "ap": "20171003",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA210371",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20190128",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA075220",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20000828",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA201831",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20150528",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA216922",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20221116",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA078271",
+   "brand": "DESMOPRESSIN ACETATE (NEEDS NO REFRIGERATION)",
+   "ap": "20131223",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA200653",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20140627",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "NDA201656",
+   "brand": "NOCTIVA",
+   "ap": "20170303",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA216904",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20230320",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA091280",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20130125",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA204695",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20170822",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA213095",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20240321",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA219981",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20260227",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "NDA018938",
+   "brand": "DDAVP",
+   "ap": "19840330",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "NDA018938",
+   "brand": "DDAVP",
+   "ap": "19840330",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA204751",
+   "brand": "DESMOPRESSIN ACETATE",
+   "ap": "20170822",
+   "status": "Prescription",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "NDA019776",
+   "brand": "CONCENTRAID",
+   "ap": "19901226",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  },
+  {
+   "appl": "ANDA074574",
+   "brand": "DESMOPRESSIN ACETATE PRESERVATIVE FREE",
+   "ap": "20000218",
+   "status": "Discontinued",
+   "ingredient": "DESMOPRESSIN ACETATE",
+   "matched": "desmopressin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "60276754",
+   "name": "DESMOPRESSINE VIATRIS 120 microgrammes, lyophilisat sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/11/2025",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "60276754",
+   "name": "DESMOPRESSINE VIATRIS 120 microgrammes, lyophilisat sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/11/2025",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "60338978",
+   "name": "DESMOPRESSINE BIOGARAN 120 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/07/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "60338978",
+   "name": "DESMOPRESSINE BIOGARAN 120 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/07/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "61370861",
+   "name": "DESMOPRESSINE VIATRIS 240 microgrammes, lyophilisat sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/11/2025",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "61370861",
+   "name": "DESMOPRESSINE VIATRIS 240 microgrammes, lyophilisat sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/11/2025",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "61396361",
+   "name": "OCTIM 150 microgrammes/dose, solution pour pulvérisation nasale",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "31/07/1996",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "61396361",
+   "name": "OCTIM 150 microgrammes/dose, solution pour pulvérisation nasale",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "31/07/1996",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "61596554",
+   "name": "DESMOPRESSINE SANDOZ  240 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "21/06/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "61596554",
+   "name": "DESMOPRESSINE SANDOZ  240 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "21/06/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "62263894",
+   "name": "MINIRIN SPRAY 10 microgrammes par dose, solution endonasale en flacon pulvérisateur",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "08/02/1988",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "62263894",
+   "name": "MINIRIN SPRAY 10 microgrammes par dose, solution endonasale en flacon pulvérisateur",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "08/02/1988",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "62822682",
+   "name": "MINIRIN 0,1 mg, comprimé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "21/12/1988",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "63040150",
+   "name": "DESMOPRESSINE TEVA 60 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "24/10/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "63040150",
+   "name": "DESMOPRESSINE TEVA 60 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "24/10/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "63901314",
+   "name": "DESMOPRESSINE TEVA 240 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "24/10/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "63901314",
+   "name": "DESMOPRESSINE TEVA 240 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "24/10/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "64471869",
+   "name": "DESMOPRESSINE EG 240 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/07/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "64471869",
+   "name": "DESMOPRESSINE EG 240 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/07/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "64479727",
+   "name": "MINIRINMELT 60 microgrammes, lyophilisat oral",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "08/08/2005",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "64479727",
+   "name": "MINIRINMELT 60 microgrammes, lyophilisat oral",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "08/08/2005",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "64685392",
+   "name": "DESMOPRESSINE BIOGARAN 60 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/07/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "64685392",
+   "name": "DESMOPRESSINE BIOGARAN 60 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/07/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "64694815",
+   "name": "DESMOPRESSINE ZENTIVA 120 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "21/07/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "64694815",
+   "name": "DESMOPRESSINE ZENTIVA 120 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "21/07/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "64727382",
+   "name": "DESMOPRESSINE BIOGARAN 240 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/07/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "64727382",
+   "name": "DESMOPRESSINE BIOGARAN 240 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/07/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "66842127",
+   "name": "MINIRINMELT 240 microgrammes, lyophilisat oral",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "08/08/2005",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "66842127",
+   "name": "MINIRINMELT 240 microgrammes, lyophilisat oral",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "08/08/2005",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "67275313",
+   "name": "MINIRINMELT 120 microgrammes, lyophilisat oral",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "08/08/2005",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "67275313",
+   "name": "MINIRINMELT 120 microgrammes, lyophilisat oral",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "08/08/2005",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "67310718",
+   "name": "DESMOPRESSINE EG 120 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/07/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "67310718",
+   "name": "DESMOPRESSINE EG 120 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/07/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "67576220",
+   "name": "MINIRIN 4 microgrammes/mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "29/04/1988",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "67576220",
+   "name": "MINIRIN 4 microgrammes/mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "29/04/1988",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "68095745",
+   "name": "DESMOPRESSINE SANDOZ 120 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "21/06/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "68095745",
+   "name": "DESMOPRESSINE SANDOZ 120 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "21/06/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "68239932",
+   "name": "DESMOPRESSINE TEVA 120 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "24/10/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "68239932",
+   "name": "DESMOPRESSINE TEVA 120 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "24/10/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "68591296",
+   "name": "DESMOPRESSINE SANDOZ 60 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "21/06/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "68591296",
+   "name": "DESMOPRESSINE SANDOZ 60 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "21/06/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "68826207",
+   "name": "DESMOPRESSINE ZENTIVA 60 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "21/07/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "68826207",
+   "name": "DESMOPRESSINE ZENTIVA 60 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "21/07/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "68867442",
+   "name": "DESMOPRESSINE ZENTIVA 240 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "21/07/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "68867442",
+   "name": "DESMOPRESSINE ZENTIVA 240 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "21/07/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "69667804",
+   "name": "DESMOPRESSINE VIATRIS 60 microgrammes, lyophilisat sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/11/2025",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "69667804",
+   "name": "DESMOPRESSINE VIATRIS 60 microgrammes, lyophilisat sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/11/2025",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "69836880",
+   "name": "DESMOPRESSINE EG 60 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/07/2023",
+   "matched": "desmopressine"
+  },
+  {
+   "cis": "69836880",
+   "name": "DESMOPRESSINE EG 60 microgrammes, comprimé sublingual",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/07/2023",
+   "matched": "desmopressine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "89016",
+   "name": "DESMOPRESINA SANDOZ 120 MICROGRAMOS COMPRIMIDOS SUBLINGUALES EFG",
+   "aut": "2023-08-16",
+   "ema": false,
+   "comerc": true,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "89642",
+   "name": "DESMOPRESINA STADA 120 MICROGRAMOS COMPRIMIDOS SUBLINGUALES EFG",
+   "aut": "2024-06-18",
+   "ema": false,
+   "comerc": true,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "68268",
+   "name": "MINURIN FLAS 120 microgramos LIOFILIZADO ORAL",
+   "aut": "2006-12-15",
+   "ema": false,
+   "comerc": true,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "55637",
+   "name": "MINURIN 0, 1 MILIGRAMOS/MILILITRO GOTAS NASALES EN SOLUCION",
+   "aut": "1982-01-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "58566",
+   "name": "MINURIN 0,1 MILIGRAMOS/MILILITRO SOLUCION PARA PULVERIZACION NASAL",
+   "aut": "1992-07-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "61413",
+   "name": "MINURIN 4 MICROGRAMOS/ML SOLUCIÓN INYECTABLE",
+   "aut": "1997-09-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "78876",
+   "name": "NICTUR 360 MICROGRAMOS/ML SOLUCION ORAL",
+   "aut": "2014-11-19",
+   "ema": false,
+   "comerc": true,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "62821",
+   "name": "OCTOSTIM 1,5 mg/ml SOLUCIÓN PARA PULVERIZACIÓN NASAL",
+   "aut": "1999-12-23",
+   "ema": false,
+   "comerc": true,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "65911",
+   "name": "WETIRIN 0,1 mg COMPRIMIDOS",
+   "aut": "2004-02-17",
+   "ema": false,
+   "comerc": true,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "65910",
+   "name": "WETIRIN 0,2 mg COMPRIMIDOS",
+   "aut": "2004-02-17",
+   "ema": false,
+   "comerc": true,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "78875",
+   "name": "DESMIRIN 360 MICROGRAMOS/ML SOLUCION ORAL",
+   "aut": "2014-11-19",
+   "ema": false,
+   "comerc": false,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "89022",
+   "name": "DESMOPRESINA ARISTO 120 MICROGRAMOS COMPRIMIDOS SUBLINGUALES EFG",
+   "aut": "2023-08-23",
+   "ema": false,
+   "comerc": false,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "89023",
+   "name": "DESMOPRESINA ARISTO 240 MICROGRAMOS COMPRIMIDOS SUBLINGUALES EFG",
+   "aut": "2023-08-23",
+   "ema": false,
+   "comerc": false,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "89024",
+   "name": "DESMOPRESINA ARISTO 60 MICROGRAMOS COMPRIMIDOS SUBLINGUALES EFG",
+   "aut": "2023-08-23",
+   "ema": false,
+   "comerc": false,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "71385",
+   "name": "DESMOPRESINA TEVA 0,2 mg COMPRIMIDOS EFG",
+   "aut": "2009-09-18",
+   "ema": false,
+   "comerc": true,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "89000",
+   "name": "DESMOPRESINA TEVA 120 MICROGRAMOS COMPRIMIDOS SUBLINGUALES EFG",
+   "aut": "2023-10-17",
+   "ema": false,
+   "comerc": true,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "85270",
+   "name": "GAMAVAN 360 MICROGRAMOS/ML SOLUCION ORAL",
+   "aut": "2020-07-24",
+   "ema": false,
+   "comerc": true,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "68269",
+   "name": "MINURIN FLAS 240 microgramos LIOFILIZADO ORAL",
+   "aut": "2006-12-15",
+   "ema": false,
+   "comerc": true,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "68267",
+   "name": "MINURIN FLAS 60 microgramos LIOFILIZADO ORAL",
+   "aut": "2006-12-15",
+   "ema": false,
+   "comerc": true,
+   "matched": "desmopresina"
+  },
+  {
+   "nreg": "68566",
+   "name": "PRESINEX 0,1 mg COMPRIMIDOS",
+   "aut": "2007-02-28",
+   "ema": false,
+   "comerc": false,
+   "matched": "desmopresina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H20065070",
+   "zh": "去氨加压素注射液",
+   "en": "Desmopressin Injection",
+   "date": "2016-04-18",
+   "maker": "海南中和药业股份有限公司",
+   "type": "domestic",
+   "matched": "desmopressin"
+  },
+  {
+   "no": "国药准字H20060678",
+   "zh": "醋酸去氨加压素",
+   "en": "Desmopressin Acetate",
+   "date": "2016-04-18",
+   "maker": "海南中和药业股份有限公司",
+   "type": "domestic",
+   "matched": "desmopressin"
+  },
+  {
+   "no": "国药准字H20065069",
+   "zh": "去氨加压素注射液",
+   "en": "Desmopressin Injection",
+   "date": "2016-04-18",
+   "maker": "海南中和药业股份有限公司",
+   "type": "domestic",
+   "matched": "desmopressin"
+  },
+  {
+   "no": "H20170093",
+   "zh": "醋酸去氨加压素注射液",
+   "en": "Desmopressin Acetate Injection",
+   "brand": "Minirin",
+   "date": "2017-03-03",
+   "maker": "Ferring AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "desmopressin"
+  },
+  {
+   "no": "H20130173",
+   "zh": "醋酸去氨加压素注射液",
+   "en": "Desmopressin Acetate Injection",
+   "brand": "Octostim",
+   "date": "2018-11-19",
+   "maker": "Ferring AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "desmopressin"
+  },
+  {
+   "no": "H20160223",
+   "zh": "醋酸去氨加压素片",
+   "en": "Desmopressin Acetate Tablets",
+   "brand": "Minirin",
+   "date": "2019-09-27",
+   "maker": "Ferring AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "片剂",
+   "matched": "desmopressin"
+  },
+  {
+   "no": "H20140285",
+   "zh": "醋酸去氨加压素片",
+   "en": "Desmopressin Acetate Tablets",
+   "brand": "Minirin",
+   "date": "2019-09-27",
+   "maker": "Ferring AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "片剂",
+   "matched": "desmopressin"
+  },
+  {
+   "no": "H20140286",
+   "zh": "醋酸去氨加压素片",
+   "en": "Desmopressin Acetate Tablets",
+   "brand": "Minirin",
+   "date": "2019-09-27",
+   "maker": "Ferring AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "片剂",
+   "matched": "desmopressin"
+  },
+  {
+   "no": "国药准字H20100057",
+   "zh": "注射用醋酸去氨加压素",
+   "en": "Desmopressin Acetate For Injection",
+   "date": "2020-03-04",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "desmopressin"
+  },
+  {
+   "no": "国药准字H20060292",
+   "zh": "醋酸去氨加压素",
+   "en": "Desmopressin Acetate",
+   "date": "2020-04-10",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "desmopressin"
+  },
+  {
+   "no": "国药准字H20103403",
+   "zh": "去氨加压素片",
+   "en": "Desmopressin Tablets",
+   "date": "2020-05-26",
+   "maker": "海南中和药业股份有限公司",
+   "type": "domestic",
+   "matched": "desmopressin"
+  },
+  {
+   "no": "国药准字H20103402",
+   "zh": "去氨加压素片",
+   "en": "Desmopressin Tablets",
+   "date": "2020-05-26",
+   "maker": "海南中和药业股份有限公司",
+   "type": "domestic",
+   "matched": "desmopressin"
+  },
+  {
+   "no": "国药准字H20064093",
+   "zh": "去氨加压素注射液",
+   "en": "Desmopressin Injection",
+   "date": "2020-09-27",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "desmopressin"
+  },
+  {
+   "no": "国药准字H20064094",
+   "zh": "去氨加压素注射液",
+   "en": "Desmopressin Acetate Injection",
+   "date": "2020-09-27",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "desmopressin"
+  }
+ ],
+ "nmpa_n": 14,
+ "nmpa_zh": [
+  "去氨加压素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "110390115",
+   "name": "FURP-DESMOPRESSINA",
+   "date": "10/09/1990",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "110390115",
+   "name": "FURP-DESMOPRESSINA",
+   "date": "10/09/1990",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "110390115",
+   "name": "FURP-DESMOPRESSINA",
+   "date": "10/09/1990",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "43640754000119 - FUNDAÇÃO PARA O REMÉDIO POPULAR - FURP",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "108580192",
+   "name": "DESMOPRIN",
+   "date": "29/10/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "51603488000182 - PRODOTTI LABORATÓRIO FARMACÊUTICO LTDA.",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760001",
+   "name": "DDAVP",
+   "date": "19/10/2000",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760001",
+   "name": "DDAVP",
+   "date": "19/10/2000",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760001",
+   "name": "DDAVP",
+   "date": "19/10/2000",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760001",
+   "name": "DDAVP",
+   "date": "19/10/2000",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760001",
+   "name": "DDAVP",
+   "date": "19/10/2000",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760001",
+   "name": "DDAVP",
+   "date": "19/10/2000",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760001",
+   "name": "DDAVP",
+   "date": "19/10/2000",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760001",
+   "name": "DDAVP",
+   "date": "19/10/2000",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "109740186",
+   "name": "DESMURIN",
+   "date": "01/10/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "109740186",
+   "name": "DESMURIN",
+   "date": "01/10/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "109740186",
+   "name": "DESMURIN",
+   "date": "01/10/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "109740186",
+   "name": "DESMURIN",
+   "date": "01/10/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "109740186",
+   "name": "DESMURIN",
+   "date": "01/10/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "109740186",
+   "name": "DESMURIN",
+   "date": "01/10/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "109740186",
+   "name": "DESMURIN",
+   "date": "01/10/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "109740186",
+   "name": "DESMURIN",
+   "date": "01/10/2003",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "49475833000106 - BIOLAB SANUS FARMACÊUTICA LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "154710003",
+   "name": "D-VOID",
+   "date": "12/12/2005",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "04853101000166 - SUN FARMACÊUTICA LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "154710003",
+   "name": "D-VOID",
+   "date": "12/12/2005",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "04853101000166 - SUN FARMACÊUTICA LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760015",
+   "name": "DDAVP",
+   "date": "02/04/2007",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760015",
+   "name": "DDAVP",
+   "date": "02/04/2007",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "106460172",
+   "name": "ACETATO DE DESMOPRESSINA",
+   "date": "01/10/2007",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61282661000141 - LABORATORIO QUIMICO FARMACEUTICO BERGAMO LT",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760015",
+   "name": "DDAVP",
+   "date": "02/04/2007",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760015",
+   "name": "DDAVP",
+   "date": "02/04/2007",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760015",
+   "name": "DDAVP",
+   "date": "02/04/2007",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760015",
+   "name": "DDAVP",
+   "date": "02/04/2007",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760015",
+   "name": "DDAVP",
+   "date": "02/04/2007",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760015",
+   "name": "DDAVP",
+   "date": "02/04/2007",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760015",
+   "name": "DDAVP",
+   "date": "02/04/2007",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760015",
+   "name": "DDAVP",
+   "date": "02/04/2007",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760015",
+   "name": "DDAVP",
+   "date": "02/04/2007",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "106460172",
+   "name": "ACETATO DE DESMOPRESSINA",
+   "date": "01/10/2007",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61282661000141 - LABORATORIO QUIMICO FARMACEUTICO BERGAMO LT",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760015",
+   "name": "DDAVP",
+   "date": "02/04/2007",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760015",
+   "name": "DDAVP",
+   "date": "02/04/2007",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "146820022",
+   "name": "D-VOID",
+   "date": "21/03/2011",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "146820022",
+   "name": "D-VOID",
+   "date": "21/03/2011",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "05035244000123 - SUN FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760021",
+   "name": "EPONIM",
+   "date": "24/09/2018",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760021",
+   "name": "EPONIM",
+   "date": "24/09/2018",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760021",
+   "name": "EPONIM",
+   "date": "24/09/2018",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760021",
+   "name": "EPONIM",
+   "date": "24/09/2018",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760021",
+   "name": "EPONIM",
+   "date": "24/09/2018",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760021",
+   "name": "EPONIM",
+   "date": "24/09/2018",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "128760021",
+   "name": "EPONIM",
+   "date": "24/09/2018",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "74232034000148 - LABORATÓRIOS FERRING LTDA",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "106460234",
+   "name": "DOSYX",
+   "date": "04/03/2024",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61282661000141 - LABORATORIO QUIMICO FARMACEUTICO BERGAMO LT",
+   "ingredient": "acetato de desmopressina"
+  },
+  {
+   "reg": "106460234",
+   "name": "DOSYX",
+   "date": "04/03/2024",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61282661000141 - LABORATORIO QUIMICO FARMACEUTICO BERGAMO LT",
+   "ingredient": "acetato de desmopressina"
+  }
+ ],
+ "anvisa_n": 48,
+ "trials": {
+  "terms": [
+   "Desmopressin",
+   "Anhydrous desmopressin acetate",
+   "Concentraid",
+   "DESMOPRESSIN ACETATE",
+   "Ddavp",
+   "Desmomelt",
+   "Desmopresina",
+   "Desmopressin acetate anhydrous",
+   "Desmopressin acetate hydrate",
+   "Desmopressin acetate preservative free",
+   "Desmopressin acetate trihydrate",
+   "Desmopressine",
+   "Desmospray",
+   "Desmotabs",
+   "H01BA02",
+   "Minirin",
+   "Nocdurna",
+   "Noctiva",
+   "Nocutil",
+   "Noqdirna",
+   "Octim",
+   "Octostim",
+   "Presinex",
+   "Ser-120",
+   "Ser120"
+  ],
+  "n_raw": 132,
+  "n_kept": 117,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 21,
+    "top": [
+     {
+      "nct": "NCT03379974",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2018-07-31"
+     },
+     {
+      "nct": "NCT04420585",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2020-07-07"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 16,
+    "top": [
+     {
+      "nct": "NCT00245479",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2002-04"
+     },
+     {
+      "nct": "NCT00209261",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-12"
+     },
+     {
+      "nct": "NCT00337766",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2006-06"
+     },
+     {
+      "nct": "NCT00748072",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-08"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT02125188",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-01"
+     },
+     {
+      "nct": "NCT03389412",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-10-01"
+     },
+     {
+      "nct": "NCT00902057",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2009-06"
+     },
+     {
+      "nct": "NCT07712328",
+      "phase": "PHASE4",
+      "status": "ENROLLING_BY_INVITATION",
+      "start": "2026-06-02"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 8,
+    "top": [
+     {
+      "nct": "NCT01078753",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2010-01"
+     },
+     {
+      "nct": "NCT01280188",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-01"
+     },
+     {
+      "nct": "NCT02905682",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2016-09"
+     },
+     {
+      "nct": "NCT02904759",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2016-09"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT03343418",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2015-02"
+     },
+     {
+      "nct": "NCT06622187",
+      "phase": "PHASE4",
+      "status": "ENROLLING_BY_INVITATION",
+      "start": "2024-08-14"
+     }
+    ]
+   }
+  }
+ },
+ "row": 67
+}

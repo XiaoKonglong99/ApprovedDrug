@@ -1,0 +1,82 @@
+{
+ "name": "Kos-1584",
+ "chembl": "CHEMBL4297296",
+ "dc": [],
+ "preferred": "KOS-1584",
+ "aliases": [
+  [
+   "Kos-1584",
+   "table_name"
+  ],
+  [
+   "(e)-9,10-dehydroepothilone d",
+   "chembl"
+  ],
+  [
+   "(e)-9,10-didehydroepothilone d",
+   "chembl"
+  ],
+  [
+   "9,10-trans-dehydroepothilone d",
+   "chembl"
+  ],
+  [
+   "Dehydelone",
+   "chembl"
+  ],
+  [
+   "R-1645",
+   "chembl"
+  ],
+  [
+   "R1645",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Kos-1584",
+   "Dehydelone",
+   "R-1645",
+   "R1645"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT00651508",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2008-04"
+     }
+    ]
+   }
+  }
+ },
+ "row": 129
+}

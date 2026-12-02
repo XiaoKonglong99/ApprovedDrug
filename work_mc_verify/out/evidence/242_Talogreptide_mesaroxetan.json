@@ -1,0 +1,95 @@
+{
+ "name": "Talogreptide mesaroxetan",
+ "chembl": "CHEMBL6068177",
+ "dc": [],
+ "preferred": "TALOGREPTIDE MESAROXETAN",
+ "aliases": [
+  [
+   "Talogreptide mesaroxetan",
+   "table_name"
+  ],
+  [
+   "64Cu-SAR-BBN",
+   "mc_rescue"
+  ],
+  [
+   "Copper-64 labelled sar-bombesin",
+   "mc_rescue"
+  ],
+  [
+   "Cu-64 SAR-bombesin",
+   "mc_rescue"
+  ],
+  [
+   "SAR-BBN",
+   "mc_rescue"
+  ],
+  [
+   "SAR-BBN CU-64",
+   "mc_rescue"
+  ],
+  [
+   "SAR-bombesin",
+   "mc_rescue"
+  ],
+  [
+   "SAR-BBN FREE BASE NON-LABELED",
+   "chembl"
+  ],
+  [
+   "Talogreptida mesaroxetan",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Talogreptide mesaroxetan",
+   "64Cu-SAR-BBN",
+   "Copper-64 labelled sar-bombesin",
+   "Cu-64 SAR-bombesin",
+   "SAR-BBN",
+   "SAR-BBN CU-64",
+   "SAR-bombesin",
+   "SAR-BBN FREE BASE NON-LABELED",
+   "Talogreptida mesaroxetan"
+  ],
+  "n_raw": 3,
+  "n_kept": 3,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT05407311",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2022-09-19"
+     }
+    ]
+   }
+  }
+ },
+ "row": 242
+}

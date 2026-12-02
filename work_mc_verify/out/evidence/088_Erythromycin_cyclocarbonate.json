@@ -1,0 +1,117 @@
+{
+ "name": "Erythromycin cyclocarbonate",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Erythromycin cyclocarbonate",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Approved",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "H20160192",
+   "zh": "环酯红霉素片",
+   "en": "Erythromycin Cyclic 11,12-Carbonate Tablets",
+   "brand": "Davercin",
+   "date": "2016-03-25",
+   "maker": "Tarchomin Pharmaceutical Works “Polfa” S.A.",
+   "country": "波兰",
+   "type": "imported",
+   "form": "片剂",
+   "matched": "zh"
+  },
+  {
+   "no": "H20171088",
+   "zh": "环酯红霉素片",
+   "en": "Erythromycin Cyclic 11,12-Carbonate Tablets",
+   "brand": "Davercin",
+   "date": "2017-08-01",
+   "maker": "Tarchomin Pharmaceutical Works “Polfa”S.A.",
+   "country": "波兰",
+   "type": "imported",
+   "form": "片剂",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字J20170047",
+   "zh": "环酯红霉素片",
+   "en": "Erythromycin Cyclic 11,12-Carbonate Tablets",
+   "brand": "达发新",
+   "date": "2017-08-29",
+   "maker": "Tarchomin Pharmaceutical Works “Polfa”S.A.",
+   "country": "波兰",
+   "type": "imported",
+   "form": "片剂",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20080470",
+   "zh": "环酯红霉素胶囊",
+   "en": "Erythromycin Cyclic 11,12-Carbonate Capsules",
+   "date": "2018-03-22",
+   "maker": "澳美制药(海南)有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20090269",
+   "zh": "环酯红霉素干混悬剂",
+   "en": "Erythromycin Cyclocarbonate for Suspension",
+   "date": "2019-01-15",
+   "maker": "澳美制药(海南)有限公司",
+   "type": "domestic",
+   "matched": "erythromycin cyclocarbonate"
+  },
+  {
+   "no": "国药准字H20030058",
+   "zh": "环酯红霉素片",
+   "en": "Erythromycin Cyclocarbonate Tablets",
+   "date": "2020-07-29",
+   "maker": "华润双鹤药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin cyclocarbonate"
+  },
+  {
+   "no": "国药准字H20030057",
+   "zh": "环酯红霉素片",
+   "en": "Erythromycin Cyclocarbonate Tablets",
+   "date": "2020-07-29",
+   "maker": "华润双鹤药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin cyclocarbonate"
+  }
+ ],
+ "nmpa_n": 7,
+ "nmpa_zh": [
+  "环酯红霉素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Erythromycin cyclocarbonate"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 88
+}

@@ -1,0 +1,181 @@
+{
+ "name": "Temoporfin",
+ "chembl": "CHEMBL500576",
+ "dc": [
+  {
+   "id": "2588",
+   "name": "temoporfin",
+   "fda_date": "",
+   "ema_date": "2001-10-24",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "temoporfin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Temoporfin",
+   "table_name"
+  ],
+  [
+   "EF-9",
+   "chembl"
+  ],
+  [
+   "EF9",
+   "chembl"
+  ],
+  [
+   "Foscan",
+   "chembl"
+  ],
+  [
+   "M-thpc",
+   "chembl"
+  ],
+  [
+   "Mthpc",
+   "chembl"
+  ],
+  [
+   "SML-1707",
+   "chembl"
+  ],
+  [
+   "SML1707",
+   "chembl"
+  ],
+  [
+   "Temoporfina",
+   "chembl"
+  ],
+  [
+   "Temoporfine",
+   "chembl"
+  ],
+  [
+   "foslipos",
+   "drugcentral"
+  ],
+  [
+   "fosgel",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "2001",
+  "EU_National": "Approved",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [
+  {
+   "name": "Foscan",
+   "no": "EMEA/H/C/000318",
+   "status": "Authorised",
+   "ec_date": "29/03/2016",
+   "ma_date": "24/10/2001",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/foscan",
+   "opinion": "",
+   "matched": "temoporfin"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [],
+ "es": [
+  {
+   "nreg": "01197003",
+   "name": "FOSCAN 1 mg/ml SOLUCION INYECTABLE",
+   "aut": "2011-04-25",
+   "ema": true,
+   "comerc": false,
+   "matched": "temoporfina"
+  },
+  {
+   "nreg": "01197004",
+   "name": "FOSCAN 1 mg/ml SOLUCION INYECTABLE",
+   "aut": "2011-04-25",
+   "ema": true,
+   "comerc": false,
+   "matched": "temoporfina"
+  },
+  {
+   "nreg": "01197005",
+   "name": "FOSCAN 1 mg/ml SOLUCION INYECTABLE",
+   "aut": "2011-04-25",
+   "ema": true,
+   "comerc": false,
+   "matched": "temoporfina"
+  },
+  {
+   "nreg": "01197002",
+   "name": "FOSCAN 4 mg/ml SOLUCION INYECTABLE",
+   "aut": "2011-04-25",
+   "ema": true,
+   "comerc": false,
+   "matched": "temoporfina"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Temoporfin",
+   "EF-9",
+   "Foscan",
+   "M-thpc",
+   "Mthpc",
+   "SML-1707",
+   "SML1707",
+   "Temoporfina",
+   "Temoporfine",
+   "foslipos",
+   "fosgel"
+  ],
+  "n_raw": 9,
+  "n_kept": 8,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT00003856",
+      "phase": "PHASE2",
+      "status": "UNKNOWN",
+      "start": "1998-10"
+     },
+     {
+      "nct": "NCT01415986",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2010-11"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT01016002",
+      "phase": "PHASE2",
+      "status": "UNKNOWN",
+      "start": "2006-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 249
+}

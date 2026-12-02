@@ -1,0 +1,23 @@
+{
+ "row": 237,
+ "name": "Spiramycin",
+ "cells": {
+  "FDA": {
+   "value": "Stage 4",
+   "source": "NCT00004317 (Ph4, US sites; interventions include Spiramycin, congenital toxoplasmosis), https://clinicaltrials.gov/study/NCT00004317",
+   "note": "confirmed NA -> Stage 4; spiramycin is not FDA-approved (supplied under IND only)"
+  },
+  "EMA": {
+   "value": "Stage 3",
+   "source": "NCT01189448 (Ph3, completed, France; Spiramycine vs pyrimethamine/sulfadiazine in pregnancy), https://clinicaltrials.gov/study/NCT01189448",
+   "note": "confirmed NA -> Stage 3; no centralised EPAR for spiramycin"
+  },
+  "EU_National": {
+   "value": "1972",
+   "source": "AEMPS CIMA nº 49735 ROVAMYCINE 1,5 MUI comprimidos, autorización 01/01/1972 (https://cima.aemps.es/cima/rest/medicamento?nregistro=49735); ANSM CIS 64212005 ROVAMYCINE (AMM 1983-03-21)",
+   "note": "changed NA -> 1972. CIMA's timestamp is 1971-12-31 23:00 UTC = 1 Jan 1972 Madrid time, so 1972 rather than the proposed 1971. Rovamycine was launched in France c.1955, but the earliest registration with an ID that can be documented is the Spanish one from 1972"
+  }
+ },
+ "note": "Spiramycin trials and national approvals are confirmed. They were wrongly also attached to Acetylspiramycin (row 3).",
+ "checked": "2026-12-02"
+}

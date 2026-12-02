@@ -1,0 +1,28 @@
+{
+ "row": 236,
+ "name": "Spinosad",
+ "cells": {
+  "EMA": {
+   "value": "NA",
+   "source": "EU CTR search 'spinosad': no trials (https://www.clinicaltrialsregister.eu/ctr-search/search?query=spinosad); CT.gov spinosad trials have sites only in US, Pakistan, Guatemala; no EU human authorisation (AEMPS CIMA: 0 products)",
+   "note": "Stage 2 -> NA; proposed Stage 4 rejected: NCT00519753 (DuoTrav), NCT07533110 (NOVAMag membrane), NCT00180570 (pacing leads) are false name matches, not spinosad; no EU spinosad trial found to support Stage 2"
+  },
+  "EU_National": {
+   "value": "NA",
+   "source": "EU CTR search 'spinosad': no trials; AEMPS CIMA nombre=spinosad: 0 products; CT.gov spinosad trials only US/Pakistan/Guatemala",
+   "note": "Stage 2 -> NA; proposed Stage 4 rejected (false matches NCT00519753, NCT07533110, NCT00180570); no EU spinosad trial found"
+  },
+  "NMPA": {
+   "value": "NA",
+   "source": "NCT06554652 is a neck-dissection surgery trial in PTC (China), not spinosad; no Chinese spinosad trial found on CT.gov",
+   "note": "kept NA; proposed Stage 3 rejected (false match)"
+  },
+  "PMDA": {
+   "value": "NA",
+   "source": "No spinosad trial in CT.gov or jRCT; the Japanese head-lice trial jRCT2031220028 (Kaken, KAR 0.5%) is ivermectin lotion, not spinosad",
+   "note": "Stage 2 -> NA; table Stage 2 not reproducible, no Japanese spinosad trial found"
+  }
+ },
+ "note": "Spinosad (Natroba) is a US-only human product (FDA NDA022408, 2011); human trials registered only in US, Pakistan, Guatemala. If the curator had a specific source for the Stage 2 values, re-check it.",
+ "checked": "2026-12-02"
+}

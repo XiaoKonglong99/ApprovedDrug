@@ -1,0 +1,226 @@
+{
+ "name": "Grazoprevir",
+ "chembl": "CHEMBL2063090",
+ "dc": [
+  {
+   "id": "5081",
+   "name": "grazoprevir",
+   "fda_date": "2016-01-28",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "grazoprevir"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Grazoprevir",
+   "table_name"
+  ],
+  [
+   "Grazoprevir Anhydrous",
+   "round1-3"
+  ],
+  [
+   "Grazoprevir anhydrous component of zepatier",
+   "chembl"
+  ],
+  [
+   "MK-5172",
+   "chembl"
+  ],
+  [
+   "MK-5172 ANHYDROUS",
+   "chembl"
+  ],
+  [
+   "MK5172",
+   "drugcentral"
+  ],
+  [
+   "grazoprevir hydrate",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2016",
+  "EMA": "2016",
+  "EU_National": "Approved",
+  "NMPA": "NA",
+  "PMDA": "Approved",
+  "ANVISA": "2017"
+ },
+ "fda": [
+  {
+   "appl": "NDA208261",
+   "brand": "ZEPATIER",
+   "ap": "20160128",
+   "status": "Discontinued",
+   "ingredient": "GRAZOPREVIR",
+   "matched": "grazoprevir"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Zepatier",
+   "no": "EMEA/H/C/004126",
+   "status": "Authorised",
+   "ec_date": "07/11/2025",
+   "ma_date": "22/07/2016",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zepatier",
+   "opinion": "",
+   "matched": "grazoprevir"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Grazoprevir Anhydrous",
+   "EU_National": "Approved",
+   "FR_year": "",
+   "ES_year": "",
+   "A57_countries": "Iceland; Liechtenstein; Norway"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "66198173",
+   "name": "ZEPATIER 50 mg/100 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Non commercialisée",
+   "date": "22/07/2016",
+   "matched": "grazoprevir"
+  },
+  {
+   "cis": "66198173",
+   "name": "ZEPATIER 50 mg/100 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Non commercialisée",
+   "date": "22/07/2016",
+   "matched": "grazoprevir"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "1161119001",
+   "name": "ZEPATIER 50MG/100MG COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "2016-08-01",
+   "ema": true,
+   "comerc": false,
+   "matched": "grazoprevir"
+  },
+  {
+   "nreg": "1161119001IP",
+   "name": "ZEPATIER 50MG/100MG COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "2026-11-17",
+   "ema": true,
+   "comerc": false,
+   "matched": "grazoprevir"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "100290198",
+   "name": "ZEPATIER",
+   "date": "04/12/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "45987013000134 - ORGANON FARMACÊUTICA LTDA.",
+   "ingredient": "grazoprevir monoidratado"
+  },
+  {
+   "reg": "101710221",
+   "name": "ZEPATIER",
+   "date": "31/01/2022",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "03560974000118 - MERCK SHARP & DOHME FARMACEUTICA LTDA.",
+   "ingredient": "grazoprevir monoidratado"
+  }
+ ],
+ "anvisa_n": 2,
+ "trials": {
+  "terms": [
+   "Grazoprevir",
+   "Grazoprevir Anhydrous",
+   "Grazoprevir anhydrous component of zepatier",
+   "MK-5172",
+   "MK-5172 ANHYDROUS",
+   "MK5172",
+   "grazoprevir hydrate"
+  ],
+  "n_raw": 95,
+  "n_kept": 79,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 8,
+    "top": [
+     {
+      "nct": "NCT02781649",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2016-07-20"
+     },
+     {
+      "nct": "NCT02945150",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-02-01"
+     },
+     {
+      "nct": "NCT02902120",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-05-01"
+     },
+     {
+      "nct": "NCT03093415",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-05-30"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 9,
+    "top": [
+     {
+      "nct": "NCT03111108",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-06-20"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 4",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT03144635",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-04-01"
+     },
+     {
+      "nct": "NCT03022006",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2017-01-15"
+     }
+    ]
+   }
+  }
+ },
+ "row": 112
+}

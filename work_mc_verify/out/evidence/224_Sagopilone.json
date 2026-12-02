@@ -1,0 +1,133 @@
+{
+ "name": "Sagopilone",
+ "chembl": "CHEMBL2304041",
+ "dc": [],
+ "preferred": "SAGOPILONE",
+ "aliases": [
+  [
+   "Sagopilone",
+   "table_name"
+  ],
+  [
+   "BAY86-5302",
+   "chembl"
+  ],
+  [
+   "DE-03757",
+   "chembl"
+  ],
+  [
+   "Sagopilona",
+   "chembl"
+  ],
+  [
+   "ZK 219477",
+   "chembl"
+  ],
+  [
+   "ZK-EPO",
+   "chembl"
+  ],
+  [
+   "Zk219477",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Sagopilone",
+   "BAY86-5302",
+   "DE-03757",
+   "Sagopilona",
+   "ZK 219477",
+   "ZK-EPO",
+   "Zk219477"
+  ],
+  "n_raw": 14,
+  "n_kept": 14,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT00313248",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2006-04"
+     },
+     {
+      "nct": "NCT00350051",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2006-08-01"
+     },
+     {
+      "nct": "NCT00325351",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2006-08-24"
+     },
+     {
+      "nct": "NCT00598507",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2007-05"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT00160069",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2005-08"
+     },
+     {
+      "nct": "NCT00288249",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2005-12"
+     },
+     {
+      "nct": "NCT00397072",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2006-06"
+     },
+     {
+      "nct": "NCT00751205",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2008-08"
+     }
+    ]
+   }
+  }
+ },
+ "row": 224
+}

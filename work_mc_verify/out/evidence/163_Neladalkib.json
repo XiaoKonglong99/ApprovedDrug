@@ -1,0 +1,100 @@
+{
+ "name": "Neladalkib",
+ "chembl": "CHEMBL6068023",
+ "dc": [],
+ "preferred": "NELADALKIB",
+ "aliases": [
+  [
+   "Neladalkib",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "2026",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "NA",
+  "PMDA": "Stage 3",
+  "ANVISA": "Stage 3"
+ },
+ "fda": [
+  {
+   "appl": "NDA220936",
+   "brand": "NELKARMI",
+   "ap": "20261117",
+   "status": "Prescription",
+   "ingredient": "NELADALKIB",
+   "matched": "neladalkib"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Neladalkib"
+  ],
+  "n_raw": 4,
+  "n_kept": 3,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT06765109",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2025-07-17"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT06765109",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2025-07-17"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT06765109",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2025-07-17"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT06765109",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2025-07-17"
+     }
+    ]
+   }
+  }
+ },
+ "row": 163
+}

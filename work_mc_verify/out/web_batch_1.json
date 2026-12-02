@@ -1,0 +1,358 @@
+[
+ {
+  "row": 59,
+  "name": "Dalbavancin",
+  "all_current_cells": {
+   "FDA": "2014",
+   "EMA": "2014",
+   "EU_National": "2024",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "Stage 3"
+  },
+  "to_check": [
+   {
+    "regulator": "EMA",
+    "status": "web",
+    "table_value": "2014",
+    "proposed": "2014",
+    "why": "year mismatch: table 2014, local evidence 2015",
+    "evidence_so_far": "EMA EPAR EMEA/H/C/002840 Xydalba (MA 2015-02-19, Authorised) https://www.ema.europa.eu/en/medicines/human/EPAR/xydalba"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 105,
+  "name": "Gadoquatrane",
+  "all_current_cells": {
+   "FDA": "2026",
+   "EMA": "Stage 3",
+   "EU_National": "Stage 3",
+   "NMPA": "Stage 3",
+   "PMDA": "Stage 3",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "PMDA",
+    "status": "web",
+    "table_value": "Stage 3",
+    "proposed": "Approved",
+    "why": "table says Stage 3 but local approval record found (no year)",
+    "evidence_so_far": "KEGG Japanese drug list (br08301): D12906 Gadoquatrane hydrate (JAN) | ClinicalTrials.gov: NCT05915728 (Ph3, completed), NCT05915702 (Ph3, completed), NCT05915026 (Ph3, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 110,
+  "name": "Glasmacinal",
+  "all_current_cells": {
+   "FDA": "NA",
+   "EMA": "Stage 2",
+   "EU_National": "Stage 2",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "EMA",
+    "status": "keep",
+    "table_value": "Stage 2",
+    "proposed": "Stage 2",
+    "why": "no matching trial found (table Stage 2)",
+    "evidence_so_far": ""
+   },
+   {
+    "regulator": "EU_National",
+    "status": "keep",
+    "table_value": "Stage 2",
+    "proposed": "Stage 2",
+    "why": "no matching trial found (table Stage 2)",
+    "evidence_so_far": ""
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 117,
+  "name": "Hydroxocobalamin",
+  "all_current_cells": {
+   "FDA": "1978",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "2001"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "web",
+    "table_value": "1978",
+    "proposed": "1978",
+    "why": "year mismatch: table 1978, local evidence 1975",
+    "evidence_so_far": "Drugs@FDA: ANDA080778 ALPHAREDISOL (Discontinued; ORIG AP 1975-04-18); ANDA085998 HYDROXOCOBALAMIN (Prescription; ORIG AP 1978-08-16); ANDA084629 HYDROXOMIN (Discontinued; ORIG AP 1981-05-01); +3 more applications; DrugCentral FDA 1978-08-16"
+   },
+   {
+    "regulator": "EMA",
+    "status": "web",
+    "table_value": "NA",
+    "proposed": "2007",
+    "why": "table says NA but local approval record found (2007); trial evidence Stage 4 > table NA",
+    "evidence_so_far": "EMA EPAR EMEA/H/C/000806 Cyanokit (MA 2007-11-23, Authorised) https://www.ema.europa.eu/en/medicines/human/EPAR/cyanokit | ClinicalTrials.gov: NCT02270749 (Ph4, completed)"
+   },
+   {
+    "regulator": "EU_National",
+    "status": "web",
+    "table_value": "NA",
+    "proposed": "1968",
+    "why": "table says NA but local approval record found (1968); trial evidence Stage 4 > table NA",
+    "evidence_so_far": "AEMPS CIMA nº 46090 MEGAMILBEDOCE 5.000 MICROGRAMOS/ML SOLUCIÓN INYECTABLE (aut. 1968-05-31); 3 ES product(s) | ClinicalTrials.gov: NCT02270749 (Ph4, completed)"
+   },
+   {
+    "regulator": "NMPA",
+    "status": "web",
+    "table_value": "NA",
+    "proposed": "Approved",
+    "why": "table says NA but local approval record found (no year); trial evidence Stage 1 > table NA",
+    "evidence_so_far": "NMPA 药品数据库 (2 record(s)): 国药准字H11021930 盐酸羟钴铵注射液 (2016-05-09, 华润双鹤药业股份有限公司); 国药准字H41024838 盐酸羟钴胺注射液 (2019-03-15, 上海锦帝九州药业(安阳)有限公司) | ClinicalTrials.gov (ChEMBL-linked): NCT01531790 (Ph1, completed)"
+   },
+   {
+    "regulator": "PMDA",
+    "status": "web",
+    "table_value": "NA",
+    "proposed": "Approved",
+    "why": "table says NA but local approval record found (no year)",
+    "evidence_so_far": "KEGG Japanese drug list (br08301): D02707 Hydroxocobalamin acetate (JP19)"
+   },
+   {
+    "regulator": "ANVISA",
+    "status": "web",
+    "table_value": "2001",
+    "proposed": "2001",
+    "why": "year mismatch: table 2001, local evidence 0990",
+    "evidence_so_far": "ANVISA registro 106030015 FOL SANG B 12 (Específico, processo 05/10/0990, Inativo); 54 record(s), 17 active in sample; active e.g. 104440050 ETNA"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 118,
+  "name": "Hydroxocobalamin acetate",
+  "all_current_cells": {
+   "FDA": "1968",
+   "EMA": "Stage 2/3",
+   "EU_National": "Stage 2/3",
+   "NMPA": "Stage 1/2",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "web",
+    "table_value": "1968",
+    "proposed": "1968",
+    "why": "year mismatch: table 1968, local evidence 1975",
+    "evidence_so_far": "Drugs@FDA: ANDA080778 ALPHAREDISOL (Discontinued; ORIG AP 1975-04-18); ANDA085998 HYDROXOCOBALAMIN (Prescription; ORIG AP 1978-08-16); ANDA084629 HYDROXOMIN (Discontinued; ORIG AP 1981-05-01); +3 more applications; DrugCentral FDA 1978-08-16"
+   },
+   {
+    "regulator": "EMA",
+    "status": "web",
+    "table_value": "Stage 2/3",
+    "proposed": "2007",
+    "why": "table says Stage 2/3 but local approval record found (2007); trial evidence Stage 4 > table Stage 2/3",
+    "evidence_so_far": "EMA EPAR EMEA/H/C/000806 Cyanokit (MA 2007-11-23, Authorised) https://www.ema.europa.eu/en/medicines/human/EPAR/cyanokit | ClinicalTrials.gov: NCT02270749 (Ph4, completed)"
+   },
+   {
+    "regulator": "EU_National",
+    "status": "web",
+    "table_value": "Stage 2/3",
+    "proposed": "1968",
+    "why": "table says Stage 2/3 but local approval record found (1968); trial evidence Stage 4 > table Stage 2/3",
+    "evidence_so_far": "AEMPS CIMA nº 46090 MEGAMILBEDOCE 5.000 MICROGRAMOS/ML SOLUCIÓN INYECTABLE (aut. 1968-05-31); 3 ES product(s) | ClinicalTrials.gov: NCT02270749 (Ph4, completed)"
+   },
+   {
+    "regulator": "NMPA",
+    "status": "web",
+    "table_value": "Stage 1/2",
+    "proposed": "Approved",
+    "why": "table says Stage 1/2 but local approval record found (no year); trial evidence only Stage 1 (table Stage 1/2)",
+    "evidence_so_far": "NMPA 药品数据库 (2 record(s)): 国药准字H11021930 盐酸羟钴铵注射液 (2016-05-09, 华润双鹤药业股份有限公司); 国药准字H41024838 盐酸羟钴胺注射液 (2019-03-15, 上海锦帝九州药业(安阳)有限公司) | ClinicalTrials.gov (ChEMBL-linked): NCT01531790 (Ph1, completed)"
+   },
+   {
+    "regulator": "PMDA",
+    "status": "web",
+    "table_value": "NA",
+    "proposed": "Approved",
+    "why": "table says NA but local approval record found (no year)",
+    "evidence_so_far": "KEGG Japanese drug list (br08301): D02707 Hydroxocobalamin acetate (JP19)"
+   },
+   {
+    "regulator": "ANVISA",
+    "status": "web",
+    "table_value": "NA",
+    "proposed": "0990",
+    "why": "table says NA but local approval record found (0990)",
+    "evidence_so_far": "ANVISA registro 106030015 FOL SANG B 12 (Específico, processo 05/10/0990, Inativo); 54 record(s), 17 active in sample; active e.g. 104440050 ETNA"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 128,
+  "name": "Kitasamycine",
+  "all_current_cells": {
+   "FDA": "NA",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "2015",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [],
+  "identity_question": "Kitasamycin (leucomycin, 吉他霉素) — check vs Acetylkitasamycin; PMDA? (leucomycin was marketed in Japan)."
+ },
+ {
+  "row": 162,
+  "name": "Natamycin",
+  "all_current_cells": {
+   "FDA": "1978",
+   "EMA": "NA",
+   "EU_National": "Approved",
+   "NMPA": "2007",
+   "PMDA": "Approved",
+   "ANVISA": "Stage 3"
+  },
+  "to_check": [
+   {
+    "regulator": "PMDA",
+    "status": "web",
+    "table_value": "Approved",
+    "proposed": "Approved",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": ""
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 209,
+  "name": "Rifampin",
+  "all_current_cells": {
+   "FDA": "1971",
+   "EMA": "Stage 4",
+   "EU_National": "1968",
+   "NMPA": "Approved",
+   "PMDA": "Approved",
+   "ANVISA": "Approved"
+  },
+  "to_check": [
+   {
+    "regulator": "PMDA",
+    "status": "web",
+    "table_value": "Approved",
+    "proposed": "Approved",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": "ClinicalTrials.gov: NCT04630145 (Ph2|Ph3, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 248,
+  "name": "Telithromycin",
+  "all_current_cells": {
+   "FDA": "2004",
+   "EMA": "2001",
+   "EU_National": "NA",
+   "NMPA": "NA",
+   "PMDA": "2003",
+   "ANVISA": "2001"
+  },
+  "to_check": [
+   {
+    "regulator": "PMDA",
+    "status": "web",
+    "table_value": "2003",
+    "proposed": "2003",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": "ClinicalTrials.gov: NCT00638534 (Ph3, completed), NCT00638859 (Ph3, completed), NCT00408135 (Ph3, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 274,
+  "name": "Zadavotide guraxetan",
+  "all_current_cells": {
+   "FDA": "Stage 3",
+   "EMA": "Stage 3",
+   "EU_National": "Stage 3",
+   "NMPA": "Stage 2",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "NMPA",
+    "status": "update",
+    "table_value": "Stage 2",
+    "proposed": "Stage 3",
+    "why": "trial evidence Stage 3 > table Stage 2",
+    "evidence_so_far": "ClinicalTrials.gov: NCT07611110 (Ph3, recruiting)"
+   },
+   {
+    "regulator": "PMDA",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 3",
+    "why": "trial evidence Stage 3 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT07611110 (Ph3, recruiting)"
+   },
+   {
+    "regulator": "ANVISA",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 3",
+    "why": "trial evidence Stage 3 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT07611110 (Ph3, recruiting)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 279,
+  "name": "Zotiraciclib",
+  "all_current_cells": {
+   "FDA": "Stage 2",
+   "EMA": "Stage 1",
+   "EU_National": "Stage 1",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "keep",
+    "table_value": "Stage 2",
+    "proposed": "Stage 2",
+    "why": "trial evidence only Stage 1/2 (table Stage 2)",
+    "evidence_so_far": "ClinicalTrials.gov: NCT05588141 (Ph1|Ph2, recruiting), NCT02942264 (Ph1|Ph2, terminated)"
+   },
+   {
+    "regulator": "NMPA",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 1",
+    "why": "trial evidence Stage 1 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT03904628 (Ph1, unknown)"
+   }
+  ],
+  "identity_question": ""
+ }
+]

@@ -1,0 +1,23 @@
+{
+ "row": 239,
+ "name": "Surotomycin",
+ "checked": "2026-12-02",
+ "cells": {
+  "FDA": {
+   "value": "Stage 3",
+   "source": "NCT01597505 (MK-4261-005, Ph3, completed; EudraCT 2012-000252-34 results list US 267 subjects) and NCT01598311 (MK-4261-006, Ph3) https://www.clinicaltrialsregister.eu/ctr-search/trial/2012-000252-34/results",
+   "note": "Stage 2 -> Stage 3; Ph3 CB-183,315 (=surotomycin) trials with US sites (Boix 2017 OFID: 51 North American sites)"
+  },
+  "EMA": {
+   "value": "Stage 3",
+   "source": "EudraCT 2012-000252-34 (Ph3 surotomycin vs vancomycin, CDAD; enrolment incl. Austria, Belgium, Sweden) https://www.clinicaltrialsregister.eu/ctr-search/trial/2012-000252-34/results",
+   "note": "NA -> Stage 3; table cell clearly wrong: Ph3 trial with EU/EEA sites"
+  },
+  "EU_National": {
+   "value": "Stage 3",
+   "source": "EudraCT 2012-000252-34 (Ph3, EU sites incl. Austria, Belgium, Sweden) https://www.clinicaltrialsregister.eu/ctr-search/trial/2012-000252-34/results",
+   "note": "NA -> Stage 3; table cell clearly wrong: Ph3 trial with EU/EEA sites"
+  }
+ },
+ "note": "Development discontinued by Merck after Ph3 (2017); CB-183,315 = MK-4261 = surotomycin."
+}

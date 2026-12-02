@@ -1,0 +1,65 @@
+{
+ "name": "Zotizalkib",
+ "chembl": "CHEMBL5314412",
+ "dc": [],
+ "preferred": "ZOTIZALKIB",
+ "aliases": [
+  [
+   "Zotizalkib",
+   "table_name"
+  ],
+  [
+   "TPX-0131",
+   "chembl"
+  ],
+  [
+   "TPX0131",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Zotizalkib",
+   "TPX-0131",
+   "TPX0131"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04849273",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2021-07-28"
+     }
+    ]
+   }
+  }
+ },
+ "row": 280
+}

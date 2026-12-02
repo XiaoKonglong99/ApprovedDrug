@@ -1,0 +1,67 @@
+{
+ "name": "E7107",
+ "chembl": "CHEMBL4297278",
+ "dc": [],
+ "preferred": "E7107",
+ "aliases": [
+  [
+   "E7107",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "Stage 1",
+  "EU_National": "Stage 1",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "E7107"
+  ],
+  "n_raw": 2,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT00499499",
+      "phase": "PHASE1",
+      "status": "SUSPENDED",
+      "start": "2007-07"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT00459823",
+      "phase": "PHASE1",
+      "status": "SUSPENDED",
+      "start": "2007-05"
+     }
+    ]
+   }
+  }
+ },
+ "row": 75
+}

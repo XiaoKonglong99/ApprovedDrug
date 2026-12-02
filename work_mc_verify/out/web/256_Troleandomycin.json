@@ -1,0 +1,13 @@
+{
+ "row": 256,
+ "name": "Troleandomycin",
+ "cells": {
+  "EU_National": {
+   "value": "NA",
+   "source": "EMA Article 57 product data (Dec 2026): the only Bulgarian hit is 'Индекстол' (oleandomycin phosphate + dexamethasone + indometacin, Teva) - oleandomycin, not troleandomycin. No troleandomycin product in ANSM BDPM or AEMPS CIMA.",
+   "note": "Proposed Approved rejected: local match was oleandomycin (similar name). Table NA kept. Historical French 'TAO' not documented in current registers (unconfirmed)."
+  }
+ },
+ "note": "FDA 1969 cross-checked: Drugs@FDA NDA050336 TAO (Pfizer), approved 1969-05-27.",
+ "checked": "2026-12-02"
+}

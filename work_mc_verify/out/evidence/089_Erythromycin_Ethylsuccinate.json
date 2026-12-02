@@ -1,0 +1,1183 @@
+{
+ "name": "Erythromycin Ethylsuccinate",
+ "chembl": "CHEMBL1200688",
+ "dc": [],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Erythromycin Ethylsuccinate",
+   "table_name"
+  ],
+  [
+   "Erythromycin ethyl succinate",
+   "round1-3"
+  ],
+  [
+   "Anamycin",
+   "chembl"
+  ],
+  [
+   "Arpimycin",
+   "chembl"
+  ],
+  [
+   "E-mycin e",
+   "chembl"
+  ],
+  [
+   "E.e.s.",
+   "chembl"
+  ],
+  [
+   "E.e.s. 200",
+   "chembl"
+  ],
+  [
+   "E.e.s. 400",
+   "chembl"
+  ],
+  [
+   "Eritrocina",
+   "chembl"
+  ],
+  [
+   "Eryliquid",
+   "chembl"
+  ],
+  [
+   "Erymin",
+   "chembl"
+  ],
+  [
+   "Eryped",
+   "chembl"
+  ],
+  [
+   "Erythroden",
+   "chembl"
+  ],
+  [
+   "Erythromycin ethylsuccinate component of eryzole",
+   "chembl"
+  ],
+  [
+   "Erythromycin ethylsuccinate component of pediazole",
+   "chembl"
+  ],
+  [
+   "Erythroped",
+   "chembl"
+  ],
+  [
+   "Erythroped a",
+   "chembl"
+  ],
+  [
+   "Erythroped fte",
+   "chembl"
+  ],
+  [
+   "Erythroped fte sf",
+   "chembl"
+  ],
+  [
+   "Erythroped pi",
+   "chembl"
+  ],
+  [
+   "Erythroped pi sf",
+   "chembl"
+  ],
+  [
+   "Erythroped sf",
+   "chembl"
+  ],
+  [
+   "Esinol",
+   "chembl"
+  ],
+  [
+   "NSC-756758",
+   "chembl"
+  ],
+  [
+   "Pediamycin",
+   "chembl"
+  ],
+  [
+   "Pediamycin 400",
+   "chembl"
+  ],
+  [
+   "Primacine",
+   "chembl"
+  ],
+  [
+   "Refkas",
+   "chembl"
+  ],
+  [
+   "Rommix 125",
+   "chembl"
+  ],
+  [
+   "Sterile erythromycin ethylsuccinate",
+   "chembl"
+  ],
+  [
+   "Wyamycin",
+   "chembl"
+  ],
+  [
+   "Wyamycin e",
+   "chembl"
+  ],
+  [
+   "erythrocin ethyl succinate",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1965",
+  "EMA": "NA",
+  "EU_National": "Approved",
+  "NMPA": "NA",
+  "PMDA": "Approved",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "ANDA211991",
+   "brand": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "ap": "20191023",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA062123",
+   "brand": "WYAMYCIN E",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA062256",
+   "brand": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "ap": "19800428",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA061904",
+   "brand": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "ap": "19750303",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA062304",
+   "brand": "PEDIAMYCIN 400",
+   "ap": "19801218",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA062304",
+   "brand": "PEDIAMYCIN",
+   "ap": "19801218",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA062558",
+   "brand": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA062559",
+   "brand": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA062305",
+   "brand": "PEDIAMYCIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA216212",
+   "brand": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "ap": "20221121",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA062055",
+   "brand": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "ap": "19781127",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA062198",
+   "brand": "E-MYCIN E",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA062231",
+   "brand": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "NDA050207",
+   "brand": "ERYPED",
+   "ap": "19650402",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "NDA050207",
+   "brand": "E.E.S.",
+   "ap": "19650402",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA062758",
+   "brand": "ERYZOLE",
+   "ap": "19880615",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA062759",
+   "brand": "ERYTHROMYCIN ETHYLSUCCINATE AND SULFISOXAZOLE ACETYL",
+   "ap": "19880520",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "NDA050529",
+   "brand": "PEDIAZOLE",
+   "ap": "19791129",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA061639",
+   "brand": "E.E.S. 200",
+   "ap": "19731015",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA061639",
+   "brand": "E.E.S. 400",
+   "ap": "19731015",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA061905",
+   "brand": "E.E.S. 400",
+   "ap": "19820812",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA061905",
+   "brand": "E.E.S. 400",
+   "ap": "19820812",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "NDA050297",
+   "brand": "E.E.S.",
+   "ap": "19700806",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "NDA050297",
+   "brand": "ERYPED",
+   "ap": "19700806",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA062306",
+   "brand": "PEDIAMYCIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA062177",
+   "brand": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA211204",
+   "brand": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "ap": "20191101",
+   "status": "Prescription",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA062200",
+   "brand": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "ap": "19810811",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA062674",
+   "brand": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "appl": "ANDA062847",
+   "brand": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "ap": "19880914",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ETHYLSUCCINATE",
+   "matched": "erythromycin ethylsuccinate"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Erythromycin Ethylsuccinate",
+   "EU_National": "Approved",
+   "FR_year": "",
+   "ES_year": "",
+   "A57_countries": "Belgium; Denmark; France; Germany; Ireland; Luxembourg; Malta; Norway; Portugal; Spain; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H53020908",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-05-28",
+   "maker": "云南省曲靖药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H53020907",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-05-28",
+   "maker": "云南省曲靖药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H35021538",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-06-09",
+   "maker": "福建华海药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H35020346",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-06-09",
+   "maker": "福州海王金象中药制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H35020347",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-06-09",
+   "maker": "福州海王金象中药制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H35020084",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-06-09",
+   "maker": "福建古田药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H33022279",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-06-09",
+   "maker": "赛诺菲(杭州)制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H35020348",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-06-09",
+   "maker": "福州海王金象中药制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H33022278",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-06-10",
+   "maker": "赛诺菲(杭州)制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H14021911",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-06-15",
+   "maker": "山西仟源医药集团股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H14021912",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-06-15",
+   "maker": "山西仟源医药集团股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H53020223",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-06-24",
+   "maker": "云南玉药生物制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H44020486",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-01",
+   "maker": "广州花城药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H43020071",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-01",
+   "maker": "岳阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H34023527",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-07",
+   "maker": "合肥华威药业有限责任公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H34024003",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-07-07",
+   "maker": "安徽圣鹰药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H34023642",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-07",
+   "maker": "安徽圣鹰药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H34023420",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-07-08",
+   "maker": "安徽圣鹰药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H34021531",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-07-08",
+   "maker": "合肥今越制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H34021100",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-07-08",
+   "maker": "合肥今越制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H50020724",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-07-12",
+   "maker": "重庆科瑞制药(集团)有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H34021102",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-16",
+   "maker": "合肥今越制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H34021949",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-07-16",
+   "maker": "合肥今越制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H34023524",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-16",
+   "maker": "合肥今越制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H32020544",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-20",
+   "maker": "盖天力医药控股集团制药股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H32020543",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-20",
+   "maker": "盖天力医药控股集团制药股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H32020542",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-20",
+   "maker": "盖天力医药控股集团制药股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H42022705",
+   "zh": "琥乙红霉素",
+   "en": "Erythromycin Ethylsuccinate",
+   "date": "2015-07-24",
+   "maker": "湖北浩信药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H23020425",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-24",
+   "maker": "哈尔滨三三药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H41021632",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-27",
+   "maker": "上海金不换兰考制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H34023643",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-28",
+   "maker": "安徽圣鹰药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21024472",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-30",
+   "maker": "大连美创药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21024471",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-30",
+   "maker": "大连美创药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21022183",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-30",
+   "maker": "大连水产药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21024178",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-30",
+   "maker": "大连美罗中药厂有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21022330",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21022000",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21022428",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21022182",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-30",
+   "maker": "大连水产药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H34023876",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-07-31",
+   "maker": "安徽省润康药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H34023877",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-07-31",
+   "maker": "安徽省润康药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H51022492",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-03",
+   "maker": "四川制药制剂有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H51022491",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-03",
+   "maker": "四川制药制剂有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H51023780",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-03",
+   "maker": "四川制药制剂有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H61021034",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-03",
+   "maker": "陕西省科学院制药厂",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H53021348",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-05",
+   "maker": "昆明梓橦宫全新生物制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H53021346",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-05",
+   "maker": "昆明梓橦宫全新生物制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H53021347",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-05",
+   "maker": "昆明梓橦宫全新生物制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字Z45021034",
+   "zh": "复方感冒灵片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-05",
+   "maker": "广西浦北制药厂",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H61021482",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-06",
+   "maker": "陕西嘉力药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H61021483",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-06",
+   "maker": "陕西嘉力药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H61021484",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-06",
+   "maker": "陕西嘉力药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H34023062",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-07",
+   "maker": "安徽济人药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H34023061",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-08-07",
+   "maker": "安徽济人药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H34023334",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-07",
+   "maker": "东芝堂药业(安徽)有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H34023333",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-07",
+   "maker": "东芝堂药业(安徽)有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H42021831",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-10",
+   "maker": "远大医药黄石飞云制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H61021523",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-10",
+   "maker": "西安太极药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H32021553",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-11",
+   "maker": "扬州市三药制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H42020333",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-11",
+   "maker": "国药集团武汉中联四药药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H12020717",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-08-14",
+   "maker": "天津儿童药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H12020716",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-08-14",
+   "maker": "天津儿童药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21023914",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-15",
+   "maker": "辽宁玉皇药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21021740",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-15",
+   "maker": "美罗药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21021778",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-08-15",
+   "maker": "辽宁修和药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21024372",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-08-15",
+   "maker": "辽宁玉皇药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21021777",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-08-15",
+   "maker": "辽宁修和药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21024373",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-08-15",
+   "maker": "辽宁玉皇药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21024377",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-08-15",
+   "maker": "辽宁玉皇药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21020369",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-15",
+   "maker": "辽宁绿丹药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21021739",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-15",
+   "maker": "美罗药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21022162",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-15",
+   "maker": "辽宁泰兴生物科技有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21023801",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-15",
+   "maker": "辽宁修和药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H21024378",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-15",
+   "maker": "辽宁玉皇药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H32021042",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-17",
+   "maker": "扬州艾迪制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H33020152",
+   "zh": "琥乙红霉素",
+   "en": "Erythromycin Ethylsuccinate",
+   "date": "2015-08-17",
+   "maker": "浙江奥托康制药集团股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H32021554",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-17",
+   "maker": "扬州市三药制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H33020145",
+   "zh": "琥乙红霉素颗粒",
+   "en": "Erythromycin Ethylsuccinate Granules",
+   "date": "2015-08-17",
+   "maker": "浙江奥托康制药集团股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H32020208",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-17",
+   "maker": "江苏恩华药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  },
+  {
+   "no": "国药准字H32021043",
+   "zh": "琥乙红霉素片",
+   "en": "Erythromycin Ethylsuccinate Tablets",
+   "date": "2015-08-17",
+   "maker": "扬州艾迪制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin ethylsuccinate"
+  }
+ ],
+ "nmpa_n": 385,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D01361",
+   "name": "Erythromycin ethylsuccinate (JP19/USP)",
+   "matched": "erythromycin ethylsuccinate"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Erythromycin Ethylsuccinate",
+   "Erythromycin ethyl succinate",
+   "Anamycin",
+   "Arpimycin",
+   "E-mycin e",
+   "E.e.s.",
+   "E.e.s. 200",
+   "E.e.s. 400",
+   "Eritrocina",
+   "Eryliquid",
+   "Erymin",
+   "Eryped",
+   "Erythroden",
+   "Erythromycin ethylsuccinate component of eryzole",
+   "Erythromycin ethylsuccinate component of pediazole",
+   "Erythroped",
+   "Erythroped a",
+   "Erythroped fte",
+   "Erythroped fte sf",
+   "Erythroped pi",
+   "Erythroped pi sf",
+   "Erythroped sf",
+   "Esinol",
+   "NSC-756758",
+   "Pediamycin"
+  ],
+  "n_raw": 1012,
+  "n_kept": 4,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT01323582",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2009-02"
+     }
+    ]
+   }
+  }
+ },
+ "row": 89
+}

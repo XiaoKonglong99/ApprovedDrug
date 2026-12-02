@@ -1,0 +1,100 @@
+{
+ "name": "Flotegatide",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Flotegatide",
+   "table_name"
+  ],
+  [
+   "F-18 RGD-K5",
+   "mc_rescue"
+  ],
+  [
+   "Flotegatide F 18",
+   "mc_rescue"
+  ],
+  [
+   "RGD-K5",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Flotegatide",
+   "F-18 RGD-K5",
+   "Flotegatide F 18",
+   "RGD-K5"
+  ],
+  "n_raw": 8,
+  "n_kept": 7,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT00988936",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2009-09"
+     },
+     {
+      "nct": "NCT03364270",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2018-10-10"
+     },
+     {
+      "nct": "NCT01602471",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2012-05"
+     },
+     {
+      "nct": "NCT01968226",
+      "phase": "PHASE2",
+      "status": "TERMINATED",
+      "start": "2013-11"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT02490891",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2015-11-13"
+     }
+    ]
+   }
+  }
+ },
+ "row": 97
+}

@@ -1,0 +1,89 @@
+{
+ "name": "Zoldonrasib",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Zoldonrasib",
+   "table_name"
+  ],
+  [
+   "RMC 9805",
+   "mc_rescue"
+  ],
+  [
+   "RMC9805",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Zoldonrasib",
+   "RMC 9805",
+   "RMC9805"
+  ],
+  "n_raw": 8,
+  "n_kept": 8,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 8,
+    "top": [
+     {
+      "nct": "NCT07621718",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2026-05-22"
+     },
+     {
+      "nct": "NCT07777822",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2026-08-14"
+     },
+     {
+      "nct": "NCT07805954",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2026-08-28"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT07621718",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2026-05-22"
+     }
+    ]
+   }
+  }
+ },
+ "row": 277
+}

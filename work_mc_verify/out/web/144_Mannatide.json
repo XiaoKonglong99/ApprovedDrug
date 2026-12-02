@@ -1,0 +1,7 @@
+{
+ "row": 144,
+ "name": "Mannatide",
+ "checked": "2026-12-02",
+ "cells": {},
+ "note": "Identity: Mannatide (甘露聚糖肽, Polyactin A) is an alpha-mannan-peptide (polysaccharide-peptide) complex isolated from alpha-haemolytic Streptococcus fermentation, a heterogeneous macromolecule without a defined small-molecule structure. The PubChem record named 'Mannatide' (CID 168010019, C47H65N2NaO8, 809 Da) is a sodium-salt mixture of two ~400 Da macrolactams and is a mis-annotation; the row's macrolactam SMILES does not represent mannatide. NMPA 'Approved' (domestic 甘露聚糖肽 injection/tablets/oral solution) left unchanged; consider removing the row from the macrocycle set or flagging its structure."
+}

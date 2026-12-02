@@ -1,0 +1,82 @@
+{
+ "name": "Cilengitide",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Cilengitide",
+   "table_name"
+  ],
+  [
+   "Cilengitida",
+   "mc_rescue"
+  ],
+  [
+   "EMD 121974",
+   "mc_rescue"
+  ],
+  [
+   "EMD-12192",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Cilengitide",
+   "Cilengitida",
+   "EMD 121974",
+   "EMD-12192"
+  ],
+  "n_raw": 30,
+  "n_kept": 30,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 19,
+    "top": [
+     {
+      "nct": "NCT00689221",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2008-09"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 11,
+    "top": [
+     {
+      "nct": "NCT00689221",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2008-09"
+     }
+    ]
+   }
+  }
+ },
+ "row": 48
+}

@@ -1,0 +1,171 @@
+{
+ "name": "Paritaprevir",
+ "chembl": "CHEMBL3391662",
+ "dc": [
+  {
+   "id": "4913",
+   "name": "paritaprevir",
+   "fda_date": "2014-12-19",
+   "ema_date": "2014-11-20",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "paritaprevir"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Paritaprevir",
+   "table_name"
+  ],
+  [
+   "ABT-450",
+   "chembl"
+  ],
+  [
+   "Paritaprevir component of technivie",
+   "chembl"
+  ],
+  [
+   "Paritaprevir component of viekirax",
+   "chembl"
+  ],
+  [
+   "Veruprevir",
+   "chembl"
+  ],
+  [
+   "Veruprevir anhydrous",
+   "chembl"
+  ],
+  [
+   "paritaprevir dihydrate",
+   "drugcentral"
+  ],
+  [
+   "paritapravir",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2014",
+  "EMA": "2014",
+  "EU_National": "Approved",
+  "NMPA": "Stage 3",
+  "PMDA": "Approved",
+  "ANVISA": "2015"
+ },
+ "fda": [
+  {
+   "appl": "NDA207931",
+   "brand": "TECHNIVIE",
+   "ap": "20150724",
+   "status": "Discontinued",
+   "ingredient": "PARITAPREVIR",
+   "matched": "paritaprevir"
+  },
+  {
+   "appl": "NDA208624",
+   "brand": "VIEKIRA XR",
+   "ap": "20160722",
+   "status": "Discontinued",
+   "ingredient": "PARITAPREVIR",
+   "matched": "paritaprevir"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Viekirax",
+   "no": "EMEA/H/C/003839",
+   "status": "Withdrawn",
+   "ec_date": "12/08/2022",
+   "ma_date": "14/01/2015",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/viekirax",
+   "opinion": "",
+   "matched": "paritaprevir"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [],
+ "es": [
+  {
+   "nreg": "114982001",
+   "name": "Viekirax 12,5 mg/ 75 mg/ 50 mg comprimidos recubiertos con pelicula",
+   "aut": "2015-02-03",
+   "ema": true,
+   "comerc": false,
+   "matched": "paritaprevir"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "198600012",
+   "name": "VIEKIRA",
+   "date": "22/04/2015",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "15800545000150 - ABBVIE FARMACÊUTICA LTDA.",
+   "ingredient": "veruprevir"
+  }
+ ],
+ "anvisa_n": 1,
+ "trials": {
+  "terms": [
+   "Paritaprevir",
+   "ABT-450",
+   "Paritaprevir component of technivie",
+   "Paritaprevir component of viekirax",
+   "Veruprevir",
+   "Veruprevir anhydrous",
+   "paritaprevir dihydrate",
+   "paritapravir"
+  ],
+  "n_raw": 111,
+  "n_kept": 96,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 13,
+    "top": [
+     {
+      "nct": "NCT02461745",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2015-06"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT02950870",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2016-12"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 2/3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT02555943",
+      "phase": "PHASE2|PHASE3",
+      "status": "COMPLETED",
+      "start": "2015-02"
+     }
+    ]
+   }
+  }
+ },
+ "row": 183
+}

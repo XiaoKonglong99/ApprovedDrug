@@ -1,0 +1,396 @@
+{
+ "name": "Dactinomycin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "774",
+   "name": "dactinomycin",
+   "fda_date": "1964-12-10",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "dactinomycin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Dactinomycin",
+   "table_name"
+  ],
+  [
+   "Actinomycin c1",
+   "mc_rescue"
+  ],
+  [
+   "Actinomycin d",
+   "mc_rescue"
+  ],
+  [
+   "Actinomycin i1",
+   "mc_rescue"
+  ],
+  [
+   "Actinomycin iv",
+   "mc_rescue"
+  ],
+  [
+   "Actinomycin x1",
+   "mc_rescue"
+  ],
+  [
+   "Cosmegen",
+   "mc_rescue"
+  ],
+  [
+   "Cosmegen lyovac",
+   "mc_rescue"
+  ],
+  [
+   "Dactinomicina",
+   "mc_rescue"
+  ],
+  [
+   "Dactinomycine",
+   "mc_rescue"
+  ],
+  [
+   "Dactinomycinum",
+   "mc_rescue"
+  ],
+  [
+   "Dilactone actinomycin d acid",
+   "mc_rescue"
+  ],
+  [
+   "GNF-PF-2290",
+   "mc_rescue"
+  ],
+  [
+   "GNF-Pf-1977",
+   "mc_rescue"
+  ],
+  [
+   "Meractinomycin",
+   "mc_rescue"
+  ],
+  [
+   "NCI-C04682",
+   "mc_rescue"
+  ],
+  [
+   "NSC-3053",
+   "mc_rescue"
+  ],
+  [
+   "Oncostatin k",
+   "mc_rescue"
+  ],
+  [
+   "Chounghwamycin B",
+   "drugcentral"
+  ],
+  [
+   "Dactinomycin D",
+   "drugcentral"
+  ],
+  [
+   "Actinomycin 7",
+   "drugcentral"
+  ],
+  [
+   "Actactinomycin A IV",
+   "drugcentral"
+  ],
+  [
+   "Dilactone actinomycindioic D acid",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1964",
+  "EMA": "Stage 3",
+  "EU_National": "2003",
+  "NMPA": "Approved",
+  "PMDA": "Approved",
+  "ANVISA": "Approved"
+ },
+ "fda": [
+  {
+   "appl": "ANDA203999",
+   "brand": "DACTINOMYCIN",
+   "ap": "20190520",
+   "status": "Prescription",
+   "ingredient": "DACTINOMYCIN",
+   "matched": "dactinomycin"
+  },
+  {
+   "appl": "NDA050682",
+   "brand": "COSMEGEN",
+   "ap": "19641210",
+   "status": "Discontinued",
+   "ingredient": "DACTINOMYCIN",
+   "matched": "dactinomycin"
+  },
+  {
+   "appl": "ANDA202562",
+   "brand": "DACTINOMYCIN",
+   "ap": "20130823",
+   "status": "Discontinued",
+   "ingredient": "DACTINOMYCIN",
+   "matched": "dactinomycin"
+  },
+  {
+   "appl": "ANDA203385",
+   "brand": "DACTINOMYCIN",
+   "ap": "20171109",
+   "status": "Prescription",
+   "ingredient": "DACTINOMYCIN",
+   "matched": "dactinomycin"
+  },
+  {
+   "appl": "ANDA213463",
+   "brand": "DACTINOMYCIN",
+   "ap": "20201113",
+   "status": "Prescription",
+   "ingredient": "DACTINOMYCIN",
+   "matched": "dactinomycin"
+  },
+  {
+   "appl": "ANDA090304",
+   "brand": "DACTINOMYCIN",
+   "ap": "20100316",
+   "status": "Discontinued",
+   "ingredient": "DACTINOMYCIN",
+   "matched": "dactinomycin"
+  },
+  {
+   "appl": "ANDA207232",
+   "brand": "DACTINOMYCIN",
+   "ap": "20190716",
+   "status": "Prescription",
+   "ingredient": "DACTINOMYCIN",
+   "matched": "dactinomycin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "66507634",
+   "name": "COSMEGEN 0,5 mg, poudre pour solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "30/05/2003",
+   "matched": "dactinomycine"
+  }
+ ],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H31020341",
+   "zh": "放线菌素D",
+   "en": "",
+   "date": "2015-07-27",
+   "maker": "上海上药新亚药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H31021714",
+   "zh": "注射用放线菌素D",
+   "en": "",
+   "date": "2015-08-07",
+   "maker": "上海上药新亚药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H19994096",
+   "zh": "放线菌素D",
+   "en": "Dactinomycin",
+   "date": "2020-05-19",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "dactinomycin"
+  },
+  {
+   "no": "国药准字H20023504",
+   "zh": "注射用放线菌素D",
+   "en": "Dactinomycin for Injection",
+   "date": "2020-06-23",
+   "maker": "瀚晖制药有限公司",
+   "type": "domestic",
+   "matched": "dactinomycin"
+  }
+ ],
+ "nmpa_n": 4,
+ "nmpa_zh": [
+  "放线菌素D"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "110650019",
+   "name": "COSMEGEN",
+   "date": "23/03/1992",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "48382873000132 - PRODOME QUÍMICA E FARMACÊUTICA LTDA",
+   "ingredient": "dactinomicina"
+  },
+  {
+   "reg": "112830032",
+   "name": "DACTIN",
+   "date": "01/11/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "52208733000110 - LABORATORIO ITAFARMA LTDA",
+   "ingredient": "dactinomicina"
+  },
+  {
+   "reg": "112830032",
+   "name": "DACTIN",
+   "date": "01/11/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "52208733000110 - LABORATORIO ITAFARMA LTDA",
+   "ingredient": "dactinomicina"
+  },
+  {
+   "reg": "123610038",
+   "name": "K. U . DACTINOMYCIN",
+   "date": "13/01/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "64711500000114 - UCB BIOPHARMA LTDA.",
+   "ingredient": "dactinomicina"
+  },
+  {
+   "reg": "100290154",
+   "name": "COSMEGEN",
+   "date": "22/12/2004",
+   "status": "Inativo",
+   "cat": "",
+   "holder": "45987013000134 - ORGANON FARMACÊUTICA LTDA.",
+   "ingredient": "dactinomicina"
+  },
+  {
+   "reg": "156260014",
+   "name": "COSMEGEN",
+   "date": "11/08/2008",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "04748181000947 - LABORATÓRIOS BAGÓ DO BRASIL S/A",
+   "ingredient": "dactinomicina"
+  }
+ ],
+ "anvisa_n": 6,
+ "trials": {
+  "terms": [
+   "Dactinomycin",
+   "Actinomycin c1",
+   "Actinomycin d",
+   "Actinomycin i1",
+   "Actinomycin iv",
+   "Actinomycin x1",
+   "Cosmegen",
+   "Cosmegen lyovac",
+   "Dactinomicina",
+   "Dactinomycine",
+   "Dactinomycinum",
+   "Dilactone actinomycin d acid",
+   "GNF-PF-2290",
+   "GNF-Pf-1977",
+   "Meractinomycin",
+   "NCI-C04682",
+   "NSC-3053",
+   "Oncostatin k",
+   "Chounghwamycin B",
+   "Dactinomycin D",
+   "Actinomycin 7",
+   "Actactinomycin A IV",
+   "Dilactone actinomycindioic D acid"
+  ],
+  "n_raw": 74,
+  "n_kept": 58,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 35,
+    "top": [
+     {
+      "nct": "NCT00491946",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2004-06"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 14,
+    "top": [
+     {
+      "nct": "NCT00002611",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "1995-07"
+     },
+     {
+      "nct": "NCT00002610",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "1996-01"
+     },
+     {
+      "nct": "NCT00002995",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "1997-08"
+     },
+     {
+      "nct": "NCT02063022",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2009-01-22"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT01823315",
+      "phase": "PHASE3",
+      "status": "UNKNOWN",
+      "start": "2012-12"
+     },
+     {
+      "nct": "NCT02639650",
+      "phase": "PHASE3",
+      "status": "UNKNOWN",
+      "start": "2016-03-01"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT01535053",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2012-06-18"
+     }
+    ]
+   }
+  }
+ },
+ "row": 58
+}

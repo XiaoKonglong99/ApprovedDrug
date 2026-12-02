@@ -1,0 +1,137 @@
+{
+ "name": "Alisporivir",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Alisporivir",
+   "table_name"
+  ],
+  [
+   "(d-meala)3-(etval)4-csa",
+   "mc_rescue"
+  ],
+  [
+   "DEB 025",
+   "mc_rescue"
+  ],
+  [
+   "DEB025",
+   "mc_rescue"
+  ],
+  [
+   "DEBIO 025",
+   "mc_rescue"
+  ],
+  [
+   "DEBIO025",
+   "mc_rescue"
+  ],
+  [
+   "UNIL 025",
+   "mc_rescue"
+  ],
+  [
+   "UNIL025",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Alisporivir",
+   "DEB 025",
+   "DEB025",
+   "DEBIO 025",
+   "DEBIO025",
+   "UNIL 025",
+   "UNIL025"
+  ],
+  "n_raw": 15,
+  "n_kept": 15,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 11,
+    "top": [
+     {
+      "nct": "NCT01318694",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-03"
+     },
+     {
+      "nct": "NCT02753699",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-12"
+     },
+     {
+      "nct": "NCT01446250",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2011-12"
+     },
+     {
+      "nct": "NCT01500772",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2012-03"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 9,
+    "top": [
+     {
+      "nct": "NCT01318694",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-03"
+     },
+     {
+      "nct": "NCT02753699",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2011-12"
+     },
+     {
+      "nct": "NCT01500772",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2012-03"
+     },
+     {
+      "nct": "NCT02465203",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2012-09-06"
+     }
+    ]
+   }
+  }
+ },
+ "row": 9
+}

@@ -1,0 +1,171 @@
+{
+ "name": "Hemoporfin",
+ "chembl": "CHEMBL403729",
+ "dc": [],
+ "preferred": "HEMATOPORPHYRIN",
+ "aliases": [
+  [
+   "Hemoporfin",
+   "table_name"
+  ],
+  [
+   "Hematoporphyrin",
+   "round1-3"
+  ],
+  [
+   "Haematoporphyrin",
+   "chembl"
+  ],
+  [
+   "Hematoporphyrin ix",
+   "chembl"
+  ],
+  [
+   "NSC-267084",
+   "chembl"
+  ],
+  [
+   "NSC-59265",
+   "chembl"
+  ],
+  [
+   "Photodyn",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "2016",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H20064278",
+   "zh": "血卟啉",
+   "en": "Hematoporphyrin",
+   "date": "2016-03-28",
+   "maker": "重庆迈乐生物制药有限公司",
+   "type": "domestic",
+   "matched": "hematoporphyrin"
+  },
+  {
+   "no": "国药准字H20064266",
+   "zh": "血卟啉注射液",
+   "en": "Hematoporphyrin Injection",
+   "date": "2016-04-02",
+   "maker": "重庆迈乐生物制药有限公司",
+   "type": "domestic",
+   "matched": "hematoporphyrin"
+  },
+  {
+   "no": "国药准字H20064306",
+   "zh": "血卟啉注射液",
+   "en": "Hematoporphyrin Injection",
+   "date": "2016-04-02",
+   "maker": "重庆迈乐生物制药有限公司",
+   "type": "domestic",
+   "matched": "hematoporphyrin"
+  },
+  {
+   "no": "国药准字H20163349",
+   "zh": "注射用海姆泊芬",
+   "en": "Hemoporfin for Injection",
+   "date": "2016-09-29",
+   "maker": "泰州复旦张江药业有限公司",
+   "type": "domestic",
+   "matched": "hemoporfin"
+  },
+  {
+   "no": "国药准字H20163354",
+   "zh": "海姆泊芬",
+   "en": "Hemoporfin",
+   "date": "2016-10-09",
+   "maker": "泰州复旦张江药业有限公司",
+   "type": "domestic",
+   "matched": "hemoporfin"
+  }
+ ],
+ "nmpa_n": 5,
+ "nmpa_zh": [
+  "血卟啉"
+ ],
+ "nmpa_innov": [
+  {
+   "INN": "hemoporfin",
+   "Chinese_name": "海姆泊芬",
+   "NMPA_year": "2016",
+   "confidence": "med",
+   "source": "phirda.com/about_13704.html"
+  }
+ ],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Hemoporfin",
+   "Hematoporphyrin",
+   "Haematoporphyrin",
+   "Hematoporphyrin ix",
+   "NSC-267084",
+   "NSC-59265",
+   "Photodyn"
+  ],
+  "n_raw": 45,
+  "n_kept": 11,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT05171894",
+      "phase": "PHASE2",
+      "status": "RECRUITING",
+      "start": "2024-09-21"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT03125057",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-08-02"
+     },
+     {
+      "nct": "NCT03181984",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-08-31"
+     },
+     {
+      "nct": "NCT04106258",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2020-05-27"
+     },
+     {
+      "nct": "NCT06437288",
+      "phase": "PHASE4",
+      "status": "ENROLLING_BY_INVITATION",
+      "start": "2024-09-18"
+     }
+    ]
+   }
+  }
+ },
+ "row": 115
+}

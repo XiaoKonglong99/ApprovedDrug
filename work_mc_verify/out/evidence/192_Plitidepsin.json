@@ -1,0 +1,111 @@
+{
+ "name": "Plitidepsin",
+ "chembl": "CHEMBL451930",
+ "dc": [],
+ "preferred": "PLITIDEPSIN",
+ "aliases": [
+  [
+   "Plitidepsin",
+   "table_name"
+  ],
+  [
+   "Aplidine",
+   "chembl"
+  ],
+  [
+   "Plitidepsina",
+   "chembl"
+  ],
+  [
+   "Plitidepsine",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "Stage 3"
+ },
+ "fda": [],
+ "ema": [
+  {
+   "name": "Aplidin",
+   "no": "EMEA/H/C/004354",
+   "status": "Application withdrawn",
+   "ec_date": "",
+   "ma_date": "",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aplidin",
+   "opinion": "",
+   "matched": "plitidepsin"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Plitidepsin",
+   "Aplidine",
+   "Plitidepsina",
+   "Plitidepsine"
+  ],
+  "n_raw": 16,
+  "n_kept": 14,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT01102426",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2010-06"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 12,
+    "top": [
+     {
+      "nct": "NCT01102426",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2010-06"
+     },
+     {
+      "nct": "NCT04784559",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2021-06-04"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04784559",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2021-06-04"
+     }
+    ]
+   }
+  }
+ },
+ "row": 192
+}

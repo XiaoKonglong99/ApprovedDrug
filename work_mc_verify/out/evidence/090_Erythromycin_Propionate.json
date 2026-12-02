@@ -1,0 +1,905 @@
+{
+ "name": "Erythromycin Propionate",
+ "chembl": "CHEMBL2220427",
+ "dc": [],
+ "preferred": "ERYTHROMYCIN PROPIONATE",
+ "aliases": [
+  [
+   "Erythromycin Propionate",
+   "table_name"
+  ],
+  [
+   "Erythromycin estolate",
+   "round1-3"
+  ],
+  [
+   "Erythromycin, 2'-propionate",
+   "chembl"
+  ],
+  [
+   "Monopropionylerythromycin",
+   "chembl"
+  ],
+  [
+   "Propiocine",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "1967",
+  "EMA": "Stage 3",
+  "EU_National": "Approved",
+  "NMPA": "Approved",
+  "PMDA": "Stage 2",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA050599",
+   "brand": "ILOSONE SULFA",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ESTOLATE",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "appl": "ANDA061894",
+   "brand": "ILOSONE",
+   "ap": "19750107",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ESTOLATE",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "appl": "ANDA061895",
+   "brand": "ILOSONE",
+   "ap": "19750103",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ESTOLATE",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "appl": "ANDA062087",
+   "brand": "ERYTHROMYCIN ESTOLATE",
+   "ap": "19790614",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ESTOLATE",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "appl": "ANDA062353",
+   "brand": "ERYTHROMYCIN ESTOLATE",
+   "ap": "19821118",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ESTOLATE",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "appl": "ANDA062409",
+   "brand": "ERYTHROMYCIN ESTOLATE",
+   "ap": "19821216",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ESTOLATE",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "appl": "ANDA061897",
+   "brand": "ILOSONE",
+   "ap": "19750106",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ESTOLATE",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "appl": "ANDA062162",
+   "brand": "ERYTHROMYCIN ESTOLATE",
+   "ap": "19810615",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ESTOLATE",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "appl": "NDA050010",
+   "brand": "ILOSONE",
+   "ap": "19670413",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ESTOLATE",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "appl": "ANDA061896",
+   "brand": "ILOSONE",
+   "ap": "19750103",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ESTOLATE",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "appl": "ANDA062169",
+   "brand": "ERYTHROMYCIN ESTOLATE",
+   "ap": "19901017",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ESTOLATE",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "appl": "ANDA062362",
+   "brand": "ERYTHROMYCIN ESTOLATE",
+   "ap": "19821217",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ESTOLATE",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "appl": "ANDA061893",
+   "brand": "ILOSONE",
+   "ap": "19750106",
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ESTOLATE",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "appl": "ANDA062237",
+   "brand": "ERYTHROMYCIN ESTOLATE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "ERYTHROMYCIN ESTOLATE",
+   "matched": "erythromycin estolate"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Erythromycin Propionate",
+   "EU_National": "Approved",
+   "FR_year": "",
+   "ES_year": "",
+   "A57_countries": "France; Germany; Luxembourg"
+  }
+ ],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H44020481",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-06-05",
+   "maker": "广州花城药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H34020756",
+   "zh": "依托红霉素颗粒",
+   "en": "Erythromycin Estolate Granules",
+   "date": "2015-06-08",
+   "maker": "黄山盛基药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H34020757",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-06-08",
+   "maker": "黄山盛基药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H35020636",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-06-09",
+   "maker": "福建延年药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H35020079",
+   "zh": "依托红霉素片",
+   "en": "ErythromycinEstolateTablets",
+   "date": "2015-06-09",
+   "maker": "福建古田药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H44024888",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-06-15",
+   "maker": "广东联康药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H43020061",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-06-15",
+   "maker": "岳阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H44021859",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-06-18",
+   "maker": "广东邦民制药厂有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H32020181",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-06-29",
+   "maker": "江苏神龙药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H44022084",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-07-03",
+   "maker": "广东九连山药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H32021733",
+   "zh": "依托红霉素片",
+   "en": "ErythromycinEstolate Tablets",
+   "date": "2015-07-07",
+   "maker": "江苏亚邦强生药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H46020007",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-07-10",
+   "maker": "海南制药厂有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H34020582",
+   "zh": "依托红霉素颗粒",
+   "en": "Erythromycin Estolate Granules",
+   "date": "2015-07-10",
+   "maker": "安徽济人药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H44024148",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-07-13",
+   "maker": "广州迈特兴华制药厂有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H44023768",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-07-22",
+   "maker": "广东沙溪制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H41022968",
+   "zh": "依托红霉素",
+   "en": "Erythromycin Estolate",
+   "date": "2015-07-23",
+   "maker": "上海玉瑞生物科技(安阳)药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H41021627",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-07-27",
+   "maker": "上海金不换兰考制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H32022685",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-07-27",
+   "maker": "江苏平光制药有限责任公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H21020659",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-07-30",
+   "maker": "辽宁味邦生物制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H21021529",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-07-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H34023009",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-07-31",
+   "maker": "安徽省润康药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H12020341",
+   "zh": "依托红霉素颗粒",
+   "en": "Erythromycin Estolate Granules",
+   "date": "2015-07-31",
+   "maker": "天津梅花生物医药科技有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H35020653",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-07-31",
+   "maker": "福建中合医药股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H41024012",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-04",
+   "maker": "漯河南街村全威制药股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H44023755",
+   "zh": "依托红霉素片",
+   "en": "Erythromtcin Estolate Tablets",
+   "date": "2015-08-06",
+   "maker": "广东雷允上药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20056762",
+   "zh": "依托红霉素胶囊",
+   "en": "Erythromycin Estolate Capsules",
+   "date": "2015-08-10",
+   "maker": "海南博大制药厂",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H61021522",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-10",
+   "maker": "陕西白云制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H42020356",
+   "zh": "依托红霉素颗粒",
+   "en": "Erythromycin Estolate Granules",
+   "date": "2015-08-11",
+   "maker": "健民集团叶开泰国药(随州)有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H44022181",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-12",
+   "maker": "广东新峰药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H12020713",
+   "zh": "依托红霉素颗粒",
+   "en": "Erythromycin Estolate Granules",
+   "date": "2015-08-14",
+   "maker": "天津儿童药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H12020714",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-14",
+   "maker": "天津儿童药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H21020001",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-15",
+   "maker": "锦州本天药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H21020512",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-15",
+   "maker": "辽宁美大康华邦药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H21023517",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-15",
+   "maker": "美罗药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H21022306",
+   "zh": "依托红霉素颗粒",
+   "en": "Erythromycin Estolate Granules",
+   "date": "2015-08-15",
+   "maker": "锦州本天药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H51022760",
+   "zh": "依托红霉素胶囊",
+   "en": "Erythromycin Estolate Capsules",
+   "date": "2015-08-17",
+   "maker": "成都通德药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H46020123",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-17",
+   "maker": "海南美兰史克制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H45020681",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-17",
+   "maker": "广西天天乐药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H51022761",
+   "zh": "依托红霉素胶囊",
+   "en": "Erythromycin Estolate Capsules",
+   "date": "2015-08-17",
+   "maker": "成都通德药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H51022833",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-17",
+   "maker": "成都第一制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H51021183",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-17",
+   "maker": "四川巴中普瑞制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H45021563",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-18",
+   "maker": "广西大海阳光药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H45020876",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-18",
+   "maker": "桂林南药股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H62020696",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-19",
+   "maker": "甘肃兰药药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H45020331",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-19",
+   "maker": "广西鸿博药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H45020770",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-19",
+   "maker": "广西医科大学制药厂",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H20059560",
+   "zh": "依托红霉素颗粒",
+   "en": "Erythromycin Estolate Granules",
+   "date": "2015-08-20",
+   "maker": "陕西邦盛药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H20059559",
+   "zh": "依托红霉素颗粒",
+   "en": "Erythromycin Estolate Granules",
+   "date": "2015-08-20",
+   "maker": "陕西邦盛药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H61023361",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-21",
+   "maker": "西安汉丰药业有限责任公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H32020755",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-08-25",
+   "maker": "精华制药集团股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H44022122",
+   "zh": "依托红霉素",
+   "en": "Erythromycin Estolate",
+   "date": "2015-08-27",
+   "maker": "台山市化学制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H20003111",
+   "zh": "依托红霉素",
+   "en": "Erythromycin Estolate",
+   "date": "2015-08-31",
+   "maker": "黄石世星药业有限责任公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H12020799",
+   "zh": "依托红霉素颗粒",
+   "en": "Erythromycin Estolate Granules",
+   "date": "2015-09-02",
+   "maker": "天津太平洋制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H12020819",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-09-02",
+   "maker": "天津太平洋制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H32024467",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-09-02",
+   "maker": "江苏华阳制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H42020951",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-09-06",
+   "maker": "葵花药业集团湖北武当有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H44022180",
+   "zh": "依托红霉素颗粒",
+   "en": "Erythromycin Estolate Granules",
+   "date": "2015-09-08",
+   "maker": "广东新峰药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H44023904",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-09-08",
+   "maker": "广东闰宝药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H11021529",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-09-10",
+   "maker": "北京北大药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H42020317",
+   "zh": "依托红霉素颗粒",
+   "en": "Erythromycin Estolate Granules",
+   "date": "2015-09-11",
+   "maker": "国药集团武汉中联四药药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H42020344",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-09-11",
+   "maker": "国药集团武汉中联四药药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H45020073",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-09-13",
+   "maker": "广西梧州制药(集团)股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H45020489",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-09-13",
+   "maker": "广西千珍制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H50021358",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-09-15",
+   "maker": "重庆迪康长江制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H42021859",
+   "zh": "依托红霉素",
+   "en": "Erythromycin Estolate",
+   "date": "2015-09-15",
+   "maker": "黄石黄抗药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H42020268",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate",
+   "date": "2015-09-15",
+   "maker": "黄石黄抗药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H19999315",
+   "zh": "依托红霉素颗粒",
+   "en": "Erythromycin Estolate Granules",
+   "date": "2015-09-21",
+   "maker": "北京首儿药厂",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H42021564",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-09-21",
+   "maker": "湖北欧立制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H35020880",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-09-24",
+   "maker": "福建省福抗药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H46020067",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-09-28",
+   "maker": "海南省金岛制药厂",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H32020568",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-09-28",
+   "maker": "江苏四环生物制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H51021647",
+   "zh": "依托红霉素颗粒",
+   "en": "Erythromycin Estolate Granules",
+   "date": "2015-09-29",
+   "maker": "绵阳一康制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H51021648",
+   "zh": "依托红霉素颗粒",
+   "en": "Erythromycin Estolate Granules",
+   "date": "2015-09-29",
+   "maker": "绵阳一康制药有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H36020055",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-09-30",
+   "maker": "江西汪氏药业有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H42020723",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-09-30",
+   "maker": "湖北武当药业有限责任公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H13022861",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-09-30",
+   "maker": "河北三石药业股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H13020192",
+   "zh": "依托红霉素颗粒",
+   "en": "Erythromycin Estolate Granules",
+   "date": "2015-09-30",
+   "maker": "河北恒利集团制药股份有限公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H13022546",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-09-30",
+   "maker": "河北凯威制药有限责任公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H61022380",
+   "zh": "依托红霉素片",
+   "en": "Erythromycin Estolate Tablets",
+   "date": "2015-10-19",
+   "maker": "西安利君制药有限责任公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  },
+  {
+   "no": "国药准字H11021624",
+   "zh": "依托红霉素颗粒",
+   "en": "Erythromycin Estolate Granules",
+   "date": "2015-10-23",
+   "maker": "北京万辉双鹤药业有限责任公司",
+   "type": "domestic",
+   "matched": "erythromycin estolate"
+  }
+ ],
+ "nmpa_n": 242,
+ "nmpa_zh": [
+  "依托红霉素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Erythromycin Propionate",
+   "Erythromycin estolate",
+   "Monopropionylerythromycin",
+   "Propiocine"
+  ],
+  "n_raw": 1012,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 90
+}

@@ -1,0 +1,23 @@
+{
+ "row": 5,
+ "name": "Adrabetadex",
+ "checked": "2026-12-02",
+ "cells": {
+  "EMA": {
+   "value": "Stage 3",
+   "source": "NCT04860960 Ph3 TransportNPC (HP-beta-CD, Trappsol Cyclo) sites Italy/Spain/Germany/Poland; also NCT02534844 Ph2/3 VTS-270 (DE/FR/ES). https://clinicaltrials.gov/study/NCT04860960",
+   "note": "confirmed; Stage 3 comes from the Trappsol Cyclo Ph3 (same molecule, 2-hydroxypropyl-beta-cyclodextrin; CT.gov indexes it under adrabetadex). Adrabetadex (VTS-270) trials alone reach Stage 2/3."
+  },
+  "EU_National": {
+   "value": "Stage 3",
+   "source": "NCT04860960 Ph3 (HP-beta-CD, Trappsol Cyclo) sites in Italy, Spain, Germany, Poland. https://clinicaltrials.gov/study/NCT04860960",
+   "note": "confirmed (same trial as EMA cell)"
+  },
+  "ANVISA": {
+   "value": "Stage 3",
+   "source": "NCT04860960 Ph3 TransportNPC (HP-beta-CD, Trappsol Cyclo) with 3 sites in Brazil. https://clinicaltrials.gov/study/NCT04860960",
+   "note": "confirmed; trial behind table value found"
+  }
+ },
+ "note": "All Stage 3 cells rest on NCT04860960 (Trappsol Cyclo, a different HP-beta-CD product than VTS-270 but the same chemical substance). If only the VTS-270/adrabetadex product is counted, EU cells would be Stage 2/3 and ANVISA NA."
+}

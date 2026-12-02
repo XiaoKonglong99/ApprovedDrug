@@ -1,0 +1,65 @@
+{
+ "name": "E-7130",
+ "chembl": "CHEMBL4802148",
+ "dc": [],
+ "preferred": "E-7130",
+ "aliases": [
+  [
+   "E-7130",
+   "table_name"
+  ],
+  [
+   "C52-halichondrin-b amine",
+   "chembl"
+  ],
+  [
+   "E7130",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "Stage 1",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "E-7130",
+   "C52-halichondrin-b amine",
+   "E7130"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "PMDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03444701",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2018-02-05"
+     }
+    ]
+   }
+  }
+ },
+ "row": 73
+}

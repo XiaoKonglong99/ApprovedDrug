@@ -1,0 +1,90 @@
+{
+ "name": "Bryostatin 1",
+ "chembl": "CHEMBL449158",
+ "dc": [],
+ "preferred": "BRYOSTATIN 1",
+ "aliases": [
+  [
+   "Bryostatin 1",
+   "table_name"
+  ],
+  [
+   "NSC-339555",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 1",
+  "EU_National": "Stage 1",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Bryostatin 1",
+   "NSC-339555"
+  ],
+  "n_raw": 44,
+  "n_kept": 43,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 40,
+    "top": [
+     {
+      "nct": "NCT00002725",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "1996-08"
+     },
+     {
+      "nct": "NCT00002908",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "1996-12"
+     },
+     {
+      "nct": "NCT00002907",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "1997-01"
+     },
+     {
+      "nct": "NCT00136461",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "1997-05"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT02269605",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2014-09"
+     }
+    ]
+   }
+  }
+ },
+ "row": 32
+}

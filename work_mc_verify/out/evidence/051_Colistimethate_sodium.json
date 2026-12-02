@@ -1,0 +1,533 @@
+{
+ "name": "Colistimethate sodium",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Colistimethate sodium",
+   "table_name"
+  ],
+  [
+   "Alficetin",
+   "mc_rescue"
+  ],
+  [
+   "COLISTIMETHATE",
+   "mc_rescue"
+  ],
+  [
+   "Cms",
+   "mc_rescue"
+  ],
+  [
+   "Colimicina",
+   "mc_rescue"
+  ],
+  [
+   "Colimycin",
+   "mc_rescue"
+  ],
+  [
+   "Colimycine",
+   "mc_rescue"
+  ],
+  [
+   "Colistimetato de sodio",
+   "mc_rescue"
+  ],
+  [
+   "Colistimethate sodique",
+   "mc_rescue"
+  ],
+  [
+   "Colistin methanesulfonate",
+   "mc_rescue"
+  ],
+  [
+   "Colistin methanesulfonate sodium",
+   "mc_rescue"
+  ],
+  [
+   "Colistin methanesulfonic acid",
+   "mc_rescue"
+  ],
+  [
+   "Colistin sodium methanesulfonate",
+   "mc_rescue"
+  ],
+  [
+   "Colistin sodium methanesulphonate",
+   "mc_rescue"
+  ],
+  [
+   "Colistin sulfomethate",
+   "mc_rescue"
+  ],
+  [
+   "Colistin sulphomethate",
+   "mc_rescue"
+  ],
+  [
+   "Colistinmethanesulfonic acid",
+   "mc_rescue"
+  ],
+  [
+   "Colobreathe",
+   "mc_rescue"
+  ],
+  [
+   "Colomycin",
+   "mc_rescue"
+  ],
+  [
+   "Coly-mycin",
+   "mc_rescue"
+  ],
+  [
+   "Methacolimycin",
+   "mc_rescue"
+  ],
+  [
+   "NSC-756688",
+   "mc_rescue"
+  ],
+  [
+   "Promixin",
+   "mc_rescue"
+  ],
+  [
+   "Sodium colistimethate",
+   "mc_rescue"
+  ],
+  [
+   "W 1929",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "1970",
+  "EMA": "2012",
+  "EU_National": "1982",
+  "NMPA": "Stage 3",
+  "PMDA": "Approved",
+  "ANVISA": "2002"
+ },
+ "fda": [
+  {
+   "appl": "ANDA065364",
+   "brand": "COLISTIMETHATE SODIUM",
+   "ap": "20080417",
+   "status": "Prescription",
+   "ingredient": "COLISTIMETHATE SODIUM",
+   "matched": "colistimethate"
+  },
+  {
+   "appl": "ANDA202359",
+   "brand": "COLISTIMETHATE SODIUM",
+   "ap": "20120928",
+   "status": "Prescription",
+   "ingredient": "COLISTIMETHATE SODIUM",
+   "matched": "colistimethate"
+  },
+  {
+   "appl": "ANDA201365",
+   "brand": "COLISTIMETHATE SODIUM",
+   "ap": "20140219",
+   "status": "Prescription",
+   "ingredient": "COLISTIMETHATE SODIUM",
+   "matched": "colistimethate"
+  },
+  {
+   "appl": "ANDA205356",
+   "brand": "COLISTIMETHATE SODIUM",
+   "ap": "20150529",
+   "status": "Prescription",
+   "ingredient": "COLISTIMETHATE SODIUM",
+   "matched": "colistimethate"
+  },
+  {
+   "appl": "ANDA065177",
+   "brand": "COLISTIMETHATE SODIUM",
+   "ap": "20040319",
+   "status": "Discontinued",
+   "ingredient": "COLISTIMETHATE SODIUM",
+   "matched": "colistimethate"
+  },
+  {
+   "appl": "NDA050108",
+   "brand": "COLY-MYCIN M",
+   "ap": "19700604",
+   "status": "Discontinued",
+   "ingredient": "COLISTIMETHATE SODIUM",
+   "matched": "colistimethate"
+  },
+  {
+   "appl": "ANDA064216",
+   "brand": "COLISTIMETHATE SODIUM",
+   "ap": "19990226",
+   "status": "Discontinued",
+   "ingredient": "COLISTIMETHATE SODIUM",
+   "matched": "colistimethate"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Colobreathe",
+   "no": "EMEA/H/C/001225",
+   "status": "Authorised",
+   "ec_date": "18/12/2024",
+   "ma_date": "13/02/2012",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/colobreathe",
+   "opinion": "",
+   "matched": "colistimethate"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "61836184",
+   "name": "COLISTIMETHATE SODIQUE PANPHARMA 1.000.000 U.I., poudre pour solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "28/07/2017",
+   "matched": "colistimethate sodique"
+  },
+  {
+   "cis": "62652746",
+   "name": "COLISTIMETHATE SODIQUE MEDAC 1 000 000 U.I., poudre pour solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "13/09/2018",
+   "matched": "colistimethate sodique"
+  },
+  {
+   "cis": "62867040",
+   "name": "COLISTIMETHATE SODIQUE AMDIPHARM 1.000.000 U.I., poudre et solvant pour solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "02/11/1982",
+   "matched": "colistimethate sodique"
+  },
+  {
+   "cis": "64199180",
+   "name": "TADIM 1 million d'unités internationales (UI) poudre pour solution pour inhalation par nébuliseur",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "14/06/2012",
+   "matched": "colistimethate sodique"
+  },
+  {
+   "cis": "65231841",
+   "name": "COLISTIMETHATE SODIQUE AMDIPHARM 1 MUI, poudre et solvant pour inhalation par nébuliseur",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "16/11/2004",
+   "matched": "colistimethate sodique"
+  },
+  {
+   "cis": "65283158",
+   "name": "COLISTIMETHATE SODIQUE PANPHARMA 3.000.000 U.I., poudre pour solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "03/12/2018",
+   "matched": "colistimethate sodique"
+  },
+  {
+   "cis": "65931808",
+   "name": "COLOBREATHE 1 662 500 UI, poudre pour inhalation en gélule",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "13/02/2012",
+   "matched": "colistimethate sodique"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "74156",
+   "name": "COLIXIN 1MUI. POLVO PARA SOLUCION INYECTABLE",
+   "aut": "2011-06-02",
+   "ema": false,
+   "comerc": true,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "66387",
+   "name": "PROMIXIN 1 MILLON DE UNIDADES INTERNACIONALES (UI), POLVO PARA SOLUCION PARA INHALACION POR NEBULIZADOR.",
+   "aut": "2004-09-28",
+   "ema": false,
+   "comerc": false,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "75706",
+   "name": "COLFINAIR 1 MILLON DE UI POLVO PARA SOLUCION PARA INHALACION POR NEBULIZADOR",
+   "aut": "2014-02-11",
+   "ema": false,
+   "comerc": true,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "75707",
+   "name": "COLFINAIR 2 MILLONES DE UI POLVO PARA SOLUCION PARA INHALACION POR NEBULIZADOR",
+   "aut": "2014-02-11",
+   "ema": false,
+   "comerc": true,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "80898",
+   "name": "COLISTIMETATO DE SODIO ACCORD 1 MILLON DE UI POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2016-05-20",
+   "ema": false,
+   "comerc": true,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "80899",
+   "name": "COLISTIMETATO DE SODIO ACCORD 2 MILLONES DE UI POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2016-05-20",
+   "ema": false,
+   "comerc": true,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "89640",
+   "name": "COLISTIMETATO DE SODIO ACCORDPHARMA 1 MILLON DE UI POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2024-06-18",
+   "ema": false,
+   "comerc": false,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "89641",
+   "name": "COLISTIMETATO DE SODIO ACCORDPHARMA 2 MILLONES DE UI POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2024-06-18",
+   "ema": false,
+   "comerc": false,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "66292",
+   "name": "COLISTIMETATO DE SODIO ALTAN PHARMA 1 MILLON DE UI POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION",
+   "aut": "2004-08-30",
+   "ema": false,
+   "comerc": true,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "78300",
+   "name": "COLISTIMETATO DE SODIO ALTAN PHARMA 2 MILLONES DE UI POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN",
+   "aut": "2013-12-12",
+   "ema": false,
+   "comerc": true,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "84457",
+   "name": "COLISTIMETATO DE SODIO ALTAN 1 MILLON UI POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2019-09-09",
+   "ema": false,
+   "comerc": false,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "84458",
+   "name": "COLISTIMETATO DE SODIO FARMAGES 1 MILLON UI POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION",
+   "aut": "2019-09-09",
+   "ema": false,
+   "comerc": false,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "90295",
+   "name": "COLISTIMETATO DE SODIO NORIDEM 1 MILLON DE UI POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2026-03-09",
+   "ema": false,
+   "comerc": false,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "90293",
+   "name": "COLISTIMETATO DE SODIO NORIDEM 1 MILLON DE UI POLVO PARA SOLUCION PARA INHALACION POR NEBULIZADOR",
+   "aut": "2026-04-06",
+   "ema": false,
+   "comerc": false,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "90294",
+   "name": "COLISTIMETATO DE SODIO NORIDEM 2 MILLONES DE UI POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2026-03-09",
+   "ema": false,
+   "comerc": false,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "90292",
+   "name": "COLISTIMETATO DE SODIO NORIDEM 2 MILLONES DE UI POLVO PARA SOLUCION PARA INHALACION POR NEBULIZADOR",
+   "aut": "2026-04-06",
+   "ema": false,
+   "comerc": false,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "78689",
+   "name": "COLISTIMETATO DE SODIO TEVA 1 MILLON DE UI POLVO PARA SOLUCION PARA INHALACION POR NEBULIZADOR",
+   "aut": "2018-04-09",
+   "ema": false,
+   "comerc": false,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "78737",
+   "name": "COLISTIMETATO DE SODIO TEVA 2 MILLONES DE UI POLVO PARA SOLUCION PARA INHALACION POR NEBULIZADOR",
+   "aut": "2018-04-09",
+   "ema": false,
+   "comerc": false,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "111747001",
+   "name": "Colobreathe 1.662.500 UI polvo para inhalacion, capsulas duras",
+   "aut": "2013-09-09",
+   "ema": true,
+   "comerc": false,
+   "matched": "colistimetato de sodio"
+  },
+  {
+   "nreg": "111747003",
+   "name": "Colobreathe 1.662.500 UI polvo para inhalacion, capsulas duras",
+   "aut": "2014-01-31",
+   "ema": true,
+   "comerc": true,
+   "matched": "colistimetato de sodio"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Colistimethate sodium",
+   "Alficetin",
+   "COLISTIMETHATE",
+   "Colimicina",
+   "Colimycin",
+   "Colimycine",
+   "Colistimetato de sodio",
+   "Colistimethate sodique",
+   "Colistin methanesulfonate",
+   "Colistin methanesulfonate sodium",
+   "Colistin methanesulfonic acid",
+   "Colistin sodium methanesulfonate",
+   "Colistin sodium methanesulphonate",
+   "Colistin sulfomethate",
+   "Colistin sulphomethate",
+   "Colistinmethanesulfonic acid",
+   "Colobreathe",
+   "Colomycin",
+   "Coly-mycin",
+   "Methacolimycin",
+   "NSC-756688",
+   "Promixin",
+   "Sodium colistimethate",
+   "W 1929"
+  ],
+  "n_raw": 137,
+  "n_kept": 43,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT01597973",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2012-10-06"
+     },
+     {
+      "nct": "NCT03894046",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2019-09-05"
+     },
+     {
+      "nct": "NCT03460704",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2018-01-29"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 11,
+    "top": [
+     {
+      "nct": "NCT01732250",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2013-03"
+     },
+     {
+      "nct": "NCT01844778",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2013-08"
+     },
+     {
+      "nct": "NCT05542446",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2022-09-01"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT03894046",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2019-09-05"
+     },
+     {
+      "nct": "NCT06198764",
+      "phase": "PHASE3",
+      "status": "UNKNOWN",
+      "start": "2023-07-06"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03894046",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2019-09-05"
+     }
+    ]
+   }
+  }
+ },
+ "row": 51
+}

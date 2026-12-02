@@ -1,0 +1,341 @@
+[
+ {
+  "row": 28,
+  "name": "Boclatixafortide",
+  "all_current_cells": {
+   "FDA": "Stage 2",
+   "EMA": "Stage 3",
+   "EU_National": "Stage 3",
+   "NMPA": "Stage 1/2",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "NMPA",
+    "status": "update",
+    "table_value": "Stage 1/2",
+    "proposed": "Stage 2/3",
+    "why": "trial evidence Stage 2/3 > table Stage 1/2",
+    "evidence_so_far": "ClinicalTrials.gov: NCT04859959 (Ph2|Ph3, unknown)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 64,
+  "name": "Dazostinag",
+  "all_current_cells": {
+   "FDA": "Stage 2",
+   "EMA": "Stage 2",
+   "EU_National": "Stage 2",
+   "NMPA": "Stage 2",
+   "PMDA": "Stage 2",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "keep",
+    "table_value": "Stage 2",
+    "proposed": "Stage 2",
+    "why": "trial evidence only Stage 1/2 (table Stage 2)",
+    "evidence_so_far": "ClinicalTrials.gov: NCT04420884 (Ph1|Ph2, completed)"
+   },
+   {
+    "regulator": "EMA",
+    "status": "keep",
+    "table_value": "Stage 2",
+    "proposed": "Stage 2",
+    "why": "trial evidence only Stage 1/2 (table Stage 2)",
+    "evidence_so_far": "ClinicalTrials.gov: NCT04420884 (Ph1|Ph2, completed)"
+   },
+   {
+    "regulator": "EU_National",
+    "status": "keep",
+    "table_value": "Stage 2",
+    "proposed": "Stage 2",
+    "why": "trial evidence only Stage 1/2 (table Stage 2)",
+    "evidence_so_far": "ClinicalTrials.gov: NCT04420884 (Ph1|Ph2, completed)"
+   },
+   {
+    "regulator": "NMPA",
+    "status": "keep",
+    "table_value": "Stage 2",
+    "proposed": "Stage 2",
+    "why": "trial evidence only Stage 1/2 (table Stage 2)",
+    "evidence_so_far": "ClinicalTrials.gov: NCT04420884 (Ph1|Ph2, completed)"
+   },
+   {
+    "regulator": "PMDA",
+    "status": "keep",
+    "table_value": "Stage 2",
+    "proposed": "Stage 2",
+    "why": "trial evidence only Stage 1/2 (table Stage 2)",
+    "evidence_so_far": "ClinicalTrials.gov: NCT04420884 (Ph1|Ph2, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 81,
+  "name": "Enbezotinib",
+  "all_current_cells": {
+   "FDA": "Stage 2",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "keep",
+    "table_value": "Stage 2",
+    "proposed": "Stage 2",
+    "why": "trial evidence only Stage 1/2 (table Stage 2)",
+    "evidence_so_far": "ClinicalTrials.gov: NCT04161391 (Ph1|Ph2, terminated)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 98,
+  "name": "Flotufolastat",
+  "all_current_cells": {
+   "FDA": "2023",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "Stage 1",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "web",
+    "table_value": "2023",
+    "proposed": "2023",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": "ClinicalTrials.gov: NCT06604442 (Ph4, completed)"
+   },
+   {
+    "regulator": "EMA",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 3",
+    "why": "trial evidence Stage 3 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT04186845 (Ph3, completed)"
+   },
+   {
+    "regulator": "EU_National",
+    "status": "update",
+    "table_value": "NA",
+    "proposed": "Stage 3",
+    "why": "trial evidence Stage 3 > table NA",
+    "evidence_so_far": "ClinicalTrials.gov: NCT04186845 (Ph3, completed)"
+   }
+  ],
+  "identity_question": "Non-radioactive flotufolastat (19F) vs Flotufolastat F 18 (Posluma, FDA 2023). FDA 2023 on the 19F row is the F-18 product; decide/note."
+ },
+ {
+  "row": 99,
+  "name": "Flotufolastat F 18",
+  "all_current_cells": {
+   "FDA": "2023",
+   "EMA": "Stage 3",
+   "EU_National": "Stage 3",
+   "NMPA": "Stage 1",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "NMPA",
+    "status": "keep",
+    "table_value": "Stage 1",
+    "proposed": "Stage 1",
+    "why": "no matching trial found (table Stage 1)",
+    "evidence_so_far": ""
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 115,
+  "name": "Hemoporfin",
+  "all_current_cells": {
+   "FDA": "Stage 1",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "2016",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "update",
+    "table_value": "Stage 1",
+    "proposed": "Stage 2",
+    "why": "trial evidence Stage 2 > table Stage 1",
+    "evidence_so_far": "ClinicalTrials.gov: NCT05171894 (Ph2, recruiting)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 131,
+  "name": "Lanreotide",
+  "all_current_cells": {
+   "FDA": "2007",
+   "EMA": "Stage 4",
+   "EU_National": "1994",
+   "NMPA": "2014",
+   "PMDA": "2012",
+   "ANVISA": "2009"
+  },
+  "to_check": [
+   {
+    "regulator": "PMDA",
+    "status": "web",
+    "table_value": "2012",
+    "proposed": "2012",
+    "why": "year mismatch: table 2012, local evidence 2020",
+    "evidence_so_far": "KEGG Japanese drug list (br08301): D04666 Lanreotide acetate (JAN/USAN); DrugCentral PMDA date 2020-12-12"
+   },
+   {
+    "regulator": "ANVISA",
+    "status": "web",
+    "table_value": "2009",
+    "proposed": "2009",
+    "why": "year mismatch: table 2009, local evidence 2002",
+    "evidence_so_far": "ANVISA registro 112130285 SOMATULINE AUTOGEL (Novo, processo 06/03/2002, Inativo); 17 record(s), 3 active in sample; active e.g. 169770002 SOMATULINE AUTOGEL"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 144,
+  "name": "Mannatide",
+  "all_current_cells": {
+   "FDA": "NA",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "Approved",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [],
+  "identity_question": "Mannatide (甘露聚糖肽) is a polysaccharide–peptide complex; the row carries an unrelated ~400 Da macrolactam SMILES. Confirm and describe."
+ },
+ {
+  "row": 184,
+  "name": "Pasireotide",
+  "all_current_cells": {
+   "FDA": "2012",
+   "EMA": "2012",
+   "EU_National": "Approved",
+   "NMPA": "2015",
+   "PMDA": "Approved",
+   "ANVISA": "2017"
+  },
+  "to_check": [
+   {
+    "regulator": "EU_National",
+    "status": "web",
+    "table_value": "Approved",
+    "proposed": "Approved",
+    "why": "approval in table but no approval document found locally",
+    "evidence_so_far": "ClinicalTrials.gov: NCT01794793 (Ph4, completed), NCT02060383 (Ph4, completed), NCT02775227 (Ph4, active not recruiting)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 227,
+  "name": "Scy 635",
+  "all_current_cells": {
+   "FDA": "Stage 2",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "FDA",
+    "status": "keep",
+    "table_value": "Stage 2",
+    "proposed": "Stage 2",
+    "why": "trial evidence only Stage 1 (table Stage 2)",
+    "evidence_so_far": "ClinicalTrials.gov: NCT01290965 (Ph1, completed)"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 256,
+  "name": "Troleandomycin",
+  "all_current_cells": {
+   "FDA": "1969",
+   "EMA": "NA",
+   "EU_National": "NA",
+   "NMPA": "NA",
+   "PMDA": "NA",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "EU_National",
+    "status": "web",
+    "table_value": "NA",
+    "proposed": "Approved",
+    "why": "table says NA but local approval record found (no year)",
+    "evidence_so_far": "EMA Art.57 database: authorised in 1 country(ies): Bulgaria"
+   }
+  ],
+  "identity_question": ""
+ },
+ {
+  "row": 276,
+  "name": "Zidesamtinib",
+  "all_current_cells": {
+   "FDA": "2026",
+   "EMA": "Stage 2",
+   "EU_National": "Stage 2",
+   "NMPA": "NA",
+   "PMDA": "Stage 2",
+   "ANVISA": "NA"
+  },
+  "to_check": [
+   {
+    "regulator": "EMA",
+    "status": "keep",
+    "table_value": "Stage 2",
+    "proposed": "Stage 2",
+    "why": "trial evidence only Stage 1/2 (table Stage 2)",
+    "evidence_so_far": "ClinicalTrials.gov: NCT05118789 (Ph1|Ph2, recruiting)"
+   },
+   {
+    "regulator": "EU_National",
+    "status": "keep",
+    "table_value": "Stage 2",
+    "proposed": "Stage 2",
+    "why": "trial evidence only Stage 1/2 (table Stage 2)",
+    "evidence_so_far": "ClinicalTrials.gov: NCT05118789 (Ph1|Ph2, recruiting)"
+   },
+   {
+    "regulator": "PMDA",
+    "status": "keep",
+    "table_value": "Stage 2",
+    "proposed": "Stage 2",
+    "why": "trial evidence only Stage 1/2 (table Stage 2)",
+    "evidence_so_far": "ClinicalTrials.gov: NCT05118789 (Ph1|Ph2, recruiting)"
+   }
+  ],
+  "identity_question": ""
+ }
+]

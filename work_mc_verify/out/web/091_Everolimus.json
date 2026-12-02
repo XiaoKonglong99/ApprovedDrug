@@ -1,0 +1,13 @@
+{
+ "row": 91,
+ "name": "Everolimus",
+ "checked": "2026-12-02",
+ "cells": {
+  "PMDA": {
+   "value": "2007",
+   "source": "PMDA: サーティカン錠 (Certican) 0.25/0.5/0.75 mg, Novartis, 承認番号 21900AMX00043000-45000, approved 2007-01-26 (heart transplant), launch 2007-03-16; KEGG D02714. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/3999022F1",
+   "note": "confirmed; DrugCentral 2019 date is a later indication/product, not first approval"
+  }
+ },
+ "note": ""
+}

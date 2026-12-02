@@ -1,0 +1,482 @@
+{
+ "name": "Plerixafor",
+ "chembl": "CHEMBL18442",
+ "dc": [
+  {
+   "id": "4410",
+   "name": "plerixafor",
+   "fda_date": "2008-12-15",
+   "ema_date": "2009-07-30",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "plerixafor"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Plerixafor",
+   "table_name"
+  ],
+  [
+   "AMD 3100",
+   "chembl"
+  ],
+  [
+   "AMD3100",
+   "chembl"
+  ],
+  [
+   "JM 3100",
+   "chembl"
+  ],
+  [
+   "Mozobil",
+   "chembl"
+  ],
+  [
+   "Plerixafor accord",
+   "chembl"
+  ],
+  [
+   "Plerixafor hydrochloride",
+   "chembl"
+  ],
+  [
+   "Plerixafor octahydrochloride",
+   "chembl"
+  ],
+  [
+   "SID 791",
+   "chembl"
+  ],
+  [
+   "plerixafor HCl",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2008",
+  "EMA": "2009",
+  "EU_National": "2023",
+  "NMPA": "2018",
+  "PMDA": "2016",
+  "ANVISA": "2010"
+ },
+ "fda": [
+  {
+   "appl": "ANDA205197",
+   "brand": "PLERIXAFOR",
+   "ap": "20230724",
+   "status": "Discontinued",
+   "ingredient": "PLERIXAFOR",
+   "matched": "plerixafor"
+  },
+  {
+   "appl": "NDA022311",
+   "brand": "MOZOBIL",
+   "ap": "20081215",
+   "status": "Prescription",
+   "ingredient": "PLERIXAFOR",
+   "matched": "plerixafor"
+  },
+  {
+   "appl": "ANDA206644",
+   "brand": "PLERIXAFOR",
+   "ap": "20240503",
+   "status": "Prescription",
+   "ingredient": "PLERIXAFOR",
+   "matched": "plerixafor"
+  },
+  {
+   "appl": "ANDA208980",
+   "brand": "PLERIXAFOR",
+   "ap": "20230726",
+   "status": "Discontinued",
+   "ingredient": "PLERIXAFOR",
+   "matched": "plerixafor"
+  },
+  {
+   "appl": "ANDA215334",
+   "brand": "PLERIXAFOR",
+   "ap": "20230724",
+   "status": "Prescription",
+   "ingredient": "PLERIXAFOR",
+   "matched": "plerixafor"
+  },
+  {
+   "appl": "ANDA217560",
+   "brand": "PLERIXAFOR",
+   "ap": "20250616",
+   "status": "Prescription",
+   "ingredient": "PLERIXAFOR",
+   "matched": "plerixafor"
+  },
+  {
+   "appl": "ANDA211901",
+   "brand": "PLERIXAFOR",
+   "ap": "20230724",
+   "status": "Prescription",
+   "ingredient": "PLERIXAFOR",
+   "matched": "plerixafor"
+  },
+  {
+   "appl": "ANDA215698",
+   "brand": "PLERIXAFOR",
+   "ap": "20230724",
+   "status": "Prescription",
+   "ingredient": "PLERIXAFOR",
+   "matched": "plerixafor"
+  },
+  {
+   "appl": "ANDA213672",
+   "brand": "PLERIXAFOR",
+   "ap": "20230724",
+   "status": "Prescription",
+   "ingredient": "PLERIXAFOR",
+   "matched": "plerixafor"
+  },
+  {
+   "appl": "ANDA205182",
+   "brand": "PLERIXAFOR",
+   "ap": "20230724",
+   "status": "Prescription",
+   "ingredient": "PLERIXAFOR",
+   "matched": "plerixafor"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Plerixafor Accord",
+   "no": "EMEA/H/C/005943",
+   "status": "Authorised",
+   "ec_date": "22/07/2026",
+   "ma_date": "16/12/2022",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/plerixafor-accord",
+   "opinion": "",
+   "matched": "plerixafor"
+  },
+  {
+   "name": "Mozobil",
+   "no": "EMEA/H/C/001030",
+   "status": "Authorised",
+   "ec_date": "16/07/2024",
+   "ma_date": "30/07/2009",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mozobil",
+   "opinion": "",
+   "matched": "plerixafor"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Plerixafor",
+   "EU_National": "2023",
+   "FR_year": "2023",
+   "ES_year": "2023",
+   "A57_countries": "Austria; Bulgaria; Croatia; Czech Republic; Denmark; Estonia; Finland; France; Germany; Hungary; Iceland; Ireland; Italy; Liechtenstein; Lithuania; Netherlands; Norway; Poland; Portugal; Romania; Slovakia; Slovenia; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "60148167",
+   "name": "MOZOBIL 20 mg/ml, solution pour injection",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "31/07/2009",
+   "matched": "plerixafor"
+  },
+  {
+   "cis": "60626514",
+   "name": "PLERIXAFOR ACCORD 20 mg/ml, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "16/12/2022",
+   "matched": "plerixafor"
+  },
+  {
+   "cis": "62324639",
+   "name": "PLERIXAFOR SEACROSS 20 mg/ml, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "24/02/2023",
+   "matched": "plerixafor"
+  },
+  {
+   "cis": "64981594",
+   "name": "PLERIXAFOR VIATRIS 20 mg/mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "28/11/2023",
+   "matched": "plerixafor"
+  },
+  {
+   "cis": "65998504",
+   "name": "PLERIXAFOR TEVA 20 mg/mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "22/03/2023",
+   "matched": "plerixafor"
+  },
+  {
+   "cis": "69389575",
+   "name": "PLERIXAFOR ARROW 20 mg/mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "30/01/2023",
+   "matched": "plerixafor"
+  },
+  {
+   "cis": "69530271",
+   "name": "PLERIXAFOR TILLOMED 20 mg/mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "20/03/2023",
+   "matched": "plerixafor"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "88904",
+   "name": "PLERIXAFOR GLENMARK 20 MG/ML SOLUCION INYECTABLE EFG",
+   "aut": "2023-06-14",
+   "ema": false,
+   "comerc": true,
+   "matched": "plerixafor"
+  },
+  {
+   "nreg": "09537001",
+   "name": "MOZOBIL 20 mg/ml SOLUCION INYECTABLE",
+   "aut": "2009-11-12",
+   "ema": true,
+   "comerc": true,
+   "matched": "plerixafor"
+  },
+  {
+   "nreg": "1221701001",
+   "name": "PLERIXAFOR ACCORD 20 MG/ML SOLUCION INYECTABLE EFG",
+   "aut": "2023-05-16",
+   "ema": true,
+   "comerc": true,
+   "matched": "plerixafor"
+  },
+  {
+   "nreg": "88723",
+   "name": "PLERIXAFOR EUGIA 20 MG/ML SOLUCIÓN INYECTABLE EFG",
+   "aut": "2023-03-13",
+   "ema": false,
+   "comerc": true,
+   "matched": "plerixafor"
+  },
+  {
+   "nreg": "88951",
+   "name": "PLERIXAFOR SEACROSS 20 MG/ML SOLUCION INYECTABLE EFG",
+   "aut": "2023-07-10",
+   "ema": false,
+   "comerc": true,
+   "matched": "plerixafor"
+  },
+  {
+   "nreg": "89794",
+   "name": "PLERIXAFOR STADA 20 MG/ML SOLUCION INYECTABLE EFG",
+   "aut": "2024-09-02",
+   "ema": false,
+   "comerc": false,
+   "matched": "plerixafor"
+  },
+  {
+   "nreg": "89340",
+   "name": "PLERIXAFOR TARBIS 20 MG/ML SOLUCIÓN INYECTABLE EFG",
+   "aut": "2024-02-13",
+   "ema": false,
+   "comerc": true,
+   "matched": "plerixafor"
+  },
+  {
+   "nreg": "89377",
+   "name": "PLERIXAFOR VIVANTA 20 MG/ML SOLUCION INYECTABLE EFG",
+   "aut": "2024-02-21",
+   "ema": false,
+   "comerc": false,
+   "matched": "plerixafor"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "H20194001",
+   "zh": "普乐沙福注射液",
+   "en": "Plerixafor Injection",
+   "brand": "Mozobil",
+   "date": "2019-11-28",
+   "maker": "Genzyme Europe B.V.",
+   "country": "荷兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "plerixafor"
+  },
+  {
+   "no": "H20180075",
+   "zh": "普乐沙福注射液",
+   "en": "Plerixafor Injection",
+   "brand": "Mozobil",
+   "date": "2019-11-28",
+   "maker": "Genzyme Europe B.V.",
+   "country": "荷兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "plerixafor"
+  },
+  {
+   "no": "国药准字J20190003",
+   "zh": "普乐沙福注射液",
+   "en": "Plerixafor Injection",
+   "brand": "释倍灵",
+   "date": "2020-02-07",
+   "maker": "Genzyme Europe B.V.",
+   "country": "荷兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "plerixafor"
+  },
+  {
+   "no": "国药准字HJ20200037",
+   "zh": "普乐沙福注射液",
+   "en": "Plerixafor Injection",
+   "brand": "Mozobil",
+   "date": "2020-08-26",
+   "maker": "",
+   "country": "",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "plerixafor"
+  }
+ ],
+ "nmpa_n": 4,
+ "nmpa_zh": [
+  "普乐沙福"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D08971",
+   "name": "Plerixafor (JAN/USAN/INN)",
+   "matched": "plerixafor"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "125430023",
+   "name": "MOZOBIL",
+   "date": "01/02/2010",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "68132950000103 - GENZYME DO BRASIL LTDA",
+   "ingredient": "plerixafor"
+  },
+  {
+   "reg": "113001197",
+   "name": "MOZOBIL",
+   "date": "25/06/2018",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "02685377000157 - SANOFI-AVENTIS FARMACÊUTICA LTDA",
+   "ingredient": "plerixafor"
+  },
+  {
+   "reg": "183260325",
+   "name": "MOZOBIL",
+   "date": "03/06/2019",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "10588595001092 - SANOFI MEDLEY FARMACÊUTICA LTDA.",
+   "ingredient": "plerixafor"
+  }
+ ],
+ "anvisa_n": 3,
+ "trials": {
+  "terms": [
+   "Plerixafor",
+   "AMD 3100",
+   "AMD3100",
+   "JM 3100",
+   "Mozobil",
+   "Plerixafor accord",
+   "Plerixafor hydrochloride",
+   "Plerixafor octahydrochloride",
+   "SID 791",
+   "plerixafor HCl"
+  ],
+  "n_raw": 189,
+  "n_kept": 167,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 104,
+    "top": [
+     {
+      "nct": "NCT01164475",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2010-10"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 17,
+    "top": [
+     {
+      "nct": "NCT02056210",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-02"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT05087212",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2021-10-22"
+     },
+     {
+      "nct": "NCT05510544",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2022-12-19"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT02221479",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2014-10"
+     },
+     {
+      "nct": "NCT02221492",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2014-11"
+     }
+    ]
+   }
+  }
+ },
+ "row": 191
+}

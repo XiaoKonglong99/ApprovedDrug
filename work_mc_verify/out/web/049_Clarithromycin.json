@@ -1,0 +1,13 @@
+{
+ "row": 49,
+ "name": "Clarithromycin",
+ "cells": {
+  "EMA": {
+   "value": "Stage 4",
+   "source": "CT.gov NCT00297674 (Ph4, Greece, IV clarithromycin in sepsis), NCT01207739 (Ph4, Netherlands, PLEASE), NCT01273441 (Ph4, Spain); https://clinicaltrials.gov/study/NCT00297674",
+   "note": "Stage 3 -> Stage 4: confirmed EU Phase 4 trials of clarithromycin; no centralised EPAR (nationally authorised only)"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

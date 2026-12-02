@@ -1,0 +1,169 @@
+{
+ "name": "Pacritinib",
+ "chembl": "CHEMBL2035187",
+ "dc": [
+  {
+   "id": "5507",
+   "name": "pacritinib",
+   "fda_date": "2022-03-18",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "pacritinib"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Pacritinib",
+   "table_name"
+  ],
+  [
+   "ONX-0803",
+   "chembl"
+  ],
+  [
+   "SB-1518",
+   "chembl"
+  ],
+  [
+   "SB1518",
+   "chembl"
+  ],
+  [
+   "pacritinib citrate",
+   "drugcentral"
+  ],
+  [
+   "vonjo",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2022",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "NA",
+  "PMDA": "Stage 3",
+  "ANVISA": "2026"
+ },
+ "fda": [
+  {
+   "appl": "NDA208712",
+   "brand": "VONJO",
+   "ap": "20220228",
+   "status": "Prescription",
+   "ingredient": "PACRITINIB CITRATE",
+   "matched": "pacritinib"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "139000011",
+   "name": "VONJO",
+   "date": "08/06/2026",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "21896000000191 - PINT PHARMA PRODUTOS MEDICO-HOSPITALARES E ",
+   "ingredient": "citrato de pacritinibe"
+  }
+ ],
+ "anvisa_n": 1,
+ "trials": {
+  "terms": [
+   "Pacritinib",
+   "ONX-0803",
+   "SB-1518",
+   "SB1518",
+   "pacritinib citrate",
+   "vonjo"
+  ],
+  "n_raw": 58,
+  "n_kept": 58,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 47,
+    "top": [
+     {
+      "nct": "NCT03165734",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2017-06-26"
+     },
+     {
+      "nct": "NCT01773187",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2013-01"
+     },
+     {
+      "nct": "NCT02055781",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2014-02"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 11,
+    "top": [
+     {
+      "nct": "NCT03165734",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2017-06-26"
+     },
+     {
+      "nct": "NCT01773187",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2013-01"
+     },
+     {
+      "nct": "NCT02055781",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2014-02"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT03165734",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2017-06-26"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03165734",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2017-06-26"
+     }
+    ]
+   }
+  }
+ },
+ "row": 180
+}

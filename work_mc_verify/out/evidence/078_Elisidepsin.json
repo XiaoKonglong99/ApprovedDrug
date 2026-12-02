@@ -1,0 +1,88 @@
+{
+ "name": "Elisidepsin",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Elisidepsin",
+   "table_name"
+  ],
+  [
+   "Irvalec",
+   "mc_rescue"
+  ],
+  [
+   "PM 02734",
+   "mc_rescue"
+  ],
+  [
+   "PM02734",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "Stage 1",
+  "EU_National": "Stage 1",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Elisidepsin",
+   "Irvalec",
+   "PM 02734",
+   "PM02734"
+  ],
+  "n_raw": 2,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT00884845",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2009-01"
+     },
+     {
+      "nct": "NCT00404521",
+      "phase": "PHASE1",
+      "status": "TERMINATED",
+      "start": "2005-08"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT00884845",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2009-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 78
+}

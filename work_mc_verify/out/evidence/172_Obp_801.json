@@ -1,0 +1,65 @@
+{
+ "name": "Obp-801",
+ "chembl": "CHEMBL3126832",
+ "dc": [],
+ "preferred": "OBP-801",
+ "aliases": [
+  [
+   "Obp-801",
+   "table_name"
+  ],
+  [
+   "Spiruchostatin a",
+   "chembl"
+  ],
+  [
+   "YM-753",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Obp-801",
+   "Spiruchostatin a",
+   "YM-753"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT02414516",
+      "phase": "PHASE1",
+      "status": "UNKNOWN",
+      "start": "2015-03"
+     }
+    ]
+   }
+  }
+ },
+ "row": 172
+}

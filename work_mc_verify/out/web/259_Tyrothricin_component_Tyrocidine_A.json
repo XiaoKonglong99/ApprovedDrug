@@ -1,0 +1,13 @@
+{
+ "row": 259,
+ "name": "Tyrothricin component: Tyrocidine A",
+ "cells": {
+  "ANVISA": {
+   "value": "1960",
+   "source": "Brazil: MALVATRICIN (tirotricina + malva extract), Laboratório Daudt Oliveira, Reg. MS 1.0143.0024 (presentations .022-3 / .023-1), leaflets at bulas.med.br/bula/malvatricin-solucao-para-diluicao",
+   "note": "approval of a tyrothricin product confirmed (the mixture counts for this component row); the year 1960 is unconfirmed because the ANVISA registration date could not be reached online, so the table value was kept"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

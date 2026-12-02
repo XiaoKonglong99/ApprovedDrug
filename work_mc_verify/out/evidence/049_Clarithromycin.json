@@ -1,0 +1,2612 @@
+{
+ "name": "Clarithromycin",
+ "chembl": "CHEMBL1741",
+ "dc": [
+  {
+   "id": "668",
+   "name": "clarithromycin",
+   "fda_date": "1991-10-31",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "clarithromycin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Clarithromycin",
+   "table_name"
+  ],
+  [
+   "6-o-methylerythromycin",
+   "chembl"
+  ],
+  [
+   "A-56268",
+   "chembl"
+  ],
+  [
+   "ABBOTT-56268",
+   "chembl"
+  ],
+  [
+   "Biaxin",
+   "chembl"
+  ],
+  [
+   "Biaxin xl",
+   "chembl"
+  ],
+  [
+   "Biaxin xl pac",
+   "chembl"
+  ],
+  [
+   "Clarie xl",
+   "chembl"
+  ],
+  [
+   "Clarithromycin component of prevpac",
+   "chembl"
+  ],
+  [
+   "Clarithromycin extended release",
+   "chembl"
+  ],
+  [
+   "Clarithromycin identity",
+   "chembl"
+  ],
+  [
+   "Clarithromycine",
+   "chembl"
+  ],
+  [
+   "Claritromicina",
+   "chembl"
+  ],
+  [
+   "Clarosip",
+   "chembl"
+  ],
+  [
+   "Cyllind",
+   "chembl"
+  ],
+  [
+   "Erythromycin, 6-o-methyl-",
+   "chembl"
+  ],
+  [
+   "Febzin xl",
+   "chembl"
+  ],
+  [
+   "Klacid",
+   "chembl"
+  ],
+  [
+   "Klaricid",
+   "chembl"
+  ],
+  [
+   "Klaricid 500",
+   "chembl"
+  ],
+  [
+   "Klaricid adult",
+   "chembl"
+  ],
+  [
+   "Klaricid i.v.",
+   "chembl"
+  ],
+  [
+   "Klaricid paed",
+   "chembl"
+  ],
+  [
+   "Klaricid xl",
+   "chembl"
+  ],
+  [
+   "Macladin",
+   "chembl"
+  ],
+  [
+   "Mavid",
+   "chembl"
+  ],
+  [
+   "Mycifor xl",
+   "chembl"
+  ],
+  [
+   "NSC-758704",
+   "chembl"
+  ],
+  [
+   "Naxy",
+   "chembl"
+  ],
+  [
+   "TE-031",
+   "chembl"
+  ],
+  [
+   "Veclam",
+   "chembl"
+  ],
+  [
+   "Xetinin xl",
+   "chembl"
+  ],
+  [
+   "Zeclar",
+   "chembl"
+  ],
+  [
+   "clamicin",
+   "drugcentral"
+  ],
+  [
+   "clathromycin",
+   "drugcentral"
+  ],
+  [
+   "6-O-Methylerythromycin A",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1991",
+  "EMA": "Stage 3",
+  "EU_National": "1991",
+  "NMPA": "Approved",
+  "PMDA": "Approved",
+  "ANVISA": "1991"
+ },
+ "fda": [
+  {
+   "appl": "ANDA203584",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20150928",
+   "status": "Prescription",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA065154",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20050518",
+   "status": "Prescription",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA065195",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20050311",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA202710",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20130610",
+   "status": "Prescription",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "NDA215152",
+   "brand": "VOQUEZNA TRIPLE PAK",
+   "ap": "20220503",
+   "status": "Prescription",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA203243",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20160229",
+   "status": "Prescription",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "NDA050662",
+   "brand": "BIAXIN",
+   "ap": "19911031",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA065210",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20050126",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "NDA050775",
+   "brand": "BIAXIN XL",
+   "ap": "20000303",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA065155",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20050531",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA206714",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20190425",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA065266",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20060531",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA065382",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20070830",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA202532",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20150915",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA065144",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20051018",
+   "status": "Prescription",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA065489",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20120725",
+   "status": "Prescription",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA200218",
+   "brand": "LANSOPRAZOLE, AMOXICILLIN AND CLARITHROMYCIN (COPACKAGED)",
+   "ap": "20130830",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "NDA050757",
+   "brand": "PREVPAC (COPACKAGED)",
+   "ap": "19971202",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA065178",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20040525",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA065384",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20070820",
+   "status": "Prescription",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA206006",
+   "brand": "LANSOPRAZOLE, AMOXICILLIN AND CLARITHROMYCIN (COPACKAGED)",
+   "ap": "20161007",
+   "status": "Prescription",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA210459",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20220131",
+   "status": "Prescription",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "NDA050697",
+   "brand": "BIAXIN XL",
+   "ap": "19931223",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "NDA050698",
+   "brand": "BIAXIN",
+   "ap": "19931223",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA065137",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20050531",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA065283",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20070904",
+   "status": "Prescription",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA208987",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20180709",
+   "status": "Prescription",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA202588",
+   "brand": "LANSOPRAZOLE, AMOXICILLIN AND CLARITHROMYCIN (COPACKAGED)",
+   "ap": "20140304",
+   "status": "Prescription",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "NDA050824",
+   "brand": "OMECLAMOX-PAK",
+   "ap": "20110208",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA065136",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20050825",
+   "status": "Prescription",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA065145",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20040624",
+   "status": "Prescription",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA065174",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20040924",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  },
+  {
+   "appl": "ANDA065250",
+   "brand": "CLARITHROMYCIN",
+   "ap": "20050825",
+   "status": "Discontinued",
+   "ingredient": "CLARITHROMYCIN",
+   "matched": "clarithromycin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Clarithromycin",
+   "EU_National": "1991",
+   "FR_year": "1991",
+   "ES_year": "1994",
+   "A57_countries": "Austria; Belgium; Bulgaria; Croatia; Cyprus; Czech Republic; Denmark; Estonia; Finland; France; Germany; Greece; Hungary; Iceland; Ireland; Italy; Latvia; Lithuania; Luxembourg; Malta; Netherlands; Norway; Poland; Portugal; Romania; Slovakia; Slovenia; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "60671178",
+   "name": "CLARITHROMYCINE SUN 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "25/01/2005",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "60726518",
+   "name": "CLARITHROMYCINE ARROW 500 mg, comprimé pelliculé à libération modifiée",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "14/12/2009",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "60814021",
+   "name": "CLARITHROMYCINE ARROW 500 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "20/07/2007",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "61394570",
+   "name": "CLARITHROMYCINE TEVA 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "25/04/2008",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "61433564",
+   "name": "ZECLAR 0,5 g, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "15/04/1998",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "61521943",
+   "name": "CLARITHROMYCINE ARROW LAB 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "20/06/2024",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "61552134",
+   "name": "CLARITHROMYCINE TEVA 500 mg, comprimé pelliculé à libération modifiée",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "02/09/2010",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "61594165",
+   "name": "CLARITHROMYCINE VIATRIS 50 mg/ml, granulés pour suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "11/04/2008",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "61904023",
+   "name": "CLARITHROMYCINE VIATRIS 500 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "20/07/2007",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "61966605",
+   "name": "CLARITHROMYCINE EG 500 mg, comprimé pelliculé à libération modifiée",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "14/12/2009",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "62311321",
+   "name": "ZECLAR 50 mg/ml, granulés pour suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "17/08/1998",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "62901197",
+   "name": "ZECLAR 25 mg/ml, granulés pour suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "30/12/1997",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "62913185",
+   "name": "CLARITHROMYCINE ACCORD 500 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "14/03/2018",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "62939721",
+   "name": "CLARITHROMYCINE BIOGARAN 500 mg, comprimé pelliculé à libération modifiée",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "14/12/2009",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "63671347",
+   "name": "ZECLAR 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "11/09/1991",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "64255017",
+   "name": "CLARITHROMYCINE EG 500 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "04/05/2005",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "64274430",
+   "name": "CLARITHROMYCINE ARROW LAB 500 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "20/06/2024",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "64419694",
+   "name": "CLARITHROMYCINE BIOGARAN 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "01/04/2008",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "64430025",
+   "name": "CLARITHROMYCINE ALMUS 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "01/04/2008",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "64712373",
+   "name": "CLARITHROMYCINE ZYDUS 500 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "14/04/2008",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "64888574",
+   "name": "CLARITHROMYCINE EVOLUGEN 500 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "01/04/2008",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "64907971",
+   "name": "CLARITHROMYCINE EVOLUGEN 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "01/04/2008",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "65040811",
+   "name": "CLARITHROMYCINE ARROW 50 mg/mL, granulés pour suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "26/05/2008",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "65326798",
+   "name": "CLARITHROMYCINE SANDOZ 50 mg/ml, granulés pour suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "11/04/2008",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "65441220",
+   "name": "CLARITHROMYCINE BIOGARAN 500 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "01/04/2008",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "65576684",
+   "name": "CLARITHROMYCINE SANDOZ 500 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "20/07/2007",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "65880178",
+   "name": "CLARITHROMYCINE VIATRIS 25 mg/ml, granulés pour suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "11/04/2008",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "65988136",
+   "name": "CLARITHROMYCINE EG 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "25/01/2005",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "66142160",
+   "name": "CLARITHROMYCINE EVOLUGEN 500 mg, comprimé pelliculé à libération modifiée",
+   "status": "Autorisation archivée",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "14/10/2010",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "67121653",
+   "name": "CLARITHROMYCINE ZYDUS 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "14/04/2008",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "67197409",
+   "name": "CLARITHROMYCINE VIATRIS 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "20/07/2007",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "67210002",
+   "name": "CLARITHROMYCINE TEVA 500 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "26/12/2007",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "67997205",
+   "name": "ZECLAR 500 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "28/03/1994",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "68293225",
+   "name": "CLARITHROMYCINE ALMUS 500 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "01/04/2008",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "68356362",
+   "name": "CLARITHROMYCINE ACCORD 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "14/03/2018",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "68879206",
+   "name": "CLARITHROMYCINE ARROW 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "20/07/2007",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "69132627",
+   "name": "CLARITHROMYCINE SUN 500 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "04/05/2005",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "69468962",
+   "name": "CLARITHROMYCINE SANDOZ 250 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "23/07/2007",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "69702372",
+   "name": "CLARITHROMYCINE HCS 500 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "28/05/2019",
+   "matched": "clarithromycine"
+  },
+  {
+   "cis": "69875082",
+   "name": "CLARITHROMYCINE ARROW 25 mg/mL, granulés pour suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "26/05/2008",
+   "matched": "clarithromycine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "67638",
+   "name": "CLARITROMICINA CINFA 250 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2006-03-22",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "67639",
+   "name": "CLARITROMICINA CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2006-03-21",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "64824",
+   "name": "CLARITROMICINA NORMON 250 mg COMPRIMIDOS RECUBIERTOS EFG",
+   "aut": "2002-06-06",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "64825",
+   "name": "CLARITROMICINA NORMON 500 mg COMPRIMIDOS RECUBIERTOS EFG",
+   "aut": "2002-06-06",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "66388",
+   "name": "CLARITROMICINA SANDOZ 25 mg/ml GRANULADO PARA SUSPENSION ORAL",
+   "aut": "2004-09-28",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "75638",
+   "name": "CLARITROMICINA SANDOZ 250 mg COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG",
+   "aut": "2012-04-24",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "75639",
+   "name": "CLARITROMICINA SANDOZ 500 mg COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG",
+   "aut": "2012-04-24",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "72876",
+   "name": "CLARITROMICINA TECNIGEN 250 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2010-10-15",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "72874",
+   "name": "CLARITROMICINA TECNIGEN 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2010-10-15",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "81975",
+   "name": "CLARITROMICINA ACCORD 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2017-04-21",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "72873",
+   "name": "CLARITROMICINA ALMUS 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2010-10-15",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "71852",
+   "name": "CLARITROMICINA ALTAN 500 mg LIOFILIZADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2010-01-27",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "64607",
+   "name": "CLARITROMICINA ALTER 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2002-03-06",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "64606",
+   "name": "CLARITROMICINA ALTER 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2002-03-06",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "64662",
+   "name": "CLARITROMICINA ARISTO 250 mg COMPRIMIDOS RECUBIERTOS EFG",
+   "aut": "2002-04-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "64663",
+   "name": "CLARITROMICINA ARISTO 500 mg COMPRIMIDOS RECUBIERTOS EFG",
+   "aut": "2002-04-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "79006",
+   "name": "CLARITROMICINA AUROVITAS 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2014-12-11",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "76984",
+   "name": "CLARITROMICINA BLUEPHARMA 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2013-01-16",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "76985",
+   "name": "CLARITROMICINA BLUEPHARMA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2013-01-16",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "90077",
+   "name": "CLARITROMICINA BROWN & BURK 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2025-01-20",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "90080",
+   "name": "CLARITROMICINA BROWN & BURK 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2025-01-20",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "64666",
+   "name": "CLARITROMICINA CODRAMOL 250 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG.",
+   "aut": "2002-03-27",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "64667",
+   "name": "CLARITROMICINA CODRAMOL 500 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG",
+   "aut": "2002-03-27",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "64670",
+   "name": "CLARITROMICINA FARMALIDER 250 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG",
+   "aut": "2002-03-26",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "64671",
+   "name": "CLARITROMICINA FARMALIDER 500 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG",
+   "aut": "2002-03-26",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "64591",
+   "name": "CLARITROMICINA KERN PHARMA 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2002-02-27",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "64590",
+   "name": "CLARITROMICINA KERN PHARMA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2002-02-27",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "81715",
+   "name": "CLARITROMICINA KRKA 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2017-02-03",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "81714",
+   "name": "CLARITROMICINA KRKA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2017-02-03",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "64643",
+   "name": "CLARITROMICINA MYLAN 250 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2002-03-18",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "78063",
+   "name": "CLARITROMICINA RATIO 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2013-10-18",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "69229",
+   "name": "CLARITROMICINA SUN 500 mg COMPRIMIDOS RECUBIERTOS EFG",
+   "aut": "2007-08-20",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "64641",
+   "name": "CLARITROMICINA TARBIS 500 mg COMPRIMIDOS RECUBIERTOS EFG",
+   "aut": "2002-03-20",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "78064",
+   "name": "CLARITROMICINA TEVA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2013-10-18",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "76093",
+   "name": "CLARITROMICINA TEVAGEN 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2012-09-10",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "76094",
+   "name": "CLARITROMICINA TEVAGEN 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2012-09-10",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "74036",
+   "name": "CLARITROMICINA UNIDIA KERN PHARMA 500 mg COMPRIMIDOS DE LIBERACION MODIFICADA EFG",
+   "aut": "2011-05-13",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "74215",
+   "name": "CLARITROMICINA UNIDIA TECNIGEN 500 mg COMPRIMIDOS DE LIBERACION MODIFICADA EFG",
+   "aut": "2011-06-09",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "64644",
+   "name": "CLARITROMICINA VIATRIS 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "aut": "2002-03-18",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "64639",
+   "name": "CLARITROMICINA VIR 250 mg comprimidos recubiertos EFG",
+   "aut": "2002-03-18",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "64638",
+   "name": "CLARITROMICINA VIR 500 mg comprimidos recubiertos EFG",
+   "aut": "2002-03-20",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "63380",
+   "name": "KLACID UNIDIA 500mg COMPRIMIDOS DE LIBERACION MODIFICADA",
+   "aut": "2000-10-06",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "60515",
+   "name": "KLACID 500 mg comprimidos recubiertos con pelicula",
+   "aut": "1994-12-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "60518",
+   "name": "KLACID 500 mg GRANULADO PARA SUSPENSION ORAL",
+   "aut": "1994-12-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "claritromicina"
+  },
+  {
+   "nreg": "60202",
+   "name": "KLACID 500 mg LIOFILIZADO PARA SOLUCION PARA PERFUSION",
+   "aut": "1997-09-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "claritromicina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H10970023",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2015-06-15",
+   "maker": "岳阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H19990103",
+   "zh": "克拉霉素颗粒",
+   "en": "Clarithromycin Granules",
+   "date": "2015-06-30",
+   "maker": "湖北潜龙药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20033513",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2015-06-30",
+   "maker": "江西汇仁药业股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H19990104",
+   "zh": "克拉霉素颗粒",
+   "en": "Clarithromycin Granules",
+   "date": "2015-06-30",
+   "maker": "湖北潜龙药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20046345",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2015-06-30",
+   "maker": "宜昌东阳光长江药业股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H19980021",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-07-08",
+   "maker": "津润(天津)药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H19980022",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-07-08",
+   "maker": "津润(天津)药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H10970156",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2015-07-13",
+   "maker": "重庆科瑞制药(集团)有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20023246",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2015-07-14",
+   "maker": "重庆科瑞制药(集团)有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20055445",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-07-20",
+   "maker": "浙江金立源药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20000184",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-07-20",
+   "maker": "浙江金立源药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H19990224",
+   "zh": "克拉霉素",
+   "en": "Clarithromycin",
+   "date": "2015-07-24",
+   "maker": "山东新华制药股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20058680",
+   "zh": "克拉霉素",
+   "en": "Clarithromycin",
+   "date": "2015-07-24",
+   "maker": "菏泽市方明制药有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H19980165",
+   "zh": "克拉霉素颗粒",
+   "en": "Clarithromycin Granules",
+   "date": "2015-07-27",
+   "maker": "江苏平光制药有限责任公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H19990391",
+   "zh": "克拉霉素分散片",
+   "en": "Clarithromycin Dispersible Tablets",
+   "date": "2015-07-29",
+   "maker": "南京瑞尔医药有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20057573",
+   "zh": "克拉霉素片",
+   "en": "Glarithromycin Tablets",
+   "date": "2015-07-30",
+   "maker": "沈阳东星医药科技有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20000563",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-08-11",
+   "maker": "扬州市三药制药有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H19991026",
+   "zh": "克拉霉素颗粒",
+   "en": "Clarithromycin Granules",
+   "date": "2015-08-13",
+   "maker": "天津红日药业股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H19990386",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-08-15",
+   "maker": "大连天宇制药有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20000631",
+   "zh": "克拉霉素颗粒",
+   "en": "Clarithromycin Granules",
+   "date": "2015-08-15",
+   "maker": "辽宁天龙药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20020670",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-08-15",
+   "maker": "大连盛泓药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20043935",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-08-17",
+   "maker": "江苏黄河药业股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20043283",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2015-08-31",
+   "maker": "山西津华晖星制药有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H10970022",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2015-08-31",
+   "maker": "岳阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20103591",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-09-01",
+   "maker": "湖南方盛制药股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H19990387",
+   "zh": "克拉霉素颗粒",
+   "en": "Clarithromycin Granules",
+   "date": "2015-09-01",
+   "maker": "佑华制药(乐山)有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H10970288",
+   "zh": "克拉霉素",
+   "en": "Clarithromycin",
+   "date": "2015-09-02",
+   "maker": "江苏恒瑞医药股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20040649",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-09-02",
+   "maker": "海南惠普森医药生物技术有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20046465",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycine Capsules",
+   "date": "2015-09-02",
+   "maker": "江苏飞马药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycine"
+  },
+  {
+   "no": "国药准字H10970032",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2015-09-15",
+   "maker": "江苏恒瑞医药股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20000291",
+   "zh": "克拉霉素颗粒",
+   "en": "Clarithromycin Granules",
+   "date": "2015-09-15",
+   "maker": "江苏悦兴药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20000129",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-09-15",
+   "maker": "海南普利制药股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20051296",
+   "zh": "克拉霉素缓释片",
+   "en": "Clarithromycin Sustained-release Tablets",
+   "date": "2015-09-15",
+   "maker": "海南普利制药股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20057877",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-09-15",
+   "maker": "海南海神同洲制药有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20000136",
+   "zh": "克拉霉素颗粒",
+   "en": "Clarithromycin Granules",
+   "date": "2015-09-16",
+   "maker": "北京嘉德制药有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20010329",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-09-21",
+   "maker": "金花企业(集团)股份有限公司西安金花制药厂",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20010592",
+   "zh": "克拉霉素颗粒",
+   "en": "Clarithromycin Granules",
+   "date": "2015-09-21",
+   "maker": "金花企业(集团)股份有限公司西安金花制药厂",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20000092",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2015-09-24",
+   "maker": "云南永安制药有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20000220",
+   "zh": "克拉霉素颗粒",
+   "en": "Clarithromycin Granules",
+   "date": "2015-09-24",
+   "maker": "云南永安制药有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20000089",
+   "zh": "克拉霉素",
+   "en": "Clarithromycin",
+   "date": "2015-09-24",
+   "maker": "云南永安制药有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H10960280",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2015-10-19",
+   "maker": "西安利君制药有限责任公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H10960187",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2015-10-19",
+   "maker": "西安利君制药有限责任公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H19991166",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-10-19",
+   "maker": "西安利君制药有限责任公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20100194",
+   "zh": "克拉霉素软胶囊",
+   "en": "Clarithromycin soft Capsules",
+   "date": "2015-10-20",
+   "maker": "西安大恒制药有限责任公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H10960188",
+   "zh": "克拉霉素",
+   "en": "Clarithromycin",
+   "date": "2015-11-16",
+   "maker": "西安利君制药有限责任公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20000406",
+   "zh": "克拉霉素分散片",
+   "en": "Clarithromycin Dispersible Tablets",
+   "date": "2015-11-20",
+   "maker": "邢台市明神制药厂",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20000405",
+   "zh": "克拉霉素分散片",
+   "en": "Clarithromycin Dispersible Tablets",
+   "date": "2015-11-20",
+   "maker": "邢台市明神制药厂",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20010664",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-11-25",
+   "maker": "北京顺鑫祥云药业有限责任公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H19990159",
+   "zh": "克拉霉素分散片",
+   "en": "Clarithromycin Dispersible Tablets",
+   "date": "2015-11-26",
+   "maker": "邢台市明神制药厂",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20063469",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-11-26",
+   "maker": "辰欣药业股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20063468",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-11-26",
+   "maker": "辰欣药业股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20000027",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2015-11-27",
+   "maker": "陕西京西药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H19980032",
+   "zh": "克拉霉素颗粒",
+   "en": "Clarithromycin Granules",
+   "date": "2015-12-14",
+   "maker": "江西鸿烁制药有限责任公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20059365",
+   "zh": "克拉霉素颗粒",
+   "en": "Clarithromycin Granules",
+   "date": "2015-12-14",
+   "maker": "江西鸿烁制药有限责任公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20000091",
+   "zh": "克拉霉素胶囊",
+   "en": "",
+   "date": "2015-12-18",
+   "maker": "上海中华药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20000090",
+   "zh": "克拉霉素胶囊",
+   "en": "",
+   "date": "2015-12-18",
+   "maker": "上海中华药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H19990041",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2015-12-29",
+   "maker": "黑龙江龙德药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20065798",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2015-12-31",
+   "maker": "四川泰华堂制药有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20065091",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2016-02-26",
+   "maker": "江苏祥瑞药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20064944",
+   "zh": "克拉霉素",
+   "en": "Clarithromycin",
+   "date": "2016-04-05",
+   "maker": "宁夏启元药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20061104",
+   "zh": "克拉霉素缓释片",
+   "en": "Clarithromycin Sustained Released Tablets",
+   "date": "2016-04-12",
+   "maker": "河南福森药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "H20160241",
+   "zh": "克拉霉素包衣颗粒",
+   "en": "Clarithromycin Aqueous Coated",
+   "brand": "",
+   "date": "2016-04-29",
+   "maker": "Abbott Laboratories",
+   "country": "美国",
+   "type": "imported",
+   "form": "制剂中间体水包衣颗粒",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20113301",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2016-05-19",
+   "maker": "石家庄以岭药业股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20065651",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2016-05-25",
+   "maker": "浙江京新药业股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20065652",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2016-05-25",
+   "maker": "浙江京新药业股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20066047",
+   "zh": "克拉霉素分散片",
+   "en": "Clarithromycin Dispersible Tablets",
+   "date": "2016-05-31",
+   "maker": "宜昌东阳光长江药业股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20065800",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2016-06-15",
+   "maker": "山西华元医药生物技术有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20067403",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2016-07-05",
+   "maker": "台山市化学制药有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20067404",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2016-07-05",
+   "maker": "台山市化学制药有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20067159",
+   "zh": "克拉霉素",
+   "en": "Clarithromycin",
+   "date": "2016-07-12",
+   "maker": "黄石世星药业有限责任公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H44024314",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2016-07-15",
+   "maker": "江西京通美联药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20056951",
+   "zh": "克拉霉素",
+   "en": "Clarithromycin",
+   "date": "2016-12-23",
+   "maker": "佛山市南海北沙制药有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20066480",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2017-01-13",
+   "maker": "福建乐尔康药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20066479",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2017-01-13",
+   "maker": "福建乐尔康药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20120012",
+   "zh": "克拉霉素缓释片",
+   "en": "Clarithromycin Sustained-release Tablets",
+   "date": "2017-03-04",
+   "maker": "辽源市百康药业有限责任公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20073784",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2017-09-05",
+   "maker": "上海现代制药股份有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20073783",
+   "zh": "克拉霉素片",
+   "en": "",
+   "date": "2017-09-05",
+   "maker": "上海现代制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20083442",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2018-01-09",
+   "maker": "江苏福邦药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20083584",
+   "zh": "克拉霉素胶囊",
+   "en": "Clarithromycin Capsules",
+   "date": "2018-03-12",
+   "maker": "上海海虹实业(集团)巢湖今辰药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  },
+  {
+   "no": "国药准字H20083281",
+   "zh": "克拉霉素片",
+   "en": "Clarithromycin Tablets",
+   "date": "2018-03-26",
+   "maker": "浙江贝得药业有限公司",
+   "type": "domestic",
+   "matched": "clarithromycin"
+  }
+ ],
+ "nmpa_n": 213,
+ "nmpa_zh": [
+  "克拉霉素",
+  "克拉霉素缓释"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D00276",
+   "name": "Clarithromycin (JP19/USP/INN)",
+   "matched": "clarithromycin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105530200",
+   "name": "KLARICID",
+   "date": "19/12/1991",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "107140148",
+   "name": "KLARIN",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61068755000708 - SANVAL COMERCIO E INDUSTRIA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "107140148",
+   "name": "KLARIN",
+   "date": "12/12/1994",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61068755000708 - SANVAL COMERCIO E INDUSTRIA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105830161",
+   "name": "HELICOCID",
+   "date": "17/10/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "100330071",
+   "name": "MACLICIN",
+   "date": "23/09/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105830161",
+   "name": "HELICOCID",
+   "date": "17/10/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "104080031",
+   "name": "CLATORIN",
+   "date": "05/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105830161",
+   "name": "HELICOCID",
+   "date": "17/10/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105830161",
+   "name": "HELICOCID",
+   "date": "17/10/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "100330071",
+   "name": "MACLICIN",
+   "date": "23/09/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61230314000175 - LIBBS FARMACÊUTICA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105830161",
+   "name": "HELICOCID",
+   "date": "17/10/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105730220",
+   "name": "CLARITAB",
+   "date": "01/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105730220",
+   "name": "CLARITAB",
+   "date": "01/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "104080031",
+   "name": "CLATORIN",
+   "date": "05/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105830161",
+   "name": "HELICOCID",
+   "date": "17/10/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "104080031",
+   "name": "CLATORIN",
+   "date": "05/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "104080031",
+   "name": "CLATORIN",
+   "date": "05/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105730220",
+   "name": "CLARITAB",
+   "date": "01/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105830161",
+   "name": "HELICOCID",
+   "date": "17/10/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105830161",
+   "name": "HELICOCID",
+   "date": "17/10/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "104080031",
+   "name": "CLATORIN",
+   "date": "05/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105730220",
+   "name": "CLARITAB",
+   "date": "01/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "104080031",
+   "name": "CLATORIN",
+   "date": "05/07/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "46385514000103 - ROYTON QUÍMICA FARMACÊUTICA LTDA",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105730220",
+   "name": "CLARITAB",
+   "date": "01/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "claritromicina"
+  },
+  {
+   "reg": "105730220",
+   "name": "CLARITAB",
+   "date": "01/03/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60659463002992 - ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A",
+   "ingredient": "claritromicina"
+  }
+ ],
+ "anvisa_n": 522,
+ "trials": {
+  "terms": [
+   "Clarithromycin",
+   "6-o-methylerythromycin",
+   "A-56268",
+   "ABBOTT-56268",
+   "Biaxin",
+   "Biaxin xl",
+   "Biaxin xl pac",
+   "Clarie xl",
+   "Clarithromycin component of prevpac",
+   "Clarithromycin extended release",
+   "Clarithromycin identity",
+   "Clarithromycine",
+   "Claritromicina",
+   "Clarosip",
+   "Cyllind",
+   "Febzin xl",
+   "Klacid",
+   "Klaricid",
+   "Klaricid 500",
+   "Klaricid adult",
+   "Klaricid i.v.",
+   "Klaricid paed",
+   "Klaricid xl",
+   "Macladin",
+   "Mavid"
+  ],
+  "n_raw": 565,
+  "n_kept": 404,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 68,
+    "top": [
+     {
+      "nct": "NCT00600769",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1991-01"
+     },
+     {
+      "nct": "NCT00598897",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1995-08"
+     },
+     {
+      "nct": "NCT05342532",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2019-06-12"
+     },
+     {
+      "nct": "NCT06396078",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2024-07-18"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 46,
+    "top": [
+     {
+      "nct": "NCT00297674",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-06"
+     },
+     {
+      "nct": "NCT01207739",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2010-09"
+     },
+     {
+      "nct": "NCT01273441",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2010-12"
+     },
+     {
+      "nct": "NCT01521364",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-12"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 47,
+    "top": [
+     {
+      "nct": "NCT01667575",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2012-08"
+     },
+     {
+      "nct": "NCT02175901",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-07"
+     },
+     {
+      "nct": "NCT02296021",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-11"
+     },
+     {
+      "nct": "NCT02633930",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2015-12"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT01505127",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2012-01"
+     },
+     {
+      "nct": "NCT02827942",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2016-07-01"
+     },
+     {
+      "nct": "NCT00149084",
+      "phase": "PHASE3",
+      "status": "UNKNOWN",
+      "start": "2003-04"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT00621504",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2008-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 49
+}

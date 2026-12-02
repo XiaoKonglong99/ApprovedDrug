@@ -1,0 +1,13 @@
+{
+ "row": 99,
+ "name": "Flotufolastat F 18",
+ "cells": {
+  "NMPA": {
+   "value": "Stage 3",
+   "source": "NCT07115277 Sinotau 'single-arm, multicenter, Phase III' trial of Flotufolastat F-18 Injection in BCR prostate cancer, completed, mainland China (CT.gov phase field 'NA'); NCT07149831 Phase 1 healthy Chinese adults. https://clinicaltrials.gov/study/NCT07115277",
+   "note": "Stage 1 -> Stage 3: table Stage 1 is NCT07149831; a later Chinese Phase III (NCT07115277) is completed. No NMPA approval found."
+  }
+ },
+ "note": "FDA 2023 consistent with Drugs@FDA NDA216023 POSLUMA (approved 2023-05-25).",
+ "checked": "2026-12-02"
+}

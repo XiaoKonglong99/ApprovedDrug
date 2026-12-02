@@ -1,0 +1,173 @@
+{
+ "name": "Milvexian",
+ "chembl": "CHEMBL4112929",
+ "dc": [],
+ "preferred": "MILVEXIAN",
+ "aliases": [
+  [
+   "Milvexian",
+   "table_name"
+  ],
+  [
+   "BMS 986177",
+   "chembl"
+  ],
+  [
+   "JNJ-70033093",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "Stage 3",
+  "PMDA": "Stage 3",
+  "ANVISA": "Stage 3"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Milvexian",
+   "BMS 986177",
+   "JNJ-70033093"
+  ],
+  "n_raw": 26,
+  "n_kept": 26,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 15,
+    "top": [
+     {
+      "nct": "NCT05702034",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-02-15"
+     },
+     {
+      "nct": "NCT05754957",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-04-07"
+     },
+     {
+      "nct": "NCT05757869",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2023-04-11"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 11,
+    "top": [
+     {
+      "nct": "NCT05702034",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-02-15"
+     },
+     {
+      "nct": "NCT05754957",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-04-07"
+     },
+     {
+      "nct": "NCT05757869",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2023-04-11"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT05702034",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-02-15"
+     },
+     {
+      "nct": "NCT05754957",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-04-07"
+     },
+     {
+      "nct": "NCT05757869",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2023-04-11"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT05702034",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-02-15"
+     },
+     {
+      "nct": "NCT05754957",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-04-07"
+     },
+     {
+      "nct": "NCT05757869",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2023-04-11"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT05702034",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-02-15"
+     },
+     {
+      "nct": "NCT05754957",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-04-07"
+     },
+     {
+      "nct": "NCT05757869",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2023-04-11"
+     }
+    ]
+   }
+  }
+ },
+ "row": 154
+}

@@ -1,0 +1,60 @@
+{
+ "name": "Enbezotinib",
+ "chembl": "CHEMBL5095062",
+ "dc": [],
+ "preferred": "ENBEZOTINIB",
+ "aliases": [
+  [
+   "Enbezotinib",
+   "table_name"
+  ],
+  [
+   "TPX-0046",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Enbezotinib",
+   "TPX-0046"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1/2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04161391",
+      "phase": "PHASE1|PHASE2",
+      "status": "TERMINATED",
+      "start": "2019-12-06"
+     }
+    ]
+   }
+  }
+ },
+ "row": 81
+}

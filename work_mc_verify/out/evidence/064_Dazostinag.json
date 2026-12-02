@@ -1,0 +1,96 @@
+{
+ "name": "Dazostinag",
+ "chembl": "CHEMBL6067966",
+ "dc": [],
+ "preferred": "DAZOSTINAG",
+ "aliases": [
+  [
+   "Dazostinag",
+   "table_name"
+  ],
+  [
+   "TAK-676",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "Stage 2",
+  "PMDA": "Stage 2",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Dazostinag",
+   "TAK-676"
+  ],
+  "n_raw": 3,
+  "n_kept": 3,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1/2",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT04420884",
+      "phase": "PHASE1|PHASE2",
+      "status": "COMPLETED",
+      "start": "2020-07-22"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1/2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04420884",
+      "phase": "PHASE1|PHASE2",
+      "status": "COMPLETED",
+      "start": "2020-07-22"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 1/2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04420884",
+      "phase": "PHASE1|PHASE2",
+      "status": "COMPLETED",
+      "start": "2020-07-22"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 1/2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04420884",
+      "phase": "PHASE1|PHASE2",
+      "status": "COMPLETED",
+      "start": "2020-07-22"
+     }
+    ]
+   }
+  }
+ },
+ "row": 64
+}

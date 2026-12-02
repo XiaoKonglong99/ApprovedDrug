@@ -1,0 +1,384 @@
+{
+ "name": "Gadoteridol",
+ "chembl": "CHEMBL1200593",
+ "dc": [
+  {
+   "id": "1268",
+   "name": "gadoteridol",
+   "fda_date": "1992-11-16",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "gadoteridol"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Gadoteridol",
+   "table_name"
+  ],
+  [
+   "NSC-760055",
+   "chembl"
+  ],
+  [
+   "Prohance",
+   "chembl"
+  ],
+  [
+   "Prohance multipack",
+   "chembl"
+  ],
+  [
+   "SQ 32,692",
+   "chembl"
+  ],
+  [
+   "SQ-32692",
+   "chembl"
+  ],
+  [
+   "Gadolinium-HP-DO 3A",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1992",
+  "EMA": "Stage 4",
+  "EU_National": "Stage 4",
+  "NMPA": "2014",
+  "PMDA": "Stage 3",
+  "ANVISA": "2011"
+ },
+ "fda": [
+  {
+   "appl": "NDA020131",
+   "brand": "PROHANCE",
+   "ap": "19921116",
+   "status": "Prescription",
+   "ingredient": "GADOTERIDOL",
+   "matched": "gadoteridol"
+  },
+  {
+   "appl": "ANDA218749",
+   "brand": "GADOTERIDOL",
+   "ap": "20250211",
+   "status": "Prescription",
+   "ingredient": "GADOTERIDOL",
+   "matched": "gadoteridol"
+  },
+  {
+   "appl": "NDA021489",
+   "brand": "PROHANCE MULTIPACK",
+   "ap": "20031009",
+   "status": "Prescription",
+   "ingredient": "GADOTERIDOL",
+   "matched": "gadoteridol"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "61258225",
+   "name": "PROHANCE 0,5 mmol/mL, solution injectable en seringue pré-remplie",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "16/04/1999",
+   "matched": "gadoteridol"
+  },
+  {
+   "cis": "69155907",
+   "name": "PROHANCE 0,5 mmol/mL, solution injectable",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "15/12/1994",
+   "matched": "gadoteridol"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "60377",
+   "name": "PROHANCE 279,3 mg/ml SOLUCION INYECTABLE",
+   "aut": "1998-12-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "gadoteridol"
+  },
+  {
+   "nreg": "64474",
+   "name": "PROHANCE 279,3 mg/ml SOLUCION INYECTABLE EN JERINGA PRECARGADA",
+   "aut": "2001-12-18",
+   "ema": false,
+   "comerc": true,
+   "matched": "gadoteridol"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "H20140113",
+   "zh": "钆特醇注射液",
+   "en": "Gadoteridol Injection",
+   "brand": "ProHance",
+   "date": "2018-09-28",
+   "maker": "Bracco Imaging Italia s.r.l.",
+   "country": "意大利",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadoteridol"
+  },
+  {
+   "no": "H20140112",
+   "zh": "钆特醇注射液",
+   "en": "Gadoteridol Injection",
+   "brand": "ProHance",
+   "date": "2018-09-28",
+   "maker": "Bracco Imaging Italia s.r.l.",
+   "country": "意大利",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadoteridol"
+  },
+  {
+   "no": "H20140111",
+   "zh": "钆特醇注射液",
+   "en": "Gadoteridol Injection",
+   "brand": "ProHance",
+   "date": "2018-09-28",
+   "maker": "Bracco Imaging Italia s.r.l.",
+   "country": "意大利",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadoteridol"
+  },
+  {
+   "no": "H20140400",
+   "zh": "钆特醇注射液",
+   "en": "Gadoteridol Injection",
+   "brand": "ProHance",
+   "date": "2018-09-28",
+   "maker": "Bracco Imaging Italia s.r.l.",
+   "country": "意大利",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadoteridol"
+  },
+  {
+   "no": "H20140402",
+   "zh": "钆特醇注射液",
+   "en": "Gadoteridol Injection",
+   "brand": "ProHance",
+   "date": "2018-09-28",
+   "maker": "Bracco Imaging Italia s.r.l.",
+   "country": "意大利",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadoteridol"
+  },
+  {
+   "no": "H20140401",
+   "zh": "钆特醇注射液",
+   "en": "Gadoteridol Injection",
+   "brand": "ProHance",
+   "date": "2018-09-28",
+   "maker": "Bracco Imaging Italia s.r.l.",
+   "country": "意大利",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadoteridol"
+  },
+  {
+   "no": "国药准字J20140083",
+   "zh": "钆特醇注射液",
+   "en": "Gadoteridol Injection",
+   "brand": "普海司",
+   "date": "2019-01-07",
+   "maker": "Bracco Imaging Italia s.r.l.",
+   "country": "意大利",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadoteridol"
+  },
+  {
+   "no": "国药准字J20140085",
+   "zh": "钆特醇注射液",
+   "en": "Gadoteridol Injection",
+   "brand": "普海司",
+   "date": "2019-01-07",
+   "maker": "Bracco Imaging Italia s.r.l.",
+   "country": "意大利",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadoteridol"
+  },
+  {
+   "no": "国药准字J20140084",
+   "zh": "钆特醇注射液",
+   "en": "Gadoteridol Injection",
+   "brand": "普海司",
+   "date": "2019-01-07",
+   "maker": "Bracco Imaging Italia s.r.l.",
+   "country": "意大利",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "gadoteridol"
+  }
+ ],
+ "nmpa_n": 9,
+ "nmpa_zh": [
+  "钆特醇"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D01137",
+   "name": "Gadoteridol (JAN/USP/INN)",
+   "matched": "gadoteridol"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "180370002",
+   "name": "PROHANCE",
+   "date": "28/03/2011",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "10742412000401 - BRACCO IMAGING DO BRASIL IMPORTAÇÃO E DISTR",
+   "ingredient": "gadoteridol"
+  },
+  {
+   "reg": "180370002",
+   "name": "PROHANCE",
+   "date": "28/03/2011",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "10742412000401 - BRACCO IMAGING DO BRASIL IMPORTAÇÃO E DISTR",
+   "ingredient": "gadoteridol"
+  },
+  {
+   "reg": "180370002",
+   "name": "PROHANCE",
+   "date": "28/03/2011",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "10742412000401 - BRACCO IMAGING DO BRASIL IMPORTAÇÃO E DISTR",
+   "ingredient": "gadoteridol"
+  }
+ ],
+ "anvisa_n": 3,
+ "trials": {
+  "terms": [
+   "Gadoteridol",
+   "NSC-760055",
+   "Prohance",
+   "Prohance multipack",
+   "SQ-32692",
+   "Gadolinium-HP-DO 3A"
+  ],
+  "n_raw": 21,
+  "n_kept": 16,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 8,
+    "top": [
+     {
+      "nct": "NCT01019486",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-11"
+     },
+     {
+      "nct": "NCT01613417",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2012-08"
+     },
+     {
+      "nct": "NCT04373564",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2021-03-24"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT04373564",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2021-03-24"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT05915728",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-07-24"
+     },
+     {
+      "nct": "NCT05915702",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-07-24"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT00522951",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2007-08"
+     },
+     {
+      "nct": "NCT00709852",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2008-06"
+     },
+     {
+      "nct": "NCT05915728",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-07-24"
+     },
+     {
+      "nct": "NCT05915702",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2023-07-24"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04373564",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2021-03-24"
+     }
+    ]
+   }
+  }
+ },
+ "row": 106
+}

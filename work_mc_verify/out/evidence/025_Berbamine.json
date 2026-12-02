@@ -1,0 +1,135 @@
+{
+ "name": "Berbamine",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Berbamine",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "Approved",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H32026382",
+   "zh": "盐酸小檗胺片",
+   "en": "Berbamine Hydrochloride Tablets",
+   "date": "2015-07-29",
+   "maker": "无锡药明康德药业有限公司",
+   "type": "domestic",
+   "matched": "berbamine"
+  },
+  {
+   "no": "国药准字H46020594",
+   "zh": "盐酸小檗胺片",
+   "en": "Berbamine Hydrochloridc Tablets",
+   "date": "2015-09-06",
+   "maker": "双鹤药业(海南)有限责任公司",
+   "type": "domestic",
+   "matched": "berbamine"
+  },
+  {
+   "no": "国药准字H61023185",
+   "zh": "盐酸小檗胺片",
+   "en": "Berbanine Hydrochloride Tablets",
+   "date": "2015-09-15",
+   "maker": "西安正大制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H51023699",
+   "zh": "盐酸小檗胺片",
+   "en": "Berbmine Hydrochoride Tablets",
+   "date": "2016-08-29",
+   "maker": "四川金山禅心制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H51023764",
+   "zh": "盐酸小檗胺片",
+   "en": "Berbamine Hydrochloride Tablets",
+   "date": "2019-12-27",
+   "maker": "太极集团四川绵阳制药有限公司",
+   "type": "domestic",
+   "matched": "berbamine"
+  },
+  {
+   "no": "国药准字H51023713",
+   "zh": "盐酸小檗胺片",
+   "en": "Berbamine Hydrochloride Tablets",
+   "date": "2020-04-15",
+   "maker": "四川中方制药有限公司",
+   "type": "domestic",
+   "matched": "berbamine"
+  },
+  {
+   "no": "国药准字H53021856",
+   "zh": "盐酸小檗胺",
+   "en": "Berbamine Hydrochloride",
+   "date": "2020-06-16",
+   "maker": "云南白药集团股份有限公司",
+   "type": "domestic",
+   "matched": "berbamine"
+  },
+  {
+   "no": "国药准字H53021855",
+   "zh": "盐酸小檗胺片",
+   "en": "Berbamine Hydrochloride Tablets",
+   "date": "2020-06-16",
+   "maker": "云南白药集团股份有限公司",
+   "type": "domestic",
+   "matched": "berbamine"
+  },
+  {
+   "no": "国药准字H51023712",
+   "zh": "盐酸小檗胺",
+   "en": "Berbamine Hydrochloride",
+   "date": "2020-07-22",
+   "maker": "北京同仁堂科技发展成都有限公司",
+   "type": "domestic",
+   "matched": "berbamine"
+  },
+  {
+   "no": "国药准字H13024053",
+   "zh": "盐酸小檗胺片",
+   "en": "Berbamine Hydrochloride Tablets",
+   "date": "2020-10-12",
+   "maker": "",
+   "type": "domestic",
+   "matched": "berbamine"
+  }
+ ],
+ "nmpa_n": 10,
+ "nmpa_zh": [
+  "盐酸小檗胺"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Berbamine"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 25
+}

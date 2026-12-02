@@ -1,0 +1,85 @@
+{
+ "name": "Dotamtate",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Dotamtate",
+   "table_name"
+  ],
+  [
+   "212Pb-DOTAMTATE",
+   "mc_rescue"
+  ],
+  [
+   "AlphaMedix",
+   "mc_rescue"
+  ],
+  [
+   "DOTAMTATE PB-212",
+   "mc_rescue"
+  ],
+  [
+   "Dotamtate lead pb-212",
+   "mc_rescue"
+  ],
+  [
+   "Lead-212 dotamtate",
+   "mc_rescue"
+  ],
+  [
+   "Pb-212 DOTAMTATE",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Dotamtate",
+   "212Pb-DOTAMTATE",
+   "AlphaMedix",
+   "DOTAMTATE PB-212",
+   "Dotamtate lead pb-212",
+   "Lead-212 dotamtate",
+   "Pb-212 DOTAMTATE"
+  ],
+  "n_raw": 2,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT05153772",
+      "phase": "PHASE2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2021-12-21"
+     }
+    ]
+   }
+  }
+ },
+ "row": 71
+}

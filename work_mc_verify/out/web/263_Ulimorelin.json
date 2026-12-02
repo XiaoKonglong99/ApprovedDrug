@@ -1,0 +1,23 @@
+{
+ "row": 263,
+ "name": "Ulimorelin",
+ "checked": "2026-12-02",
+ "cells": {
+  "FDA": {
+   "value": "Stage 3",
+   "source": "NCT01285570 (ULISES 007, Ph3, completed; sites US, Hungary, Italy, Poland, Romania, UK) and NCT01296620 (ULISES 008, Ph3; US, Bulgaria, Czechia, France, Lithuania, Romania) https://clinicaltrials.gov/study/NCT01285570",
+   "note": "Stage 2 -> Stage 3; ulimorelin IV Ph3 trials with US sites confirmed"
+  },
+  "EMA": {
+   "value": "Stage 3",
+   "source": "NCT01285570 (Ph3; Hungary, Italy, Poland, Romania) and NCT01296620 (Ph3; Bulgaria, Czechia, France, Lithuania, Romania) https://clinicaltrials.gov/study/NCT01296620",
+   "note": "Stage 2 -> Stage 3; Ph3 trials with EU sites confirmed"
+  },
+  "EU_National": {
+   "value": "Stage 3",
+   "source": "NCT01285570 and NCT01296620 (Ph3, EU sites) https://clinicaltrials.gov/study/NCT01296620",
+   "note": "Stage 2 -> Stage 3; Ph3 trials with EU sites confirmed"
+  }
+ },
+ "note": ""
+}

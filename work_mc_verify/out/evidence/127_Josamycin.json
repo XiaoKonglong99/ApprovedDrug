@@ -1,0 +1,388 @@
+{
+ "name": "Josamycin",
+ "chembl": "CHEMBL224436",
+ "dc": [],
+ "preferred": "JOSAMYCIN",
+ "aliases": [
+  [
+   "Josamycin",
+   "table_name"
+  ],
+  [
+   "EN-141",
+   "chembl"
+  ],
+  [
+   "Iosalide",
+   "chembl"
+  ],
+  [
+   "Jomybel",
+   "chembl"
+  ],
+  [
+   "Josamicina",
+   "chembl"
+  ],
+  [
+   "Josamina",
+   "chembl"
+  ],
+  [
+   "Josamycin propionate",
+   "chembl"
+  ],
+  [
+   "Josamycine",
+   "chembl"
+  ],
+  [
+   "Kitasamycin a3",
+   "chembl"
+  ],
+  [
+   "Leucomycin a3",
+   "chembl"
+  ],
+  [
+   "Turimycin a5",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "Stage 3",
+  "EU_National": "1983",
+  "NMPA": "Approved",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Josamycin",
+   "EU_National": "1983",
+   "FR_year": "1983",
+   "ES_year": "1995",
+   "A57_countries": "France; Italy"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "60212424",
+   "name": "JOSACINE 1000 mg, comprimé dispersible",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "10/08/1995",
+   "matched": "josamycine"
+  },
+  {
+   "cis": "60212424",
+   "name": "JOSACINE 1000 mg, comprimé dispersible",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "10/08/1995",
+   "matched": "josamycine"
+  },
+  {
+   "cis": "62082004",
+   "name": "JOSACINE 125 mg/5 ml, granulés pour suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "21/03/1983",
+   "matched": "josamycine"
+  },
+  {
+   "cis": "62082004",
+   "name": "JOSACINE 125 mg/5 ml, granulés pour suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "21/03/1983",
+   "matched": "josamycine"
+  },
+  {
+   "cis": "64877364",
+   "name": "JOSACINE 500 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "09/01/1985",
+   "matched": "josamycine"
+  },
+  {
+   "cis": "66113600",
+   "name": "JOSACINE 250 mg/5 ml, granulés pour suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "21/03/1983",
+   "matched": "josamycine"
+  },
+  {
+   "cis": "66113600",
+   "name": "JOSACINE 250 mg/5 ml, granulés pour suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "21/03/1983",
+   "matched": "josamycine"
+  },
+  {
+   "cis": "67559559",
+   "name": "JOSACINE 500 mg/5 ml, granulés pour suspension buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "21/03/1983",
+   "matched": "josamycine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "60992",
+   "name": "JOSAMINA 500 mg SUSPENSION",
+   "aut": "1996-01-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "josamicina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H10900024",
+   "zh": "交沙霉素片",
+   "en": "Josamycin Tablets",
+   "date": "2015-06-02",
+   "maker": "哈药集团制药六厂",
+   "type": "domestic",
+   "matched": "josamycin"
+  },
+  {
+   "no": "国药准字H10900023",
+   "zh": "交沙霉素片",
+   "en": "Josamycin Tablets",
+   "date": "2015-06-02",
+   "maker": "哈药集团制药六厂",
+   "type": "domestic",
+   "matched": "josamycin"
+  },
+  {
+   "no": "国药准字H10900098",
+   "zh": "交沙霉素片",
+   "en": "Josamycin Tablets",
+   "date": "2015-08-12",
+   "maker": "桂林南药股份有限公司",
+   "type": "domestic",
+   "matched": "josamycin"
+  },
+  {
+   "no": "国药准字H21020668",
+   "zh": "交沙霉素片",
+   "en": "Josamycin Tablets",
+   "date": "2015-08-15",
+   "maker": "安斯泰来制药(中国)有限公司",
+   "type": "domestic",
+   "matched": "josamycin"
+  },
+  {
+   "no": "国药准字H10900028",
+   "zh": "交沙霉素片",
+   "en": "Josamycin Tablets",
+   "date": "2015-09-23",
+   "maker": "苏州第壹制药有限公司",
+   "type": "domestic",
+   "matched": "josamycin"
+  },
+  {
+   "no": "国药准字H10900106",
+   "zh": "交沙霉素片",
+   "en": "Josamycin Tablets",
+   "date": "2015-10-12",
+   "maker": "北京万辉双鹤药业有限责任公司",
+   "type": "domestic",
+   "matched": "josamycin"
+  },
+  {
+   "no": "国药准字H10970429",
+   "zh": "丙酸交沙霉素颗粒",
+   "en": "Josamycin Propionate Granules",
+   "date": "2015-10-16",
+   "maker": "北京万辉双鹤药业有限责任公司",
+   "type": "domestic",
+   "matched": "josamycin"
+  },
+  {
+   "no": "国药准字H10970429",
+   "zh": "丙酸交沙霉素颗粒",
+   "en": "Josamycin Propionate Granules",
+   "date": "2015-10-16",
+   "maker": "北京万辉双鹤药业有限责任公司",
+   "type": "domestic",
+   "matched": "josamycin propionate"
+  },
+  {
+   "no": "国药准字H10900105",
+   "zh": "交沙霉素片",
+   "en": "Josamycin Tablets",
+   "date": "2015-10-19",
+   "maker": "北京万辉双鹤药业有限责任公司",
+   "type": "domestic",
+   "matched": "josamycin"
+  },
+  {
+   "no": "H20160047",
+   "zh": "丙酸交沙霉素",
+   "en": "Josamycin Propionate",
+   "brand": "",
+   "date": "2016-01-18",
+   "maker": "Astellas Pharma Inc.",
+   "country": "日本",
+   "type": "imported",
+   "form": "原料药",
+   "matched": "josamycin"
+  },
+  {
+   "no": "H20160047",
+   "zh": "丙酸交沙霉素",
+   "en": "Josamycin Propionate",
+   "brand": "",
+   "date": "2016-01-18",
+   "maker": "Astellas Pharma Inc.",
+   "country": "日本",
+   "type": "imported",
+   "form": "原料药",
+   "matched": "josamycin propionate"
+  },
+  {
+   "no": "H20160138",
+   "zh": "交沙霉素",
+   "en": "Josamycin",
+   "brand": "",
+   "date": "2016-02-02",
+   "maker": "Astellas Pharma Inc.",
+   "country": "日本",
+   "type": "imported",
+   "form": "原料药",
+   "matched": "josamycin"
+  },
+  {
+   "no": "国药准字H10900081",
+   "zh": "交沙霉素片",
+   "en": "Josamycin Tablets",
+   "date": "2017-10-13",
+   "maker": "上海上药信谊药厂有限公司",
+   "type": "domestic",
+   "matched": "josamycin"
+  },
+  {
+   "no": "国药准字H10900018",
+   "zh": "交沙霉素片",
+   "en": "Josamycin Tablets",
+   "date": "2019-12-11",
+   "maker": "杭州民生药业有限公司",
+   "type": "domestic",
+   "matched": "josamycin"
+  },
+  {
+   "no": "国药准字H10900006",
+   "zh": "交沙霉素片",
+   "en": "Josamycin Tablets",
+   "date": "2020-03-16",
+   "maker": "广州白云山光华制药股份有限公司",
+   "type": "domestic",
+   "matched": "josamycin"
+  },
+  {
+   "no": "国药准字H10900007",
+   "zh": "交沙霉素片",
+   "en": "Josamycin Tablets",
+   "date": "2020-03-16",
+   "maker": "广州白云山光华制药股份有限公司",
+   "type": "domestic",
+   "matched": "josamycin"
+  },
+  {
+   "no": "国药准字H10900101",
+   "zh": "交沙霉素片",
+   "en": "Josamycin Tablets",
+   "date": "2020-04-13",
+   "maker": "石药集团欧意药业有限公司",
+   "type": "domestic",
+   "matched": "josamycin"
+  },
+  {
+   "no": "国药准字H10900100",
+   "zh": "交沙霉素片",
+   "en": "Josamycin Tablets",
+   "date": "2020-08-26",
+   "maker": "",
+   "type": "domestic",
+   "matched": "josamycin"
+  },
+  {
+   "no": "国药准字H10950037",
+   "zh": "丙酸交沙霉素颗粒",
+   "en": "Josamycin propionate Granules",
+   "date": "2020-08-27",
+   "maker": "西南药业股份有限公司",
+   "type": "domestic",
+   "matched": "josamycin"
+  },
+  {
+   "no": "国药准字H10950037",
+   "zh": "丙酸交沙霉素颗粒",
+   "en": "Josamycin propionate Granules",
+   "date": "2020-08-27",
+   "maker": "西南药业股份有限公司",
+   "type": "domestic",
+   "matched": "josamycin propionate"
+  }
+ ],
+ "nmpa_n": 20,
+ "nmpa_zh": [
+  "丙酸交沙霉素",
+  "交沙霉素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Josamycin",
+   "EN-141",
+   "Iosalide",
+   "Jomybel",
+   "Josamicina",
+   "Josamina",
+   "Josamycin propionate",
+   "Josamycine",
+   "Kitasamycin a3",
+   "Leucomycin a3",
+   "Turimycin a5"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT00718705",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2008-07"
+     }
+    ]
+   }
+  }
+ },
+ "row": 127
+}

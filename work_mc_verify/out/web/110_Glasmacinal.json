@@ -1,0 +1,4 @@
+{"row": 110, "name": "Glasmacinal", "checked": "2026-12-02",
+ "cells": {"EMA": {"value": "Stage 2", "source": "EudraCT 2021-005787-22 (EP395-003, = NCT05572333), Phase II COPD, Germany (BfArM), completed 2023-11-24 https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-005787-22/DE", "note": "confirmed; trial is under code EP395, not the INN"},
+           "EU_National": {"value": "Stage 2", "source": "EudraCT 2021-005787-22 (EP395-003, = NCT05572333), Phase II COPD, Germany (BfArM), completed 2023-11-24", "note": "confirmed"}},
+ "note": "Glasmacinal = EP395 (EpiEndo Pharmaceuticals), non-antibiotic anti-inflammatory macrolide."}

@@ -1,0 +1,67 @@
+{
+ "name": "Felypressin",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Felypressin",
+   "table_name"
+  ],
+  [
+   "Felipresina",
+   "mc_rescue"
+  ],
+  [
+   "Felipressina",
+   "mc_rescue"
+  ],
+  [
+   "Felypressine",
+   "mc_rescue"
+  ],
+  [
+   "Octapressin",
+   "mc_rescue"
+  ],
+  [
+   "PLV-2",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "1980",
+  "NMPA": "NA",
+  "PMDA": "1975",
+  "ANVISA": "Approved"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Felypressin",
+   "Felipresina",
+   "Felipressina",
+   "Felypressine",
+   "Octapressin",
+   "PLV-2"
+  ],
+  "n_raw": 2,
+  "n_kept": 1,
+  "regions": {}
+ },
+ "row": 94
+}

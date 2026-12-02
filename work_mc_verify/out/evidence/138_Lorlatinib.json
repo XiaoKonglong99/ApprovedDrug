@@ -1,0 +1,261 @@
+{
+ "name": "Lorlatinib",
+ "chembl": "CHEMBL3286830",
+ "dc": [
+  {
+   "id": "5302",
+   "name": "lorlatinib",
+   "fda_date": "2018-09-21",
+   "ema_date": "2019-06-06",
+   "pmda_date": "2018-09-21",
+   "cfda_date": "",
+   "matched": "lorlatinib"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Lorlatinib",
+   "table_name"
+  ],
+  [
+   "Lorbrena",
+   "chembl"
+  ],
+  [
+   "Lorviqua",
+   "chembl"
+  ],
+  [
+   "PF-06463922",
+   "chembl"
+  ],
+  [
+   "PF-6463922",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2018",
+  "EMA": "2019",
+  "EU_National": "Approved",
+  "NMPA": "Stage 4",
+  "PMDA": "2018",
+  "ANVISA": "2020"
+ },
+ "fda": [
+  {
+   "appl": "NDA210868",
+   "brand": "LORBRENA",
+   "ap": "20181102",
+   "status": "Prescription",
+   "ingredient": "LORLATINIB",
+   "matched": "lorlatinib"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Lorviqua",
+   "no": "EMEA/H/C/004646",
+   "status": "Authorised",
+   "ec_date": "12/06/2026",
+   "ma_date": "06/05/2019",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lorviqua",
+   "opinion": "",
+   "matched": "lorlatinib"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Lorlatinib",
+   "EU_National": "Approved",
+   "FR_year": "",
+   "ES_year": "",
+   "A57_countries": "Iceland; Liechtenstein; Norway"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "63776483",
+   "name": "LORVIQUA 25 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "06/05/2019",
+   "matched": "lorlatinib"
+  },
+  {
+   "cis": "66586838",
+   "name": "LORVIQUA 100 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "06/05/2019",
+   "matched": "lorlatinib"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "1191355002",
+   "name": "LORVIQUA 100 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA",
+   "aut": "2019-06-20",
+   "ema": true,
+   "comerc": true,
+   "matched": "lorlatinib"
+  },
+  {
+   "nreg": "1191355001",
+   "name": "LORVIQUA 25 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA",
+   "aut": "2019-06-20",
+   "ema": true,
+   "comerc": true,
+   "matched": "lorlatinib"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D11012",
+   "name": "Lorlatinib (JAN/USAN/INN)",
+   "matched": "lorlatinib"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "121100476",
+   "name": "LORBRENA",
+   "date": "06/04/2020",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "lorlatinibe"
+  },
+  {
+   "reg": "121100476",
+   "name": "LORBRENA",
+   "date": "06/04/2020",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "lorlatinibe"
+  },
+  {
+   "reg": "121100476",
+   "name": "LORBRENA",
+   "date": "06/04/2020",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "lorlatinibe"
+  },
+  {
+   "reg": "121100476",
+   "name": "LORBRENA",
+   "date": "06/04/2020",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "lorlatinibe"
+  },
+  {
+   "reg": "121100476",
+   "name": "LORBRENA",
+   "date": "06/04/2020",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "61072393000133 - PFIZER BRASIL LTDA",
+   "ingredient": "lorlatinibe"
+  }
+ ],
+ "anvisa_n": 5,
+ "trials": {
+  "terms": [
+   "Lorlatinib",
+   "Lorbrena",
+   "Lorviqua",
+   "PF-06463922",
+   "PF-6463922"
+  ],
+  "n_raw": 88,
+  "n_kept": 81,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 27,
+    "top": [
+     {
+      "nct": "NCT04362072",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2020-09-29"
+     },
+     {
+      "nct": "NCT05144997",
+      "phase": "PHASE4",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2021-12-28"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 17,
+    "top": [
+     {
+      "nct": "NCT04362072",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2020-09-29"
+     },
+     {
+      "nct": "NCT05144997",
+      "phase": "PHASE4",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2021-12-28"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 11,
+    "top": [
+     {
+      "nct": "NCT05144997",
+      "phase": "PHASE4",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2021-12-28"
+     },
+     {
+      "nct": "NCT06282874",
+      "phase": "PHASE4",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2024-08-01"
+     },
+     {
+      "nct": "NCT07674368",
+      "phase": "PHASE4",
+      "status": "NOT_YET_RECRUITING",
+      "start": "2026-07-10"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 4",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT05144997",
+      "phase": "PHASE4",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2021-12-28"
+     }
+    ]
+   }
+  }
+ },
+ "row": 138
+}

@@ -1,0 +1,70 @@
+{
+ "name": "Ct-1578",
+ "chembl": "CHEMBL2035185",
+ "dc": [],
+ "preferred": "CT-1578",
+ "aliases": [
+  [
+   "Ct-1578",
+   "table_name"
+  ],
+  [
+   "ONX 0805",
+   "chembl"
+  ],
+  [
+   "SB-1578",
+   "chembl"
+  ],
+  [
+   "SB1578",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Ct-1578",
+   "ONX 0805",
+   "SB-1578",
+   "SB1578"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT01235871",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2010-08"
+     }
+    ]
+   }
+  }
+ },
+ "row": 54
+}

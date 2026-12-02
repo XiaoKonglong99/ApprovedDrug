@@ -1,0 +1,92 @@
+{
+ "name": "Fusafungine",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Fusafungine",
+   "table_name"
+  ],
+  [
+   "Bioparox",
+   "mc_rescue"
+  ],
+  [
+   "Fusafungin",
+   "mc_rescue"
+  ],
+  [
+   "Fusafungina",
+   "mc_rescue"
+  ],
+  [
+   "Fusarine",
+   "mc_rescue"
+  ],
+  [
+   "Locabiosol",
+   "mc_rescue"
+  ],
+  [
+   "Locabiotal",
+   "mc_rescue"
+  ],
+  [
+   "S-314",
+   "mc_rescue"
+  ],
+  [
+   "S314",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "1963"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "112780049",
+   "name": "LOCABIOTAL",
+   "date": "20/02/1963",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "42374207000176 - LABORATÓRIOS SERVIER DO BRASIL LTDA",
+   "ingredient": "fusafungina"
+  }
+ ],
+ "anvisa_n": 1,
+ "trials": {
+  "terms": [
+   "Fusafungine",
+   "Bioparox",
+   "Fusafungin",
+   "Fusafungina",
+   "Fusarine",
+   "Locabiosol",
+   "Locabiotal",
+   "S-314",
+   "S314"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 102
+}

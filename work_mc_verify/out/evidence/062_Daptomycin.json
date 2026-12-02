@@ -1,0 +1,1672 @@
+{
+ "name": "Daptomycin",
+ "chembl": "CHEMBL387675",
+ "dc": [
+  {
+   "id": "783",
+   "name": "daptomycin",
+   "fda_date": "2003-09-12",
+   "ema_date": "",
+   "pmda_date": "2011-07-01",
+   "cfda_date": "",
+   "matched": "daptomycin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Daptomycin",
+   "table_name"
+  ],
+  [
+   "Cidecin",
+   "chembl"
+  ],
+  [
+   "Cubicin",
+   "chembl"
+  ],
+  [
+   "Cubicin rf",
+   "chembl"
+  ],
+  [
+   "Dapcin",
+   "chembl"
+  ],
+  [
+   "Daptomicina",
+   "chembl"
+  ],
+  [
+   "Daptomycin hospira",
+   "chembl"
+  ],
+  [
+   "Daptomycine",
+   "chembl"
+  ],
+  [
+   "Dapzura rt",
+   "chembl"
+  ],
+  [
+   "LY 146032",
+   "chembl"
+  ],
+  [
+   "LY-164032",
+   "chembl"
+  ],
+  [
+   "LY146032",
+   "drugcentral"
+  ],
+  [
+   "deptomycin",
+   "drugcentral"
+  ],
+  [
+   "daptomycinum",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2003",
+  "EMA": "2006",
+  "EU_National": "2017",
+  "NMPA": "2015",
+  "PMDA": "2011",
+  "ANVISA": "2008"
+ },
+ "fda": [
+  {
+   "appl": "ANDA208375",
+   "brand": "DAPTOMYCIN",
+   "ap": "20190501",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA212250",
+   "brand": "DAPTOMYCIN",
+   "ap": "20210421",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "NDA217415",
+   "brand": "DAPTOMYCIN",
+   "ap": "20230130",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA091039",
+   "brand": "DAPTOMYCIN",
+   "ap": "20160325",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA206005",
+   "brand": "DAPTOMYCIN",
+   "ap": "20160615",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA216445",
+   "brand": "DAPTOMYCIN",
+   "ap": "20221223",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "NDA210282",
+   "brand": "DAPTOMYCIN",
+   "ap": "20210621",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA213171",
+   "brand": "DAPTOMYCIN",
+   "ap": "20210902",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA215215",
+   "brand": "DAPTOMYCIN",
+   "ap": "20211126",
+   "status": "Discontinued",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA206077",
+   "brand": "DAPTOMYCIN",
+   "ap": "20180411",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA213396",
+   "brand": "DAPTOMYCIN",
+   "ap": "20240801",
+   "status": "Discontinued",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "NDA203797",
+   "brand": "DAPTOMYCIN",
+   "ap": null,
+   "status": "None (Tentative Approval)",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "NDA208385",
+   "brand": "DAPTOMYCIN",
+   "ap": "20170912",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA211961",
+   "brand": "DAPTOMYCIN",
+   "ap": "20190624",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA213623",
+   "brand": "DAPTOMYCIN",
+   "ap": "20210629",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "NDA209949",
+   "brand": "DAPTOMYCIN",
+   "ap": "20171020",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA213425",
+   "brand": "DAPTOMYCIN",
+   "ap": "20200820",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA217215",
+   "brand": "DAPTOMYCIN",
+   "ap": "20240829",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA213786",
+   "brand": "DAPTOMYCIN",
+   "ap": "20210629",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA205037",
+   "brand": "DAPTOMYCIN",
+   "ap": "20180605",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA207104",
+   "brand": "DAPTOMYCIN",
+   "ap": "20191115",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA215316",
+   "brand": "DAPTOMYCIN",
+   "ap": "20210824",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA216413",
+   "brand": "DAPTOMYCIN",
+   "ap": "20220923",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA211403",
+   "brand": "DAPTOMYCIN",
+   "ap": "20200831",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA213966",
+   "brand": "DAPTOMYCIN",
+   "ap": "20230807",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA215890",
+   "brand": "DAPTOMYCIN",
+   "ap": "20220818",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA202857",
+   "brand": "DAPTOMYCIN",
+   "ap": "20140912",
+   "status": "Discontinued",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA212022",
+   "brand": "DAPTOMYCIN",
+   "ap": "20190822",
+   "status": "Discontinued",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA212513",
+   "brand": "DAPTOMYCIN",
+   "ap": "20190626",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "ANDA212667",
+   "brand": "DAPTOMYCIN",
+   "ap": "20190712",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "NDA213645",
+   "brand": "DAPTOMYCIN IN 0.9% SODIUM CHLORIDE",
+   "ap": "20220125",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "NDA213645",
+   "brand": "DAPZURA RT",
+   "ap": "20220125",
+   "status": "Discontinued",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "NDA217630",
+   "brand": "DAPTOMYCIN",
+   "ap": "20241121",
+   "status": "Discontinued",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "NDA217630",
+   "brand": "DAPTOMYCIN",
+   "ap": "20241121",
+   "status": "Prescription",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "NDA021572",
+   "brand": "CUBICIN",
+   "ap": "20030912",
+   "status": "Discontinued",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  },
+  {
+   "appl": "NDA021572",
+   "brand": "CUBICIN RF",
+   "ap": "20030912",
+   "status": "Discontinued",
+   "ingredient": "DAPTOMYCIN",
+   "matched": "daptomycin"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Daptomycin Hospira",
+   "no": "EMEA/H/C/004310",
+   "status": "Authorised",
+   "ec_date": "19/01/2026",
+   "ma_date": "22/03/2017",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/daptomycin-hospira",
+   "opinion": "",
+   "matched": "daptomycin"
+  },
+  {
+   "name": "Cubicin",
+   "no": "EMEA/H/C/000637",
+   "status": "Authorised",
+   "ec_date": "07/11/2025",
+   "ma_date": "19/01/2006",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cubicin",
+   "opinion": "",
+   "matched": "daptomycin"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Daptomycin",
+   "EU_National": "2017",
+   "FR_year": "2017",
+   "ES_year": "2017",
+   "A57_countries": "Austria; Belgium; Bulgaria; Croatia; Cyprus; Czech Republic; Denmark; Estonia; Finland; France; Germany; Greece; Hungary; Iceland; Ireland; Italy; Liechtenstein; Luxembourg; Malta; Netherlands; Norway; Poland; Portugal; Romania; Slovenia; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "60618229",
+   "name": "DAPTOMYCINE XELLIA 500 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "16/08/2018",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "61118764",
+   "name": "DAPTOMYCINE NORIDEM 350 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/08/2020",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "61183947",
+   "name": "DAPTOMYCINE ACCORD 500 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "15/09/2017",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "62442395",
+   "name": "CUBICIN 500 mg, poudre pour solution injectable ou pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Non commercialisée",
+   "date": "19/01/2006",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "62523160",
+   "name": "DAPTOMYCINE HIKMA 350 mg, poudre pour solution injectable ou pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "18/09/2019",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "62594905",
+   "name": "DAPTOMYCINE XELLIA 350 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "16/08/2018",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "62815606",
+   "name": "DAPTOMYCINE TILLOMED 350 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "13/12/2023",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "64369031",
+   "name": "DAPTOMYCINE REDDY PHARMA 500 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/10/2017",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "64457442",
+   "name": "DAPTOMYCINE HIKMA 500 mg, poudre pour solution injectable ou pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "18/09/2019",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "64576464",
+   "name": "DAPTOMYCINE NORIDEM 500 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/08/2020",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "65568538",
+   "name": "DAPTOMYCINE HIKMA PHARMA 350 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "04/04/2024",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "65858420",
+   "name": "DAPTOMYCINE ACCORDPHARMA 500 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "17/07/2020",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "66921973",
+   "name": "DAPTOMYCINE MEDAC 500 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "15/09/2017",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "67604335",
+   "name": "DAPTOMYCINE HIKMA PHARMA 500 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "04/04/2024",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "67823902",
+   "name": "DAPTOMYCINE REDDY PHARMA 350 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "19/10/2017",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "68298553",
+   "name": "DAPTOMYCINE HOSPIRA 350 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "22/03/2017",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "68583470",
+   "name": "DAPTOMYCINE HOSPIRA 500 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "22/03/2017",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "69024555",
+   "name": "DAPTOMYCINE MEDAC 350 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "14/09/2017",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "69064891",
+   "name": "DAPTOMYCINE ACCORDPHARMA 350 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "17/07/2020",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "69082149",
+   "name": "DAPTOMYCINE ACCORD 350 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Non commercialisée",
+   "date": "15/09/2017",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "69119067",
+   "name": "DAPTOMYCINE TILLOMED 500 mg, poudre pour solution injectable/pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "13/12/2023",
+   "matched": "daptomycine"
+  },
+  {
+   "cis": "69811090",
+   "name": "CUBICIN 350 mg, poudre pour solution injectable ou pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Non commercialisée",
+   "date": "19/01/2006",
+   "matched": "daptomycine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "05328001",
+   "name": "CUBICIN 350 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION",
+   "aut": "2006-03-21",
+   "ema": true,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "05328002",
+   "name": "CUBICIN 500 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION",
+   "aut": "2007-09-04",
+   "ema": true,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "82319",
+   "name": "DAPTOMICINA ACCORD 350 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2017-10-31",
+   "ema": false,
+   "comerc": false,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "82320",
+   "name": "DAPTOMICINA ACCORD 500 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2017-10-31",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "82483",
+   "name": "DAPTOMICINA DR. REDDYS 350 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2018-01-11",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "82484",
+   "name": "DAPTOMICINA DR. REDDYS 500 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2018-01-11",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "84268",
+   "name": "DAPTOMICINA NORMON 350 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2019-06-18",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "84285",
+   "name": "DAPTOMICINA NORMON 500 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2019-06-28",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "89243",
+   "name": "DAPTOMICINA ACCORD HEALTHCARE 350 MG POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG",
+   "aut": "2024-01-18",
+   "ema": false,
+   "comerc": false,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "89244",
+   "name": "DAPTOMICINA ACCORD HEALTHCARE 500 MG POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG",
+   "aut": "2024-01-15",
+   "ema": false,
+   "comerc": false,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "85315",
+   "name": "DAPTOMICINA ACCORDPHARMA 350 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2020-08-06",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "85316",
+   "name": "DAPTOMICINA ACCORDPHARMA 500 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2020-08-06",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "82294",
+   "name": "DAPTOMICINA AVALON 350 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2017-11-22",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "82295",
+   "name": "DAPTOMICINA AVALON 500 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2017-11-22",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "86311",
+   "name": "DAPTOMICINA BAXTER 500 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2021-10-08",
+   "ema": false,
+   "comerc": false,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "85751",
+   "name": "DAPTOMICINA CIPLA 350 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2021-02-03",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "85752",
+   "name": "DAPTOMICINA CIPLA 500 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2021-02-03",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "90445",
+   "name": "DAPTOMICINA EUGIA 350 MG POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2025-09-15",
+   "ema": false,
+   "comerc": false,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "90446",
+   "name": "DAPTOMICINA EUGIA 500 MG POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2025-09-15",
+   "ema": false,
+   "comerc": false,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "88193",
+   "name": "DAPTOMICINA FOSUN PHARMA 350 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2022-10-14",
+   "ema": false,
+   "comerc": false,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "89474",
+   "name": "DAPTOMICINA HIKMA 350 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2024-06-04",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "89475",
+   "name": "DAPTOMICINA HIKMA 500 MG POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG",
+   "aut": "2024-06-04",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "89365",
+   "name": "DAPTOMICINA LORIEN 350 MG POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG",
+   "aut": "2024-02-19",
+   "ema": false,
+   "comerc": false,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "89366",
+   "name": "DAPTOMICINA LORIEN 500 MG POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG",
+   "aut": "2024-02-19",
+   "ema": false,
+   "comerc": false,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "90224",
+   "name": "DAPTOMICINA NORIDEM 350 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2025-06-20",
+   "ema": false,
+   "comerc": false,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "90225",
+   "name": "DAPTOMICINA NORIDEM 500 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2025-06-20",
+   "ema": false,
+   "comerc": false,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "83056",
+   "name": "DAPTOMICINA SALA 350 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2018-07-12",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "83057",
+   "name": "DAPTOMICINA SALA 500 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2018-07-13",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "89001",
+   "name": "DAPTOMICINA TARBIS 350 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2023-08-06",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "89002",
+   "name": "DAPTOMICINA TARBIS 500 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2023-08-06",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "86006",
+   "name": "DAPTOMICINA TILLOMED 350 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2021-06-07",
+   "ema": false,
+   "comerc": false,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "86007",
+   "name": "DAPTOMICINA TILLOMED 500 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2021-06-07",
+   "ema": false,
+   "comerc": false,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "82669",
+   "name": "DAPTOMICINA XELLIA 350 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2018-12-28",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "82670",
+   "name": "DAPTOMICINA XELLIA 500 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2018-12-26",
+   "ema": false,
+   "comerc": true,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "91075",
+   "name": "XELLTEMPRA 350 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2026-03-06",
+   "ema": false,
+   "comerc": false,
+   "matched": "daptomicina"
+  },
+  {
+   "nreg": "91076",
+   "name": "XELLTEMPRA 500 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "aut": "2026-03-06",
+   "ema": false,
+   "comerc": false,
+   "matched": "daptomicina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H20150059",
+   "zh": "达托霉素",
+   "en": "Daptomycin",
+   "date": "2015-11-03",
+   "maker": "杭州中美华东制药有限公司",
+   "type": "domestic",
+   "matched": "daptomycin"
+  },
+  {
+   "no": "国药准字H20150060",
+   "zh": "达托霉素",
+   "en": "daptomycin",
+   "date": "2015-11-09",
+   "maker": "海正药业(杭州)有限公司",
+   "type": "domestic",
+   "matched": "daptomycin"
+  },
+  {
+   "no": "国药准字H20153259",
+   "zh": "注射用达托霉素",
+   "en": "Daptomycin for Injection",
+   "date": "2015-11-09",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "daptomycin"
+  },
+  {
+   "no": "国药准字J20160023",
+   "zh": "注射用达托霉素",
+   "en": "Daptomycin for Injection",
+   "brand": "克必信",
+   "date": "2016-03-15",
+   "maker": "Cubist Pharmaceuticals,Inc.",
+   "country": "美国",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "daptomycin"
+  },
+  {
+   "no": "国药准字H20160010",
+   "zh": "达托霉素",
+   "en": "Daptomycin",
+   "date": "2016-09-28",
+   "maker": "江苏恒瑞医药股份有限公司",
+   "type": "domestic",
+   "matched": "daptomycin"
+  },
+  {
+   "no": "国药准字H20163346",
+   "zh": "注射用达托霉素",
+   "en": "Daptomycin for Injection",
+   "date": "2016-09-28",
+   "maker": "江苏恒瑞医药股份有限公司",
+   "type": "domestic",
+   "matched": "daptomycin"
+  },
+  {
+   "no": "国药准字J20171069",
+   "zh": "注射用达托霉素",
+   "en": "Daptomycin for Injection",
+   "brand": "克必信",
+   "date": "2017-10-23",
+   "maker": "Cubist Pharmaceuticals, LLC.",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "daptomycin"
+  },
+  {
+   "no": "H20181068",
+   "zh": "注射用达托霉素",
+   "en": "Daptomycin for Injection",
+   "brand": "CUBICIN",
+   "date": "2020-05-20",
+   "maker": "Cubist Pharmaceuticals, LLC.",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "daptomycin"
+  },
+  {
+   "no": "H20181040",
+   "zh": "注射用达托霉素",
+   "en": "Daptomycin for Injection",
+   "brand": "CUBICIN",
+   "date": "2020-05-20",
+   "maker": "Cubist Pharmaceuticals, LLC.",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "daptomycin"
+  },
+  {
+   "no": "国药准字H20153255",
+   "zh": "注射用达托霉素",
+   "en": "Daptomycin for Injection",
+   "date": "2020-06-03",
+   "maker": "杭州中美华东制药有限公司",
+   "type": "domestic",
+   "matched": "daptomycin"
+  }
+ ],
+ "nmpa_n": 10,
+ "nmpa_zh": [
+  "达托霉素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D01080",
+   "name": "Daptomycin (JAN/USAN/INN)",
+   "matched": "daptomycin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "100681058",
+   "name": "CUBICIN",
+   "date": "11/08/2008",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100681058",
+   "name": "CUBICIN",
+   "date": "11/08/2008",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100681058",
+   "name": "CUBICIN",
+   "date": "11/08/2008",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100681058",
+   "name": "CUBICIN",
+   "date": "11/08/2008",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100681058",
+   "name": "CUBICIN",
+   "date": "11/08/2008",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100681058",
+   "name": "CUBICIN",
+   "date": "11/08/2008",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100290197",
+   "name": "CUBICIN",
+   "date": "03/07/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "45987013000134 - ORGANON FARMACÊUTICA LTDA.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100290197",
+   "name": "CUBICIN",
+   "date": "03/07/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "45987013000134 - ORGANON FARMACÊUTICA LTDA.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100290197",
+   "name": "CUBICIN",
+   "date": "03/07/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "45987013000134 - ORGANON FARMACÊUTICA LTDA.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100290197",
+   "name": "CUBICIN",
+   "date": "03/07/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "45987013000134 - ORGANON FARMACÊUTICA LTDA.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100290197",
+   "name": "CUBICIN",
+   "date": "03/07/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "45987013000134 - ORGANON FARMACÊUTICA LTDA.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100290197",
+   "name": "CUBICIN",
+   "date": "03/07/2017",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "45987013000134 - ORGANON FARMACÊUTICA LTDA.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100431278",
+   "name": "DAPTOMICINA",
+   "date": "26/08/2019",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "151430038",
+   "name": "DAPTOMICINA",
+   "date": "28/01/2019",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "151430041",
+   "name": "EXFUNO",
+   "date": "15/04/2019",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100431278",
+   "name": "DAPTOMICINA",
+   "date": "26/08/2019",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100431278",
+   "name": "DAPTOMICINA",
+   "date": "26/08/2019",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100431285",
+   "name": "TRISK",
+   "date": "04/11/2019",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100431285",
+   "name": "TRISK",
+   "date": "04/11/2019",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100431285",
+   "name": "TRISK",
+   "date": "04/11/2019",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100431278",
+   "name": "DAPTOMICINA",
+   "date": "26/08/2019",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "151430041",
+   "name": "EXFUNO",
+   "date": "15/04/2019",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100431285",
+   "name": "TRISK",
+   "date": "04/11/2019",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100431278",
+   "name": "DAPTOMICINA",
+   "date": "26/08/2019",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "151430038",
+   "name": "DAPTOMICINA",
+   "date": "28/01/2019",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "03978166000175 - DR. REDDYS FARMACÊUTICA DO BRASIL LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100431285",
+   "name": "TRISK",
+   "date": "04/11/2019",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100431278",
+   "name": "DAPTOMICINA",
+   "date": "26/08/2019",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "100431285",
+   "name": "TRISK",
+   "date": "04/11/2019",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "61190096000192 - EUROFARMA LABORATORIOS S.A.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370094",
+   "name": "DAPTOMICINA",
+   "date": "19/04/2021",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370094",
+   "name": "DAPTOMICINA",
+   "date": "19/04/2021",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370094",
+   "name": "DAPTOMICINA",
+   "date": "19/04/2021",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370094",
+   "name": "DAPTOMICINA",
+   "date": "19/04/2021",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370094",
+   "name": "DAPTOMICINA",
+   "date": "19/04/2021",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370099",
+   "name": "DOPCYM",
+   "date": "19/07/2021",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370099",
+   "name": "DOPCYM",
+   "date": "19/07/2021",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370094",
+   "name": "DAPTOMICINA",
+   "date": "19/04/2021",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370099",
+   "name": "DOPCYM",
+   "date": "19/07/2021",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370099",
+   "name": "DOPCYM",
+   "date": "19/07/2021",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370094",
+   "name": "DAPTOMICINA",
+   "date": "19/04/2021",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370099",
+   "name": "DOPCYM",
+   "date": "19/07/2021",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370099",
+   "name": "DOPCYM",
+   "date": "19/07/2021",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370094",
+   "name": "DAPTOMICINA",
+   "date": "19/04/2021",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370099",
+   "name": "DOPCYM",
+   "date": "19/07/2021",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370099",
+   "name": "DOPCYM",
+   "date": "19/07/2021",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370099",
+   "name": "DOPCYM",
+   "date": "19/07/2021",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370099",
+   "name": "DOPCYM",
+   "date": "19/07/2021",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370094",
+   "name": "DAPTOMICINA",
+   "date": "19/04/2021",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370099",
+   "name": "DOPCYM",
+   "date": "19/07/2021",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370094",
+   "name": "DAPTOMICINA",
+   "date": "19/04/2021",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370094",
+   "name": "DAPTOMICINA",
+   "date": "19/04/2021",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370094",
+   "name": "DAPTOMICINA",
+   "date": "19/04/2021",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155370099",
+   "name": "DOPCYM",
+   "date": "19/07/2021",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "101710228",
+   "name": "CUBICIN",
+   "date": "07/02/2022",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "03560974000118 - MERCK SHARP & DOHME FARMACEUTICA LTDA.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "101710228",
+   "name": "CUBICIN",
+   "date": "07/02/2022",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "03560974000118 - MERCK SHARP & DOHME FARMACEUTICA LTDA.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "101710228",
+   "name": "CUBICIN",
+   "date": "07/02/2022",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "03560974000118 - MERCK SHARP & DOHME FARMACEUTICA LTDA.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "101710228",
+   "name": "CUBICIN",
+   "date": "07/02/2022",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "03560974000118 - MERCK SHARP & DOHME FARMACEUTICA LTDA.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "101710228",
+   "name": "CUBICIN",
+   "date": "07/02/2022",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "03560974000118 - MERCK SHARP & DOHME FARMACEUTICA LTDA.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "101710228",
+   "name": "CUBICIN",
+   "date": "07/02/2022",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "03560974000118 - MERCK SHARP & DOHME FARMACEUTICA LTDA.",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "115410018",
+   "name": "RELDAPTOS",
+   "date": "16/10/2023",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "18268051000164 - CIPLA BRASIL IMPORTADORA E DISTRIBUIDORA DE",
+   "ingredient": "daptomicina"
+  },
+  {
+   "reg": "155620063",
+   "name": "DAPTOMICINA",
+   "date": "05/02/2024",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "05439635000103 - ANTIBIÓTICOS DO BRASIL LTDA",
+   "ingredient": "daptomicina"
+  }
+ ],
+ "anvisa_n": 67,
+ "trials": {
+  "terms": [
+   "Daptomycin",
+   "Cidecin",
+   "Cubicin",
+   "Cubicin rf",
+   "Dapcin",
+   "Daptomicina",
+   "Daptomycin hospira",
+   "Daptomycine",
+   "Dapzura rt",
+   "LY 146032",
+   "LY-164032",
+   "LY146032",
+   "deptomycin",
+   "daptomycinum"
+  ],
+  "n_raw": 122,
+  "n_kept": 109,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 42,
+    "top": [
+     {
+      "nct": "NCT00295178",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2006-02-20"
+     },
+     {
+      "nct": "NCT00663403",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2007-02"
+     },
+     {
+      "nct": "NCT00711802",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-07-23"
+     },
+     {
+      "nct": "NCT01419184",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-09-09"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 15,
+    "top": [
+     {
+      "nct": "NCT01080963",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-11"
+     },
+     {
+      "nct": "NCT05137119",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2022-02-16"
+     },
+     {
+      "nct": "NCT00463801",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2007-01"
+     },
+     {
+      "nct": "NCT01592032",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2012-05"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT00772447",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2008-09"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 4",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT05137119",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2022-02-16"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT01626560",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2012-07"
+     }
+    ]
+   }
+  }
+ },
+ "row": 62
+}

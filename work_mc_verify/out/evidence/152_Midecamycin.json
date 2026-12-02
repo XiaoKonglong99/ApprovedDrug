@@ -1,0 +1,904 @@
+{
+ "name": "Midecamycin",
+ "chembl": "CHEMBL444963",
+ "dc": [],
+ "preferred": "MIDECAMYCIN",
+ "aliases": [
+  [
+   "Midecamycin",
+   "table_name"
+  ],
+  [
+   "Meleumycin",
+   "round1-3"
+  ],
+  [
+   "Aboren",
+   "chembl"
+  ],
+  [
+   "Espinomycin a",
+   "chembl"
+  ],
+  [
+   "Leucomycin v, 3,4b-dipropanoate",
+   "chembl"
+  ],
+  [
+   "Macropen",
+   "chembl"
+  ],
+  [
+   "Medecamycin a1",
+   "chembl"
+  ],
+  [
+   "Medemycin",
+   "chembl"
+  ],
+  [
+   "Medemycin a1",
+   "chembl"
+  ],
+  [
+   "Midecamicina",
+   "chembl"
+  ],
+  [
+   "Midecamycin a1",
+   "chembl"
+  ],
+  [
+   "Midecamycine",
+   "chembl"
+  ],
+  [
+   "Midecin",
+   "chembl"
+  ],
+  [
+   "Momicine",
+   "chembl"
+  ],
+  [
+   "Mydecamycin",
+   "chembl"
+  ],
+  [
+   "Mydecamycin a1",
+   "chembl"
+  ],
+  [
+   "Myoxam",
+   "chembl"
+  ],
+  [
+   "NSC-154011",
+   "chembl"
+  ],
+  [
+   "Normicina",
+   "chembl"
+  ],
+  [
+   "Platenomycin b1",
+   "chembl"
+  ],
+  [
+   "Rubimycin",
+   "chembl"
+  ],
+  [
+   "SF-837",
+   "chembl"
+  ],
+  [
+   "SF-837A1",
+   "chembl"
+  ],
+  [
+   "Turimycin p3",
+   "chembl"
+  ],
+  [
+   "YL-704B1",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "1996",
+  "NMPA": "Approved",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Midecamycin",
+   "EU_National": "1996",
+   "FR_year": "",
+   "ES_year": "1996",
+   "A57_countries": ""
+  }
+ ],
+ "fr": [],
+ "es": [
+  {
+   "nreg": "61271",
+   "name": "MYOXAM 900 mg GRANULADO PARA SUSPENSION ORAL",
+   "aut": "1996-11-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "midecamicina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H10930237",
+   "zh": "麦迪霉素胶囊",
+   "en": "Midecamycin Capsules",
+   "date": "2015-05-30",
+   "maker": "沈阳管城制药有限责任公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930231",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2015-05-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H34021475",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-06-05",
+   "maker": "安徽环球药业股份有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H22020071",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-06-05",
+   "maker": "吉林天顺药业有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H43020521",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-06-15",
+   "maker": "岳阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H37023635",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-06-23",
+   "maker": "青岛百洋制药有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H10930014",
+   "zh": "麦迪霉素胶囊",
+   "en": "Midecamycin Capsules",
+   "date": "2015-07-06",
+   "maker": "昆药集团股份有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930013",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2015-07-06",
+   "maker": "昆药集团股份有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930012",
+   "zh": "麦迪霉素胶囊",
+   "en": "Midecamycin Capsules",
+   "date": "2015-07-20",
+   "maker": "南通久和药业有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H20040298",
+   "zh": "麦迪霉素胶囊",
+   "en": "Midecamycin Capsules",
+   "date": "2015-07-22",
+   "maker": "金陵药业股份有限公司南京金陵制药厂",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H41025667",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-07-23",
+   "maker": "河南全宇制药股份有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H37023633",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-07-24",
+   "maker": "山东威高药业股份有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H41025154",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-07-27",
+   "maker": "上海金不换兰考制药有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H41025187",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-07-27",
+   "maker": "南阳普康恒旺药业有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H41025090",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-07-27",
+   "maker": "太康海恩药业有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H32026346",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-07-27",
+   "maker": "江苏平光制药有限责任公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H34021023",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-07-28",
+   "maker": "安徽金太阳生化药业有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H10930238",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2015-07-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H20000193",
+   "zh": "乙酰麦迪霉素干混悬剂",
+   "en": "Acetylmidecamycin for Suspension",
+   "date": "2015-07-30",
+   "maker": "东北制药集团沈阳第一制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H35020550",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tabletes",
+   "date": "2015-07-31",
+   "maker": "福建省闽东力捷迅药业有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H35020698",
+   "zh": "麦白霉素胶囊",
+   "en": "Meleumycin Capsules",
+   "date": "2015-07-31",
+   "maker": "福建省闽东力捷迅药业有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H62020150",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-08-05",
+   "maker": "甘肃成纪生物药业有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H62020149",
+   "zh": "麦白霉素胶囊",
+   "en": "Sucralfate Capsules",
+   "date": "2015-08-05",
+   "maker": "甘肃成纪生物药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H32026232",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-08-10",
+   "maker": "江苏正大清江制药有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H53020009",
+   "zh": "麦迪霉素胶囊",
+   "en": "MIDECAMYCIN CAPSULES",
+   "date": "2015-08-14",
+   "maker": "云南金碧制药有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H32026483",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-08-17",
+   "maker": "江苏黄河药业股份有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H62021157",
+   "zh": "麦白霉素片",
+   "en": "Tabellae Meleumycini",
+   "date": "2015-08-18",
+   "maker": "甘肃兰药药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H46020009",
+   "zh": "麦迪霉素胶囊",
+   "en": "Midecamycin Capsules",
+   "date": "2015-08-19",
+   "maker": "海南制药厂有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H20058185",
+   "zh": "麦白霉素胶囊",
+   "en": "Meleumycin Capsules",
+   "date": "2015-08-21",
+   "maker": "上海全宇生物科技确山制药有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H41025617",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-08-21",
+   "maker": "河南雅康药业有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H20073556",
+   "zh": "麦白霉素片",
+   "en": "Tabellae Meleumycini",
+   "date": "2015-08-21",
+   "maker": "甘肃兰药药业有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H10930037",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2015-08-24",
+   "maker": "国药集团武汉中联四药药业有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H32023521",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-08-25",
+   "maker": "精华制药集团股份有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H51022091",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-08-27",
+   "maker": "四川省长征药业股份有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H10930085",
+   "zh": "麦迪霉素胶囊",
+   "en": "Midecamycin Capsules",
+   "date": "2015-08-27",
+   "maker": "特一药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930234",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2015-08-27",
+   "maker": "三才石岐制药股份有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H14020536",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-08-31",
+   "maker": "临汾奇林药业有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H12021138",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-09-03",
+   "maker": "天津柏海药业有限责任公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H10950001",
+   "zh": "麦迪霉素胶囊",
+   "en": "CAPSULAE MIDECAMYCINI",
+   "date": "2015-09-07",
+   "maker": "苏州第三制药厂有限责任公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20054635",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-09-09",
+   "maker": "陕西白鹿制药股份有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H61020280",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-09-09",
+   "maker": "陕西白鹿制药股份有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H32022029",
+   "zh": "麦白霉素",
+   "en": "Meleumycin",
+   "date": "2015-09-10",
+   "maker": "常州兰陵制药有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H61022986",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-09-11",
+   "maker": "陕西健民制药有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H32026584",
+   "zh": "麦白霉素胶囊",
+   "en": "Meleumycin Capsules",
+   "date": "2015-09-15",
+   "maker": "江苏悦兴药业有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H32026225",
+   "zh": "麦白霉素胶囊",
+   "en": "Meleumycin Capsules",
+   "date": "2015-09-15",
+   "maker": "正大天晴药业集团股份有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H32026522",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-09-16",
+   "maker": "江苏四环生物制药有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H20033011",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-09-16",
+   "maker": "山东鲁抗医药集团赛特有限责任公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H22021165",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-09-22",
+   "maker": "上海凯合荣图们药业有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H50021941",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-09-29",
+   "maker": "重庆迪康长江制药有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H32026370",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-09-29",
+   "maker": "江苏大红鹰恒顺药业有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H13024115",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-10-28",
+   "maker": "北京中新药业股份有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H10930039",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2015-11-03",
+   "maker": "北京赛而生物药业有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H11022389",
+   "zh": "麦白霉素",
+   "en": "Meleumycin",
+   "date": "2015-11-05",
+   "maker": "北京赛而生物药业有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H41025083",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-11-20",
+   "maker": "郑州康立制药有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H51020681",
+   "zh": "麦白霉素",
+   "en": "Meleumycin",
+   "date": "2015-11-27",
+   "maker": "四川省长征药业股份有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H51023669",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-12-21",
+   "maker": "佑华制药(乐山)有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H51022032",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-12-24",
+   "maker": "四川辰龙制药有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H32026318",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-12-29",
+   "maker": "江苏恩华药业股份有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H51022115",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2015-12-29",
+   "maker": "地奥集团成都药业股份有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H10930096",
+   "zh": "麦迪霉素胶囊",
+   "en": "Midecamycin Capsules",
+   "date": "2016-01-04",
+   "maker": "地奥集团成都药业股份有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H43020002",
+   "zh": "麦白霉素",
+   "en": "Meleumycin",
+   "date": "2016-01-11",
+   "maker": "岳阳同联药业有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H34023476",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2016-02-03",
+   "maker": "安徽城市药业有限责任公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H41022666",
+   "zh": "麦白霉素",
+   "en": "Meleumycin",
+   "date": "2017-01-23",
+   "maker": "河南蓝图制药有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H13022623",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2017-08-03",
+   "maker": "邯郸市柏林药业有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H41025102",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2018-04-04",
+   "maker": "漯河南街村全威制药股份有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H10930052",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2019-08-12",
+   "maker": "丽珠集团利民制药厂",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H10930053",
+   "zh": "麦迪霉素胶囊",
+   "en": "Midecamycin Capsules",
+   "date": "2019-09-25",
+   "maker": "广州白云山明兴制药有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H44021523",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2019-09-25",
+   "maker": "广州白云山医药集团股份有限公司白云山制药总厂",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H20054627",
+   "zh": "麦迪霉素",
+   "en": "Midecamycin",
+   "date": "2019-11-13",
+   "maker": "明治医药(山东)有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H41025123",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2019-11-25",
+   "maker": "天方药业有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H41021812",
+   "zh": "麦白霉素",
+   "en": "Meleumycin",
+   "date": "2019-12-02",
+   "maker": "开封制药(集团)有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H20040112",
+   "zh": "麦白霉素颗粒剂",
+   "en": "Meleumycin Granules",
+   "date": "2019-12-02",
+   "maker": "四川泰乐制药有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H41025105",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2019-12-06",
+   "maker": "开封制药(集团)有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H10930075",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2019-12-18",
+   "maker": "地奥集团成都药业股份有限公司",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H19990083",
+   "zh": "乙酰麦迪霉素干混悬剂",
+   "en": "Acetylmidecamycin for Suspension",
+   "date": "2019-12-27",
+   "maker": "汕头经济特区明治医药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20123322",
+   "zh": "乙酰麦迪霉素干混悬剂",
+   "en": "Acetylmidecamycin for Suspension",
+   "date": "2019-12-27",
+   "maker": "汕头经济特区明治医药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H19990082",
+   "zh": "乙酰麦迪霉素干混悬剂",
+   "en": "Acetylmidecamycin for Suspension",
+   "date": "2019-12-27",
+   "maker": "汕头经济特区明治医药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H62021156",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2020-01-10",
+   "maker": "甘肃省西峰制药有限责任公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  },
+  {
+   "no": "国药准字H10930218",
+   "zh": "麦迪霉素片",
+   "en": "Midecamycin Tablets",
+   "date": "2020-01-16",
+   "maker": "广东香山堂药业有限公司（药品上市许可持有人）",
+   "type": "domestic",
+   "matched": "midecamycin"
+  },
+  {
+   "no": "国药准字H37023772",
+   "zh": "麦白霉素片",
+   "en": "Meleumycin Tablets",
+   "date": "2020-02-08",
+   "maker": "华润双鹤利民药业(济南)有限公司",
+   "type": "domestic",
+   "matched": "meleumycin"
+  }
+ ],
+ "nmpa_n": 156,
+ "nmpa_zh": [
+  "乙酰麦迪霉素",
+  "醋酸麦迪霉素",
+  "麦白霉素",
+  "麦迪霉素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Midecamycin",
+   "Meleumycin",
+   "Aboren",
+   "Espinomycin a",
+   "Macropen",
+   "Medecamycin a1",
+   "Medemycin",
+   "Medemycin a1",
+   "Midecamicina",
+   "Midecamycin a1",
+   "Midecamycine",
+   "Midecin",
+   "Momicine",
+   "Mydecamycin",
+   "Mydecamycin a1",
+   "Myoxam",
+   "NSC-154011",
+   "Normicina",
+   "Platenomycin b1",
+   "Rubimycin",
+   "SF-837",
+   "SF-837A1",
+   "Turimycin p3",
+   "YL-704B1"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 152
+}

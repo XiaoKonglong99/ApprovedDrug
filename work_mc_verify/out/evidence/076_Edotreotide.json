@@ -1,0 +1,237 @@
+{
+ "name": "Edotreotide",
+ "chembl": "CHEMBL408350",
+ "dc": [
+  {
+   "id": "5185",
+   "name": "gallium (68Ga) edotreotide",
+   "fda_date": "2019-08-21",
+   "ema_date": "2016-12-08",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "gallium edotreotide"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Edotreotide",
+   "table_name"
+  ],
+  [
+   "Gallium (68Ga) edotreotide",
+   "round1-3"
+  ],
+  [
+   "Dotatoc",
+   "chembl"
+  ],
+  [
+   "Edotreotida",
+   "chembl"
+  ],
+  [
+   "SMT 487",
+   "chembl"
+  ],
+  [
+   "SMT487",
+   "chembl"
+  ],
+  [
+   "Ga 68 dotatate",
+   "drugcentral"
+  ],
+  [
+   "gallium dotatoc Ga 68",
+   "drugcentral"
+  ],
+  [
+   "Ga-68 DOTA0-Tyr3-octreotide",
+   "drugcentral"
+  ],
+  [
+   "gallium Ga 68-edotreotide",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2019",
+  "EMA": "2016",
+  "EU_National": "Approved",
+  "NMPA": "Stage 3",
+  "PMDA": "NA",
+  "ANVISA": "2026"
+ },
+ "fda": [
+  {
+   "appl": "NDA210828",
+   "brand": "GALLIUM GA 68 EDOTREOTIDE",
+   "ap": "20190821",
+   "status": "Prescription",
+   "ingredient": "GALLIUM GA-68 EDOTREOTIDE",
+   "matched": "gallium ga 68 edotreotide"
+  },
+  {
+   "appl": "ANDA218845",
+   "brand": "GALLIUM GA 68 EDOTREOTIDE",
+   "ap": "20251010",
+   "status": "Prescription",
+   "ingredient": "GALLIUM GA-68 EDOTREOTIDE",
+   "matched": "gallium ga 68 edotreotide"
+  }
+ ],
+ "ema": [
+  {
+   "name": "SomaKit TOC",
+   "no": "EMEA/H/C/004140",
+   "status": "Authorised",
+   "ec_date": "27/08/2026",
+   "ma_date": "08/12/2016",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/somakit-toc",
+   "opinion": "",
+   "matched": "edotreotide"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Edotreotide",
+   "EU_National": "Approved",
+   "FR_year": "",
+   "ES_year": "",
+   "A57_countries": "Iceland; Liechtenstein; Norway"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "65028549",
+   "name": "SOMAKIT TOC 40 microgrammes, trousse pour préparation radiopharmaceutique",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "08/12/2016",
+   "matched": "edotreotide"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "1161141001",
+   "name": "SOMAKIT TOC 40 MICROGRAMOS EQUIPO DE REACTIVOS PARA PREPARACION RADIOFARMACEUTICA",
+   "aut": "2017-03-01",
+   "ema": true,
+   "comerc": true,
+   "matched": "edotreotida"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "173590008",
+   "name": "DIAGTOC",
+   "date": "27/04/2026",
+   "status": "Ativo",
+   "cat": "Radiofármaco",
+   "holder": "04891262000144 - MJM PRODUTOS FARMACEUTICOS E DE RADIOPROTEC",
+   "ingredient": "edotreotida (68 ga)"
+  },
+  {
+   "reg": "173590008",
+   "name": "DIAGTOC",
+   "date": "27/04/2026",
+   "status": "Ativo",
+   "cat": "Radiofármaco",
+   "holder": "04891262000144 - MJM PRODUTOS FARMACEUTICOS E DE RADIOPROTEC",
+   "ingredient": "edotreotida (68 ga)"
+  }
+ ],
+ "anvisa_n": 2,
+ "trials": {
+  "terms": [
+   "Edotreotide",
+   "Dotatoc",
+   "Edotreotida",
+   "SMT 487",
+   "SMT487",
+   "Ga 68 dotatate",
+   "gallium dotatoc Ga 68",
+   "Ga-68 DOTA0-Tyr3-octreotide",
+   "gallium Ga 68-edotreotide"
+  ],
+  "n_raw": 101,
+  "n_kept": 60,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 24,
+    "top": [
+     {
+      "nct": "NCT03049189",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2017-02-02"
+     },
+     {
+      "nct": "NCT04919226",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2021-12-21"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 15,
+    "top": [
+     {
+      "nct": "NCT03049189",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2017-02-02"
+     },
+     {
+      "nct": "NCT04919226",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2021-12-21"
+     },
+     {
+      "nct": "NCT05387603",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2022-11-01"
+     },
+     {
+      "nct": "NCT05918302",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2023-10-27"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT04919226",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2021-12-21"
+     },
+     {
+      "nct": "NCT06091748",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2024-02-22"
+     }
+    ]
+   }
+  }
+ },
+ "row": 76
+}

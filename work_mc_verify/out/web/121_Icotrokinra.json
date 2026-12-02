@@ -1,0 +1,5 @@
+{"row": 121, "name": "Icotrokinra", "checked": "2026-12-02",
+ "cells": {
+  "PMDA": {"value": "2026", "source": "Icotyde (イコタイド, icotrokinra, Janssen Pharmaceutical K.K.) MHLW approval 2026-09-16, launched 2026-11-13; KEGG D13093 https://www.jnj.com/innovativemedicine/japan/press-release/20261113", "note": "Stage 3 -> 2026: approved in Japan 2026-09-16 (psoriasis incl. GPP/EP)"},
+  "ANVISA": {"value": "2026", "source": "Icotyde (icotroquinra 200 mg tablets, Janssen-Cilag) registered by ANVISA, Resolucao-RE n. 4.501 of 2026-11-16, DOU 2026-11-17 https://portal.afya.com.br/dermatologia/anvisa-aprova-icotroquinra-para-psoriase-em-placas", "note": "NA -> 2026 (proposed Stage 3 superseded): ANVISA approval Nov 2026; Brazil sites also in Ph3 NCT06807424, NCT07196748"}},
+ "note": ""}

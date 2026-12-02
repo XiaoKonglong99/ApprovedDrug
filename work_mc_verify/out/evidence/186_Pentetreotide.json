@@ -1,0 +1,140 @@
+{
+ "name": "Pentetreotide",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Pentetreotide",
+   "table_name"
+  ],
+  [
+   "(-)-pentetoreotide",
+   "mc_rescue"
+  ],
+  [
+   "DTPA-SMS",
+   "mc_rescue"
+  ],
+  [
+   "Indium (111In) pentetreotide",
+   "mc_rescue"
+  ],
+  [
+   "Indium In 111 pentetreotide",
+   "mc_rescue"
+  ],
+  [
+   "Octreoscan",
+   "mc_rescue"
+  ],
+  [
+   "Pentetreotida",
+   "mc_rescue"
+  ],
+  [
+   "Pentetreotide indium",
+   "mc_rescue"
+  ],
+  [
+   "SDZ 215-811",
+   "mc_rescue"
+  ],
+  [
+   "SDZ 215-811S",
+   "mc_rescue"
+  ],
+  [
+   "SDZ-215811",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "1994",
+  "EMA": "NA",
+  "EU_National": "1995",
+  "NMPA": "NA",
+  "PMDA": "Approved",
+  "ANVISA": "2015"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "62889478",
+   "name": "OCTREOSCAN 111 MBq /mL, poudre et solution pour injection. Trousse pour préparation radiopharmaceutique",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "16/03/1995",
+   "matched": "pentetreotide"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "60663",
+   "name": "OCTREOSCAN 111 MBq/ml EQUIPO DE REACTIVOS PARA PREPARACION RADIOFARMACEUTICA",
+   "aut": "1995-07-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "pentetreotida"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D02108",
+   "name": "Indium In 111 pentetreotide (USP)",
+   "matched": "indium in 111 pentetreotide"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Pentetreotide",
+   "DTPA-SMS",
+   "Indium In 111 pentetreotide",
+   "Octreoscan",
+   "Pentetreotida",
+   "Pentetreotide indium",
+   "SDZ 215-811",
+   "SDZ 215-811S",
+   "SDZ-215811"
+  ],
+  "n_raw": 15,
+  "n_kept": 10,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT00944372",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2003-07"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT02465112",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2015-09"
+     }
+    ]
+   }
+  }
+ },
+ "row": 186
+}

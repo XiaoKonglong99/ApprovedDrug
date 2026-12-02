@@ -1,0 +1,1048 @@
+{
+ "name": "Micafungin",
+ "chembl": "CHEMBL457547",
+ "dc": [
+  {
+   "id": "1798",
+   "name": "micafungin",
+   "fda_date": "2005-03-16",
+   "ema_date": "2008-04-25",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "micafungin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Micafungin",
+   "table_name"
+  ],
+  [
+   "Micafungina",
+   "chembl"
+  ],
+  [
+   "Micafungine",
+   "chembl"
+  ],
+  [
+   "FK463",
+   "drugcentral"
+  ],
+  [
+   "micafungin sodium",
+   "drugcentral"
+  ],
+  [
+   "mycamine",
+   "drugcentral"
+  ],
+  [
+   "FK-463",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "2005",
+  "EMA": "2008",
+  "EU_National": "2020",
+  "NMPA": "2016",
+  "PMDA": "2002",
+  "ANVISA": "2010"
+ },
+ "fda": [
+  {
+   "appl": "ANDA215381",
+   "brand": "MICAFUNGIN SODIUM",
+   "ap": "20220928",
+   "status": "Prescription",
+   "ingredient": "MICAFUNGIN SODIUM",
+   "matched": "micafungin"
+  },
+  {
+   "appl": "ANDA219712",
+   "brand": "MICAFUNGIN SODIUM",
+   "ap": "20260121",
+   "status": "Prescription",
+   "ingredient": "MICAFUNGIN SODIUM",
+   "matched": "micafungin"
+  },
+  {
+   "appl": "NDA021754",
+   "brand": "MYCAMINE",
+   "ap": "20050316",
+   "status": "Prescription",
+   "ingredient": "MICAFUNGIN SODIUM",
+   "matched": "micafungin"
+  },
+  {
+   "appl": "ANDA215241",
+   "brand": "MICAFUNGIN SODIUM",
+   "ap": "20221024",
+   "status": "Prescription",
+   "ingredient": "MICAFUNGIN SODIUM",
+   "matched": "micafungin"
+  },
+  {
+   "appl": "ANDA219518",
+   "brand": "MICAFUNGIN SODIUM",
+   "ap": "20260224",
+   "status": "Prescription",
+   "ingredient": "MICAFUNGIN SODIUM",
+   "matched": "micafungin"
+  },
+  {
+   "appl": "NDA021506",
+   "brand": "MYCAMINE",
+   "ap": "20050316",
+   "status": "Discontinued",
+   "ingredient": "MICAFUNGIN SODIUM",
+   "matched": "micafungin"
+  },
+  {
+   "appl": "NDA212125",
+   "brand": "MICAFUNGIN",
+   "ap": "20210730",
+   "status": "Discontinued",
+   "ingredient": "MICAFUNGIN SODIUM",
+   "matched": "micafungin"
+  },
+  {
+   "appl": "NDA212156",
+   "brand": "MICAFUNGIN",
+   "ap": "20210616",
+   "status": "Discontinued",
+   "ingredient": "MICAFUNGIN SODIUM",
+   "matched": "micafungin"
+  },
+  {
+   "appl": "NDA216142",
+   "brand": "MICAFUNGIN IN SODIUM CHLORIDE 0.9%",
+   "ap": "20230929",
+   "status": "Prescription",
+   "ingredient": "MICAFUNGIN SODIUM",
+   "matched": "micafungin"
+  },
+  {
+   "appl": "ANDA216438",
+   "brand": "MICAFUNGIN SODIUM",
+   "ap": "20240529",
+   "status": "Prescription",
+   "ingredient": "MICAFUNGIN SODIUM",
+   "matched": "micafungin"
+  },
+  {
+   "appl": "ANDA220296",
+   "brand": "MICAFUNGIN SODIUM",
+   "ap": "20260317",
+   "status": "Prescription",
+   "ingredient": "MICAFUNGIN SODIUM",
+   "matched": "micafungin"
+  },
+  {
+   "appl": "ANDA213261",
+   "brand": "MICAFUNGIN SODIUM",
+   "ap": "20210709",
+   "status": "Prescription",
+   "ingredient": "MICAFUNGIN SODIUM",
+   "matched": "micafungin"
+  },
+  {
+   "appl": "ANDA219273",
+   "brand": "MICAFUNGIN SODIUM",
+   "ap": "20250403",
+   "status": "Prescription",
+   "ingredient": "MICAFUNGIN SODIUM",
+   "matched": "micafungin"
+  },
+  {
+   "appl": "ANDA208366",
+   "brand": "MICAFUNGIN SODIUM",
+   "ap": "20201105",
+   "status": "Discontinued",
+   "ingredient": "MICAFUNGIN SODIUM",
+   "matched": "micafungin"
+  },
+  {
+   "appl": "ANDA207344",
+   "brand": "MICAFUNGIN SODIUM",
+   "ap": "20190517",
+   "status": "Prescription",
+   "ingredient": "MICAFUNGIN SODIUM",
+   "matched": "micafungin"
+  },
+  {
+   "appl": "ANDA213363",
+   "brand": "MICAFUNGIN SODIUM",
+   "ap": "20210709",
+   "status": "Prescription",
+   "ingredient": "MICAFUNGIN SODIUM",
+   "matched": "micafungin"
+  },
+  {
+   "appl": "ANDA211713",
+   "brand": "MICAFUNGIN SODIUM",
+   "ap": "20210602",
+   "status": "Prescription",
+   "ingredient": "MICAFUNGIN SODIUM",
+   "matched": "micafungin"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Mycamine",
+   "no": "EMEA/H/C/000734",
+   "status": "Authorised",
+   "ec_date": "04/08/2025",
+   "ma_date": "25/04/2008",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mycamine",
+   "opinion": "",
+   "matched": "micafungin"
+  }
+ ],
+ "eu_rows": [
+  {
+   "Name": "Micafungin",
+   "EU_National": "2020",
+   "FR_year": "2020",
+   "ES_year": "2020",
+   "A57_countries": "Austria; Belgium; Bulgaria; Croatia; Cyprus; Czech Republic; Denmark; Estonia; Finland; France; Germany; Greece; Hungary; Iceland; Italy; Latvia; Liechtenstein; Lithuania; Malta; Netherlands; Norway; Poland; Portugal; Romania; Slovakia; Slovenia; Spain; Sweden; United Kingdom (Northern Ireland)"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "60754631",
+   "name": "MICAFUNGINE VIATRIS 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "24/06/2020",
+   "matched": "micafungine"
+  },
+  {
+   "cis": "61841758",
+   "name": "MICAFUNGINE STRAGEN 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "06/02/2020",
+   "matched": "micafungine"
+  },
+  {
+   "cis": "62262657",
+   "name": "MICAFUNGINE REIG JOFRE 100 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "07/07/2021",
+   "matched": "micafungine"
+  },
+  {
+   "cis": "62450342",
+   "name": "MYCAMINE 100 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Non commercialisée",
+   "date": "25/04/2008",
+   "matched": "micafungine"
+  },
+  {
+   "cis": "62470487",
+   "name": "MICAFUNGINE HIKMA 100 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "25/11/2020",
+   "matched": "micafungine"
+  },
+  {
+   "cis": "62635145",
+   "name": "MICAFUNGINE VIATRIS 100 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "24/06/2020",
+   "matched": "micafungine"
+  },
+  {
+   "cis": "63197760",
+   "name": "MYCAMINE 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Non commercialisée",
+   "date": "25/04/2008",
+   "matched": "micafungine"
+  },
+  {
+   "cis": "63461174",
+   "name": "MICAFUNGINE HIKMA 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "25/11/2020",
+   "matched": "micafungine"
+  },
+  {
+   "cis": "64022529",
+   "name": "MICAFUNGINE STRAGEN 100 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "06/02/2020",
+   "matched": "micafungine"
+  },
+  {
+   "cis": "69105377",
+   "name": "MICAFUNGINE REIG JOFRE 50 mg, poudre pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure décentralisée",
+   "comm": "Commercialisée",
+   "date": "07/07/2021",
+   "matched": "micafungine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "85333",
+   "name": "MICAFUNGINA SANDOZ 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-08-06",
+   "ema": false,
+   "comerc": true,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "85334",
+   "name": "MICAFUNGINA SANDOZ 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-08-06",
+   "ema": false,
+   "comerc": false,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "08448002",
+   "name": "MYCAMINE 100 mg POLVO PARA SOLUCION PARA PERFUSION",
+   "aut": "2008-05-26",
+   "ema": true,
+   "comerc": true,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "08448001",
+   "name": "MYCAMINE 50 mg POLVO PARA SOLUCION PARA PERFUSION",
+   "aut": "2008-05-26",
+   "ema": true,
+   "comerc": true,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "85541",
+   "name": "MICAFUNGINA ACCORD 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-10-30",
+   "ema": false,
+   "comerc": true,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "85540",
+   "name": "MICAFUNGINA ACCORD 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-10-30",
+   "ema": false,
+   "comerc": true,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "89515",
+   "name": "MICAFUNGINA ACCORDPHARMA 100 MG POLVO PARA CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN EFG",
+   "aut": "2024-07-24",
+   "ema": false,
+   "comerc": false,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "89516",
+   "name": "MICAFUNGINA ACCORDPHARMA 50 MG POLVO PARA CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN EFG",
+   "aut": "2024-07-24",
+   "ema": false,
+   "comerc": false,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "85539",
+   "name": "MICAFUNGINA DIAMED 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-10-30",
+   "ema": false,
+   "comerc": false,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "85538",
+   "name": "MICAFUNGINA DIAMED 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-10-30",
+   "ema": false,
+   "comerc": false,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "85701",
+   "name": "MICAFUNGINA HIKMA 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2021-01-15",
+   "ema": false,
+   "comerc": true,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "85702",
+   "name": "MICAFUNGINA HIKMA 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2021-01-15",
+   "ema": false,
+   "comerc": true,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "85598",
+   "name": "MICAFUNGINA LORIEN 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-12-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "85599",
+   "name": "MICAFUNGINA LORIEN 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-11-27",
+   "ema": false,
+   "comerc": false,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "90128",
+   "name": "MICAFUNGINA MACLEODS 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2025-02-05",
+   "ema": false,
+   "comerc": true,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "90127",
+   "name": "MICAFUNGINA MACLEODS 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2025-02-05",
+   "ema": false,
+   "comerc": true,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "91089",
+   "name": "MICAFUNGINA PHARMA D&S 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2026-03-19",
+   "ema": false,
+   "comerc": false,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "91106",
+   "name": "MICAFUNGINA PHARMA D&S 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2026-03-19",
+   "ema": false,
+   "comerc": false,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "86143",
+   "name": "MICAFUNGINA SALA 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2021-08-09",
+   "ema": false,
+   "comerc": true,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "86144",
+   "name": "MICAFUNGINA SALA 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2021-08-09",
+   "ema": false,
+   "comerc": true,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "84703",
+   "name": "MICAFUNGINA TEVA 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-02-18",
+   "ema": false,
+   "comerc": true,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "84702",
+   "name": "MICAFUNGINA TEVA 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-02-18",
+   "ema": false,
+   "comerc": true,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "84982",
+   "name": "MICAFUNGINA XELLIA 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-07-28",
+   "ema": false,
+   "comerc": false,
+   "matched": "micafungina"
+  },
+  {
+   "nreg": "84981",
+   "name": "MICAFUNGINA XELLIA 50 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2020-06-10",
+   "ema": false,
+   "comerc": false,
+   "matched": "micafungina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "H20160525",
+   "zh": "注射用米卡芬净钠",
+   "en": "Micafungin Sodium for Injection",
+   "brand": "Mycamine",
+   "date": "2016-09-29",
+   "maker": "Astellas Pharma Europe B.V.",
+   "country": "荷兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "micafungin"
+  },
+  {
+   "no": "H20160524",
+   "zh": "注射用米卡芬净钠",
+   "en": "Micafungin Sodium for Injection",
+   "brand": "Mycamine",
+   "date": "2016-09-29",
+   "maker": "Astellas Pharma Europe B.V.",
+   "country": "荷兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "micafungin"
+  },
+  {
+   "no": "国药准字J20170006",
+   "zh": "注射用米卡芬净钠",
+   "en": "Micafungin Sodium for Injection",
+   "brand": "米开民",
+   "date": "2017-02-20",
+   "maker": "Astellas Pharma Europe B.V.",
+   "country": "荷兰",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "micafungin"
+  },
+  {
+   "no": "国药准字H20183083",
+   "zh": "注射用米卡芬净钠",
+   "en": "Micafungin Sodium for Injection",
+   "date": "2018-04-12",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "micafungin"
+  },
+  {
+   "no": "国药准字H20183082",
+   "zh": "注射用米卡芬净钠",
+   "en": "Micafungin Sodium for Injection",
+   "date": "2018-04-12",
+   "maker": "浙江海正药业股份有限公司",
+   "type": "domestic",
+   "matched": "micafungin"
+  },
+  {
+   "no": "国药准字H20183111",
+   "zh": "注射用米卡芬净钠",
+   "en": "Micafungin Sodium for Injection",
+   "date": "2018-05-23",
+   "maker": "江苏豪森药业集团有限公司",
+   "type": "domestic",
+   "matched": "micafungin"
+  },
+  {
+   "no": "国药准字H20193323",
+   "zh": "注射用米卡芬净钠",
+   "en": "Micafungin Sodium for Injection",
+   "date": "2019-11-18",
+   "maker": "上海天伟生物制药有限公司",
+   "type": "domestic",
+   "matched": "micafungin"
+  },
+  {
+   "no": "国药准字H20203079",
+   "zh": "注射用米卡芬净钠",
+   "en": "Micafungin Sodium for Injection",
+   "date": "2020-03-03",
+   "maker": "四川制药制剂有限公司",
+   "type": "domestic",
+   "matched": "micafungin"
+  },
+  {
+   "no": "国药准字H20203155",
+   "zh": "注射用米卡芬净钠",
+   "en": "Micafungin Sodium for Injection",
+   "date": "2020-04-09",
+   "maker": "博瑞制药(苏州)有限公司",
+   "type": "domestic",
+   "matched": "micafungin"
+  }
+ ],
+ "nmpa_n": 9,
+ "nmpa_zh": [
+  "米卡芬净钠"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D02465",
+   "name": "Micafungin sodium (JAN/USAN)",
+   "matched": "micafungin"
+  },
+  {
+   "kegg": "D11010",
+   "name": "Micafungin sodium hydrate (JAN)",
+   "matched": "micafungin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "177170001",
+   "name": "MYCAMINE",
+   "date": "19/04/2010",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "07768134000104 - ASTELLAS FARMA BRASIL IMPORTAÇÃO E DISTRIBU",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "177170001",
+   "name": "MYCAMINE",
+   "date": "19/04/2010",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "07768134000104 - ASTELLAS FARMA BRASIL IMPORTAÇÃO E DISTRIBU",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "177170001",
+   "name": "MYCAMINE",
+   "date": "19/04/2010",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "07768134000104 - ASTELLAS FARMA BRASIL IMPORTAÇÃO E DISTRIBU",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "177170001",
+   "name": "MYCAMINE",
+   "date": "19/04/2010",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "07768134000104 - ASTELLAS FARMA BRASIL IMPORTAÇÃO E DISTRIBU",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "155370119",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "18/12/2023",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "155370119",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "18/12/2023",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "155370119",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "18/12/2023",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "155370119",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "18/12/2023",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "155370126",
+   "name": "MYCAFREM",
+   "date": "29/04/2024",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "155370126",
+   "name": "MYCAFREM",
+   "date": "29/04/2024",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "100470661",
+   "name": "MYCAMINE",
+   "date": "03/06/2024",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTD",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "100470661",
+   "name": "MYCAMINE",
+   "date": "03/06/2024",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTD",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "155370126",
+   "name": "MYCAFREM",
+   "date": "29/04/2024",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "155370126",
+   "name": "MYCAFREM",
+   "date": "29/04/2024",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "64171697000146 - ACCORD FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "100470661",
+   "name": "MYCAMINE",
+   "date": "03/06/2024",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTD",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "100470661",
+   "name": "MYCAMINE",
+   "date": "03/06/2024",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "61286647000116 - SANDOZ DO BRASIL INDÚSTRIA FARMACÊUTICA LTD",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "156510131",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "05/01/2026",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "05254971000181 - ZYDUS NIKKHO FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "156510131",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "05/01/2026",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "05254971000181 - ZYDUS NIKKHO FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "156510131",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "05/01/2026",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "05254971000181 - ZYDUS NIKKHO FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "156510131",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "05/01/2026",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "05254971000181 - ZYDUS NIKKHO FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "156510131",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "05/01/2026",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "05254971000181 - ZYDUS NIKKHO FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "116370235",
+   "name": "ROVENA",
+   "date": "28/09/2026",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "116370233",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "22/04/2026",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "116370235",
+   "name": "ROVENA",
+   "date": "28/09/2026",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "156510131",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "05/01/2026",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "05254971000181 - ZYDUS NIKKHO FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "156510131",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "05/01/2026",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "05254971000181 - ZYDUS NIKKHO FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "156510131",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "05/01/2026",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "05254971000181 - ZYDUS NIKKHO FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "156510131",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "05/01/2026",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "05254971000181 - ZYDUS NIKKHO FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "116370235",
+   "name": "ROVENA",
+   "date": "28/09/2026",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "116370233",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "22/04/2026",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "116370233",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "22/04/2026",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "116370233",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "22/04/2026",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "156510131",
+   "name": "MICAFUNGINA SÓDICA",
+   "date": "05/01/2026",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "05254971000181 - ZYDUS NIKKHO FARMACÊUTICA LTDA",
+   "ingredient": "micafungina sódica"
+  },
+  {
+   "reg": "116370235",
+   "name": "ROVENA",
+   "date": "28/09/2026",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "58430828000160 - BLAU FARMACÊUTICA S.A.",
+   "ingredient": "micafungina sódica"
+  }
+ ],
+ "anvisa_n": 34,
+ "trials": {
+  "terms": [
+   "Micafungin",
+   "Micafungina",
+   "Micafungine",
+   "FK463",
+   "micafungin sodium",
+   "mycamine",
+   "FK-463"
+  ],
+  "n_raw": 72,
+  "n_kept": 65,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 21,
+    "top": [
+     {
+      "nct": "NCT00839540",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-12"
+     },
+     {
+      "nct": "NCT01090141",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-11"
+     },
+     {
+      "nct": "NCT01200355",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2010-09-09"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 19,
+    "top": [
+     {
+      "nct": "NCT02651038",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2012-05"
+     },
+     {
+      "nct": "NCT02164890",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2014-06"
+     },
+     {
+      "nct": "NCT03102658",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-01"
+     },
+     {
+      "nct": "NCT02805049",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-01-28"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 6,
+    "top": [
+     {
+      "nct": "NCT01982071",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2013-09-26"
+     },
+     {
+      "nct": "NCT02646774",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2014-03-01"
+     },
+     {
+      "nct": "NCT02646800",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2014-03-21"
+     },
+     {
+      "nct": "NCT04738955",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2021-02-01"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT00666185",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2003-08"
+     },
+     {
+      "nct": "NCT00665639",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2004-06"
+     },
+     {
+      "nct": "NCT00105144",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2004-09"
+     },
+     {
+      "nct": "NCT00815516",
+      "phase": "PHASE3",
+      "status": "TERMINATED",
+      "start": "2013-02"
+     }
+    ]
+   }
+  }
+ },
+ "row": 151
+}

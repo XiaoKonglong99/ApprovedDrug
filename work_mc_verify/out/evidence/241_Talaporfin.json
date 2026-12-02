@@ -1,0 +1,141 @@
+{
+ "name": "Talaporfin",
+ "chembl": "CHEMBL2111186",
+ "dc": [
+  {
+   "id": "2555",
+   "name": "talaporfin",
+   "fda_date": "",
+   "ema_date": "",
+   "pmda_date": "2003-10-26",
+   "cfda_date": "",
+   "matched": "talaporfin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Talaporfin",
+   "table_name"
+  ],
+  [
+   "Talaporfina",
+   "chembl"
+  ],
+  [
+   "Talaporfine",
+   "chembl"
+  ],
+  [
+   "N-Aspartyl chlorin e6",
+   "drugcentral"
+  ],
+  [
+   "talaporfin sodium",
+   "drugcentral"
+  ],
+  [
+   "ME-2906",
+   "drugcentral"
+  ],
+  [
+   "laserphyrin",
+   "drugcentral"
+  ],
+  [
+   "NPe-6",
+   "drugcentral"
+  ],
+  [
+   "talaporfin tetrasodium",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 3",
+  "EU_National": "Stage 3",
+  "NMPA": "NA",
+  "PMDA": "2003",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D01985",
+   "name": "Talaporfin sodium (JAN/USAN)",
+   "matched": "talaporfin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Talaporfin",
+   "Talaporfina",
+   "Talaporfine",
+   "N-Aspartyl chlorin e6",
+   "talaporfin sodium",
+   "ME-2906",
+   "laserphyrin",
+   "NPe-6",
+   "talaporfin tetrasodium"
+  ],
+  "n_raw": 13,
+  "n_kept": 11,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 7,
+    "top": [
+     {
+      "nct": "NCT00068068",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2003-10"
+     },
+     {
+      "nct": "NCT00083785",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2004-05"
+     },
+     {
+      "nct": "NCT02326454",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2014-11"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT00355355",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2006-07"
+     },
+     {
+      "nct": "NCT00440310",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2007-02"
+     }
+    ]
+   }
+  }
+ },
+ "row": 241
+}

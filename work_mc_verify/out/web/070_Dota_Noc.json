@@ -1,0 +1,18 @@
+{
+ "row": 70,
+ "name": "Dota-Noc",
+ "cells": {
+  "EMA": {
+   "value": "Stage 4",
+   "source": "NCT01321996 68Ga-DOTA-NOC PET/CT in IPF, Phase 4, terminated, Italy (https://clinicaltrials.gov/study/NCT01321996); also NCT02621541 68Ga-DOTANOC PET, Phase 4, Finland",
+   "note": "confirmed Stage 3 -> Stage 4. The trials really use 68Ga-DOTA-NOC. They are labelled Phase 4 although DOTANOC has no EU marketing authorisation"
+  },
+  "EU_National": {
+   "value": "Stage 4",
+   "source": "NCT01321996 (Ph4, Italy); NCT02621541 (Ph4, Finland)",
+   "note": "confirmed Stage 3 -> Stage 4 (same trials)"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

@@ -1,0 +1,72 @@
+{
+ "name": "AL-78898A",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "AL-78898A",
+   "table_name"
+  ],
+  [
+   "(trp(me)4)-ac-compstatin",
+   "mc_rescue"
+  ],
+  [
+   "4(1mew)",
+   "mc_rescue"
+  ],
+  [
+   "Compstatin analog 4(1mew)",
+   "mc_rescue"
+  ],
+  [
+   "POT-4",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "AL-78898A",
+   "POT-4"
+  ],
+  "n_raw": 3,
+  "n_kept": 3,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT01157065",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2011-06"
+     }
+    ]
+   }
+  }
+ },
+ "row": 7
+}

@@ -1,0 +1,99 @@
+{
+ "name": "Bremelanotide",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "5329",
+   "name": "bremelanotide",
+   "fda_date": "2019-06-21",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "bremelanotide"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Bremelanotide",
+   "table_name"
+  ],
+  [
+   "BREMELANOTIDE ACETATE",
+   "mc_rescue"
+  ],
+  [
+   "Bremelanotida",
+   "mc_rescue"
+  ],
+  [
+   "PT 141",
+   "mc_rescue"
+  ],
+  [
+   "PT-141 FREE BASE",
+   "mc_rescue"
+  ],
+  [
+   "Vyleesi",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "2019",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA210557",
+   "brand": "VYLEESI (AUTOINJECTOR)",
+   "ap": "20190621",
+   "status": "Prescription",
+   "ingredient": "BREMELANOTIDE ACETATE",
+   "matched": "bremelanotide"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Bremelanotide",
+   "BREMELANOTIDE ACETATE",
+   "Bremelanotida",
+   "PT 141",
+   "PT-141 FREE BASE",
+   "Vyleesi"
+  ],
+  "n_raw": 10,
+  "n_kept": 10,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 8,
+    "top": [
+     {
+      "nct": "NCT06867835",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2025-07-11"
+     }
+    ]
+   }
+  }
+ },
+ "row": 31
+}

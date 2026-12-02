@@ -1,0 +1,709 @@
+{
+ "name": "Somatostatin",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Somatostatin",
+   "table_name"
+  ],
+  [
+   "SRIF-14",
+   "mc_rescue"
+  ],
+  [
+   "Somatostatin-14",
+   "mc_rescue"
+  ],
+  [
+   "Somatostatina",
+   "mc_rescue"
+  ],
+  [
+   "Somatostatine",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2/3",
+  "EMA": "Stage 3",
+  "EU_National": "1993",
+  "NMPA": "Approved",
+  "PMDA": "NA",
+  "ANVISA": "1988"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "60272948",
+   "name": "SOMATOSTATINE VIATRIS 3 mg/1 ml, poudre et solvant pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "19/05/2010",
+   "matched": "somatostatine"
+  },
+  {
+   "cis": "63548469",
+   "name": "SOMATOSTATINE VIATRIS 0,25 mg/1 ml, poudre et solvant pour solution pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "19/05/2010",
+   "matched": "somatostatine"
+  },
+  {
+   "cis": "66600871",
+   "name": "SOMATOSTATINE EUMEDICA 6 mg, poudre et solvant pour solution à diluer pour perfusion",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "22/10/1996",
+   "matched": "somatostatine"
+  },
+  {
+   "cis": "66600871",
+   "name": "SOMATOSTATINE EUMEDICA 6 mg, poudre et solvant pour solution à diluer pour perfusion",
+   "status": "Autorisation abrogée",
+   "proc": "Procédure nationale",
+   "comm": "Non commercialisée",
+   "date": "22/10/1996",
+   "matched": "somatostatine"
+  },
+  {
+   "cis": "67953372",
+   "name": "SOMATOSTATINE VIATRIS 6 mg/1 ml, poudre et solvant pour solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "19/05/2010",
+   "matched": "somatostatine"
+  },
+  {
+   "cis": "69472124",
+   "name": "SOMATOSTATINE EUMEDICA 3 mg, poudre pour solution pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "09/02/1993",
+   "matched": "somatostatine"
+  },
+  {
+   "cis": "69472124",
+   "name": "SOMATOSTATINE EUMEDICA 3 mg, poudre pour solution pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure nationale",
+   "comm": "Commercialisée",
+   "date": "09/02/1993",
+   "matched": "somatostatine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "63672",
+   "name": "SOMATOSTATINA GP PHARM 3 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2001-02-14",
+   "ema": false,
+   "comerc": true,
+   "matched": "somatostatina"
+  },
+  {
+   "nreg": "69159",
+   "name": "SOMATOSTATINA NORMON 3 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2007-07-25",
+   "ema": false,
+   "comerc": true,
+   "matched": "somatostatina"
+  },
+  {
+   "nreg": "69157",
+   "name": "SOMATOSTATINA NORMON 6 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2007-05-25",
+   "ema": false,
+   "comerc": true,
+   "matched": "somatostatina"
+  },
+  {
+   "nreg": "63321",
+   "name": "SOMATOSTATINA ACCORD 0.25 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2000-08-28",
+   "ema": false,
+   "comerc": false,
+   "matched": "somatostatina"
+  },
+  {
+   "nreg": "69158",
+   "name": "SOMATOSTATINA NORMON 0,25 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2007-07-25",
+   "ema": false,
+   "comerc": false,
+   "matched": "somatostatina"
+  },
+  {
+   "nreg": "63320",
+   "name": "SOMATOSTATINA ACCORD 3 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG",
+   "aut": "2000-08-28",
+   "ema": false,
+   "comerc": false,
+   "matched": "somatostatina"
+  },
+  {
+   "nreg": "60163",
+   "name": "SOMATOSTATINA EUMEDICA 250 mcg 1 VIAL POLVO LIOFILIZADO + 1 AMPOLLA DE DISOLVENTE DE 1 ml",
+   "aut": "1993-12-01",
+   "ema": false,
+   "comerc": false,
+   "matched": "somatostatina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H20034151",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2015-08-16",
+   "maker": "海南中和药业股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20043481",
+   "zh": "生长抑素",
+   "en": "Somatostatin",
+   "date": "2015-08-29",
+   "maker": "常州四药制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20059188",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2015-09-11",
+   "maker": "武汉华龙生物制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20059187",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2015-09-11",
+   "maker": "武汉华龙生物制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20034150",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2015-09-15",
+   "maker": "海南中和药业股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20053009",
+   "zh": "生长抑素",
+   "en": "Somatostatin",
+   "date": "2015-10-10",
+   "maker": "成都天台山制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20066707",
+   "zh": "生长抑素",
+   "en": "Somatostatin",
+   "date": "2015-11-03",
+   "maker": "扬子江药业集团江苏海慈生物药业有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20054015",
+   "zh": "生长抑素",
+   "en": "Somatostatin",
+   "date": "2015-12-22",
+   "maker": "北京双鹭药业股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20066454",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2016-01-05",
+   "maker": "康哲(湖南)制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20067476",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2016-03-16",
+   "maker": "海南双成药业股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20043584",
+   "zh": "生长抑素",
+   "en": "Somatostatin",
+   "date": "2016-03-29",
+   "maker": "南京长澳制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20066787",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2016-05-11",
+   "maker": "昆明龙津药业股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20066874",
+   "zh": "生长抑素",
+   "en": "Somatostatin",
+   "date": "2016-07-11",
+   "maker": "海南双成药业股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20083177",
+   "zh": "生长抑素",
+   "en": "Somatostatin",
+   "date": "2017-08-24",
+   "maker": "海南卓泰制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20183249",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2018-07-12",
+   "maker": "成都圣诺生物制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20183248",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2018-07-12",
+   "maker": "成都圣诺生物制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20183247",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2018-07-12",
+   "maker": "成都圣诺生物制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20093270",
+   "zh": "生长抑素",
+   "en": "Somatostatin",
+   "date": "2018-12-11",
+   "maker": "成都圣诺生物制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "H20140873",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "brand": "Stilamin",
+   "date": "2019-09-10",
+   "maker": "Merck (Schweiz) AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20045997",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin For Injection",
+   "date": "2019-11-14",
+   "maker": "上海华源药业(宁夏)沙赛制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20045996",
+   "zh": "生长抑素",
+   "en": "Somatostatin",
+   "date": "2019-11-14",
+   "maker": "上海华源药业(宁夏)沙赛制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20045998",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin For Injection",
+   "date": "2019-11-14",
+   "maker": "上海华源药业(宁夏)沙赛制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20194031",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin For Injection",
+   "date": "2019-11-14",
+   "maker": "上海华源药业(宁夏)沙赛制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20194032",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin For Injection",
+   "date": "2019-11-14",
+   "maker": "上海华源药业(宁夏)沙赛制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20043836",
+   "zh": "生长抑素",
+   "en": "Somatostatin",
+   "date": "2020-01-16",
+   "maker": "青岛国大生物制药股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20064372",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2020-03-05",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20045274",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2020-03-06",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20044100",
+   "zh": "生长抑素",
+   "en": "Somatostatin",
+   "date": "2020-03-12",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20044101",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2020-03-13",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20045465",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2020-03-17",
+   "maker": "深圳翰宇药业股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20058672",
+   "zh": "生长抑素",
+   "en": "",
+   "date": "2020-04-09",
+   "maker": "上海苏豪逸明制药有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20058249",
+   "zh": "生长抑素",
+   "en": "Somatostatin",
+   "date": "2020-05-09",
+   "maker": "山东新时代药业有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20058250",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2020-05-09",
+   "maker": "山东新时代药业有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20066708",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2020-05-19",
+   "maker": "江苏海岸药业有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20053011",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2020-06-01",
+   "maker": "成都天台山制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20053012",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2020-06-01",
+   "maker": "成都天台山制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20053010",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2020-06-01",
+   "maker": "成都天台山制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20043583",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2020-06-05",
+   "maker": "南京长澳制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20043582",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2020-06-05",
+   "maker": "南京长澳制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20083881",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2020-06-05",
+   "maker": "南京长澳制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20046107",
+   "zh": "生长抑素",
+   "en": "Somatostatin",
+   "date": "2020-06-23",
+   "maker": "昆明积大制药股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20034149",
+   "zh": "生长抑素",
+   "en": "Somatostain",
+   "date": "2020-06-24",
+   "maker": "海南中和药业股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H20043837",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2020-06-30",
+   "maker": "青岛国大生物制药股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20043838",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2020-06-30",
+   "maker": "青岛国大生物制药股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20043480",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin For Injection",
+   "date": "2020-07-22",
+   "maker": "常州四药制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20043482",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin For Injection",
+   "date": "2020-07-22",
+   "maker": "常州四药制药有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20046108",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2020-08-19",
+   "maker": "昆明积大制药股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20054017",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2020-10-22",
+   "maker": "北京双鹭药业股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  },
+  {
+   "no": "国药准字H20054016",
+   "zh": "注射用生长抑素",
+   "en": "Somatostatin for Injection",
+   "date": "2020-10-22",
+   "maker": "北京双鹭药业股份有限公司",
+   "type": "domestic",
+   "matched": "somatostatin"
+  }
+ ],
+ "nmpa_n": 49,
+ "nmpa_zh": [
+  "生长抑素"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Somatostatin",
+   "SRIF-14",
+   "Somatostatin-14",
+   "Somatostatina",
+   "Somatostatine"
+  ],
+  "n_raw": 364,
+  "n_kept": 152,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 25,
+    "top": [
+     {
+      "nct": "NCT04081701",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2019-09-04"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 38,
+    "top": [
+     {
+      "nct": "NCT00595140",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2008-01"
+     },
+     {
+      "nct": "NCT01618513",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2012-06"
+     },
+     {
+      "nct": "NCT05701241",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2023-06-28"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 7,
+    "top": [
+     {
+      "nct": "NCT01082627",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-06"
+     },
+     {
+      "nct": "NCT04358016",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2018-01-01"
+     },
+     {
+      "nct": "NCT03349424",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2018-06-22"
+     },
+     {
+      "nct": "NCT01992198",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2012-07"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 3",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT02354508",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2015-03-31"
+     }
+    ]
+   }
+  }
+ },
+ "row": 235
+}

@@ -1,0 +1,81 @@
+{
+ "name": "NXL103 component: Linopristin",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "NXL103 component: Linopristin",
+   "table_name"
+  ],
+  [
+   "Linopristin",
+   "mc_rescue"
+  ],
+  [
+   "NXL103",
+   "parent_product"
+  ],
+  [
+   "NXL103",
+   "parent_product"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "NXL103 component: Linopristin",
+   "Linopristin",
+   "NXL103"
+  ],
+  "n_raw": 2,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT00949130",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2009-11"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT00653172",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2007-10"
+     }
+    ]
+   }
+  }
+ },
+ "row": 170
+}

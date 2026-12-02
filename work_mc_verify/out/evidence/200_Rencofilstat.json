@@ -1,0 +1,99 @@
+{
+ "name": "Rencofilstat",
+ "chembl": "CHEMBL4297487",
+ "dc": [],
+ "preferred": "RENCOFILSTAT",
+ "aliases": [
+  [
+   "Rencofilstat",
+   "table_name"
+  ],
+  [
+   "CRV-431",
+   "chembl"
+  ],
+  [
+   "CRV431",
+   "chembl"
+  ],
+  [
+   "Cpi-431",
+   "chembl"
+  ],
+  [
+   "Cpi-431-32",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Rencofilstat",
+   "CRV-431",
+   "CRV431",
+   "Cpi-431",
+   "Cpi-431-32"
+  ],
+  "n_raw": 5,
+  "n_kept": 5,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT04480710",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2020-06-23"
+     },
+     {
+      "nct": "NCT05461105",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2022-03-15"
+     },
+     {
+      "nct": "NCT05402371",
+      "phase": "PHASE2",
+      "status": "UNKNOWN",
+      "start": "2022-10-15"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT05402371",
+      "phase": "PHASE2",
+      "status": "UNKNOWN",
+      "start": "2022-10-15"
+     }
+    ]
+   }
+  }
+ },
+ "row": 200
+}

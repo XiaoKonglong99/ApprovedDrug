@@ -1,0 +1,233 @@
+{
+ "name": "Lutetium (177Lu) oxodotreotide",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "5275",
+   "name": "lutetium (177Lu) oxodotreotide",
+   "fda_date": "2018-01-26",
+   "ema_date": "2017-09-26",
+   "pmda_date": "2021-06-23",
+   "cfda_date": "",
+   "matched": "lutetium oxodotreotide"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Lutetium (177Lu) oxodotreotide",
+   "table_name"
+  ],
+  [
+   "(177)lu-dotatate",
+   "mc_rescue"
+  ],
+  [
+   "177Lu-DOTATATE",
+   "mc_rescue"
+  ],
+  [
+   "177lu-dota-tyr3-octreotate",
+   "mc_rescue"
+  ],
+  [
+   "Dota-octreotate lutetium lu-177",
+   "mc_rescue"
+  ],
+  [
+   "Dotatate lutenium lu-177",
+   "mc_rescue"
+  ],
+  [
+   "Dotatate lutetium lu-177",
+   "mc_rescue"
+  ],
+  [
+   "LUTETIUM OXODOTREOTIDE LU-177",
+   "mc_rescue"
+  ],
+  [
+   "Lutathera",
+   "mc_rescue"
+  ],
+  [
+   "Lutecio (177lu) oxodotreotida",
+   "mc_rescue"
+  ],
+  [
+   "Lutecium (177lu) oxodotreotide",
+   "mc_rescue"
+  ],
+  [
+   "Lutetium (177lu) dotatate",
+   "mc_rescue"
+  ],
+  [
+   "Lutetium Lu 177 dotatate",
+   "mc_rescue"
+  ],
+  [
+   "Lutetium dotatate lu-177",
+   "mc_rescue"
+  ],
+  [
+   "Oxodotreotide lutetium lu-177",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "2018",
+  "EMA": "2017",
+  "EU_National": "Approved",
+  "NMPA": "Stage 3",
+  "PMDA": "2021",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "ANDA217060",
+   "brand": "BRAVNETSA",
+   "ap": "20260921",
+   "status": "Prescription",
+   "ingredient": "LUTETIUM LU-177 DOTATATE",
+   "matched": "lutetium lu 177 dotatate"
+  },
+  {
+   "appl": "NDA208700",
+   "brand": "LUTATHERA",
+   "ap": "20180126",
+   "status": "Prescription",
+   "ingredient": "LUTETIUM LU-177 DOTATATE",
+   "matched": "lutetium lu 177 dotatate"
+  },
+  {
+   "appl": "NDA218525",
+   "brand": "BEXLUTRY",
+   "ap": "20260914",
+   "status": "Prescription",
+   "ingredient": "LUTETIUM LU-177 DOTATATE",
+   "matched": "lutetium lu 177 dotatate"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Lutathera",
+   "no": "EMEA/H/C/004123",
+   "status": "Authorised",
+   "ec_date": "13/08/2026",
+   "ma_date": "26/09/2017",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lutathera",
+   "opinion": "",
+   "matched": "lutetium oxodotreotide"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "60823764",
+   "name": "LUTATHERA 370 MBq/ml, solution pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "26/09/2017",
+   "matched": "lutecium oxodotreotide"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "1171226001",
+   "name": "LUTATHERA 370 MBQ/ML SOLUCION PARA PERFUSION",
+   "aut": "2017-11-14",
+   "ema": true,
+   "comerc": true,
+   "matched": "lutecio oxodotreotida"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D11033",
+   "name": "Lutetium (177Lu) oxodotreotide (INN)",
+   "matched": "lutetium oxodotreotide"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "177Lu-DOTATATE",
+   "177lu-dota-tyr3-octreotate",
+   "Dota-octreotate lutetium lu-177",
+   "Dotatate lutenium lu-177",
+   "Dotatate lutetium lu-177",
+   "LUTETIUM OXODOTREOTIDE LU-177",
+   "Lutathera",
+   "Lutetium Lu 177 dotatate",
+   "Lutetium dotatate lu-177",
+   "Oxodotreotide lutetium lu-177"
+  ],
+  "n_raw": 102,
+  "n_kept": 76,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 31,
+    "top": [
+     {
+      "nct": "NCT06016855",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2024-05-31"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 21,
+    "top": [
+     {
+      "nct": "NCT01578239",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2012-09-06"
+     },
+     {
+      "nct": "NCT01842165",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2013-05"
+     },
+     {
+      "nct": "NCT03972488",
+      "phase": "PHASE3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": "2020-01-08"
+     },
+     {
+      "nct": "NCT06878664",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2025-06-12"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 4,
+    "top": [
+     {
+      "nct": "NCT07057622",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2023-12-12"
+     }
+    ]
+   }
+  }
+ },
+ "row": 140
+}

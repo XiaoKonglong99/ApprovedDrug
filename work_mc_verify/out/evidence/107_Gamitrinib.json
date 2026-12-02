@@ -1,0 +1,65 @@
+{
+ "name": "Gamitrinib",
+ "chembl": "CHEMBL4646511",
+ "dc": [],
+ "preferred": "GAMITRINIB",
+ "aliases": [
+  [
+   "Gamitrinib",
+   "table_name"
+  ],
+  [
+   "G-tpp",
+   "chembl"
+  ],
+  [
+   "Gamitrinib tpp",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Gamitrinib",
+   "G-tpp",
+   "Gamitrinib tpp"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04827810",
+      "phase": "PHASE1",
+      "status": "SUSPENDED",
+      "start": "2021-11-05"
+     }
+    ]
+   }
+  }
+ },
+ "row": 107
+}

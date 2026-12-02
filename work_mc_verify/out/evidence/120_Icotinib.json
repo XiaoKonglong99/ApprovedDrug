@@ -1,0 +1,122 @@
+{
+ "name": "Icotinib",
+ "chembl": "CHEMBL2087361",
+ "dc": [
+  {
+   "id": "5209",
+   "name": "icotinib",
+   "fda_date": "",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "icotinib"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Icotinib",
+   "table_name"
+  ],
+  [
+   "Bpi-2009",
+   "chembl"
+  ],
+  [
+   "icotinib hydrochloride",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "2011",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [
+  {
+   "no": "国药准字H20110060",
+   "zh": "盐酸埃克替尼",
+   "en": "Icotinib Hydrochloride",
+   "date": "2016-05-31",
+   "maker": "贝达药业股份有限公司",
+   "type": "domestic",
+   "matched": "icotinib"
+  },
+  {
+   "no": "国药准字H20110061",
+   "zh": "盐酸埃克替尼片",
+   "en": "Icotinib Hydrochloride Tablets",
+   "date": "2016-05-31",
+   "maker": "贝达药业股份有限公司",
+   "type": "domestic",
+   "matched": "icotinib"
+  }
+ ],
+ "nmpa_n": 2,
+ "nmpa_zh": [
+  "盐酸埃克替尼"
+ ],
+ "nmpa_innov": [
+  {
+   "INN": "icotinib",
+   "Chinese_name": "盐酸埃克替尼",
+   "NMPA_year": "2011",
+   "confidence": "high",
+   "source": "phirda.com/about_13704.html"
+  }
+ ],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Icotinib",
+   "Bpi-2009",
+   "icotinib hydrochloride"
+  ],
+  "n_raw": 106,
+  "n_kept": 97,
+  "regions": {
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 76,
+    "top": [
+     {
+      "nct": "NCT01465243",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-09"
+     },
+     {
+      "nct": "NCT01646450",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2012-07"
+     },
+     {
+      "nct": "NCT01665417",
+      "phase": "PHASE4",
+      "status": "UNKNOWN",
+      "start": "2012-08"
+     },
+     {
+      "nct": "NCT01720901",
+      "phase": "PHASE4",
+      "status": "SUSPENDED",
+      "start": "2013-02"
+     }
+    ]
+   }
+  }
+ },
+ "row": 120
+}

@@ -1,0 +1,18 @@
+{
+ "row": 11,
+ "name": "Amcipatricin",
+ "cells": {
+  "EMA": {
+   "value": "Stage 3",
+   "source": "NCT01125644 Ph3 (Proaparts srl), SPK-843 (= amcipatricin diascorbate, SPA-S-843) i.v. for pulmonary mycosis, site Milan, Italy, start 2010-05. https://clinicaltrials.gov/study/NCT01125644",
+   "note": "confirmed; trial behind table value found under code SPK-843"
+  },
+  "EU_National": {
+   "value": "Stage 3",
+   "source": "NCT01125644 Ph3, SPK-843 (amcipatricin diascorbate), Ospedale Maggiore di Milano, Italy. https://clinicaltrials.gov/study/NCT01125644",
+   "note": "confirmed (same trial)"
+  }
+ },
+ "note": "SPK-843 is the diascorbate salt of amcipatricin (SPA-S-752; diaspartate = SPA-S-753), a partricin A derivative (Bioseutica; PMC4928195).",
+ "checked": "2026-12-02"
+}

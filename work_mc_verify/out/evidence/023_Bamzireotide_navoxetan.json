@@ -1,0 +1,82 @@
+{
+ "name": "Bamzireotide navoxetan",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Bamzireotide navoxetan",
+   "table_name"
+  ],
+  [
+   "212Pb-VMT-alpha-NET",
+   "mc_rescue"
+  ],
+  [
+   "LEAD (212PB) BAMZIREOTIDE NAVOXETAN",
+   "mc_rescue"
+  ],
+  [
+   "Lead Pb 212 bamzireotide navoxetan",
+   "mc_rescue"
+  ],
+  [
+   "Plomb (212pb) bamzireotide navoxetan",
+   "mc_rescue"
+  ],
+  [
+   "Plomo (212pb) bamzireotida navoxetan",
+   "mc_rescue"
+  ],
+  [
+   "VMT-alpha-NET",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1/2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Bamzireotide navoxetan",
+   "212Pb-VMT-alpha-NET",
+   "Lead Pb 212 bamzireotide navoxetan",
+   "VMT-alpha-NET"
+  ],
+  "n_raw": 3,
+  "n_kept": 3,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1/2",
+    "n_trials": 3,
+    "top": [
+     {
+      "nct": "NCT06427798",
+      "phase": "PHASE1|PHASE2",
+      "status": "RECRUITING",
+      "start": "2025-02-07"
+     }
+    ]
+   }
+  }
+ },
+ "row": 23
+}

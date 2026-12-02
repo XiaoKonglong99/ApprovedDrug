@@ -1,0 +1,145 @@
+{
+ "name": "Copper dotatate Cu-64",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "5411",
+   "name": "copper dotatate Cu-64",
+   "fda_date": "2020-09-03",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "copper dotatate cu 64"
+  },
+  {
+   "id": "5156",
+   "name": "Gallium Ga 68 dotatate",
+   "fda_date": "2016-06-01",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "gallium ga 68 dotatate"
+  }
+ ],
+ "preferred": null,
+ "aliases": [
+  [
+   "Copper dotatate Cu-64",
+   "table_name"
+  ],
+  [
+   "Gallium Ga 68 dotatate",
+   "round1-3"
+  ],
+  [
+   "64cu-dotatate",
+   "mc_rescue"
+  ],
+  [
+   "COPPER OXODOTREOTIDE",
+   "mc_rescue"
+  ],
+  [
+   "COPPER OXODOTREOTIDE CU-64",
+   "mc_rescue"
+  ],
+  [
+   "Copper (64cu) dotatate",
+   "mc_rescue"
+  ],
+  [
+   "Copper 64-dota-tate",
+   "mc_rescue"
+  ],
+  [
+   "Copper Cu 64 dotatate",
+   "mc_rescue"
+  ],
+  [
+   "Detectnet",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "2016",
+  "EMA": "Stage 2",
+  "EU_National": "Approved",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA213227",
+   "brand": "DETECTNET",
+   "ap": "20200903",
+   "status": "Prescription",
+   "ingredient": "COPPER CU-64 DOTATATE",
+   "matched": "copper cu 64 dotatate"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Deqtynet",
+   "no": "EMEA/H/C/006608",
+   "status": "Refused",
+   "ec_date": "21/05/2026",
+   "ma_date": "",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/deqtynet",
+   "opinion": "Negative",
+   "matched": "copper oxodotreotide"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Copper dotatate Cu-64",
+   "Gallium Ga 68 dotatate",
+   "64cu-dotatate",
+   "COPPER OXODOTREOTIDE",
+   "COPPER OXODOTREOTIDE CU-64",
+   "Copper 64-dota-tate",
+   "Copper Cu 64 dotatate",
+   "Detectnet"
+  ],
+  "n_raw": 123,
+  "n_kept": 16,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 11,
+    "top": [
+     {
+      "nct": "NCT06016855",
+      "phase": "PHASE4",
+      "status": "RECRUITING",
+      "start": "2024-05-31"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT05709171",
+      "phase": "PHASE2",
+      "status": "UNKNOWN",
+      "start": "2023-01-17"
+     }
+    ]
+   }
+  }
+ },
+ "row": 53
+}

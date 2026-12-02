@@ -1,0 +1,169 @@
+{
+ "name": "Voxilaprevir",
+ "chembl": "CHEMBL3707372",
+ "dc": [
+  {
+   "id": "5242",
+   "name": "voxilaprevir",
+   "fda_date": "2017-07-18",
+   "ema_date": "2017-07-26",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "voxilaprevir"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Voxilaprevir",
+   "table_name"
+  ],
+  [
+   "GS-9857",
+   "chembl"
+  ],
+  [
+   "Voxilaprevir component of vosevi",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "2017",
+  "EMA": "2017",
+  "EU_National": "Approved",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "2020"
+ },
+ "fda": [
+  {
+   "appl": "NDA209195",
+   "brand": "VOSEVI",
+   "ap": "20170718",
+   "status": "Prescription",
+   "ingredient": "VOXILAPREVIR",
+   "matched": "voxilaprevir"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [
+  {
+   "Name": "Voxilaprevir",
+   "EU_National": "Approved",
+   "FR_year": "",
+   "ES_year": "",
+   "A57_countries": "Iceland; Liechtenstein; Norway"
+  }
+ ],
+ "fr": [
+  {
+   "cis": "61932485",
+   "name": "VOSEVI 400 mg/100 mg/100 mg, comprimé pelliculé",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "26/07/2017",
+   "matched": "voxilaprevir"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "1171223001",
+   "name": "VOSEVI 400 MG/100 MG/100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "aut": "2017-08-13",
+   "ema": true,
+   "comerc": true,
+   "matched": "voxilaprevir"
+  }
+ ],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "109290010",
+   "name": "VOSEVI",
+   "date": "13/04/2020",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "15670288000189 - GILEAD SCIENCES FARMACEUTICA DO BRASIL LTDA",
+   "ingredient": "voxilaprevir"
+  }
+ ],
+ "anvisa_n": 1,
+ "trials": {
+  "terms": [
+   "Voxilaprevir",
+   "GS-9857",
+   "Voxilaprevir component of vosevi"
+  ],
+  "n_raw": 34,
+  "n_kept": 29,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 16,
+    "top": [
+     {
+      "nct": "NCT02938013",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2017-01"
+     },
+     {
+      "nct": "NCT03619837",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2018-07-15"
+     },
+     {
+      "nct": "NCT03823911",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2018-11-18"
+     },
+     {
+      "nct": "NCT05717400",
+      "phase": "PHASE4",
+      "status": "TERMINATED",
+      "start": "2023-03-17"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 8,
+    "top": [
+     {
+      "nct": "NCT02607735",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2015-11-11"
+     },
+     {
+      "nct": "NCT02607800",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2015-11-16"
+     },
+     {
+      "nct": "NCT02639338",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2015-12-23"
+     },
+     {
+      "nct": "NCT02639247",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2015-12-23"
+     }
+    ]
+   }
+  }
+ },
+ "row": 273
+}

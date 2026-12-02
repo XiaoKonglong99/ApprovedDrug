@@ -1,0 +1,28 @@
+{
+ "row": 98,
+ "name": "Flotufolastat",
+ "cells": {
+  "FDA": {
+   "value": "2023",
+   "source": "Drugs@FDA NDA216023 POSLUMA (flotufolastat F 18), Blue Earth Diagnostics, approved 2023-05-25; label: each mL contains up to 20 mcg flotufolastat gallium (non-radioactive carrier). https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=907ac4a4-a088-4826-ab50-cfc31985c9d4",
+   "note": "confirmed via the F-18 product (component/carrier convention); see molecule note."
+  },
+  "EMA": {
+   "value": "Stage 3",
+   "source": "SPOTLIGHT NCT04186845 (18F-rhPSMA-7.3, Phase 3, completed; sites US, Netherlands, Finland); LIGHTHOUSE NCT04186819 (Phase 3; Germany, Netherlands, Finland). No EPAR.",
+   "note": "NA -> Stage 3: Phase 3 trials of the flotufolastat F 18 product with EU sites."
+  },
+  "EU_National": {
+   "value": "Stage 3",
+   "source": "NCT04186845 / NCT04186819 (Phase 3, EU sites in NL, FI, DE). https://clinicaltrials.gov/study/NCT04186819",
+   "note": "NA -> Stage 3: same trials as EMA; no national authorisation found."
+  },
+  "NMPA": {
+   "value": "Stage 3",
+   "source": "NCT07115277 Sinotau 'single-arm, multicenter, Phase III' trial of Flotufolastat F-18 Injection in BCR prostate cancer, completed, China (CT.gov phase field 'NA'). Also NCT07149831 Ph1. https://clinicaltrials.gov/study/NCT07115277",
+   "note": "Stage 1 -> Stage 3 (not in to_check, found wrong): Chinese Phase III completed."
+  }
+ },
+ "note": "Identity: this row is non-radioactive flotufolastat (19F ligand, PubChem CID 149063248, C63H99FN12O25Si). It is never given alone; it is the carrier/precursor form present in POSLUMA (label: up to 20 mcg flotufolastat gallium per mL alongside the 18F species). Decision: keep the F-18 product's approvals/trials on this row (as for mixture components) and mirror row 99, or drop the row as a duplicate of 'Flotufolastat F 18' if the table prefers one row per product.",
+ "checked": "2026-12-02"
+}

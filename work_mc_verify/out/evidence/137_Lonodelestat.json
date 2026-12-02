@@ -1,0 +1,65 @@
+{
+ "name": "Lonodelestat",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Lonodelestat",
+   "table_name"
+  ],
+  [
+   "POL 6014",
+   "mc_rescue"
+  ],
+  [
+   "POL6014",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "NA",
+  "EMA": "Stage 1/2",
+  "EU_National": "Stage 1/2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Lonodelestat",
+   "POL 6014",
+   "POL6014"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "EMA": {
+    "stage": "Stage 1/2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT03748199",
+      "phase": "PHASE1|PHASE2",
+      "status": "COMPLETED",
+      "start": "2018-11-08"
+     }
+    ]
+   }
+  }
+ },
+ "row": 137
+}

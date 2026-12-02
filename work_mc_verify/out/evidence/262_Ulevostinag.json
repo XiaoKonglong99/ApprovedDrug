@@ -1,0 +1,79 @@
+{
+ "name": "Ulevostinag",
+ "chembl": "CHEMBL5095200",
+ "dc": [],
+ "preferred": "ULEVOSTINAG",
+ "aliases": [
+  [
+   "Ulevostinag",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "Stage 2"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Ulevostinag"
+  ],
+  "n_raw": 2,
+  "n_kept": 2,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT04220866",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2020-03-04"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT04220866",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2020-03-04"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04220866",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2020-03-04"
+     }
+    ]
+   }
+  }
+ },
+ "row": 262
+}

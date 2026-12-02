@@ -1,0 +1,18 @@
+{
+ "row": 106,
+ "name": "Gadoteridol",
+ "checked": "2026-12-02",
+ "cells": {
+  "EU_National": {
+   "value": "1993",
+   "source": "HPRA Ireland PA0788/001/004 ProHance 279.3 mg/ml (Bracco), first authorised 1993-02-23 https://www.hpra.ie/find-a-medicine/for-human-use/authorised-medicines/details/21438 ; also ANSM CIS 69155907 (AMM 1994-12-15), AEMPS nº 60377 (1998)",
+   "note": "Stage 4 -> 1993: national authorisations exist (earliest found Ireland 1993; earlier dates in IT/DE possible but not found)"
+  },
+  "PMDA": {
+   "value": "Approved",
+   "source": "PMDA: プロハンス静注 (gadoteridol, Bracco/Eisai), current 承認 2009-02-26 (re-approval), 販売開始 1994-07-01; KEGG D01137. https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/7290407A1",
+   "note": "Stage 3 -> Approved: marketed in Japan since July 1994; original approval date not documented"
+  }
+ },
+ "note": ""
+}

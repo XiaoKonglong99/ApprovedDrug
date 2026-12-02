@@ -1,0 +1,124 @@
+{
+ "name": "Tubocurarine",
+ "chembl": "CHEMBL339427",
+ "dc": [
+  {
+   "id": "2781",
+   "name": "tubocurarine",
+   "fda_date": "1945-02-20",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "tubocurarine"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Tubocurarine",
+   "table_name"
+  ],
+  [
+   "D-tubocurarine",
+   "chembl"
+  ],
+  [
+   "Tubocurarine cation",
+   "chembl"
+  ],
+  [
+   "Tubocurarine ion",
+   "chembl"
+  ],
+  [
+   "tubocurarine hydrochloride",
+   "drugcentral"
+  ],
+  [
+   "tubocurarine chloride",
+   "drugcentral"
+  ],
+  [
+   "(+)-Tubocurarine dichloride",
+   "drugcentral"
+  ],
+  [
+   "dextrotubocurarine chloride",
+   "drugcentral"
+  ],
+  [
+   "tubocurarine HCl",
+   "drugcentral"
+  ]
+ ],
+ "current": {
+  "FDA": "1945",
+  "EMA": "Stage 4",
+  "EU_National": "Stage 4",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "ANDA089442",
+   "brand": "TUBOCURARINE CHLORIDE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "TUBOCURARINE CHLORIDE",
+   "matched": "tubocurarine"
+  },
+  {
+   "appl": "NDA005657",
+   "brand": "TUBOCURARINE CHLORIDE",
+   "ap": "19450220",
+   "status": "Discontinued",
+   "ingredient": "TUBOCURARINE CHLORIDE",
+   "matched": "tubocurarine"
+  },
+  {
+   "appl": "NDA006325",
+   "brand": "TUBOCURARINE CHLORIDE",
+   "ap": "19471128",
+   "status": "Discontinued",
+   "ingredient": "TUBOCURARINE CHLORIDE",
+   "matched": "tubocurarine"
+  },
+  {
+   "appl": "NDA006095",
+   "brand": "TUBOCURARINE CHLORIDE",
+   "ap": "19470130",
+   "status": "Discontinued",
+   "ingredient": "TUBOCURARINE CHLORIDE",
+   "matched": "tubocurarine"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Tubocurarine",
+   "D-tubocurarine",
+   "Tubocurarine cation",
+   "Tubocurarine ion",
+   "tubocurarine hydrochloride",
+   "tubocurarine chloride",
+   "dextrotubocurarine chloride",
+   "tubocurarine HCl"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 258
+}

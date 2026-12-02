@@ -1,0 +1,13 @@
+{
+ "row": 18,
+ "name": "Azd-5991",
+ "cells": {
+  "FDA": {
+   "value": "Stage 1",
+   "source": "NCT03218683 Ph1 (AstraZeneca, US, terminated); NCT03013998 Beat AML umbrella (registry Ph2/Ph3, US) where AZD5991 sub-study BAML-16-001-S18 is an open-label Phase 1b (closed). https://clinicaltrials.gov/study/NCT03218683",
+   "note": "changed Stage 3 -> Stage 1: no Ph3 of AZD5991 exists; the only higher label is the Beat AML umbrella (Ph2/Ph3), whose AZD5991 arm is Ph1b. If umbrella registry phase is used, value would be Stage 2/3, not Stage 3."
+  }
+ },
+ "note": "AZD5991 (Mcl-1 inhibitor) development discontinued by AstraZeneca; no trials outside the US found.",
+ "checked": "2026-12-02"
+}

@@ -1,0 +1,13 @@
+{
+ "row": 227,
+ "name": "Scy 635",
+ "cells": {
+  "FDA": {
+   "value": "Stage 2",
+   "source": "NCT01265511 (SCY-635 + Pegasys + Copegus in hepatitis C, Phase 2, completed; US and Puerto Rico sites). https://clinicaltrials.gov/study/NCT01265511",
+   "note": "confirmed: Phase 2 trial behind the table value found (local search only had Ph1 NCT01290965)."
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

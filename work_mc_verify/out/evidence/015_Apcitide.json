@@ -1,0 +1,78 @@
+{
+ "name": "Apcitide",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Apcitide",
+   "table_name"
+  ],
+  [
+   "(99MTC)-P246",
+   "mc_rescue"
+  ],
+  [
+   "99MTC-P246",
+   "mc_rescue"
+  ],
+  [
+   "AcuTect",
+   "mc_rescue"
+  ],
+  [
+   "TECHNETIUM (99MTC) APCITIDE",
+   "mc_rescue"
+  ],
+  [
+   "Technetium Tc 99m apcitide",
+   "mc_rescue"
+  ],
+  [
+   "Tecnecio (99mtc) apcitida",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "1998",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [
+  {
+   "appl": "NDA020887",
+   "brand": "ACUTECT",
+   "ap": "19980914",
+   "status": "Discontinued",
+   "ingredient": "TECHNETIUM TC-99M APCITIDE",
+   "matched": "technetium tc 99m apcitide"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Apcitide",
+   "99MTC-P246",
+   "AcuTect",
+   "Technetium Tc 99m apcitide"
+  ],
+  "n_raw": 0,
+  "n_kept": 0,
+  "regions": {}
+ },
+ "row": 15
+}

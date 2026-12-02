@@ -1,0 +1,33 @@
+{
+ "row": 64,
+ "name": "Dazostinag",
+ "cells": {
+  "FDA": {
+   "value": "Stage 1/2",
+   "source": "NCT04420884 (TAK-676/dazostinag ± pembrolizumab, Phase 1/2, completed; 26 US sites). No separate Phase 2 found on CT.gov, EU CTR or CTIS. https://clinicaltrials.gov/study/NCT04420884",
+   "note": "Stage 2 -> Stage 1/2: only trial with a phase-2 part is the integrated Phase 1/2 study."
+  },
+  "EMA": {
+   "value": "Stage 1/2",
+   "source": "NCT04420884 = EudraCT 2022-000528-39 = CTIS 2023-505627-30-00 (Phase 1/2 integrated; AT, BE, FR, PL)",
+   "note": "Stage 2 -> Stage 1/2: no standalone Phase 2 in EU registers."
+  },
+  "EU_National": {
+   "value": "Stage 1/2",
+   "source": "NCT04420884 = EudraCT 2022-000528-39 = CTIS 2023-505627-30-00 (Phase 1/2 integrated; AT, BE, FR, PL)",
+   "note": "Stage 2 -> Stage 1/2: no standalone Phase 2 in EU registers."
+  },
+  "NMPA": {
+   "value": "Stage 1/2",
+   "source": "NCT04420884 Phase 1/2, 7 sites in mainland China. https://clinicaltrials.gov/study/NCT04420884",
+   "note": "Stage 2 -> Stage 1/2: no other China trial found."
+  },
+  "PMDA": {
+   "value": "Stage 1/2",
+   "source": "NCT04420884 Phase 1/2, 1 site in Japan. https://clinicaltrials.gov/study/NCT04420884",
+   "note": "Stage 2 -> Stage 1/2: no other Japan trial found."
+  }
+ },
+ "note": "Dazostinag = TAK-676 (Takeda STING agonist); other TAK-676 trials (NCT04879849 Ph1, NCT06062602 early Ph1) are US only and lower phase.",
+ "checked": "2026-12-02"
+}

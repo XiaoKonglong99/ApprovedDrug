@@ -1,0 +1,142 @@
+{
+ "name": "Utidelone",
+ "chembl": "CHEMBL96172",
+ "dc": [],
+ "preferred": "EPOTHILONE D",
+ "aliases": [
+  [
+   "Utidelone",
+   "table_name"
+  ],
+  [
+   "Epothilone D",
+   "round1-3"
+  ],
+  [
+   "(-)-desoxyepothilone b",
+   "chembl"
+  ],
+  [
+   "12,13-desoxyepothilone b",
+   "chembl"
+  ],
+  [
+   "12,13-desoxyepothilone b, cis",
+   "chembl"
+  ],
+  [
+   "KOS-862",
+   "chembl"
+  ],
+  [
+   "NSC-703147",
+   "chembl"
+  ],
+  [
+   "R-1492",
+   "chembl"
+  ],
+  [
+   "R1492",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "Stage 2",
+  "EU_National": "Stage 2",
+  "NMPA": "2021",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [
+  {
+   "INN": "utidelone",
+   "Chinese_name": "优替德隆",
+   "NMPA_year": "2021",
+   "confidence": "high",
+   "source": "NMPA 创新药品名录"
+  }
+ ],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Utidelone",
+   "Epothilone D",
+   "KOS-862",
+   "NSC-703147",
+   "R-1492",
+   "R1492"
+  ],
+  "n_raw": 47,
+  "n_kept": 42,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2/3",
+    "n_trials": 7,
+    "top": [
+     {
+      "nct": "NCT06841679",
+      "phase": "PHASE2|PHASE3",
+      "status": "RECRUITING",
+      "start": "2025-08-28"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 1/2",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT00337649",
+      "phase": "PHASE1|PHASE2",
+      "status": "COMPLETED",
+      "start": "2004-05"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 3",
+    "n_trials": 28,
+    "top": [
+     {
+      "nct": "NCT05430399",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2022-06-21"
+     },
+     {
+      "nct": "NCT07088263",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "start": "2025-09-15"
+     },
+     {
+      "nct": "NCT05172518",
+      "phase": "PHASE3",
+      "status": "NOT_YET_RECRUITING",
+      "start": "2022-03-01"
+     },
+     {
+      "nct": "NCT05673590",
+      "phase": "PHASE3",
+      "status": "UNKNOWN",
+      "start": "2023-05-12"
+     }
+    ]
+   }
+  }
+ },
+ "row": 264
+}

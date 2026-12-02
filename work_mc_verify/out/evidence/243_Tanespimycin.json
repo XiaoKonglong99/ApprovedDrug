@@ -1,0 +1,100 @@
+{
+ "name": "Tanespimycin",
+ "chembl": "CHEMBL109480",
+ "dc": [],
+ "preferred": "TANESPIMYCIN",
+ "aliases": [
+  [
+   "Tanespimycin",
+   "table_name"
+  ],
+  [
+   "17-AAG",
+   "chembl"
+  ],
+  [
+   "17aag",
+   "chembl"
+  ],
+  [
+   "BMS-722782",
+   "chembl"
+  ],
+  [
+   "CNF-1010",
+   "chembl"
+  ],
+  [
+   "CNF1010",
+   "chembl"
+  ],
+  [
+   "KOS-953",
+   "chembl"
+  ],
+  [
+   "NSC-330507",
+   "chembl"
+  ],
+  [
+   "Tanespimicina",
+   "chembl"
+  ],
+  [
+   "Tanespimycine",
+   "chembl"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 3",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Tanespimycin",
+   "17-AAG",
+   "17aag",
+   "BMS-722782",
+   "CNF-1010",
+   "CNF1010",
+   "KOS-953",
+   "NSC-330507",
+   "Tanespimicina",
+   "Tanespimycine"
+  ],
+  "n_raw": 53,
+  "n_kept": 37,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 3",
+    "n_trials": 34,
+    "top": [
+     {
+      "nct": "NCT00546780",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2008-02"
+     }
+    ]
+   }
+  }
+ },
+ "row": 243
+}

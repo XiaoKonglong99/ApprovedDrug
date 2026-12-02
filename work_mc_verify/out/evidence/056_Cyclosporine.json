@@ -1,0 +1,2002 @@
+{
+ "name": "Cyclosporine",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "760",
+   "name": "ciclosporin",
+   "fda_date": "1983-11-14",
+   "ema_date": "2015-05-19",
+   "pmda_date": "2020-02-21",
+   "cfda_date": "",
+   "matched": "ciclosporin"
+  }
+ ],
+ "preferred": "1",
+ "aliases": [
+  [
+   "Cyclosporine",
+   "table_name"
+  ],
+  [
+   "Ciclosporin",
+   "round1-3"
+  ],
+  [
+   "27-400",
+   "mc_rescue"
+  ],
+  [
+   "ANTIBIOTIC S-7481F1",
+   "mc_rescue"
+  ],
+  [
+   "Atopica",
+   "mc_rescue"
+  ],
+  [
+   "Capimune",
+   "mc_rescue"
+  ],
+  [
+   "Capsorin",
+   "mc_rescue"
+  ],
+  [
+   "Cequa",
+   "mc_rescue"
+  ],
+  [
+   "Ciclosporin a",
+   "mc_rescue"
+  ],
+  [
+   "Ciclosporina",
+   "mc_rescue"
+  ],
+  [
+   "Ciclosporine",
+   "mc_rescue"
+  ],
+  [
+   "Ciclosporinum",
+   "mc_rescue"
+  ],
+  [
+   "Cyclosporin",
+   "mc_rescue"
+  ],
+  [
+   "Cyclosporin a",
+   "mc_rescue"
+  ],
+  [
+   "Cyclosporine a",
+   "mc_rescue"
+  ],
+  [
+   "Cyclosporine microemulsion",
+   "mc_rescue"
+  ],
+  [
+   "Cyclosporine, modified",
+   "mc_rescue"
+  ],
+  [
+   "Deximune",
+   "mc_rescue"
+  ],
+  [
+   "Equoral",
+   "mc_rescue"
+  ],
+  [
+   "Gengraf",
+   "mc_rescue"
+  ],
+  [
+   "Ikervis",
+   "mc_rescue"
+  ],
+  [
+   "Mitogard",
+   "mc_rescue"
+  ],
+  [
+   "NSC-290193",
+   "mc_rescue"
+  ],
+  [
+   "Neoplanta",
+   "mc_rescue"
+  ],
+  [
+   "Neoral",
+   "mc_rescue"
+  ],
+  [
+   "Neurostat",
+   "mc_rescue"
+  ],
+  [
+   "OL-27-400",
+   "mc_rescue"
+  ],
+  [
+   "Optimmune",
+   "mc_rescue"
+  ],
+  [
+   "Ramihyphin a",
+   "mc_rescue"
+  ],
+  [
+   "Restasis",
+   "mc_rescue"
+  ],
+  [
+   "Restasis multidose",
+   "mc_rescue"
+  ],
+  [
+   "SANG-35",
+   "mc_rescue"
+  ],
+  [
+   "SDZ-OXL-400",
+   "mc_rescue"
+  ],
+  [
+   "Sandimmun",
+   "mc_rescue"
+  ],
+  [
+   "Sandimmune",
+   "mc_rescue"
+  ],
+  [
+   "Sangcya",
+   "mc_rescue"
+  ],
+  [
+   "Vanquoral",
+   "mc_rescue"
+  ],
+  [
+   "Verkazia",
+   "mc_rescue"
+  ],
+  [
+   "Vevye",
+   "mc_rescue"
+  ],
+  [
+   "Zinograf me",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "1983",
+  "EMA": "2015",
+  "EU_National": "1983",
+  "NMPA": "2005",
+  "PMDA": "Approved",
+  "ANVISA": "1984"
+ },
+ "fda": [
+  {
+   "appl": "ANDA203880",
+   "brand": "CYCLOSPORINE",
+   "ap": "20231214",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA065054",
+   "brand": "CYCLOSPORINE",
+   "ap": "20011218",
+   "status": "Discontinued",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA065167",
+   "brand": "CYCLOSPORINE",
+   "ap": "20050105",
+   "status": "Discontinued",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA205894",
+   "brand": "CYCLOSPORINE",
+   "ap": "20220202",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA219049",
+   "brand": "CYCLOSPORINE",
+   "ap": "20250915",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "NDA050716",
+   "brand": "NEORAL",
+   "ap": "19950714",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA209811",
+   "brand": "CYCLOSPORINE",
+   "ap": "20240521",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "NDA214965",
+   "brand": "VERKAZIA",
+   "ap": "20210623",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "NDA021023",
+   "brand": "RESTASIS",
+   "ap": "20031010",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "NDA050573",
+   "brand": "SANDIMMUNE",
+   "ap": "19831114",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA065078",
+   "brand": "CYCLOSPORINE",
+   "ap": "20050325",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "NDA210913",
+   "brand": "CEQUA",
+   "ap": "20180814",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "NDA050574",
+   "brand": "SANDIMMUNE",
+   "ap": "19831114",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA065133",
+   "brand": "CYCLOSPORINE",
+   "ap": "20040917",
+   "status": "Discontinued",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA065151",
+   "brand": "CYCLOSPORINE",
+   "ap": "20031007",
+   "status": "Discontinued",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA209064",
+   "brand": "CYCLOSPORINE",
+   "ap": "20260121",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA211943",
+   "brand": "CYCLOSPORINE",
+   "ap": "20240705",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "NDA050790",
+   "brand": "RESTASIS MULTIDOSE",
+   "ap": "20021223",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "NDA050790",
+   "brand": "RESTASIS",
+   "ap": "20021223",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA210721",
+   "brand": "CYCLOSPORINE",
+   "ap": "20190710",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA211909",
+   "brand": "CYCLOSPORINE",
+   "ap": "20251128",
+   "status": "Discontinued",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA219652",
+   "brand": "CYCLOSPORINE",
+   "ap": "20260917",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "NDA050715",
+   "brand": "NEORAL",
+   "ap": "19950714",
+   "status": "Discontinued",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "NDA050715",
+   "brand": "NEORAL",
+   "ap": "19950714",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "NDA050735",
+   "brand": "NEORAL",
+   "ap": "19970522",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA065040",
+   "brand": "CYCLOSPORINE",
+   "ap": "20020509",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA065044",
+   "brand": "CYCLOSPORINE",
+   "ap": "20001220",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA065110",
+   "brand": "CYCLOSPORINE",
+   "ap": "20050329",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA216046",
+   "brand": "CYCLOSPORINE",
+   "ap": "20220802",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA219288",
+   "brand": "CYCLOSPORINE",
+   "ap": "20260601",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA065025",
+   "brand": "CYCLOSPORINE",
+   "ap": "20000303",
+   "status": "Discontinued",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "NDA217469",
+   "brand": "VEVYE",
+   "ap": "20230530",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "NDA050736",
+   "brand": "NEORAL",
+   "ap": "19970522",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA065003",
+   "brand": "GENGRAF",
+   "ap": "20000512",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA065003",
+   "brand": "GENGRAF",
+   "ap": "20000512",
+   "status": "Discontinued",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA207606",
+   "brand": "CYCLOSPORINE",
+   "ap": "20230112",
+   "status": "Discontinued",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "NDA050625",
+   "brand": "SANDIMMUNE",
+   "ap": "19900302",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "NDA050737",
+   "brand": "NEORAL",
+   "ap": "19970619",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "NDA050738",
+   "brand": "NEORAL",
+   "ap": "19970619",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA065004",
+   "brand": "CYCLOSPORINE",
+   "ap": "19991029",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  },
+  {
+   "appl": "ANDA065017",
+   "brand": "CYCLOSPORINE",
+   "ap": "20000113",
+   "status": "Prescription",
+   "ingredient": "CYCLOSPORINE",
+   "matched": "cyclosporine"
+  }
+ ],
+ "ema": [
+  {
+   "name": "Ikervis",
+   "no": "EMEA/H/C/002066",
+   "status": "Authorised",
+   "ec_date": "19/06/2026",
+   "ma_date": "19/03/2015",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ikervis",
+   "opinion": "",
+   "matched": "ciclosporin"
+  },
+  {
+   "name": "Verkazia",
+   "no": "EMEA/H/C/004411",
+   "status": "Authorised",
+   "ec_date": "31/03/2023",
+   "ma_date": "06/07/2018",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/verkazia",
+   "opinion": "",
+   "matched": "ciclosporin"
+  },
+  {
+   "name": "Vevizye",
+   "no": "EMEA/H/C/006250",
+   "status": "Authorised",
+   "ec_date": "23/04/2025",
+   "ma_date": "19/09/2024",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vevizye",
+   "opinion": "",
+   "matched": "ciclosporin"
+  },
+  {
+   "name": "Restaysis",
+   "no": "EMEA/H/C/004229",
+   "status": "Application withdrawn",
+   "ec_date": "01/06/2018",
+   "ma_date": "",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/restaysis",
+   "opinion": "",
+   "matched": "ciclosporin"
+  },
+  {
+   "name": "Vekacia",
+   "no": "EMEA/H/C/000904",
+   "status": "Application withdrawn",
+   "ec_date": "31/12/2009",
+   "ma_date": "",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vekacia",
+   "opinion": "",
+   "matched": "ciclosporin"
+  }
+ ],
+ "eu_rows": [],
+ "fr": [
+  {
+   "cis": "61857901",
+   "name": "NEORAL 100 mg, capsule molle",
+   "status": "Autorisation abrogée",
+   "proc": "Autorisation d'importation parallèle",
+   "comm": "Non commercialisée",
+   "date": "09/07/2018",
+   "matched": "ciclosporine"
+  },
+  {
+   "cis": "62478758",
+   "name": "VEVIZYE 1 mg/mL, collyre en solution",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "19/09/2024",
+   "matched": "ciclosporine"
+  },
+  {
+   "cis": "62758831",
+   "name": "NEORAL 100 mg, capsule molle",
+   "status": "Autorisation active",
+   "proc": "Autorisation d'importation parallèle",
+   "comm": "Commercialisée",
+   "date": "14/06/2016",
+   "matched": "ciclosporine"
+  },
+  {
+   "cis": "62935801",
+   "name": "SANDIMMUN 50 mg/ml, solution à diluer pour perfusion",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "23/12/1983",
+   "matched": "ciclosporine"
+  },
+  {
+   "cis": "63094408",
+   "name": "NEORAL 10 mg, capsule molle",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "28/08/1997",
+   "matched": "ciclosporine"
+  },
+  {
+   "cis": "63107460",
+   "name": "NEORAL 100 mg, capsule molle",
+   "status": "Autorisation active",
+   "proc": "Autorisation d'importation parallèle",
+   "comm": "Commercialisée",
+   "date": "14/06/2016",
+   "matched": "ciclosporine"
+  },
+  {
+   "cis": "64620722",
+   "name": "NEORAL 25 mg, capsule molle",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "21/11/1995",
+   "matched": "ciclosporine"
+  },
+  {
+   "cis": "65272941",
+   "name": "NEORAL 50 mg, capsule molle",
+   "status": "Autorisation abrogée",
+   "proc": "Autorisation d'importation parallèle",
+   "comm": "Non commercialisée",
+   "date": "12/10/2018",
+   "matched": "ciclosporine"
+  },
+  {
+   "cis": "65881230",
+   "name": "IKERVIS 1 mg/mL, collyre en émulsion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "19/03/2015",
+   "matched": "ciclosporine"
+  },
+  {
+   "cis": "65922428",
+   "name": "NEORAL 100 mg/ml, solution buvable",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "21/11/1995",
+   "matched": "ciclosporine"
+  },
+  {
+   "cis": "65981679",
+   "name": "NEORAL 50 mg, capsule molle",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "21/11/1995",
+   "matched": "ciclosporine"
+  },
+  {
+   "cis": "66421434",
+   "name": "VERKAZIA 1 mg/mL, collyre en émulsion",
+   "status": "Autorisation active",
+   "proc": "Procédure centralisée",
+   "comm": "Commercialisée",
+   "date": "06/07/2018",
+   "matched": "ciclosporine"
+  },
+  {
+   "cis": "67194943",
+   "name": "NEORAL 100 mg, capsule molle",
+   "status": "Autorisation active",
+   "proc": "Procédure de reconnaissance mutuelle",
+   "comm": "Commercialisée",
+   "date": "21/11/1995",
+   "matched": "ciclosporine"
+  }
+ ],
+ "es": [
+  {
+   "nreg": "115990001",
+   "name": "IKERVIS 1 mg/ml colirio en emulsion",
+   "aut": "2015-10-02",
+   "ema": true,
+   "comerc": true,
+   "matched": "ciclosporina"
+  },
+  {
+   "nreg": "60320",
+   "name": "SANDIMMUN NEORAL 100 mg CAPSULAS BLANDAS",
+   "aut": "1994-11-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "ciclosporina"
+  },
+  {
+   "nreg": "56799",
+   "name": "SANDIMMUN NEORAL 100 mg/ml SOLUCION ORAL",
+   "aut": "1985-12-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "ciclosporina"
+  },
+  {
+   "nreg": "60319",
+   "name": "SANDIMMUN NEORAL 25 mg CAPSULAS BLANDAS",
+   "aut": "1994-11-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "ciclosporina"
+  },
+  {
+   "nreg": "60318",
+   "name": "SANDIMMUN NEORAL 50 mg CAPSULAS BLANDAS",
+   "aut": "1994-11-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "ciclosporina"
+  },
+  {
+   "nreg": "56798",
+   "name": "SANDIMMUN 250 mg/5 ml CONCENTRADO PARA SOLUCION PARA PERFUSION",
+   "aut": "1985-12-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "ciclosporina"
+  },
+  {
+   "nreg": "56800",
+   "name": "SANDIMMUN 50 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION",
+   "aut": "1985-12-01",
+   "ema": false,
+   "comerc": true,
+   "matched": "ciclosporina"
+  },
+  {
+   "nreg": "89655",
+   "name": "CEQUA 0,9 MG/ML COLIRIO EN SOLUCION EN ENVASE UNIDOSIS",
+   "aut": "2024-06-20",
+   "ema": false,
+   "comerc": false,
+   "matched": "ciclosporina"
+  },
+  {
+   "nreg": "78331",
+   "name": "CIQORIN 100 MG CAPSULAS BLANDAS EFG",
+   "aut": "2013-12-20",
+   "ema": false,
+   "comerc": true,
+   "matched": "ciclosporina"
+  },
+  {
+   "nreg": "78332",
+   "name": "CIQORIN 25 MG CAPSULAS BLANDAS EFG",
+   "aut": "2013-12-20",
+   "ema": false,
+   "comerc": true,
+   "matched": "ciclosporina"
+  },
+  {
+   "nreg": "78333",
+   "name": "CIQORIN 50 MG CAPSULAS BLANDAS EFG",
+   "aut": "2013-12-20",
+   "ema": false,
+   "comerc": true,
+   "matched": "ciclosporina"
+  },
+  {
+   "nreg": "1171219004",
+   "name": "VERKAZIA 1 MG/ML COLIRIO EN EMULSION",
+   "aut": "2019-04-08",
+   "ema": true,
+   "comerc": false,
+   "matched": "ciclosporina"
+  },
+  {
+   "nreg": "1241857001",
+   "name": "VEVIZYE 1 MG/ML COLIRIO EN SOLUCION",
+   "aut": "2026-02-12",
+   "ema": true,
+   "comerc": false,
+   "matched": "ciclosporina"
+  }
+ ],
+ "nmpa": [
+  {
+   "no": "国药准字H20103433",
+   "zh": "环孢素软胶囊",
+   "en": "",
+   "date": "2015-08-03",
+   "maker": "上海东海制药股份有限公司",
+   "type": "domestic",
+   "matched": "zh"
+  },
+  {
+   "no": "国药准字H10940111",
+   "zh": "环孢素",
+   "en": "Ciclosporin",
+   "date": "2015-08-27",
+   "maker": "台山市化学制药有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H10940044",
+   "zh": "环孢素口服溶液",
+   "en": "Cyclosporin Oral Solution",
+   "date": "2015-09-06",
+   "maker": "国药集团川抗制药有限公司",
+   "type": "domestic",
+   "matched": "cyclosporin"
+  },
+  {
+   "no": "国药准字H20113117",
+   "zh": "环孢素注射液",
+   "en": "Ciclosporin Injection",
+   "date": "2015-12-23",
+   "maker": "辰欣药业股份有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H20054367",
+   "zh": "环孢素注射液",
+   "en": "Ciclosporin Injection",
+   "date": "2016-01-06",
+   "maker": "北京双鹭药业股份有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H20067664",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "date": "2016-08-16",
+   "maker": "浙江瑞邦药业股份有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H20070106",
+   "zh": "环孢素滴眼液",
+   "en": "Cyclosporin Eye Drops",
+   "date": "2017-04-06",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "cyclosporin"
+  },
+  {
+   "no": "国药准字H20198013",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "date": "2017-05-02",
+   "maker": "安士制药(中山)有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H20093009",
+   "zh": "环孢素口服溶液",
+   "en": "Ciclosporin Oral Solution",
+   "date": "2018-06-14",
+   "maker": "南昌立健药业有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "H20120154",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "brand": "",
+   "date": "2018-06-28",
+   "maker": "TEVA Czech Industries s.r.o.",
+   "country": "捷克共和国",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "H20120153",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "brand": "",
+   "date": "2018-06-28",
+   "maker": "TEVA Czech Industries s.r.o.",
+   "country": "捷克共和国",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "H20120152",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "brand": "",
+   "date": "2018-06-28",
+   "maker": "TEVA Czech Industries s.r.o.",
+   "country": "捷克共和国",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H20093010",
+   "zh": "环孢素口服溶液",
+   "en": "Ciclosporin Oral Solution",
+   "date": "2018-07-17",
+   "maker": "鲁南厚普制药有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H20080615",
+   "zh": "环孢素胶囊",
+   "en": "Ciclosporin Capsules",
+   "date": "2018-07-24",
+   "maker": "台山市化学制药有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "H20140287",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "brand": "Sandimmun Neoral",
+   "date": "2018-10-25",
+   "maker": "Novartis Pharma Schweiz AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "H20140288",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "brand": "Sandimmun Neoral",
+   "date": "2018-10-25",
+   "maker": "Novartis Pharma Schweiz AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "H20140290",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "brand": "Sandimmun Neoral",
+   "date": "2018-10-25",
+   "maker": "Novartis Pharma Schweiz AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "H20140293",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "brand": "Sandimmun Neoral",
+   "date": "2018-10-25",
+   "maker": "Novartis Pharma Schweiz AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "H20140291",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "brand": "Sandimmun Neoral",
+   "date": "2018-10-25",
+   "maker": "Novartis Pharma Schweiz AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "H20140292",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "brand": "Sandimmun Neoral",
+   "date": "2018-10-25",
+   "maker": "Novartis Pharma Schweiz AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "H20140289",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "brand": "Sandimmun Neoral",
+   "date": "2018-10-25",
+   "maker": "Novartis Pharma Schweiz AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H20143042",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "date": "2019-01-03",
+   "maker": "海南海神同洲制药有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H20143041",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "date": "2019-01-03",
+   "maker": "海南海神同洲制药有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H20093398",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "date": "2019-01-11",
+   "maker": "北京双鹭药业股份有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H20093879",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "date": "2019-04-03",
+   "maker": "天津市中央药业有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字J20140116",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "brand": "新山地明",
+   "date": "2019-05-31",
+   "maker": "Novartis Pharma Schweiz AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字J20140115",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "brand": "新山地明",
+   "date": "2019-05-31",
+   "maker": "Novartis Pharma Schweiz AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "胶囊剂",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H20094199",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "date": "2019-08-12",
+   "maker": "深圳信立泰药业股份有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H20094200",
+   "zh": "环孢素软胶囊",
+   "en": "Cyclosporine Soft Capsules",
+   "date": "2019-08-12",
+   "maker": "深圳信立泰药业股份有限公司",
+   "type": "domestic",
+   "matched": "cyclosporine"
+  },
+  {
+   "no": "H20150095",
+   "zh": "环孢素注射液",
+   "en": "Ciclosporin Injection",
+   "brand": "Sandimmun",
+   "date": "2019-11-15",
+   "maker": "Novartis Pharma Schweiz AG",
+   "country": "瑞士",
+   "type": "imported",
+   "form": "注射剂",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H10930129",
+   "zh": "环孢素",
+   "en": "Ciclosporin",
+   "date": "2019-12-11",
+   "maker": "杭州中美华东制药有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H20198014",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "date": "2019-12-12",
+   "maker": "安士制药(中山)有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H10930130",
+   "zh": "环孢素口服溶液",
+   "en": "Ciclosporin Oral Solution",
+   "date": "2019-12-25",
+   "maker": "杭州中美华东制药有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H10930025",
+   "zh": "环孢素口服溶液",
+   "en": "Ciclosporin Oral Solution",
+   "date": "2020-03-16",
+   "maker": "福建科瑞药业有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H10960123",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "date": "2020-04-07",
+   "maker": "杭州中美华东制药有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H10960121",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "date": "2020-04-07",
+   "maker": "杭州中美华东制药有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H10960122",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "date": "2020-04-07",
+   "maker": "杭州中美华东制药有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H10960007",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "date": "2020-04-21",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H10940007",
+   "zh": "环孢素口服溶液",
+   "en": "Ciclosporin Oral Solution",
+   "date": "2020-04-21",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H10960008",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "date": "2020-04-21",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H10960009",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "date": "2020-04-21",
+   "maker": "华北制药股份有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H20058050",
+   "zh": "环孢素",
+   "en": "Ciclosporin(Cyclosporin)",
+   "date": "2020-04-26",
+   "maker": "浙江瑞邦药业股份有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H20067992",
+   "zh": "环孢素胶囊",
+   "en": "Ciclosporin Capsules",
+   "date": "2020-05-09",
+   "maker": "山东新时代药业有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H10950355",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "date": "2020-05-19",
+   "maker": "丽珠集团丽珠制药厂",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H10950354",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "date": "2020-05-19",
+   "maker": "丽珠集团丽珠制药厂",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H10970043",
+   "zh": "环孢素软胶囊",
+   "en": "Ciclosporin Soft Capsules",
+   "date": "2020-05-22",
+   "maker": "浙江瑞邦药业股份有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H20203239",
+   "zh": "环孢素滴眼液(Ⅱ)",
+   "en": "Ciclosporin Eye Drops（Ⅱ）",
+   "date": "2020-06-12",
+   "maker": "沈阳兴齐眼药股份有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  },
+  {
+   "no": "国药准字H10970029",
+   "zh": "环孢素软胶囊",
+   "en": "Cyclosporin Soft Capsules",
+   "date": "2020-07-07",
+   "maker": "无锡曙辉药业有限公司",
+   "type": "domestic",
+   "matched": "cyclosporin"
+  },
+  {
+   "no": "国药准字H20055400",
+   "zh": "环孢素软胶囊",
+   "en": "Cyclosporin Soft Capsules",
+   "date": "2020-07-07",
+   "maker": "无锡曙辉药业有限公司",
+   "type": "domestic",
+   "matched": "cyclosporin"
+  },
+  {
+   "no": "国药准字H10940106",
+   "zh": "环孢素",
+   "en": "Ciclosporin",
+   "date": "2020-07-31",
+   "maker": "华北制药华胜有限公司",
+   "type": "domestic",
+   "matched": "ciclosporin"
+  }
+ ],
+ "nmpa_n": 50,
+ "nmpa_zh": [
+  "环孢素",
+  "环孢素软"
+ ],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "100680020",
+   "name": "SANDIMMUN",
+   "date": "19/10/1984",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "100680020",
+   "name": "SANDIMMUN",
+   "date": "19/10/1984",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "100680020",
+   "name": "SANDIMMUN",
+   "date": "19/10/1984",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "100680020",
+   "name": "SANDIMMUN",
+   "date": "19/10/1984",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "100680020",
+   "name": "SANDIMMUN",
+   "date": "19/10/1984",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "100680020",
+   "name": "SANDIMMUN",
+   "date": "19/10/1984",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "100680020",
+   "name": "SANDIMMUN",
+   "date": "19/10/1984",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "100680020",
+   "name": "SANDIMMUN",
+   "date": "19/10/1984",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "100680020",
+   "name": "SANDIMMUN",
+   "date": "19/10/1984",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "100680020",
+   "name": "SANDIMMUN",
+   "date": "19/10/1984",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "100680020",
+   "name": "SANDIMMUN",
+   "date": "19/10/1984",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "100680020",
+   "name": "SANDIMMUN",
+   "date": "19/10/1984",
+   "status": "Ativo",
+   "cat": "Novo",
+   "holder": "56994502000130 - NOVARTIS BIOCIENCIAS S.A",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "102980159",
+   "name": "CYCLOSPORIN",
+   "date": "10/05/1996",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "44734671000151 - CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS L",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Ativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830197",
+   "name": "SIGMASPORIN MICRORAL",
+   "date": "08/05/1997",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "100630169",
+   "name": "BIOIMUN",
+   "date": "16/01/1998",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "100630169",
+   "name": "BIOIMUN",
+   "date": "16/01/1998",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "100630169",
+   "name": "BIOIMUN",
+   "date": "16/01/1998",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "33258401000103 - INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "104540163",
+   "name": "SISPORIN",
+   "date": "20/12/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60874187000184 - DAIICHI SANKYO BRASIL FARMACÊUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "104540163",
+   "name": "SISPORIN",
+   "date": "20/12/1999",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60874187000184 - DAIICHI SANKYO BRASIL FARMACÊUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105530241",
+   "name": "GENGRAF",
+   "date": "29/09/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830234",
+   "name": "CICLOSPORINA",
+   "date": "28/08/2000",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105530241",
+   "name": "GENGRAF",
+   "date": "29/09/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105530241",
+   "name": "GENGRAF",
+   "date": "29/09/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105530241",
+   "name": "GENGRAF",
+   "date": "29/09/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105530241",
+   "name": "GENGRAF",
+   "date": "29/09/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830234",
+   "name": "CICLOSPORINA",
+   "date": "28/08/2000",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830234",
+   "name": "CICLOSPORINA",
+   "date": "28/08/2000",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830234",
+   "name": "CICLOSPORINA",
+   "date": "28/08/2000",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105530241",
+   "name": "GENGRAF",
+   "date": "29/09/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105530241",
+   "name": "GENGRAF",
+   "date": "29/09/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105530241",
+   "name": "GENGRAF",
+   "date": "29/09/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830234",
+   "name": "CICLOSPORINA",
+   "date": "28/08/2000",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105530241",
+   "name": "GENGRAF",
+   "date": "29/09/2000",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830234",
+   "name": "CICLOSPORINA",
+   "date": "28/08/2000",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830234",
+   "name": "CICLOSPORINA",
+   "date": "28/08/2000",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830234",
+   "name": "CICLOSPORINA",
+   "date": "28/08/2000",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105830234",
+   "name": "CICLOSPORINA",
+   "date": "28/08/2000",
+   "status": "Ativo",
+   "cat": "Genérico",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105530244",
+   "name": "CICLOSPORINA",
+   "date": "08/05/2001",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "137640025",
+   "name": "ZINOGRAF ME",
+   "date": "23/04/2001",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "02433631000120 - ASPEN PHARMA INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105530244",
+   "name": "CICLOSPORINA",
+   "date": "08/05/2001",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "ciclosporina"
+  },
+  {
+   "reg": "105530244",
+   "name": "CICLOSPORINA",
+   "date": "08/05/2001",
+   "status": "Inativo",
+   "cat": "Genérico",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "ciclosporina"
+  }
+ ],
+ "anvisa_n": 112,
+ "trials": {
+  "terms": [
+   "Cyclosporine",
+   "Ciclosporin",
+   "27-400",
+   "ANTIBIOTIC S-7481F1",
+   "Atopica",
+   "Capimune",
+   "Capsorin",
+   "Cequa",
+   "Ciclosporin a",
+   "Ciclosporina",
+   "Ciclosporine",
+   "Ciclosporinum",
+   "Cyclosporin",
+   "Cyclosporin a",
+   "Cyclosporine a",
+   "Cyclosporine microemulsion",
+   "Deximune",
+   "Equoral",
+   "Gengraf",
+   "Ikervis",
+   "Mitogard",
+   "NSC-290193",
+   "Neoplanta",
+   "Neoral",
+   "Neurostat"
+  ],
+  "n_raw": 1325,
+  "n_kept": 915,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 374,
+    "top": [
+     {
+      "nct": "NCT00349583",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": null
+     },
+     {
+      "nct": "NCT00383396",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": null
+     },
+     {
+      "nct": "NCT00510913",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1999-02"
+     },
+     {
+      "nct": "NCT00048165",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1999-08"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 4",
+    "n_trials": 199,
+    "top": [
+     {
+      "nct": "NCT00209859",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1998-10"
+     },
+     {
+      "nct": "NCT00048165",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "1999-08"
+     },
+     {
+      "nct": "NCT00425724",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2000-01"
+     },
+     {
+      "nct": "NCT00200551",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2001-01"
+     }
+    ]
+   },
+   "NMPA": {
+    "stage": "Stage 4",
+    "n_trials": 60,
+    "top": [
+     {
+      "nct": "NCT02706678",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2010-12-29"
+     },
+     {
+      "nct": "NCT02745717",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2016-01"
+     },
+     {
+      "nct": "NCT02677181",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2016-01"
+     },
+     {
+      "nct": "NCT04009525",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2019-07-05"
+     }
+    ]
+   },
+   "PMDA": {
+    "stage": "Stage 4",
+    "n_trials": 5,
+    "top": [
+     {
+      "nct": "NCT01950819",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2013-12-03"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 19,
+    "top": [
+     {
+      "nct": "NCT00195468",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2004-03"
+     },
+     {
+      "nct": "NCT00938860",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2009-09"
+     },
+     {
+      "nct": "NCT01469884",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2011-11"
+     },
+     {
+      "nct": "NCT02004067",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2013-01"
+     }
+    ]
+   }
+  }
+ },
+ "row": 56
+}

@@ -1,0 +1,13 @@
+{
+ "row": 140,
+ "name": "Lutetium (177Lu) oxodotreotide",
+ "cells": {
+  "EU_National": {
+   "value": "Approved",
+   "source": "Only EU MA is central: Lutathera EPAR EMEA/H/C/004123 (EU/1/17/1226, 2017-09-26; AEMPS CIMA nº 1171226001) https://www.ema.europa.eu/en/medicines/human/EPAR/lutathera; no national/MRP/DCP MA found",
+   "note": "kept per convention (centrally authorised only, EU_National left as it is); no national MA document exists"
+  }
+ },
+ "note": "",
+ "checked": "2026-12-02"
+}

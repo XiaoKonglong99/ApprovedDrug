@@ -1,0 +1,66 @@
+{
+ "name": "Fluciclatide",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "Fluciclatide",
+   "table_name"
+  ],
+  [
+   "AH-111585",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 2",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "Fluciclatide",
+   "AH-111585"
+  ],
+  "n_raw": 12,
+  "n_kept": 10,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 2",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT00565721",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2007-11"
+     },
+     {
+      "nct": "NCT00918281",
+      "phase": "PHASE2",
+      "status": "COMPLETED",
+      "start": "2009-06"
+     }
+    ]
+   }
+  }
+ },
+ "row": 100
+}

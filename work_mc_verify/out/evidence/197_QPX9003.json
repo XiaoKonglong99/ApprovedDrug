@@ -1,0 +1,65 @@
+{
+ "name": "QPX9003",
+ "chembl": null,
+ "dc": [],
+ "preferred": null,
+ "aliases": [
+  [
+   "QPX9003",
+   "table_name"
+  ],
+  [
+   "BRII 693",
+   "mc_rescue"
+  ],
+  [
+   "QPX-9003",
+   "mc_rescue"
+  ]
+ ],
+ "current": {
+  "FDA": "Stage 1",
+  "EMA": "NA",
+  "EU_National": "NA",
+  "NMPA": "NA",
+  "PMDA": "NA",
+  "ANVISA": "NA"
+ },
+ "fda": [],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [],
+ "kegg_new_jp": [],
+ "anvisa": [],
+ "anvisa_n": 0,
+ "trials": {
+  "terms": [
+   "QPX9003",
+   "BRII 693",
+   "QPX-9003"
+  ],
+  "n_raw": 1,
+  "n_kept": 1,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 1",
+    "n_trials": 1,
+    "top": [
+     {
+      "nct": "NCT04808414",
+      "phase": "PHASE1",
+      "status": "COMPLETED",
+      "start": "2021-06-03"
+     }
+    ]
+   }
+  }
+ },
+ "row": 197
+}

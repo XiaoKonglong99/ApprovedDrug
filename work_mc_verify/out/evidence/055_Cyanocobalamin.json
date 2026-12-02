@@ -1,0 +1,1158 @@
+{
+ "name": "Cyanocobalamin",
+ "chembl": null,
+ "dc": [
+  {
+   "id": "4196",
+   "name": "cyanocobalamin",
+   "fda_date": "1949-09-15",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "id": "4847",
+   "name": "cyanocobalamin (57Co)",
+   "fda_date": "1968-06-21",
+   "ema_date": "",
+   "pmda_date": "",
+   "cfda_date": "",
+   "matched": "cyanocobalamin"
+  }
+ ],
+ "preferred": null,
+ "aliases": [
+  [
+   "Cyanocobalamin",
+   "table_name"
+  ]
+ ],
+ "current": {
+  "FDA": "1949",
+  "EMA": "2007",
+  "EU_National": "NA",
+  "NMPA": "Approved",
+  "PMDA": "NA",
+  "ANVISA": "Approved"
+ },
+ "fda": [
+  {
+   "appl": "ANDA080557",
+   "brand": "VIBISONE",
+   "ap": "19730620",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA080557",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "19730620",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA204829",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "20170605",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA210671",
+   "brand": "MULTIPLE VITAMINS INJECTION PEDIATRIC",
+   "ap": "20260421",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA215046",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "20210820",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA080737",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "19720426",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA010791",
+   "brand": "RUBIVITE",
+   "ap": "19580714",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA083013",
+   "brand": "COBAVITE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA210629",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "20230630",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA212915",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "20210104",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA021265",
+   "brand": "INFUVITE PEDIATRIC (PHARMACY BULK PACKAGE)",
+   "ap": "20010221",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA021265",
+   "brand": "INFUVITE PEDIATRIC",
+   "ap": "20010221",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA007085",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "19491206",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA080515",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "19711020",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA080573",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "19740129",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA083064",
+   "brand": "COBAVITE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA083120",
+   "brand": "CYANOCOBALAMIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA008809",
+   "brand": "M.V.I.-12 ADULT",
+   "ap": "19530220",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA209429",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "20181218",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA212458",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "20200909",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA214390",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "20200924",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA214655",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "20220415",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA217839",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "20240710",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA022102",
+   "brand": "CALOMIST",
+   "ap": "20070727",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA006668",
+   "brand": "REDISOL",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA080554",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "19730321",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA084264",
+   "brand": "CYANOCOBALAMIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA214316",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "20241115",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA021643",
+   "brand": "M.V.I. ADULT (PHARMACY BULK PACKAGE)",
+   "ap": "20040218",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA006071",
+   "brand": "BEROCCA PN",
+   "ap": "19470728",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA017406",
+   "brand": "DICOPAC KIT",
+   "ap": "19740610",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA080510",
+   "brand": "CYANOCOBALAMIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA080668",
+   "brand": "CYANOCOBALAMIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA083075",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "19790912",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA018920",
+   "brand": "M.V.I. PEDIATRIC",
+   "ap": "19830406",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA209255",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "20181218",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA080570",
+   "brand": "RUVITE",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA018439",
+   "brand": "MVC PLUS",
+   "ap": "19820713",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA018933",
+   "brand": "M.V.I.-12 LYOPHILIZED",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA206503",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "20151211",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA219820",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "20260708",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA021163",
+   "brand": "INFUVITE ADULT",
+   "ap": "20000518",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA021625",
+   "brand": "M.V.I. ADULT",
+   "ap": "20040130",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA021642",
+   "brand": "NASCOBAL",
+   "ap": "20050131",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA040451",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "20030923",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA006798",
+   "brand": "BERUBIGEN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA007012",
+   "brand": "VI-TWEL",
+   "ap": "19490915",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA080564",
+   "brand": "CYANOCOBALAMIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA080689",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "19730622",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA018440",
+   "brand": "M.V.C. 9+3",
+   "ap": "19811106",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA019722",
+   "brand": "NASCOBAL",
+   "ap": "19961105",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA210456",
+   "brand": "MULTIPLE VITAMINS INJECTION PEDIATRIC (PHARMACY BULK PACKAGE)",
+   "ap": "20260421",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA020176",
+   "brand": "VITAPED",
+   "ap": "19931229",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA213874",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "20201208",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA083022",
+   "brand": "DODEX",
+   "ap": "19720920",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA087969",
+   "brand": "CYANOCOBALAMIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA210273",
+   "brand": "MULTIPLE VITAMINS INJECTION ADULT",
+   "ap": "20260409",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA210672",
+   "brand": "MULTIPLE VITAMINS INJECTION ADULT",
+   "ap": "20260409",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA011208",
+   "brand": "DEPINAR",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "NDA006799",
+   "brand": "RUBRAMIN PC",
+   "ap": "19500929",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA080855",
+   "brand": "BETALIN 12",
+   "ap": "19730709",
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA087551",
+   "brand": "CYANOCOBALAMIN",
+   "ap": null,
+   "status": "Discontinued",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA215107",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "20221115",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  },
+  {
+   "appl": "ANDA215417",
+   "brand": "CYANOCOBALAMIN",
+   "ap": "20220415",
+   "status": "Prescription",
+   "ingredient": "CYANOCOBALAMIN",
+   "matched": "cyanocobalamin"
+  }
+ ],
+ "ema": [],
+ "eu_rows": [],
+ "fr": [],
+ "es": [],
+ "nmpa": [],
+ "nmpa_n": 0,
+ "nmpa_zh": [],
+ "nmpa_innov": [],
+ "kegg_jp": [
+  {
+   "kegg": "D00166",
+   "name": "Cyanocobalamin (JP19/USP/INN)",
+   "matched": "cyanocobalamin"
+  }
+ ],
+ "kegg_new_jp": [],
+ "anvisa": [
+  {
+   "reg": "106030015",
+   "name": "FOL SANG B 12",
+   "date": "05/10/0990",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "33236001000199 - INSTITUTO DE QUÍMICA E BIOLOGIA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "106030015",
+   "name": "FOL SANG B 12",
+   "date": "05/10/0990",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "33236001000199 - INSTITUTO DE QUÍMICA E BIOLOGIA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "106030015",
+   "name": "FOL SANG B 12",
+   "date": "05/10/0990",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "33236001000199 - INSTITUTO DE QUÍMICA E BIOLOGIA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101550235",
+   "name": "ANEMOFER",
+   "date": "04/11/1933",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "60726692000181 - MARJAN INDÚSTRIA E COMÉRCIO LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101550235",
+   "name": "ANEMOFER",
+   "date": "04/11/1933",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "60726692000181 - MARJAN INDÚSTRIA E COMÉRCIO LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101550235",
+   "name": "ANEMOFER",
+   "date": "04/11/1933",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "60726692000181 - MARJAN INDÚSTRIA E COMÉRCIO LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "105530115",
+   "name": "METIOCOLIN B12",
+   "date": "20/05/1950",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "105530115",
+   "name": "METIOCOLIN B12",
+   "date": "20/05/1950",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "105530115",
+   "name": "METIOCOLIN B12",
+   "date": "20/05/1950",
+   "status": "Inativo",
+   "cat": "Novo",
+   "holder": "56998701000116 - ABBOTT LABORATÓRIOS DO BRASIL LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101800080",
+   "name": "TERAGRAN-M",
+   "date": "08/11/1957",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101800080",
+   "name": "TERAGRAN-M",
+   "date": "08/11/1957",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101800080",
+   "name": "TERAGRAN-M",
+   "date": "08/11/1957",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101800080",
+   "name": "TERAGRAN-M",
+   "date": "08/11/1957",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101800080",
+   "name": "TERAGRAN-M",
+   "date": "08/11/1957",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "104340006",
+   "name": "HEPATOGENOL",
+   "date": "21/02/1961",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "22777676000129 - PROFARB LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "104340006",
+   "name": "HEPATOGENOL",
+   "date": "21/02/1961",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "22777676000129 - PROFARB LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "105830192",
+   "name": "VIDYN",
+   "date": "07/04/1965",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "105830192",
+   "name": "VIDYN",
+   "date": "07/04/1965",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101800388",
+   "name": "TERAGRAN JÚNIOR LIQUIDO",
+   "date": "28/12/1965",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101800388",
+   "name": "TERAGRAN JÚNIOR LIQUIDO",
+   "date": "28/12/1965",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101800388",
+   "name": "TERAGRAN JÚNIOR LIQUIDO",
+   "date": "28/12/1965",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "105830192",
+   "name": "VIDYN",
+   "date": "07/04/1965",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "45992062000165 - GERMED FARMACEUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101910112",
+   "name": "ZINCOVIT",
+   "date": "16/04/1968",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "61517397000188 - THERASKIN FARMACEUTICA LTDA.",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101910112",
+   "name": "ZINCOVIT",
+   "date": "16/04/1968",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "61517397000188 - THERASKIN FARMACEUTICA LTDA.",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101910112",
+   "name": "ZINCOVIT",
+   "date": "16/04/1968",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "61517397000188 - THERASKIN FARMACEUTICA LTDA.",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "102350221",
+   "name": "SUPLEVIT",
+   "date": "14/04/1969",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "102350221",
+   "name": "SUPLEVIT",
+   "date": "14/04/1969",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "102350221",
+   "name": "SUPLEVIT",
+   "date": "14/04/1969",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "102350221",
+   "name": "SUPLEVIT",
+   "date": "14/04/1969",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "102350221",
+   "name": "SUPLEVIT",
+   "date": "14/04/1969",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "57507378000365 - EMS S/A",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "104810009",
+   "name": "DIETAMINA",
+   "date": "24/06/1971",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "48113906000149 - 1FARMA INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "104810009",
+   "name": "DIETAMINA",
+   "date": "24/06/1971",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "48113906000149 - 1FARMA INDUSTRIA FARMACEUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "111930020",
+   "name": "CALCIOBION",
+   "date": "24/05/1972",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60838042000128 - IBEFAR INST BRAS ESPECIALIDADES FTCAS LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "111930020",
+   "name": "CALCIOBION",
+   "date": "24/05/1972",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60838042000128 - IBEFAR INST BRAS ESPECIALIDADES FTCAS LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "111930020",
+   "name": "CALCIOBION",
+   "date": "24/05/1972",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60838042000128 - IBEFAR INST BRAS ESPECIALIDADES FTCAS LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "105770034",
+   "name": "REDVIT",
+   "date": "20/09/1973",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "47100862000150 - LABORATIL FARMACEUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "105770034",
+   "name": "REDVIT",
+   "date": "20/09/1973",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "47100862000150 - LABORATIL FARMACEUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "105770034",
+   "name": "REDVIT",
+   "date": "20/09/1973",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "47100862000150 - LABORATIL FARMACEUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "105770034",
+   "name": "REDVIT",
+   "date": "20/09/1973",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "47100862000150 - LABORATIL FARMACEUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "105770034",
+   "name": "REDVIT",
+   "date": "20/09/1973",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "47100862000150 - LABORATIL FARMACEUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "105770034",
+   "name": "REDVIT",
+   "date": "20/09/1973",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "47100862000150 - LABORATIL FARMACEUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "104040008",
+   "name": "APETIBE",
+   "date": "04/10/1974",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "61299111000135 - LUPER INDÚSTRIA FARMACÊUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "102690066",
+   "name": "OSCÁLCIO COLOIDAL",
+   "date": "11/10/1974",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "60420692000159 - INSTITUTO NACIONAL QUIMIOTERAPIA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "102690066",
+   "name": "OSCÁLCIO COLOIDAL",
+   "date": "11/10/1974",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "60420692000159 - INSTITUTO NACIONAL QUIMIOTERAPIA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "109220017",
+   "name": "DESFATIN",
+   "date": "02/01/1975",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "28643633000137 - H B FARMA LABORATÓRIOS LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101800081",
+   "name": "TERAGRAN PROTEÍNA",
+   "date": "18/08/1975",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101800081",
+   "name": "TERAGRAN PROTEÍNA",
+   "date": "18/08/1975",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101800081",
+   "name": "TERAGRAN PROTEÍNA",
+   "date": "18/08/1975",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "56998982000107 - BRISTOL-MYERS SQUIBB FARMACÊUTICA LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "109170005",
+   "name": "COMPLEXO B MEDIQUÍMICA",
+   "date": "06/04/1976",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "17875154000120 - MEDQUIMICA INDUSTRIA FARMACEUTICA LTDA.",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "109170005",
+   "name": "COMPLEXO B MEDIQUÍMICA",
+   "date": "06/04/1976",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "17875154000120 - MEDQUIMICA INDUSTRIA FARMACEUTICA LTDA.",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "109170005",
+   "name": "COMPLEXO B MEDIQUÍMICA",
+   "date": "06/04/1976",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "17875154000120 - MEDQUIMICA INDUSTRIA FARMACEUTICA LTDA.",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101550092",
+   "name": "DEXAGIL",
+   "date": "03/08/1977",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60726692000181 - MARJAN INDÚSTRIA E COMÉRCIO LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101550092",
+   "name": "DEXAGIL",
+   "date": "03/08/1977",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60726692000181 - MARJAN INDÚSTRIA E COMÉRCIO LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101550092",
+   "name": "DEXAGIL",
+   "date": "03/08/1977",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "60726692000181 - MARJAN INDÚSTRIA E COMÉRCIO LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "104440053",
+   "name": "ORGANONEURO CEREBRAL",
+   "date": "18/09/1979",
+   "status": "Ativo",
+   "cat": "Específico",
+   "holder": "33145194000172 - LABORATÓRIO GROSS S. A.",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "101990028",
+   "name": "SOLUCAO INJETAVEL VITAMINA B 12 500 MCG",
+   "date": "21/11/1979",
+   "status": "Inativo",
+   "cat": "Similar",
+   "holder": "10773836000182 - LABORATORIOS EDISON BEZERRA SA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "102730017",
+   "name": "NEUROFORTAN",
+   "date": "19/07/1979",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "10419935000160 - DINIZ & BRANDÃO LTDA INDÚSTRIA E COMÉRCIO",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "104440053",
+   "name": "ORGANONEURO CEREBRAL",
+   "date": "18/09/1979",
+   "status": "Ativo",
+   "cat": "Específico",
+   "holder": "33145194000172 - LABORATÓRIO GROSS S. A.",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "105040045",
+   "name": "CAPIBARYNE",
+   "date": "10/08/1979",
+   "status": "Inativo",
+   "cat": "Específico",
+   "holder": "19791813000175 - LABORATÓRIOS OSÓRIO DE MORAES LTDA",
+   "ingredient": "cianocobalamina"
+  },
+  {
+   "reg": "104440053",
+   "name": "ORGANONEURO CEREBRAL",
+   "date": "18/09/1979",
+   "status": "Ativo",
+   "cat": "Específico",
+   "holder": "33145194000172 - LABORATÓRIO GROSS S. A.",
+   "ingredient": "cianocobalamina"
+  }
+ ],
+ "anvisa_n": 1248,
+ "trials": {
+  "terms": [
+   "Cyanocobalamin"
+  ],
+  "n_raw": 778,
+  "n_kept": 33,
+  "regions": {
+   "FDA": {
+    "stage": "Stage 4",
+    "n_trials": 12,
+    "top": [
+     {
+      "nct": "NCT04387201",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2020-05-15"
+     }
+    ]
+   },
+   "EMA": {
+    "stage": "Stage 3",
+    "n_trials": 8,
+    "top": [
+     {
+      "nct": "NCT00400387",
+      "phase": "PHASE3",
+      "status": "COMPLETED",
+      "start": "2006-11"
+     }
+    ]
+   },
+   "ANVISA": {
+    "stage": "Stage 4",
+    "n_trials": 2,
+    "top": [
+     {
+      "nct": "NCT05221892",
+      "phase": "PHASE4",
+      "status": "COMPLETED",
+      "start": "2021-11-22"
+     }
+    ]
+   }
+  }
+ },
+ "row": 55
+}

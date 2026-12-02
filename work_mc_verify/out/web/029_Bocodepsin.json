@@ -1,0 +1,13 @@
+{
+ "row": 29,
+ "name": "Bocodepsin",
+ "cells": {
+  "FDA": {
+   "value": "Stage 1/2",
+   "source": "NCT05340621 NAUTILUS, OKI-179 (bocodepsin) + binimetinib, Phase 1/Phase 2, completed, US sites (https://clinicaltrials.gov/study/NCT05340621); NCT03931681 Ph1 US",
+   "note": "changed Stage 2 -> Stage 1/2. The highest registered trial is the phase 1b/2 NAUTILUS study (its phase 2 portion was reported at ASCO 2025). No standalone phase 2 trial found under bocodepsin/OKI-179. If phase-2 portions count as Stage 2, keep Stage 2"
+  }
+ },
+ "note": "Bocodepsin = OKI-179 (OnKure), an oral class I HDAC inhibitor depsipeptide.",
+ "checked": "2026-12-02"
+}
