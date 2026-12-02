@@ -290,6 +290,19 @@ def main():
                       keep_default_na=False).set_index("Name")
     parents, child_of, index = cd.load_chembl()
     ik2cid = {p["inchikey"]: cid for cid, p in parents.items() if p.get("inchikey")}
+    # macrocycles that ChEMBL does not type "Small molecule" (pipeline/macrocycle_rescue): add them to the name
+    # index with all their match names, so product, trial and ChEMBL-flag evidence is found for them too
+    cid_of_row, alt_queries = {}, {}
+    rescue = ROOT / "pipeline" / "macrocycle_rescue" / "mc_rescue_rows_Claude.csv"
+    if rescue.exists():
+        for r in pd.read_csv(rescue, dtype=str, keep_default_na=False).itertuples():
+            cid = r.ChEMBL_ID or f"MC:{r.Name}"
+            parents.setdefault(cid, {"name": r.Name, "smiles": r.SMILES, "inchikey": ""})
+            cid_of_row.setdefault(r.Name, cid)
+            for n in [r.Name] + r.Match_names.split("; "):
+                index.add(n, cid)
+            # trials of rescued compounds are often registered under a code name (paluratide = "LUNA18")
+            alt_queries[r.Name] = [n for n in r.Match_names.split("; ") if 2 < len(n) <= 40][:12]
 
     print("collecting FDA / EU Article 57 / France / China product routes ...")
     (fda_c, fda_k), (a57_c, a57_k) = fda_routes(index), article57_routes(index)
@@ -301,7 +314,7 @@ def main():
     for r in mc.itertuples():
         names = det.loc[r.Name, "Names_in_sources"].split("; ") if r.Name in det.index else [r.Name]
         ik = det.loc[r.Name, "InChIKey"] if r.Name in det.index else ""
-        cid = ik2cid.get(ik) or next((c for c in map(index.lookup, names) if c), None)
+        cid = ik2cid.get(ik) or cid_of_row.get(r.Name) or next((c for c in map(index.lookup, names) if c), None)
         ev = {k: set(v.get(cid, set())) if cid else set() for k, v in src.items()}
         keys = set().union(*(name_keys(n) for n in names + [r.Name]))
         for k, d in by_key.items():                     # also link products by drug name
@@ -314,7 +327,7 @@ def main():
             ev["China"] |= {("oral", "oral")}               # 可利霉素片 (tablets)
         rows.append({"Name": r.Name, "cid": cid, "names": names, **ev})
 
-    flags = chembl_flags(sorted({x["cid"] for x in rows if x["cid"]}))
+    flags = chembl_flags(sorted({x["cid"] for x in rows if x["cid"] and x["cid"].startswith("CHEMBL")}))
     approved = mc[AG].apply(lambda c: c.str.fullmatch(r"\d{4}") | c.eq("Approved")).any(axis=1)
     queries = {}
     for x, appr in zip(rows, approved):
@@ -322,9 +335,9 @@ def main():
         if not product:
             q = x["Name"].split(": ")[-1]
             q = "carrimycin" if x["Name"].startswith("Carrimycin") else q
-            queries[x["Name"]] = q
+            queries[x["Name"]] = [q] + [a for a in alt_queries.get(x["Name"], []) if a.lower() != q.lower()]
     print(f"querying ClinicalTrials.gov for {len(queries)} macrocycles without marketed-product routes ...")
-    ct = ctgov_routes(sorted(set(queries.values())))
+    ct = ctgov_routes(sorted({q for qs in queries.values() for q in qs}))
 
     out = []
     for x, appr in zip(rows, approved):
@@ -337,7 +350,8 @@ def main():
             flag_routes.add(("injection", INJECTION))
         if fl.get("topical"):
             flag_routes.add(("topical", "other"))
-        t = ct.get(queries.get(x["Name"], ""), {})
+        qs = queries.get(x["Name"], [])           # first name (INN, then synonyms) with route-bearing studies
+        t = next((ct[q] for q in qs if ct.get(q, {}).get("n")), ct.get(qs[0], {}) if qs else {})
         trial_routes = set()
         for c, n in (("oral", "oral"), (INJECTION, "injection"), ("other", "topical")):
             if t.get(c):
@@ -373,17 +387,21 @@ def main():
             m = o.Name.eq(r.Name)
             o.loc[m, ["Route_Class", "Routes"]] = [r.Route_Class, r.Routes]
             o.loc[m, "Route_Source"] = "verified: " + r.source
-    o.to_csv(OUT_DETAIL, index=False)
+    o.to_csv(OUT_DETAIL, index=False, encoding="utf_8_sig")
 
     cols = ["Route_Class", "Routes", "Route_Source"]
     add = o.set_index("Name")[cols]
     for f in (MC_FILE, MOLD_FILE):
         d = pd.read_csv(f, dtype=str, keep_default_na=False)
+        if f == MOLD_FILE and set(d.Name) != set(mc.Name):
+            print(f"{f.name} lists other molecules than {MC_FILE.name} (MolDs not recalculated): left unchanged; "
+                  "run calc_mc_molds_onion.py first to update it")
+            continue
         d = d.drop(columns=[c for c in cols if c in d])
         pos = d.columns.get_loc("ANVISA") + 1
         for i, c in enumerate(cols):
             d.insert(pos + i, c, d.Name.map(add[c]))
-        d.to_csv(f, index=False)
+        d.to_csv(f, index=False, encoding="utf_8_sig")      # BOM: Excel then shows the Chinese text correctly
     print(o.Route_Class.value_counts().to_string())
     print(pd.crosstab(o.Route_Class, o.Approved_somewhere))
 

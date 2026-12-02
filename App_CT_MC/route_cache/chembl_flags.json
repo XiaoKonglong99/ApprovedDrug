@@ -778,5 +778,623 @@
 "parenteral": false,
 "topical": false,
 "max_phase": "2.0"
+},
+"CHEMBL1086218": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "3.0"
+},
+"CHEMBL1174": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL1200558": {
+"oral": false,
+"parenteral": true,
+"topical": true,
+"max_phase": "4.0"
+},
+"CHEMBL1201185": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL1201524": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL1230813": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL1236670": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "-1.0"
+},
+"CHEMBL1269597": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL1429": {
+"oral": true,
+"parenteral": true,
+"topical": true,
+"max_phase": "4.0"
+},
+"CHEMBL1554": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL160": {
+"oral": true,
+"parenteral": true,
+"topical": true,
+"max_phase": "4.0"
+},
+"CHEMBL1651956": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "3.0"
+},
+"CHEMBL1680": {
+"oral": true,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL1688529": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL1817709": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL1823872": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "3.0"
+},
+"CHEMBL1908318": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL1908335": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL2029605": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL2070241": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL2103867": {
+"oral": true,
+"parenteral": false,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL2108757": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "3.0"
+},
+"CHEMBL2109188": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL2110753": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "3.0"
+},
+"CHEMBL2135460": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL2218898": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL2221250": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL2375161": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "3.0"
+},
+"CHEMBL314691": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL3182126": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "-1.0"
+},
+"CHEMBL3185126": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL3301624": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL3301668": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL3301669": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL3301675": {
+"oral": true,
+"parenteral": false,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL3349523": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "3.0"
+},
+"CHEMBL3349607": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL343448": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL3544981": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "3.0"
+},
+"CHEMBL3545122": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL3707244": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL373742": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL3818130": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "1.0"
+},
+"CHEMBL382301": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL3833359": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL3946483": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "3.0"
+},
+"CHEMBL395429": {
+"oral": false,
+"parenteral": true,
+"topical": true,
+"max_phase": "4.0"
+},
+"CHEMBL3977876": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL3989765": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL3989893": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL3990277": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL4297166": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "3.0"
+},
+"CHEMBL4297260": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL4297320": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL4297531": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL4297532": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL4297645": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL4297678": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "3.0"
+},
+"CHEMBL4297688": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL4297709": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL4297749": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "1.0"
+},
+"CHEMBL4297854": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "1.0"
+},
+"CHEMBL4297882": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL4297885": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL429876": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "3.0"
+},
+"CHEMBL4300858": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL4301788": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "3.0"
+},
+"CHEMBL4302409": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL4302413": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL435716": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL4594424": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL4594457": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL4594730": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL4650335": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "1.0"
+},
+"CHEMBL4650342": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL4802129": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "3.0"
+},
+"CHEMBL4802174": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "1.0"
+},
+"CHEMBL507870": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL5095209": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "1.0"
+},
+"CHEMBL5095295": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL5095334": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL5314354": {
+"oral": false,
+"parenteral": true,
+"topical": true,
+"max_phase": "4.0"
+},
+"CHEMBL5314379": {
+"oral": true,
+"parenteral": false,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL5314926": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "1.0"
+},
+"CHEMBL5315026": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL5316153": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL5316161": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL539934": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL5465559": {
+"oral": true,
+"parenteral": false,
+"topical": true,
+"max_phase": "4.0"
+},
+"CHEMBL577736": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL6067481": {
+"oral": true,
+"parenteral": false,
+"topical": true,
+"max_phase": "4.0"
+},
+"CHEMBL6067483": {
+"oral": false,
+"parenteral": true,
+"topical": false,
+"max_phase": "4.0"
+},
+"CHEMBL6067487": {
+"oral": true,
+"parenteral": false,
+"topical": true,
+"max_phase": "4.0"
+},
+"CHEMBL6067990": {
+"oral": false,
+"parenteral": false,
+"topical": true,
+"max_phase": "4.0"
+},
+"CHEMBL6068161": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL6068769": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL6068770": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL6068773": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "3.0"
+},
+"CHEMBL3545167": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL5314889": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL4594280": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL5316152": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "2.0"
+},
+"CHEMBL577294": {
+"oral": false,
+"parenteral": false,
+"topical": false,
+"max_phase": "3.0"
 }
 }

@@ -922,5 +922,4710 @@
 "other": 0,
 "routes": [],
 "ncts": []
+},
+"ADU-S100": {
+"oral": 1,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03937141",
+"NCT02675439"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2,
+"oral": 1
+}
+},
+"AL-78898A": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01603043",
+"NCT01157065"
+],
+"n": 2,
+"route_n": {
+"intravitreal": 2
+}
+},
+"Adh-1": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01825603",
+"NCT00421811"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"Alfadex": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02999620"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"Alisporivir": {
+"oral": 11,
+"injection": 0,
+"other": 8,
+"routes": [],
+"ncts": [
+"NCT00854802",
+"NCT01970904",
+"NCT01446250",
+"NCT01975337",
+"NCT01860326"
+],
+"n": 11,
+"route_n": {
+"oral": 11,
+"topical": 8
+}
+},
+"Amy-101": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03316521"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"BMX-010": {
+"oral": 0,
+"injection": 0,
+"other": 4,
+"routes": [],
+"ncts": [
+"NCT05491447",
+"NCT03752242",
+"NCT03381625",
+"NCT03756389"
+],
+"n": 4,
+"route_n": {
+"topical": 4
+}
+},
+"Balixafortide": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT04826016",
+"NCT06981806"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"Bamzireotide navoxetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Barusiban": {
+"oral": 0,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01043120",
+"NCT01723982",
+"NCT00587327"
+],
+"n": 3,
+"route_n": {
+"intravenous": 2,
+"subcutaneous": 1
+}
+},
+"Bq-123": {
+"oral": 1,
+"injection": 8,
+"other": 1,
+"routes": [],
+"ncts": [
+"NCT01119417",
+"NCT04907838",
+"NCT00722215",
+"NCT00915070",
+"NCT00586820"
+],
+"n": 10,
+"route_n": {
+"intravenous": 8,
+"topical": 1,
+"other injection": 1,
+"oral": 1
+}
+},
+"Cabiotraxetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Cefilavancin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Certepetide": {
+"oral": 0,
+"injection": 6,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06261359",
+"NCT06592664",
+"NCT05121038",
+"NCT05712356",
+"NCT05042128"
+],
+"n": 6,
+"route_n": {
+"intravenous": 6
+}
+},
+"Cilengitide": {
+"oral": 0,
+"injection": 26,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00112866",
+"NCT01118676",
+"NCT01517776",
+"NCT00842712",
+"NCT01276496"
+],
+"n": 26,
+"route_n": {
+"intravenous": 26
+}
+},
+"Dolcanatide": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Dotamtate": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Enviomycin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Epofolate": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00550017",
+"NCT00546247"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"FAPI-46": {
+"oral": 1,
+"injection": 25,
+"other": 2,
+"routes": [],
+"ncts": [
+"NCT04941872",
+"NCT04457232",
+"NCT05931302",
+"NCT05172310",
+"NCT04457258"
+],
+"n": 28,
+"route_n": {
+"intravenous": 20,
+"other mucosal": 2,
+"injection": 5,
+"oral": 1
+}
+},
+"Fimaporfin": {
+"oral": 0,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02947854",
+"NCT01900158",
+"NCT04099888"
+],
+"n": 3,
+"route_n": {
+"other injection": 1,
+"injection": 1,
+"intravenous": 1
+}
+},
+"Fluciclatide": {
+"oral": 0,
+"injection": 4,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01492192",
+"NCT00565721",
+"NCT01961583",
+"NCT00918281"
+],
+"n": 4,
+"route_n": {
+"injection": 3,
+"intravenous": 1
+}
+},
+"Gamma-Cyclodextrin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"H3B-8800": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02841540"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"Iseganan": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00022373"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"Lapemelanotide zapixetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Livoletide": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03790865"
+],
+"n": 1,
+"route_n": {
+"subcutaneous": 1
+}
+},
+"Maraciclatide": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01440517"
+],
+"n": 1,
+"route_n": {
+"injection": 1
+}
+},
+"Murepavadin": {
+"oral": 0,
+"injection": 1,
+"other": 2,
+"routes": [],
+"ncts": [
+"NCT03409679",
+"NCT03582007"
+],
+"n": 2,
+"route_n": {
+"other mucosal": 2,
+"intravenous": 1
+}
+},
+"Nendratareotide Uzatansine": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Nepadutant": {
+"oral": 4,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01258153",
+"NCT00655083",
+"NCT01532518",
+"NCT01309009"
+],
+"n": 4,
+"route_n": {
+"oral": 4
+}
+},
+"Nim811": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Onzigolide": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Paluratide": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Pl-3994": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01304628",
+"NCT04318145"
+],
+"n": 2,
+"route_n": {
+"subcutaneous": 1,
+"intravenous": 1
+}
+},
+"Pl-8177": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT05466890"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"Pristinamycin IA": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Pristinamycin IIA": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"RM2": {
+"oral": 0,
+"injection": 13,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02483884",
+"NCT03113617",
+"NCT03831711",
+"NCT02624518",
+"NCT03731026"
+],
+"n": 13,
+"route_n": {
+"intravenous": 10,
+"injection": 3
+}
+},
+"Recanaclotide": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Rmc-5552": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT05557292",
+"NCT04774952"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"Rofapitide tetraxetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Satoreotide Tetraxetan": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03773133"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"Satoreotide Trizoxetan": {
+"oral": 0,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03220217",
+"NCT03697551",
+"NCT03773133"
+],
+"n": 3,
+"route_n": {
+"intravenous": 3
+}
+},
+"Scy 635": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01290965"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"Selepressin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Solnatide": {
+"oral": 0,
+"injection": 0,
+"other": 1,
+"routes": [],
+"ncts": [
+"NCT03567577"
+],
+"n": 1,
+"route_n": {
+"inhaled/nasal": 1
+}
+},
+"Sulanemadlin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Surotomycin": {
+"oral": 4,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01598311",
+"NCT01597505",
+"NCT02835105",
+"NCT02835118"
+],
+"n": 4,
+"route_n": {
+"oral": 4
+}
+},
+"THR-184": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01830920"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"Talogreptide mesaroxetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Tavilermide": {
+"oral": 0,
+"injection": 0,
+"other": 5,
+"routes": [],
+"ncts": [
+"NCT01960010",
+"NCT05848128",
+"NCT02665234",
+"NCT03925727",
+"NCT02634853"
+],
+"n": 5,
+"route_n": {
+"ophthalmic": 5,
+"topical": 1
+}
+},
+"Tt-232": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Tzp-102": {
+"oral": 3,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00889486",
+"NCT01664637",
+"NCT01452815"
+],
+"n": 3,
+"route_n": {
+"oral": 3
+}
+},
+"Valspodar": {
+"oral": 0,
+"injection": 5,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00004217",
+"NCT00003207",
+"NCT00006363",
+"NCT00003190",
+"NCT00002912"
+],
+"n": 5,
+"route_n": {
+"intravenous": 5
+}
+},
+"Vapreotide": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"(177lu)dota-biotin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"(68ga)-rm2": {
+"oral": 0,
+"injection": 11,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02483884",
+"NCT03113617",
+"NCT02624518",
+"NCT03731026",
+"NCT02559115"
+],
+"n": 11,
+"route_n": {
+"intravenous": 8,
+"injection": 3
+}
+},
+"(68ga)ga-fapi-46": {
+"oral": 1,
+"injection": 4,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT05957250",
+"NCT07549841",
+"NCT07215182",
+"NCT07118176",
+"NCT07069725"
+],
+"n": 5,
+"route_n": {
+"injection": 3,
+"intravenous": 1,
+"oral": 1
+}
+},
+"(68ga)ga-rm2": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"(d-meala)3-(etval)4-csa": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"(trp(me)4)-ac-compstatin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+".alpha.-cyclodextrin": {
+"oral": 4,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03002168",
+"NCT02055716",
+"NCT01131299",
+"NCT02999620"
+],
+"n": 4,
+"route_n": {
+"oral": 4
+}
+},
+".gamma.-cyclodextrin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"177LU-ST2210": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03188328"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"177lu-st2210": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03188328"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"212Pb-DOTAMTATE": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"212Pb-VMT-alpha-NET": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06479811",
+"NCT06427798"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"212Pb-VMT01": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT05655312"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"212pb-dotamtate": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"4(1mew)": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"64Cu-SAR-BBN": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"64Cu-SARTATE": {
+"oral": 0,
+"injection": 4,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03936426",
+"NCT04023331",
+"NCT04440956",
+"NCT04438304"
+],
+"n": 4,
+"route_n": {
+"intravenous": 4
+}
+},
+"64cu-sar-bbn": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"67Cu-SARTATE": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03936426",
+"NCT04023331"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"68GA-RM2": {
+"oral": 0,
+"injection": 12,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02483884",
+"NCT03113617",
+"NCT03831711",
+"NCT02624518",
+"NCT03731026"
+],
+"n": 12,
+"route_n": {
+"intravenous": 9,
+"injection": 3
+}
+},
+"68Ga-FAPI-46": {
+"oral": 0,
+"injection": 17,
+"other": 1,
+"routes": [],
+"ncts": [
+"NCT04457232",
+"NCT05931302",
+"NCT05172310",
+"NCT04457258",
+"NCT05262855"
+],
+"n": 18,
+"route_n": {
+"intravenous": 16,
+"injection": 1,
+"other mucosal": 1
+}
+},
+"68Ga-Pentixafor": {
+"oral": 0,
+"injection": 12,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06834412",
+"NCT05188872",
+"NCT06086327",
+"NCT03335670",
+"NCT04504526"
+],
+"n": 12,
+"route_n": {
+"intravenous": 12
+}
+},
+"68Ga-RM2": {
+"oral": 0,
+"injection": 12,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02483884",
+"NCT03113617",
+"NCT03831711",
+"NCT02624518",
+"NCT03731026"
+],
+"n": 12,
+"route_n": {
+"intravenous": 9,
+"injection": 3
+}
+},
+"68ga-rm2": {
+"oral": 0,
+"injection": 12,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02483884",
+"NCT03113617",
+"NCT03831711",
+"NCT02624518",
+"NCT03731026"
+],
+"n": 12,
+"route_n": {
+"intravenous": 9,
+"injection": 3
+}
+},
+"ADU S100": {
+"oral": 1,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03937141",
+"NCT02675439"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2,
+"oral": 1
+}
+},
+"ADU-S-100": {
+"oral": 1,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03937141",
+"NCT02675439"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2,
+"oral": 1
+}
+},
+"AEOL-10113": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"AH-111585": {
+"oral": 0,
+"injection": 4,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01492192",
+"NCT00565721",
+"NCT01961583",
+"NCT00918281"
+],
+"n": 4,
+"route_n": {
+"injection": 3,
+"intravenous": 1
+}
+},
+"AL 78898A": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"ALRN-6924": {
+"oral": 0,
+"injection": 6,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02909972",
+"NCT02264613",
+"NCT05622058",
+"NCT03725436",
+"NCT03654716"
+],
+"n": 6,
+"route_n": {
+"intravenous": 6
+}
+},
+"ALRN6924": {
+"oral": 0,
+"injection": 6,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02909972",
+"NCT02264613",
+"NCT05622058",
+"NCT03725436",
+"NCT03654716"
+],
+"n": 6,
+"route_n": {
+"intravenous": 6
+}
+},
+"AP-301": {
+"oral": 5,
+"injection": 0,
+"other": 3,
+"routes": [],
+"ncts": [
+"NCT03567577",
+"NCT06933472",
+"NCT02095626",
+"NCT01627613",
+"NCT06100627"
+],
+"n": 6,
+"route_n": {
+"inhaled/nasal": 3,
+"oral": 5
+}
+},
+"AP301": {
+"oral": 5,
+"injection": 0,
+"other": 3,
+"routes": [],
+"ncts": [
+"NCT03567577",
+"NCT06933472",
+"NCT02095626",
+"NCT01627613",
+"NCT06100627"
+],
+"n": 6,
+"route_n": {
+"inhaled/nasal": 3,
+"oral": 5
+}
+},
+"AUBE 00": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"AUBE-00": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT07030959"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"AUBE00": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT07030959"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"AZP 531": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"AZP-531": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03790865"
+],
+"n": 1,
+"route_n": {
+"subcutaneous": 1
+}
+},
+"AZP531": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03790865"
+],
+"n": 1,
+"route_n": {
+"subcutaneous": 1
+}
+},
+"Adh 1": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Adu s100": {
+"oral": 1,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03937141",
+"NCT02675439"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2,
+"oral": 1
+}
+},
+"Alpha cyclodextrin": {
+"oral": 4,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03002168",
+"NCT02055716",
+"NCT01131299",
+"NCT02999620"
+],
+"n": 4,
+"route_n": {
+"oral": 4
+}
+},
+"Alpha-cyclodextrin": {
+"oral": 4,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03002168",
+"NCT02055716",
+"NCT01131299",
+"NCT02999620"
+],
+"n": 4,
+"route_n": {
+"oral": 4
+}
+},
+"Alpha-dextrin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Alpha-schardinger dextrin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"AlphaMedix": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Alphamedix": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Alrn 6924": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Amdray": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00006363",
+"NCT00003190"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"Amphinex": {
+"oral": 0,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01606566",
+"NCT01900158",
+"NCT00993512"
+],
+"n": 3,
+"route_n": {
+"intravenous": 2,
+"injection": 1
+}
+},
+"Amy 101": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03316521"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"Ap-301": {
+"oral": 5,
+"injection": 0,
+"other": 3,
+"routes": [],
+"ncts": [
+"NCT03567577",
+"NCT06933472",
+"NCT02095626",
+"NCT01627613",
+"NCT06100627"
+],
+"n": 6,
+"route_n": {
+"inhaled/nasal": 3,
+"oral": 5
+}
+},
+"Ap301": {
+"oral": 5,
+"injection": 0,
+"other": 3,
+"routes": [],
+"ncts": [
+"NCT03567577",
+"NCT06933472",
+"NCT02095626",
+"NCT01627613",
+"NCT06100627"
+],
+"n": 6,
+"route_n": {
+"inhaled/nasal": 3,
+"oral": 5
+}
+},
+"Azp-531": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03790865"
+],
+"n": 1,
+"route_n": {
+"subcutaneous": 1
+}
+},
+"BAY 1214952": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"BAY-1214952": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"BAY-86-7548": {
+"oral": 0,
+"injection": 8,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03113617",
+"NCT03831711",
+"NCT02624518",
+"NCT04264208",
+"NCT01205321"
+],
+"n": 8,
+"route_n": {
+"intravenous": 8
+}
+},
+"BIM-23A760": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01018953",
+"NCT00994214"
+],
+"n": 2,
+"route_n": {
+"subcutaneous": 2
+}
+},
+"BMS 753493": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"BMS 986189": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"BMS-753493": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00550017",
+"NCT00546247"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"BMS-986189": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"BMS753493": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00550017",
+"NCT00546247"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"BMX 010": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"BMY-41606": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"BMY-41606 ACETATE": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"BQ123": {
+"oral": 1,
+"injection": 8,
+"other": 1,
+"routes": [],
+"ncts": [
+"NCT01119417",
+"NCT04907838",
+"NCT00722215",
+"NCT00915070",
+"NCT00586820"
+],
+"n": 10,
+"route_n": {
+"intravenous": 8,
+"topical": 1,
+"other injection": 1,
+"oral": 1
+}
+},
+"BRII 693": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"BRII-693": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Balixafortida": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Bioparox": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"CABIOTRAXETAN LUTETIUM LU-177": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"CB-183,315": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"CB-183315": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"CDN AGONIST ADU-S100": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"CEND 1": {
+"oral": 0,
+"injection": 6,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06261359",
+"NCT06592664",
+"NCT05121038",
+"NCT05712356",
+"NCT05042128"
+],
+"n": 6,
+"route_n": {
+"intravenous": 6
+}
+},
+"CEND-1": {
+"oral": 0,
+"injection": 6,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06261359",
+"NCT06592664",
+"NCT05121038",
+"NCT05712356",
+"NCT05042128"
+],
+"n": 6,
+"route_n": {
+"intravenous": 6
+}
+},
+"CID 078": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"CID-078": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"CID-078 Monotherapy": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"CID078": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"CYT 1010": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"CYT-1010": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT07905105"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"CYT1010": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT07905105"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"Cabiotraxetan lutetium Lu-177": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Cabiotraxetan lutetium lu-177": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Cavamax w 6 food": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Cavamax w6": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Cavamax w8": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Cb-183, 315": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Cefilavancina": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Cefilavancine": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Celdex a 100": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Certepetida": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Cilengitida": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Compstatin 40": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Compstatin analog 4(1mew)": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Compstatin analog peptide cp40": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Copper-64 labelled sar-bombesin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Cu-64 SAR-bombesin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Cu-64 SARTATE": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03936426",
+"NCT04023331"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"Cu-67 SARTATE": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03936426",
+"NCT04023331"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"Cyclo(d-trp-d-asp-pro-d-val-leu)": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Cyclodextrin, gamma-": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Cyclohexaamylose": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Cyclomaltohexaose": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Cyclomaltooctaose": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Cyclooctaamylose": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Cys-his-ala-val-cys": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"D-3": {
+"oral": 23,
+"injection": 1,
+"other": 4,
+"routes": [],
+"ncts": [
+"NCT02005302",
+"NCT03584529",
+"NCT00960037",
+"NCT00976339",
+"NCT04067726"
+],
+"n": 25,
+"route_n": {
+"oral": 23,
+"topical": 2,
+"subcutaneous": 1,
+"inhaled/nasal": 1,
+"other mucosal": 1
+}
+},
+"D-3 hydrochloride": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"DEB 025": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"DEB-025": {
+"oral": 9,
+"injection": 0,
+"other": 7,
+"routes": [],
+"ncts": [
+"NCT01970904",
+"NCT01446250",
+"NCT01975337",
+"NCT01860326",
+"NCT01500772"
+],
+"n": 9,
+"route_n": {
+"topical": 7,
+"oral": 9
+}
+},
+"DEB025": {
+"oral": 9,
+"injection": 0,
+"other": 7,
+"routes": [],
+"ncts": [
+"NCT01970904",
+"NCT01446250",
+"NCT01975337",
+"NCT01860326",
+"NCT01500772"
+],
+"n": 9,
+"route_n": {
+"topical": 7,
+"oral": 9
+}
+},
+"DEBIO 025": {
+"oral": 2,
+"injection": 0,
+"other": 1,
+"routes": [],
+"ncts": [
+"NCT00854802",
+"NCT00537407"
+],
+"n": 2,
+"route_n": {
+"topical": 1,
+"oral": 2
+}
+},
+"DEBIO-025": {
+"oral": 2,
+"injection": 0,
+"other": 1,
+"routes": [],
+"ncts": [
+"NCT00854802",
+"NCT00537407"
+],
+"n": 2,
+"route_n": {
+"topical": 1,
+"oral": 2
+}
+},
+"DEBIO025": {
+"oral": 2,
+"injection": 0,
+"other": 1,
+"routes": [],
+"ncts": [
+"NCT00854802",
+"NCT00537407"
+],
+"n": 2,
+"route_n": {
+"topical": 1,
+"oral": 2
+}
+},
+"DOTA-JR-11": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT04689893",
+"NCT04997317"
+],
+"n": 2,
+"route_n": {
+"subcutaneous": 1,
+"intravenous": 1
+}
+},
+"DOTAMTATE PB-212": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"DP-05-094": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Depreotida": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Docrised": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Docrised (mexico)": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Dolcanatida": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Dopastatin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Dota satoreotide": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Dotamtate lead pb-212": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Dotamtate pb-212": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"E-458": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"EMD 121974": {
+"oral": 0,
+"injection": 17,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00112866",
+"NCT01517776",
+"NCT01276496",
+"NCT00085254",
+"NCT00077155"
+],
+"n": 17,
+"route_n": {
+"intravenous": 17
+}
+},
+"EMD-12192": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"EMD-121974": {
+"oral": 0,
+"injection": 17,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00112866",
+"NCT01517776",
+"NCT01276496",
+"NCT00085254",
+"NCT00077155"
+],
+"n": 17,
+"route_n": {
+"intravenous": 17
+}
+},
+"Elironrasib": {
+"oral": 2,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT07397338",
+"NCT06128551"
+],
+"n": 2,
+"route_n": {
+"oral": 2
+}
+},
+"Elisidepsin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Exherin": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01825603"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"F-18 RGD-K5": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"FAPI-46 GA-68": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT07118176"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"FAPI-46 Ga-68": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT07118176"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"FE 202158": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01000649"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"FE 202767": {
+"oral": 0,
+"injection": 0,
+"other": 1,
+"routes": [],
+"ncts": [
+"NCT02545127"
+],
+"n": 1,
+"route_n": {
+"inhaled/nasal": 1
+}
+},
+"FE-202158": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01000649"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"FE-202767": {
+"oral": 0,
+"injection": 0,
+"other": 1,
+"routes": [],
+"ncts": [
+"NCT02545127"
+],
+"n": 1,
+"route_n": {
+"inhaled/nasal": 1
+}
+},
+"FE202158": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01000649"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"Fapi-46 ga-68": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT07118176"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"Fe 202767": {
+"oral": 0,
+"injection": 0,
+"other": 1,
+"routes": [],
+"ncts": [
+"NCT02545127"
+],
+"n": 1,
+"route_n": {
+"inhaled/nasal": 1
+}
+},
+"Fe-200440": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01723982"
+],
+"n": 1,
+"route_n": {
+"subcutaneous": 1
+}
+},
+"Fe-202158": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01000649"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"Fimaporfina": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Fimaporfine": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Flopristin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Flotegatide": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02325349"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"Flotegatide F 18": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Flotegatide F-18": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Fusafungin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Fusafungina": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Fusarine": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Ga-68 FAPI-46": {
+"oral": 0,
+"injection": 7,
+"other": 1,
+"routes": [],
+"ncts": [
+"NCT04457232",
+"NCT04457258",
+"NCT04147494",
+"NCT06769828",
+"NCT05518903"
+],
+"n": 8,
+"route_n": {
+"intravenous": 7,
+"other mucosal": 1
+}
+},
+"Ga-68 RM2": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Ga-PentixaFor": {
+"oral": 0,
+"injection": 6,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06871176",
+"NCT06125028",
+"NCT06246357",
+"NCT05222269",
+"NCT07007325"
+],
+"n": 6,
+"route_n": {
+"intravenous": 6
+}
+},
+"Gallium Ga 68 FAPI-46": {
+"oral": 0,
+"injection": 6,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT04457232",
+"NCT04457258",
+"NCT04147494",
+"NCT05518903",
+"NCT04459273"
+],
+"n": 6,
+"route_n": {
+"intravenous": 6
+}
+},
+"Gallium Ga 68 pentixafor": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Gallium ga 68 fapi-46": {
+"oral": 0,
+"injection": 6,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT04457232",
+"NCT04457258",
+"NCT04147494",
+"NCT05518903",
+"NCT04459273"
+],
+"n": 6,
+"route_n": {
+"intravenous": 6
+}
+},
+"Gallium-68-fapi-46": {
+"oral": 0,
+"injection": 7,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT04457232",
+"NCT04457258",
+"NCT04147494",
+"NCT05518903",
+"NCT04459273"
+],
+"n": 7,
+"route_n": {
+"intravenous": 7
+}
+},
+"Gamma cyclodextrin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"H3B 8800": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02841540"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"H3B8800": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02841540"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"H3b 8800": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02841540"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"Hynic-TOC": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"IB-367": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"IB-367-03": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"ISEGANAN HYDROCHLORIDE": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"ITF 2984": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"ITF-2984": {
+"oral": 0,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01897844",
+"NCT01871844",
+"NCT02111044"
+],
+"n": 3,
+"route_n": {
+"subcutaneous": 3
+}
+},
+"ITF2984": {
+"oral": 0,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01897844",
+"NCT01871844",
+"NCT02111044"
+],
+"n": 3,
+"route_n": {
+"subcutaneous": 3
+}
+},
+"IW-9179": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01712412"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"Ins no.458": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Ins-458": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Irvalec": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Iseganan hydrochloride": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Iseganan hydrochloride anhydrous": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Iseganan hydrochloride hydrate": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"JR-11-NODAGA": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"LEAD (212PB) BAMZIREOTIDE NAVOXETAN": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"LEAD (212PB) LAPEMELANOTIDE ZAPIXETAN": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"LEAD BAMZIREOTIDE NAVOXETAN": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"LEAD LAPEMELANOTIDE ZAPIXETAN": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"LS 301": {
+"oral": 0,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06713564",
+"NCT04105062",
+"NCT05900986"
+],
+"n": 3,
+"route_n": {
+"intravenous": 3
+}
+},
+"LS-301": {
+"oral": 0,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06713564",
+"NCT04105062",
+"NCT05900986"
+],
+"n": 3,
+"route_n": {
+"intravenous": 3
+}
+},
+"LS301": {
+"oral": 0,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06713564",
+"NCT04105062",
+"NCT05900986"
+],
+"n": 3,
+"route_n": {
+"intravenous": 3
+}
+},
+"LSTA-1": {
+"oral": 0,
+"injection": 7,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06261359",
+"NCT06592664",
+"NCT05121038",
+"NCT05712356",
+"NCT05042128"
+],
+"n": 7,
+"route_n": {
+"intravenous": 6,
+"other injection": 1
+}
+},
+"LSTA1": {
+"oral": 0,
+"injection": 7,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06261359",
+"NCT06592664",
+"NCT05121038",
+"NCT05712356",
+"NCT05042128"
+],
+"n": 7,
+"route_n": {
+"intravenous": 6,
+"other injection": 1
+}
+},
+"LUNA 18": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"LUNA-18": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT05012618"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"LUNA18": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT05012618"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"LY 2510924": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"LY-2510924": {
+"oral": 0,
+"injection": 4,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02652871",
+"NCT02737072",
+"NCT01391130",
+"NCT01439568"
+],
+"n": 4,
+"route_n": {
+"subcutaneous": 4,
+"intravenous": 1
+}
+},
+"LY2510924": {
+"oral": 0,
+"injection": 4,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02652871",
+"NCT02737072",
+"NCT01391130",
+"NCT01439568"
+],
+"n": 4,
+"route_n": {
+"subcutaneous": 4,
+"intravenous": 1
+}
+},
+"Lead (212pb) bamzireotide navoxetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Lead (212pb) lapemelanotide zapixetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Lead Pb 212 bamzireotide navoxetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Lead Pb 212 lapemelanotide zapixetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Lead-212 dotamtate": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Linopristin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Livoletida": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Locabiosol": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Locabiotal": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Lonodelestat": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Lsta1": {
+"oral": 0,
+"injection": 7,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06261359",
+"NCT06592664",
+"NCT05121038",
+"NCT05712356",
+"NCT05042128"
+],
+"n": 7,
+"route_n": {
+"intravenous": 6,
+"other injection": 1
+}
+},
+"Lutetium Lu 177 cabiotraxetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"MIM D-3 HYDROCHLORIDE": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"MIM-D3": {
+"oral": 0,
+"injection": 0,
+"other": 2,
+"routes": [],
+"ncts": [
+"NCT01960010",
+"NCT01257607"
+],
+"n": 2,
+"route_n": {
+"ophthalmic": 2
+}
+},
+"MIM-D3 hydrochloride": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"MIW 815": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03172936"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"MIW-815": {
+"oral": 1,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03937141",
+"NCT03172936",
+"NCT02675439"
+],
+"n": 3,
+"route_n": {
+"intravenous": 3,
+"oral": 1
+}
+},
+"MIW815": {
+"oral": 1,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03937141",
+"NCT03172936",
+"NCT02675439"
+],
+"n": 3,
+"route_n": {
+"intravenous": 3,
+"oral": 1
+}
+},
+"ML RR-S2 CDA": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"MPS-429": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"MT-II": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"MW-815": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Maraciclatida": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"MeCOSar-Tyr3-octreotate": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Melanotan II": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Melanotan-II": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Merotocin": {
+"oral": 0,
+"injection": 0,
+"other": 1,
+"routes": [],
+"ncts": [
+"NCT02545127"
+],
+"n": 1,
+"route_n": {
+"inhaled/nasal": 1
+}
+},
+"Mikamycin A": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Mikamycin B": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Miw815": {
+"oral": 1,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03937141",
+"NCT03172936",
+"NCT02675439"
+],
+"n": 3,
+"route_n": {
+"intravenous": 3,
+"oral": 1
+}
+},
+"MnTE-2-PyP": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Murepavadina": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Murepavadine": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"NC 100692": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"NC-100692": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"NC100692": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"NODAGA-JR11": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT04897542",
+"NCT04491851"
+],
+"n": 2,
+"route_n": {
+"intravenous": 1,
+"injection": 1
+}
+},
+"NSC-729477": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"NXL103 component: Flopristin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"NXL103 component: Linopristin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Nim-811": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"OPS-202": {
+"oral": 0,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03220217",
+"NCT03697551",
+"NCT03773133"
+],
+"n": 3,
+"route_n": {
+"intravenous": 3
+}
+},
+"Octastatin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Octastatin acetate": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Ops202": {
+"oral": 0,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03220217",
+"NCT03697551",
+"NCT03773133"
+],
+"n": 3,
+"route_n": {
+"intravenous": 3
+}
+},
+"Ostreogrycin A": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Ostreogrycin B": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"P-829": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"P829": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"PM 02734": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"PM-02734": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00404521",
+"NCT00884845"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"PM02734": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00404521",
+"NCT00884845"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"POL 6014": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"POL-6014": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03748199"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"POL-6326": {
+"oral": 0,
+"injection": 6,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01905475",
+"NCT01841476",
+"NCT04826016",
+"NCT01413568",
+"NCT01105403"
+],
+"n": 6,
+"route_n": {
+"intravenous": 6
+}
+},
+"POL-7080": {
+"oral": 0,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02110459",
+"NCT02096315",
+"NCT02096328"
+],
+"n": 3,
+"route_n": {
+"intravenous": 3
+}
+},
+"POL6014": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03748199"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"POL6326": {
+"oral": 0,
+"injection": 6,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01905475",
+"NCT01841476",
+"NCT04826016",
+"NCT01413568",
+"NCT01105403"
+],
+"n": 6,
+"route_n": {
+"intravenous": 6
+}
+},
+"POL7080": {
+"oral": 0,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02110459",
+"NCT02096315",
+"NCT02096328"
+],
+"n": 3,
+"route_n": {
+"intravenous": 3
+}
+},
+"POT-4": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00473928"
+],
+"n": 1,
+"route_n": {
+"intravitreal": 1
+}
+},
+"PSC 833": {
+"oral": 0,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00003207",
+"NCT00006363",
+"NCT00003190"
+],
+"n": 3,
+"route_n": {
+"intravenous": 3
+}
+},
+"PSC833": {
+"oral": 0,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00003207",
+"NCT00006363",
+"NCT00003190"
+],
+"n": 3,
+"route_n": {
+"intravenous": 3
+}
+},
+"Paluratida": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Pb-212 DOTAMTATE": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Pen-221": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02936323"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"Pentixafor": {
+"oral": 0,
+"injection": 21,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06773663",
+"NCT04859959",
+"NCT06871176",
+"NCT06834412",
+"NCT05188872"
+],
+"n": 21,
+"route_n": {
+"intravenous": 21
+}
+},
+"Pl8177": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT05466890"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"Plomb (212pb) bamzireotide navoxetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Plomb (212pb) lapemelanotide zapixetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Plomo (212pb) bamzireotida navoxetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Plomo (212pb) lapemelanotide zapixetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Pol6326": {
+"oral": 0,
+"injection": 6,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01905475",
+"NCT01841476",
+"NCT04826016",
+"NCT01413568",
+"NCT01105403"
+],
+"n": 6,
+"route_n": {
+"intravenous": 6
+}
+},
+"Pol7080": {
+"oral": 0,
+"injection": 3,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02110459",
+"NCT02096315",
+"NCT02096328"
+],
+"n": 3,
+"route_n": {
+"intravenous": 3
+}
+},
+"Pot-4": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00473928"
+],
+"n": 1,
+"route_n": {
+"intravitreal": 1
+}
+},
+"QPX-9003": {
+"oral": 0,
+"injection": 1,
+"other": 1,
+"routes": [],
+"ncts": [
+"NCT04808414"
+],
+"n": 1,
+"route_n": {
+"other mucosal": 1,
+"intravenous": 1
+}
+},
+"QPX9003": {
+"oral": 0,
+"injection": 1,
+"other": 1,
+"routes": [],
+"ncts": [
+"NCT04808414"
+],
+"n": 1,
+"route_n": {
+"other mucosal": 1,
+"intravenous": 1
+}
+},
+"RC-160": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"RC-160 ACETATE": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"RGD-K5": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"RM 2": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"RM-2": {
+"oral": 0,
+"injection": 13,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02483884",
+"NCT03113617",
+"NCT03831711",
+"NCT02624518",
+"NCT03731026"
+],
+"n": 13,
+"route_n": {
+"intravenous": 10,
+"injection": 3
+}
+},
+"RM-2 GA-68": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"RMC 5127": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"RMC 6291": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"RMC 9805": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06040541"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"RMC-5127": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT07349537"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"RMC-6291": {
+"oral": 3,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06162221",
+"NCT05462717",
+"NCT06128551"
+],
+"n": 3,
+"route_n": {
+"oral": 3
+}
+},
+"RMC-9805": {
+"oral": 4,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06162221",
+"NCT06445062",
+"NCT06922591",
+"NCT06040541"
+],
+"n": 4,
+"route_n": {
+"oral": 4
+}
+},
+"RMC5127": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT07349537"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"RMC6291": {
+"oral": 3,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06162221",
+"NCT05462717",
+"NCT06128551"
+],
+"n": 3,
+"route_n": {
+"oral": 3
+}
+},
+"RMC9805": {
+"oral": 4,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06162221",
+"NCT06445062",
+"NCT06922591",
+"NCT06040541"
+],
+"n": 4,
+"route_n": {
+"oral": 4
+}
+},
+"RO-7033877": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02165332",
+"NCT02165293"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"RO7033877": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02165332",
+"NCT02165293"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"RVT-2001": {
+"oral": 1,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02841540"
+],
+"n": 1,
+"route_n": {
+"oral": 1
+}
+},
+"Recanaclotida": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Ringdex c": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Ro7033877": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02165332",
+"NCT02165293"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"S-314": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"S314": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"SAR-BBN": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"SAR-BBN CU-64": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"SAR-bombesin": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"SARTATE": {
+"oral": 0,
+"injection": 4,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03936426",
+"NCT04023331",
+"NCT04440956",
+"NCT04438304"
+],
+"n": 4,
+"route_n": {
+"intravenous": 4
+}
+},
+"SCY-635": {
+"oral": 2,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01290965",
+"NCT01265511"
+],
+"n": 2,
+"route_n": {
+"oral": 2
+}
+},
+"SDZ PSC 833": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"SDZ-PSC 833": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"SP-333": {
+"oral": 2,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01983306",
+"NCT01705938"
+],
+"n": 2,
+"route_n": {
+"oral": 2
+}
+},
+"ST-2210 LU-177": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Sanvar": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Sar-bbn cu-64": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Sartate": {
+"oral": 0,
+"injection": 4,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03936426",
+"NCT04023331",
+"NCT04440956",
+"NCT04438304"
+],
+"n": 4,
+"route_n": {
+"intravenous": 4
+}
+},
+"Satoreotida tetraxetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Satoreotida trizoxetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Satoreotide dota": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Selepresina": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Selepressine": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Solnatida": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Staphylomycin M1": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Streptogramin A": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Streptogramin B": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Surotomicina": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Surotomycine": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"TAVILERMIDE HYDROCHLORIDE": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"TBR-760": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT04335357"
+],
+"n": 1,
+"route_n": {
+"subcutaneous": 1
+}
+},
+"TD-1792": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00442832"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"THR 184": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"THR184": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT01830920"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"TLN-232": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00422786",
+"NCT00735332"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"TPCS2a": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00993512"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"Tavilermida": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Tavilermide hydrochloride": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Tbr-760": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT04335357"
+],
+"n": 1,
+"route_n": {
+"subcutaneous": 1
+}
+},
+"Td-1792": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00442832"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"Tln-232": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT00422786",
+"NCT00735332"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"UNIL 025": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"UNIL-025": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"UNIL025": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Ucasareotida dasaroxetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Ucasareotide dasaroxetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"VAPREOTIDE ACETATE": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"VMT-alpha-NET": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06479811",
+"NCT06427798"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"VMT01": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT05655312",
+"NCT04904120"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"Vernamycin B alpha": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Virginiamycin M1": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Zoldonrasib": {
+"oral": 4,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT07621718",
+"NCT07777822",
+"NCT07397338",
+"NCT07805954"
+],
+"n": 4,
+"route_n": {
+"oral": 4
+}
+},
+"iRGD": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06261359"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"64Cu-FAP-2286": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT04621435"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"68Ga-FAP-2286": {
+"oral": 0,
+"injection": 5,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT04939610",
+"NCT07523607",
+"NCT04621435",
+"NCT07144085",
+"NCT05180162"
+],
+"n": 5,
+"route_n": {
+"intravenous": 5
+}
+},
+"Copper-64 labeled (64Cu-) FAP-2286": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT04621435"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"FAP 2286": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT04939610"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"FAP-2286": {
+"oral": 0,
+"injection": 5,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT04939610",
+"NCT07523607",
+"NCT04621435",
+"NCT07144085",
+"NCT05180162"
+],
+"n": 5,
+"route_n": {
+"intravenous": 5
+}
+},
+"GALLIUM (68GA) ROFAPITIDE TETRAXETAN": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"GALLIUM ROFAPITIDEXETAN": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Galio (68ga) rofapitida tetraxetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Gallium (68Ga) rofapitide tetraxetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Gallium (68ga) rofapitide tetraxetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Gallium Ga 68 FAP-2286": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Gallium-68 labelled (68Ga-) FAP-2286": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT04621435",
+"NCT07144085"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"177 Lu-PSMA-I&T": {
+"oral": 1,
+"injection": 9,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT07958717",
+"NCT06343038",
+"NCT07090369",
+"NCT04886986",
+"NCT06361810"
+],
+"n": 9,
+"route_n": {
+"other injection": 1,
+"intravenous": 8,
+"oral": 1
+}
+},
+"177Lu-NeoB": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06379217"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"177Lu-PNT2002": {
+"oral": 0,
+"injection": 4,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT05496959",
+"NCT06322576",
+"NCT05230251",
+"NCT06361810"
+],
+"n": 4,
+"route_n": {
+"intravenous": 4
+}
+},
+"177Lu-PSMA-I&T": {
+"oral": 1,
+"injection": 9,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT07958717",
+"NCT06343038",
+"NCT07090369",
+"NCT04886986",
+"NCT06361810"
+],
+"n": 9,
+"route_n": {
+"other injection": 1,
+"intravenous": 8,
+"oral": 1
+}
+},
+"177Lu-labeled PNT2002": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT05496959"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"64Cu-PSMA-I&T": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"68Ga-NeoBOMB1": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02931929"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"AAA603": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Ac225-PSMA I&T": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Boclatixafortide": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"CPCR4-2": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Ga-NeoB": {
+"oral": 0,
+"injection": 4,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06379217",
+"NCT05739942",
+"NCT05889728",
+"NCT05870579"
+],
+"n": 4,
+"route_n": {
+"intravenous": 3,
+"injection": 1
+}
+},
+"Ga68-NeoBOMB1": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03698370"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"Gallium Ga 68 DOTA-NeoBOMB1": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT03698370"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"Gallium Ga 68 boclatixafortide": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Gallium NeoB": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT05870579"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"Lu-NeoB": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06379217",
+"NCT05739942"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"Lutetium Lu 177 zadavotide guraxetan": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Lutetium NeoB": {
+"oral": 0,
+"injection": 0,
+"other": 0,
+"routes": [],
+"ncts": []
+},
+"Lutetium-177 PSMA-I&T": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT04291300"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"Lutetium-177-PSMA-I&T": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT04291300"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
+},
+"NeoB": {
+"oral": 0,
+"injection": 4,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT06379217",
+"NCT05739942",
+"NCT05889728",
+"NCT05870579"
+],
+"n": 4,
+"route_n": {
+"intravenous": 4
+}
+},
+"NeoBOMB1": {
+"oral": 0,
+"injection": 2,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT02931929",
+"NCT03698370"
+],
+"n": 2,
+"route_n": {
+"intravenous": 2
+}
+},
+"PNT-2002": {
+"oral": 1,
+"injection": 6,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT05496959",
+"NCT06322576",
+"NCT05230251",
+"NCT06361810",
+"NCT06033001"
+],
+"n": 6,
+"route_n": {
+"intravenous": 6,
+"oral": 1
+}
+},
+"PNT2002": {
+"oral": 1,
+"injection": 6,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT05496959",
+"NCT06322576",
+"NCT05230251",
+"NCT06361810",
+"NCT06033001"
+],
+"n": 6,
+"route_n": {
+"intravenous": 6,
+"oral": 1
+}
+},
+"PSMA I&T": {
+"oral": 2,
+"injection": 17,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT07621692",
+"NCT07958717",
+"NCT05867615",
+"NCT04291300",
+"NCT06343038"
+],
+"n": 17,
+"route_n": {
+"intravenous": 16,
+"other injection": 1,
+"oral": 2
+}
+},
+"Zadavotide guraxetan": {
+"oral": 0,
+"injection": 1,
+"other": 0,
+"routes": [],
+"ncts": [
+"NCT07611110"
+],
+"n": 1,
+"route_n": {
+"intravenous": 1
+}
 }
 }

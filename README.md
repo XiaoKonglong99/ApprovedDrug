@@ -1,11 +1,14 @@
 # Approved & clinical small-molecule drugs: a three-agent build, cross-check and merge
 
-A table of **6,256 small-molecule drugs** with their **SMILES** and their status at six regulators:
+A table of **6,342 small-molecule drugs** with their **SMILES** and their status at six regulators:
 **FDA** (US), **EMA** (EU centralised), **EU national** authorities, **NMPA** (China), **PMDA** (Japan) and **ANVISA** (Brazil).
 It also records how the table was made. Three AI coding agents were given the same task, each built its own
 table, each then cross-checked all three, and the results were merged, checked online and extended.
+A fourth round added the macrocycles (cyclic peptides and others up to 2,000 Da) that ChEMBL does not call
+small molecules.
 
-Main file: **[`[BEST]final_small_molecule_drugs_Claude.csv`](%5BBEST%5Dfinal_small_molecule_drugs_Claude.csv)**
+Main file: **[`[TOP]final_small_molecule_drugs_Claude.csv`](%5BTOP%5Dfinal_small_molecule_drugs_Claude.csv)**  
+Macrocycles only: **[`[TOP]ApprovedDrug_CT_2026Nov_MC_only.csv`](%5BTOP%5DApprovedDrug_CT_2026Nov_MC_only.csv)**
 
 ```
 Name,SMILES,FDA,EMA,EU_National,NMPA,PMDA,ANVISA
@@ -26,6 +29,10 @@ Dexketoprofen,C[C@H](C(=O)O)c1cccc(C(=O)c2ccccc2)c1,NA,Stage 4,1996,Approved,NA,
   - 补上 Carrimycin（可利霉素，混合物，列出全部三种活性组分）和 2014–2026 年间漏掉的大批中国 1 类新药。漏掉的原因有两个：药监局更名（SFDA→CFDA→NMPA），以及中英文/INN 命名不一致。
   - 新增巴西 ANVISA 和欧盟成员国国家审批（EU_National）两列。
   - 最后提取大环分子（MRS ≥ 12，195 个），并计算全部 MolDs 和 Onion 层级。
+- **第四轮（Claude，大环分子补漏）**：第一轮只取 ChEMBL 的 "Small molecule"，而 ChEMBL 把多数环肽标为 "Protein"（环糊精标为 "Oligosaccharide"，很多混合物和放射性配体标为 "Unknown"）。所以这些大环分子要么缺失（如 LUNA18 = paluratide、多黏菌素 B、生长抑素），要么只从 DrugCentral 进来、缺欧盟成员国/日本/中国/巴西数据（如替考拉宁的日本批准）。
+  - 新增 87 个 ≤2,000 Da 的大环分子，补全 30 个已有大环分子的 75 个单元格，删除 1 个错误行（Epoetin alfa：蛋白，却带着一个大环内酯的结构）。大环分子由 195 个增至 281 个。
+  - 超过 2,000 Da 的按大分子处理，不收录（如 sugammadex 2,002.2、motixafortide 2,159.6、rusfertide 2,442）。
+  - 本轮未重算 MolDs / Onion（`ApprovedDrug_CT_2026Nov_MC_MolDs_Onion.csv` 仍是 11 月 26 日的 195 个分子）。
 
 ### 总结
 
@@ -34,14 +41,15 @@ Dexketoprofen,C[C@H](C(=O)O)c1cccc(C(=O)c2ccccc2)c1,NA,Stage 4,1996,Approved,NA,
 3. **数据源的结构性盲点，比 Agent 能力更决定结果。** 中国数据缺失源于药监局更名和中文名映射。欧盟有大量只走成员国审批、从不出现在 EMA 中央数据库里的老药。巴西 ANVISA 1999 年成立前的记录不完整。不专门处理这些盲点，换哪个 Agent 都会漏。
 4. **"多 Agent 交叉 + 联网抽检 + 规则清洗"有效，但抽检有限。** 联网核实了约 280 个单元格/条目，其余约 3,700 个冲突单元格按抽检得出的规则裁决（例如：日本年份以 Claude 为准；中国 1998–2003 年的年份视为再注册年份；单独由 Gemini 声称的批准不采信）。
 5. **成本差异很大。** Gemini 最快（23.5 分钟）；DeepSeek 最慢（约 39.5 分钟），且因反复重读上下文，总 token 约 6,000 万；Claude 约 35 分钟。
-6. **偏差声明：** 第三轮的修正和这份 README 由 Claude 完成。排名以联网核实的打分为依据（见下文），但读者应考虑"自己评自己"的可能偏差。
+6. **偏差声明：** 第三、四轮的修正和这份 README 由 Claude 完成。排名以联网核实的打分为依据（见下文），但读者应考虑"自己评自己"的可能偏差。
 
 ---
 
 ## Contents
 
 ```
-[BEST]final_small_molecule_drugs_Claude.csv   final table (6 regulators)
+[TOP]final_small_molecule_drugs_Claude.csv    final table (6 regulators)
+[TOP]ApprovedDrug_CT_2026Nov_MC_only.csv      the macrocycles only (copy of App_CT_MC/ApprovedDrug_CT_2026Nov_MC_only.csv)
 results/
   final_small_molecule_drugs_detailed_Claude.csv   + InChIKey, every source's raw value, evidence for each cell
   crosscheck_conflicts_Claude.csv                  every cell where the three agents disagree (3,681)
@@ -51,13 +59,14 @@ round2_crosscheck/        round 2: each agent's cross-check of all three tables
   claude/    analysis scripts, PubChem SMILES check, online-verification log with per-agent scores
   deepseek/  DeepSeek's report, its final table and evidence table
   gemini/    (Gemini's round-2 files were written outside this folder; see its README)
-pipeline/                 round 3: final merge + the extra sources
+pipeline/                 rounds 3-4: final merge + the extra sources
   crosscheck_merge_Claude.py   builds the final table
   curation/      web-verified overrides, additions and name aliases (hand-checked)
   nmpa_fix/      China: Chinese-name rescue + verified list of China-first innovative drugs
   anvisa/        Brazil: ANVISA open data + Brazil trial sites
   eu_national/   EU national authorities: France ANSM, Spain AEMPS, EMA Article 57
   common/        multilingual name mapper, Wikidata label lookup
+  macrocycle_rescue/  round 4: macrocycles ChEMBL types Protein / Unknown / Oligosaccharide (e.g. LUNA18)
 App_CT_MC/                macrocycles: is_MC flag, MolDs + Onion layers (MacrocycleWizard, not included)
 data/                     shared downloads and caches (large raw files are not published)
 run_all.sh                rebuilds everything after round 1
@@ -189,6 +198,76 @@ Germany (BfArM), Italy (AIFA) and Sweden (MPA) do not publish dated bulk lists, 
 - Molecules that came only from the new sources are filled from DrugCentral (the source DeepSeek used) for FDA/EMA/PMDA.
 - Every manual change, with its source, is in [`pipeline/curation/`](pipeline/curation): 66 cell overrides, 145 additions, 84 name aliases.
 
+## Round 4: macrocycles that ChEMBL does not call small molecules (Claude)
+
+**The gap.** Round 1 built the molecule universe from ChEMBL `molecule_type = "Small molecule"`, and every later
+matcher (FDA, EMA, PMDA, NMPA, ANVISA, EU national, trials) looks names up in that small-molecule index. ChEMBL types
+most cyclic peptides as "Protein", cyclodextrins as "Oligosaccharide", and many mixtures and radioligands as
+"Unknown". Such macrocycles were therefore either:
+- **missing**, e.g. LUNA18 (INN paluratide; ChEMBL has a structure-less PALURATIDE record plus an unnamed literature
+  record with the structure and no clinical phase), polymyxin B, somatostatin, pentetreotide; or
+- **present only through DrugCentral, with gaps**, e.g. teicoplanin (EU_National Stage 2, PMDA NA) or octreotide
+  (EU_National NA).
+
+**What was done** ([`pipeline/macrocycle_rescue/`](pipeline/macrocycle_rescue); macrocycles only, MRS ≥ 12 and parent
+MW ≤ 2,000 Da; heavier ones are treated as macromolecules):
+1. **Universe**: all 2,959 clinical-phase ChEMBL 37 records typed Protein / Oligosaccharide / Oligonucleotide /
+   Unknown (`fetch_chembl_nonsmall.py`), folded into their ChEMBL parents as in round 1. Structures come from ChEMBL,
+   else from PubChem by name (`pubchem_names.py`, 2,098 names, cached), else from the hand-checked list
+   [`mc_curated_Claude.csv`](pipeline/macrocycle_rescue/mc_curated_Claude.csv). The list also covers LUNA18-type
+   compounds that have no ChEMBL clinical record, found by literature and pipeline research (e.g. AUBE00, the
+   Revolution Medicines KRAS(ON) macrocycles, BMS-986189, lonodelestat, NXL103, the PSMA-I&T radioligand zadavotide guraxetan). PubChem hits are used only after
+   review, because PubChem's name → structure mapping is wrong for several peptides (its "LUNA18" is a linear,
+   mis-drawn structure; its "Epoetin Alfa" is a macrolide).
+2. **Status at the six regulators** with exactly the round-1 / round-3 sources and rules (Drugs@FDA; KEGG + EMA
+   medicines; ANSM + AEMPS + Article 57; KEGG Japan; NMPA news + database snapshot; ANVISA; ClinicalTrials.gov), but
+   looked up in a name index of these molecules (`build_mc_rescue.py`). Product names of defined mixtures pass their
+   status to every component (pristinamycin and mikamycin → pristinamycin IA and IIA; NXL103 → linopristin and
+   flopristin). Synonyms that belong to another table row are not used (e.g. "gramicidin" is the linear gramicidin D
+   row, not gramicidin S); ambiguous codes are dropped (bare "AP301" also names an unrelated phosphate binder, so
+   solnatide is matched by its INN only).
+3. **Merge**: the rows enter [`crosscheck_merge_Claude.py`](pipeline/crosscheck_merge_Claude.py) as source `MC`, last
+   in every year tie-break, so they fill gaps but do not replace another source's year. Two existing rules extend to
+   it: the PMDA "KEGG year wins" rule (MC reads the same KEGG tables with Claude's code), and the NMPA 1998–2003
+   re-registration rule.
+4. **Web-verified cells** for blind spots of the matchers (KEGG lists felypressin only in a combination and
+   enviomycin only as a category line; the Italian 1988 and Japanese 1998 teicoplanin approvals are not in the
+   registers used) went into `pipeline/curation/` with their sources. Enviomycin and HYNIC-TOC (Tektrotyd) are
+   verified additions.
+
+**Result**: 87 macrocycles added (12 approved somewhere, 75 trial-only), 75 cells filled or corrected in 30 existing
+macrocycle rows, and 1 row removed. The removed row is Epoetin alfa, a 165-residue protein whose DeepSeek row carried
+an unrelated macrolide SMILES (the same error is in PubChem CID 92043599). The macrocycle list grows from 195 to 281.
+Every change to a pre-existing row is listed in
+[`mc_rescue_changes_Claude.csv`](pipeline/macrocycle_rescue/mc_rescue_changes_Claude.csv); every candidate considered,
+with MW, MRS and the reason it was kept or dropped, is in
+[`mc_rescue_candidates_Claude.csv`](pipeline/macrocycle_rescue/mc_rescue_candidates_Claude.csv).
+
+| Examples added | FDA | EMA | EU_National | NMPA | PMDA | ANVISA |
+|---|---|---|---|---|---|---|
+| Paluratide (LUNA18) | Stage 1 | NA | NA | NA | Stage 1 | NA |
+| Polymyxin B | 1954 | Stage 4 | 1953 | Approved | Approved | 2000 |
+| Somatostatin | Stage 2/3 | Stage 3 | 1993 | Approved | NA | 1988 |
+| Pentetreotide (In-111 Octreoscan) | 1994 | NA | 1995 | NA | Approved | 2015 |
+| Pristinamycin IA / IIA | NA | Stage 4 | 1983 | NA | NA | 1999 |
+| Felypressin | NA | NA | 1980 | NA | 1975 | Approved |
+
+**Left out on purpose**:
+- **Over 2,000 Da**: sugammadex (2,002.2, just over the limit), dirucotide 2,013.3, ristocetin 2,053.9, motixafortide
+  2,159.6, rusfertide 2,442, ziconotide 2,639, zilucoplan ~3,562, and bicycle toxin conjugates.
+- **No public structure**, although clinical: PN-943, PTG-100, PTG-200, PL9643, VT1021, ZT-01, MRX-8, PA-001, THR-149
+  and others.
+- **No regulator or trial record in the six regions**: e.g. gramicidin S, ornipressin, cargutocin, partricin,
+  hachimycin.
+
+**Found, not changed**:
+- *Mannatide* (甘露聚糖肽, a polysaccharide–peptide complex) carries an unrelated ~400 Da macrolactam SMILES from
+  DeepSeek. It is kept because its route note was curated by hand; it probably belongs out of scope.
+- The row *Copper dotatate Cu-64* also holds Ga-68 dotatate, so its FDA 2016 is NETSPOT (Ga-68); Cu-64 Detectnet
+  is 2020.
+- EU_National "Approved" for centrally authorised-only drugs (e.g. setmelanotide, sotorasib) comes from the
+  Iceland / Liechtenstein / Norway listings in Article 57. This was already so for small molecules.
+
 ## The final table
 
 **Columns:** `Name, SMILES, FDA, EMA, EU_National, NMPA, PMDA, ANVISA`
@@ -202,16 +281,16 @@ Germany (BfArM), Italy (AIFA) and Sweden (MPA) do not publish dated bulk lists, 
 
 | Column | Year | Approved (no year) | Trial stage only | NA |
 |---|---|---|---|---|
-| FDA | 2,024 | 132 | 2,650 | 1,450 |
-| EMA (centralised) | 730 | 0 | 2,444 | 3,082 |
-| EU_National | 1,239 | 844 | 1,811 | 2,362 |
-| NMPA | 717 | 998 | 715 | 3,826 |
-| PMDA | 542 | 933 | 567 | 4,214 |
-| ANVISA | 1,176 | 366 | 482 | 4,232 |
+| FDA | 2,027 | 131 | 2,723 | 1,461 |
+| EMA (centralised) | 729 | 0 | 2,488 | 3,125 |
+| EU_National | 1,262 | 856 | 1,840 | 2,384 |
+| NMPA | 717 | 1,001 | 725 | 3,899 |
+| PMDA | 545 | 945 | 568 | 4,284 |
+| ANVISA | 1,180 | 373 | 493 | 4,296 |
 
-- **6,256** molecules: 3,575 approved by at least one regulator, 2,681 in clinical trials only, 231 approved by all six.
-- **Scope**: small molecules up to 2,000 Da. Salts and hydrates are folded into the parent, and the SMILES is the parent structure. Proteins, antibodies, oligonucleotides, cells and gene therapies are excluded; ChEMBL classes cyclic peptides such as ciclosporin as proteins, so most of those are excluded too. Esters and prodrugs that are separate drugs stay separate rows (e.g. tenofovir alafenamide).
-- **Mixtures** are listed one row per active component when the components are defined (Carrimycin).
+- **6,342** molecules: 3,586 approved by at least one regulator, 2,756 in clinical trials only, 234 approved by all six.
+- **Scope**: small molecules up to 2,000 Da. Salts and hydrates are folded into the parent, and the SMILES is the parent structure. Proteins, antibodies, oligonucleotides, cells and gene therapies are excluded. ChEMBL classes cyclic peptides such as ciclosporin as proteins; since round 4, macrocyclic peptides ≤2,000 Da are included all the same (linear peptides: see Limitations). Esters and prodrugs that are separate drugs stay separate rows (e.g. tenofovir alafenamide).
+- **Mixtures** are listed one row per active component when the components are chemically distinct (Carrimycin, pristinamycin IA + IIA, NXL103, the cyclic tyrocidine part of tyrothricin). Mixtures of close homologues are listed as their principal component (colistin, polymyxin B1, teicoplanin).
 
 ### How each cell is decided (`pipeline/crosscheck_merge_Claude.py`)
 
@@ -225,7 +304,8 @@ Germany (BfArM), Italy (AIFA) and Sweden (MPA) do not publish dated bulk lists, 
    - **NMPA**: DeepSeek's 1998–2003 years → Approved.
    - A lone Gemini "Approved (Year N/A)" that no other agent supports is ignored, because it was wrong in every checked case.
 4. **Not approved**: the highest trial phase any source reports for that region.
-5. **Web-verified overrides and additions** are applied last.
+5. **Macrocycle rescue** (`MC`, round 4): last in every year tie-break; takes Claude's place in the PMDA KEGG rule for molecules Claude's table did not have.
+6. **Web-verified overrides and additions** are applied last.
 
 ### Macrocycles (`App_CT_MC/`)
 
@@ -235,11 +315,11 @@ Uses the MacrocycleWizard package (not included here; it has its own repository)
 |---|---|
 | `[BEST]ApprovedDrug_CT_2026Nov.csv` | copy of the final table |
 | `[BEST]ApprovedDrug_CT_2026Nov_isMC.csv` | + `MRS` (macrocycle ring size: bonds in the largest ring after stripping substituents) and `is_MC` (MRS ≥ 12) |
-| `ApprovedDrug_CT_2026Nov_MC_only.csv` | the **195** macrocycles (MRS 12–36; e.g. the three Carrimycin components and utidelone, MRS 16; sirolimus, MRS 29) |
-| `ApprovedDrug_CT_2026Nov_MC_MolDs_Onion.csv` | all **151 MolDs** (groups A–K) and the **Macrocycle Onion** layer SMILES (ring, peripheral, substituent, …) for every macrocycle; 0 failures |
-| `ApprovedDrug_CT_2026Nov_MC_routes.csv` | **route of administration** per macrocycle with the evidence from each source; the class (`Route_Class`: Oral 80 / Injection 83 / Oral + Injection 24 / Non-oral (other) 8), `Routes` and `Route_Source` are also added to the two macrocycle files above |
+| `ApprovedDrug_CT_2026Nov_MC_only.csv` | the **281** macrocycles (MRS 12–53; e.g. the three Carrimycin components and utidelone, MRS 16; sirolimus, MRS 29; paluratide, MRS 34); 87 of them added in round 4 |
+| `ApprovedDrug_CT_2026Nov_MC_MolDs_Onion.csv` | all **151 MolDs** (groups A–K) and the **Macrocycle Onion** layer SMILES (ring, peripheral, substituent, …) for the **195 macrocycles of 26 Nov 2026**; 0 failures. Not recalculated in round 4: the 87 added macrocycles are missing, and it still lists Epoetin alfa (dropped) |
+| `ApprovedDrug_CT_2026Nov_MC_routes.csv` | **route of administration** per macrocycle with the evidence from each source; the class (`Route_Class`: Oral 106 / Injection 134 / Oral + Injection 26 / Non-oral (other) 12 / Unknown 3), `Routes` and `Route_Source` are also added to `ApprovedDrug_CT_2026Nov_MC_only.csv` (and to the MolDs file when it lists the same molecules) |
 
-`add_route_info.py` decides the route from marketed products for approved drugs (Drugs@FDA, EMA Article 57, France ANSM, Chinese product dosage forms), from ClinicalTrials.gov intervention descriptions for trial-only compounds, and from ChEMBL route flags as a last resort; 38 doubtful cases were checked online (`route_overrides_Claude.csv`).
+`add_route_info.py` decides the route from marketed products for approved drugs (Drugs@FDA, EMA Article 57, France ANSM, Chinese product dosage forms), from ClinicalTrials.gov intervention descriptions for trial-only compounds (for round-4 compounds also under their code names, e.g. LUNA18), and from ChEMBL route flags as a last resort; 38 doubtful cases were checked online, and 11 round-4 compounds and the hand-written notes (e.g. Primycin) were added (`route_overrides_Claude.csv`). The macrocycle CSVs are written as UTF-8 with BOM so that Excel shows the Chinese product names correctly.
 
 `calc_mc_molds_onion.py` calls MacrocycleWizard's `CalculateAll` without modifying the package. It adds one fallback: when cutting off a substituent splits an aromatic system that RDKit cannot kekulize (e.g. rifaximin), it kekulizes the whole molecule first.
 
@@ -247,18 +327,19 @@ Uses the MacrocycleWizard package (not included here; it has its own repository)
 
 ```bash
 pip install -r requirements.txt
-./run_all.sh                      # China rescue -> China list -> ANVISA -> EU national -> merge -> macrocycles -> routes
+./run_all.sh                      # China rescue -> China list -> ANVISA -> EU national -> macrocycle rescue -> merge -> macrocycles -> routes
 ```
 
 - `run_all.sh` uses the caches in `data/` and `pipeline/*/raw/` when present. Otherwise it downloads ANVISA open data, ANSM BDPM, AEMPS CIMA, the EMA Article 57 workbook, and ChEMBL / ClinicalTrials.gov through Claude's round-1 loader; the last one takes about 15 minutes.
-- The macrocycle step needs an environment that can import MacrocycleWizard. Set `WIZARD_PY=/path/to/python`.
+- `PY` needs Python ≥ 3.12 (Claude's round-1 script uses 3.12 f-strings). The macrocycle step needs an environment that can import MacrocycleWizard: set `WIZARD_PY=/path/to/python` and `MACROCYCLEWIZARD_DIR` to the checkout that contains the `MacrocycleWizard/` package.
+- The macrocycle rescue reads the previous `results/` table to link its rows to existing ones; rows that exist only through it are ignored, so a rerun gives the same table (checked).
 - Re-running the pipeline after the folder reorganisation reproduced the final table exactly.
 - Round-1 tables are inputs and are not rebuilt. Each agent's script is in `round1_agents/` (Claude: `python3 collect_drugs.py`; DeepSeek: `python3 collect_drugs_Deepseek.py`, needs `pg8000`; Gemini: `python3 collect_small_molecule_drugs_Gemini.py --output …`).
 - Online lookups (Wikidata, PubChem) are cached in the repository (`wikidata_*_hits.csv`), so results are stable.
 
 ## Limitations
 
-- **Coverage of the online checks**: about 280 items were checked online (85 conflicting cells, 145 China-first drugs, 31 ANVISA cells, 16 SMILES skeletons). The other conflicts (3,681 cells) are settled by rules derived from those checks.
+- **Coverage of the online checks**: about 280 items were checked online in round 3 (85 conflicting cells, 145 China-first drugs, 31 ANVISA cells, 16 SMILES skeletons), plus in round 4 the structures and trials of about 40 macrocycles and 7 regulator cells for 5 drugs. The other conflicts (3,681 cells) are settled by rules derived from those checks.
 - **"First approval" years are only as good as each source**:
   - FDA dates before 1982 in Drugs@FDA are sometimes re-filing dates.
   - EU_National years are the earliest product *still listed* in France or Spain, so older withdrawn products are missing.
@@ -268,8 +349,9 @@ pip install -r requirements.txt
 - **Metal-containing salts**: for salts such as lithium carbonate or silver nitrate, the agents' salt stripping kept the counter-ion and dropped the active metal. This was fixed for the platinum drugs, cisplatin and meglumine antimoniate only.
 - **Trial coverage**: ClinicalTrials.gov under-covers China, Japan and Brazil; trials registered only in ChiCTR, jRCT or ReBEC are missed.
 - **Name mapping** (Chinese, Portuguese, French, Spanish → INN) matched 81–90% of product records. The rest are mostly combinations, herbals, vitamins, excipients or misspellings.
-- **Peptides**: inclusion is inconsistent between ChEMBL-based and DrugCentral-based rows (≤2,000 Da peptides from DrugCentral are kept; ChEMBL "protein" peptides are not).
-- **Bias**: the round-3 work and this README were done by Claude, one of the three agents. Rankings rest on the verification scores above.
+- **Peptides**: macrocyclic peptides ≤2,000 Da are covered since round 4. Linear peptides are still inconsistent (≤2,000 Da linear peptides from DrugCentral are kept; ChEMBL "protein" linear peptides are not).
+- **Macrocycles without a public structure** (e.g. PN-943, PTG-100/200, THR-149) cannot be added; macrocycles ChEMBL types as small molecules but whose trials or products use a name ChEMBL does not list can still be missing (round 4 only covered the non-small-molecule types plus literature/pipeline research).
+- **Bias**: the round-3 and round-4 work and this README were done by Claude, one of the three agents. Rankings rest on the verification scores above.
 
 ## Data sources and terms
 

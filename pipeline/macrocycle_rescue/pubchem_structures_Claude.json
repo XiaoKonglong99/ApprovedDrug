@@ -1,0 +1,474 @@
+{
+ "10033875": {
+  "CID": 10033875,
+  "InChIKey": "UGVOBAHBYOONQU-UHFFFAOYSA-I",
+  "MolecularFormula": "C48H44Cl5MnN8",
+  "MolecularWeight": "965.1",
+  "SMILES": "CCN\\1C=CC=C/C1=C\\2/C3=NC(=C(C4=NC(=C(C5=CC=C([N-]5)C(=C6C=CC2=N6)C7=CC=CC=[N+]7CC)C8=CC=CC=[N+]8CC)C=C4)C9=CC=CC=[N+]9CC)C=C3.[Cl-].[Cl-].[Cl-].[Cl-].[Cl-].[Mn+3]",
+  "Title": "Bmx-010"
+ },
+ "11136668": {
+  "CID": 11136668,
+  "InChIKey": "YGXCETJZBDTKRY-DZCVGBHJSA-N",
+  "MolecularFormula": "C45H54N8O10",
+  "MolecularWeight": "867.0",
+  "SMILES": "CC[C@@H]1C(=O)N2CCC[C@H]2C(=O)N([C@H](C(=O)N3CCC(=O)C[C@H]3C(=O)N[C@H](C(=O)O[C@@H]([C@@H](C(=O)N1)NC(=O)C4=C(C=CC=N4)O)C)C5=CC=CC=C5)CC6=CC=C(C=C6)N(C)C)C",
+  "Title": "Mikamycin B"
+ },
+ "11170867": {
+  "CID": 11170867,
+  "InChIKey": "QVFLVLMYXXNJDT-CSBVGUNJSA-N",
+  "MolecularFormula": "C65H90N14O19S2",
+  "MolecularWeight": "1435.6",
+  "SMILES": "C[C@H]([C@H]1C(=O)N[C@@H](CSSC[C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)N1)CCCCN)CC2=CNC3=CC=CC=C32)CC4=CC=C(C=C4)O)NC(=O)[C@@H](CC5=CC=CC=C5)NC(=O)CN6CCN(CCN(CCN(CC6)CC(=O)O)CC(=O)O)CC(=O)O)C(=O)N[C@@H]([C@@H](C)O)C(=O)O)O",
+  "Title": "Dotatate"
+ },
+ "11979956": {
+  "CID": 11979956,
+  "InChIKey": "RZWQQZWPVPHLSY-NCZWHYCESA-N",
+  "MolecularFormula": "C116H168N4O36",
+  "MolecularWeight": "2194.6",
+  "SMILES": "C[C@@H]1[C@H]([C@@H]([C@@H]([C@@H](O1)OC\\2CC3C(C(CC(O3)(CC(CC(CCCC(CC(CC(=O)CC(=O)OC(C(/C=C/C=C/C=C/C=C/C=C/C=C/C=C2)C)C(C)CCC(CC(=O)C4=CC=C(C=C4)N)O)O)O)O)O)O)O)C(=O)O)O)N)O.C[C@@H]1[C@H]([C@@H]([C@@H]([C@@H](O1)OC\\2CC3C(C(CC(O3)(CC(CC(CC(CC(CCCC(=O)CC(=O)OC(C(/C=C/C=C/C=C/C=C/C=C/C=C/C=C2)C)C(C)CCC(CC(=O)C4=CC=C(C=C4)N)O)O)O)O)O)O)O)C(=O)O)O)N)O",
+  "Title": "Trichomycin"
+ },
+ "124085715": {
+  "CID": 124085715,
+  "InChIKey": "RHPNSCBSKKTHPG-UHADKVPGSA-N",
+  "MolecularFormula": "C91H131N21O21S",
+  "MolecularWeight": "1887.2",
+  "SMILES": "CCCC[C@H]1C(=O)N[C@H](C(=O)N[C@@H](CSCC(=O)N[C@H](C(=O)N([C@H](C(=O)N[C@H](C(=O)N2CCC[C@H]2C(=O)N[C@H](C(=O)N[C@H](C(=O)N3C[C@@H](C[C@H]3C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N([C@H](C(=O)N1C)CCCC)C)CC4=CN(C5=CC=CC=C54)CC(=O)O)CCN)CC6=CNC7=CC=CC=C76)O)CC(C)C)CN)CC(=O)N)C)C)CC8=CC=C(C=C8)O)C(=O)NCC(=O)N)CC(C)C",
+  "Title": "CHEMBL5542643"
+ },
+ "129010506": {
+  "CID": 129010506,
+  "InChIKey": "IJHWVENTEFSNBC-OFPUNPKKSA-N",
+  "MolecularFormula": "C62H88N14O10",
+  "MolecularWeight": "1189.4",
+  "SMILES": "CC(C)NCCCC[C@H]1C(=O)N[C@@H](C(=O)N[C@H](C(=O)NCC(=O)N[C@H](CCC(=O)N[C@H](C(=O)N[C@@H](C(=O)N1)CC2=CC=C(C=C2)O)CC3=CC=CC=C3)C(=O)N[C@@H](CCCCNC(C)C)C(=O)N)CC4=CC5=CC=CC=C5C=C4)CCCN=C(N)N",
+  "Title": "CID 129010506"
+ },
+ "135228365": {
+  "CID": 135228365,
+  "InChIKey": "YXHMVRPWRYCPJP-CSBVGUNJSA-N",
+  "MolecularFormula": "C65H93N17O16S2",
+  "MolecularWeight": "1432.7",
+  "SMILES": "C[C@H]([C@H]1C(=O)N[C@@H](CSSC[C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)N1)CCCCN)CC2=CNC3=CC=CC=C32)CC4=CC=C(C=C4)O)NC(=O)[C@@H](CC5=CC=CC=C5)NC(=O)CN6CCN(CCN(CCN(CC6)CC(=O)N)CC(=O)N)CC(=O)N)C(=O)N[C@@H]([C@@H](C)O)C(=O)O)O",
+  "Title": "Dotamtate"
+ },
+ "135390762": {
+  "CID": 135390762,
+  "InChIKey": "GDWOOOCBNOMMTL-QYUKNOIISA-L",
+  "MolecularFormula": "C20H22N10Na2O10P2S2",
+  "MolecularWeight": "734.5",
+  "SMILES": "C1[C@@H]2[C@H]([C@H]([C@@H](O2)N3C=NC4=C(N=CN=C43)N)OP(=O)(OC[C@@H]5[C@H]([C@H]([C@@H](O5)N6C=NC7=C(N=CN=C76)N)O)OP(=S)(O1)[O-])[S-])O.[Na+].[Na+]",
+  "Title": "ML RR-S2 CDA Sodium Salt"
+ },
+ "135538643": {
+  "CID": 135538643,
+  "InChIKey": "JDECNKBYILMOLE-UTNWNAHBSA-N",
+  "MolecularFormula": "C40H51NO14",
+  "MolecularWeight": "769.8",
+  "SMILES": "C[C@@H]1/C=C\\C=C(\\C(=O)NC2=C(C(=C3C(=C2O)C(=O)C(=C4C3=C(/C(=C/[C@@]([C@@H]([C@@H]([C@H]([C@@H]([C@@H]([C@@H](C1O)C)O)C(=O)OC)O)C)O)(C)O)/C)OCO4)C)OC(=O)C)C)/C",
+  "Title": "methyl (7E,9Z,11R,13R,14R,15R,16R,17R,18R,19R,20E)-2-acetyloxy-12,14,16,18,19,31-hexahydroxy-3,7,11,13,17,19,21,27-octamethyl-6,28-dioxo-23,25-dioxa-5-azatetracyclo[20.7.1.14,29.026,30]hentriaconta-1,3,7,9,20,22(30),26,29(31)-octaene-15-carboxylate"
+ },
+ "135565128": {
+  "CID": 135565128,
+  "InChIKey": "AINQERPKMNDVQT-UHFFFAOYSA-N",
+  "MolecularFormula": "C132H96N12O18S6",
+  "MolecularWeight": "2330.6",
+  "SMILES": "C1CC2=C(C3=NC(=C(C4=CC=C(N4)C(=C5C=CC(=N5)C(=C1N2)C6=CC=CC=C6)C7=CC=CC=C7)C8=CC=C(C=C8)S(=O)(=O)O)C=C3)C9=CC=C(C=C9)S(=O)(=O)O.C1CC2=NC1=C(C3=CC=C(N3)C(=C4C=CC(=N4)C(=C5C=CC(=C2C6=CC=CC=C6)N5)C7=CC=C(C=C7)S(=O)(=O)O)C8=CC=C(C=C8)S(=O)(=O)O)C9=CC=CC=C9.C1CC2=NC1=C(C3=CC=C(N3)C(=C4C=CC(=N4)C(=C5C=CC(=C2C6=CC=C(C=C6)S(=O)(=O)O)N5)C7=CC=CC=C7)C8=CC=CC=C8)C9=CC=C(C=C9)S(=O)(=O)O",
+  "Title": "Fimaporfin"
+ },
+ "135566069": {
+  "CID": 135566069,
+  "InChIKey": "TURJYGRXEJIBGT-OCOMGVANSA-N",
+  "MolecularFormula": "C67H92N16O22S3",
+  "MolecularWeight": "1569.7",
+  "SMILES": "C[C@H]1CCC[C@@H]2[C@@H](N2CCOC(=O)OCCSSC[C@@H](C(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CC(=O)O)NC(=O)CC[C@@H](C(=O)O)NC(=O)C3=CC=C(C=C3)NCC4=CN=C5C(=N4)C(=O)NC(=N5)N)C[C@H](OC(=O)C[C@@H](C(C(=O)[C@@H]([C@H]1O)C)(C)C)O)/C(=C/C6=CSC(=N6)C)/C",
+  "Title": "Epofolate"
+ },
+ "137331866": {
+  "CID": 137331866,
+  "InChIKey": "WJBPMDZACHSXSD-HLAGHTPDSA-N",
+  "MolecularFormula": "C55H71N13O12S2",
+  "MolecularWeight": "1170.4",
+  "SMILES": "C[C@H]([C@H]1C(=O)N[C@@H](CSSC[C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)N1)CCCCN)CC2=CNC3=CC=CC=C32)CC4=CC=C(C=C4)O)NC(=O)[C@@H](CC5=CC=CC=C5)NC(=O)C6=CN=C(C=C6)NN)C(=O)N[C@H](CO)[C@@H](C)O)O",
+  "Title": "Hynic-toc"
+ },
+ "139400499": {
+  "CID": 139400499,
+  "InChIKey": "SDBGUEFOSXNKBX-HKBQPEDESA-N",
+  "MolecularFormula": "C41H57F2N11O9",
+  "MolecularWeight": "886.0",
+  "SMILES": "CN(CCCN1CCN(CC1)C(=O)CN2CCN(CCN(CCN(CC2)CC(=O)O)CC(=O)O)CC(=O)O)C3=CC4=C(C=CN=C4C=C3)C(=O)NCC(=O)N5CC(C[C@H]5C#N)(F)F",
+  "Title": "FAPi-46"
+ },
+ "139593443": {
+  "CID": 139593443,
+  "InChIKey": "HXUFICPASZINEN-FARVCQIJSA-N",
+  "MolecularFormula": "C69H103N17O14S2",
+  "MolecularWeight": "1458.8",
+  "SMILES": "CC([C@H]1C(=O)N[C@@H](CSSC[C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)N1)CCCCN)CC2=CNC3=CC=CC=C32)CC4=CC=C(C=C4)O)NC(=O)[C@@H](CC5=CC=CC=C5)NC(=O)CCCC(=O)NC67CNCCNCC(CNCCNC6)(CNCCNC7)C)C(=O)N[C@@H](C(C)O)C(=O)O)O",
+  "Title": "Ucasareotide Dasaroxetan"
+ },
+ "156336120": {
+  "CID": 156336120,
+  "InChIKey": "HJNFYLSFWYRSHS-CMZSUCOPSA-N",
+  "MolecularFormula": "C55H78FN9O8",
+  "MolecularWeight": "1012.3",
+  "SMILES": "CCN1C2=C3C=C(C=C2)N4CCO[C@H](C4)C[C@@H](C(=O)N5CCC[C@H](N5)C(=O)OCC(CC3=C1C6=C(N=CC=C6)[C@H](C)OC)(C)C)NC(=O)[C@H](C(C)C)N(C)C(=O)C7(CCN(CC7)C(=O)C#CC(C)(C)N(C)C)F",
+  "Title": "Elironrasib"
+ },
+ "156596528": {
+  "CID": 156596528,
+  "InChIKey": "HPLNQICCRXHOIA-CIYKLJAQSA-N",
+  "MolecularFormula": "C63H92IN11O23",
+  "MolecularWeight": "1498.4",
+  "SMILES": "C1CN(CCN(CCN(CCN1CC(=O)O)CC(=O)O)[C@H](CCC(=O)N[C@H](CC2=CC(=C(C=C2)O)I)C(=O)N[C@H](CC3=CC=CC=C3)C(=O)N[C@H](CCCCNC(=O)CCCCCCC(=O)NCCCC[C@@H](C(=O)O)NC(=O)N[C@@H](CCC(=O)O)C(=O)O)C(=O)O)C(=O)O)CC(=O)O",
+  "Title": "Zadavotide guraxetan"
+ },
+ "16129635": {
+  "CID": 16129635,
+  "InChIKey": "GSXRBRIWJGAPDU-BBVRJQLQSA-N",
+  "MolecularFormula": "C66H87N13O13",
+  "MolecularWeight": "1270.5",
+  "SMILES": "CC(C)C[C@H]1C(=O)N[C@@H](C(=O)N2CCC[C@H]2C(=O)N[C@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N1)CCCN)C(C)C)CC3=CC=C(C=C3)O)CCC(=O)N)CC(=O)N)CC4=CC=CC=C4)CC5=CC=CC=C5)CC6=CC=CC=C6",
+  "Title": "Tyrocidine A"
+ },
+ "16132294": {
+  "CID": 16132294,
+  "InChIKey": "OTKPPUXRIADSGD-PPRNARJGSA-N",
+  "MolecularFormula": "C83H92ClN9O31",
+  "MolecularWeight": "1747.1",
+  "SMILES": "C[C@H]1[C@@H]([C@@H](C[C@@H](O1)O[C@H]2[C@H]3C(=O)N[C@@H](C4=C(C(=CC(=C4)O)O)C5=C(C=CC(=C5)[C@H](C(=O)N3)NC(=O)[C@H]6C7=CC(=C(C(=C7)OC8=C(C=C2C=C8)Cl)O[C@H]9C([C@H]([C@@H]([C@H](O9)CO)O)O)O[C@H]1C[C@H]([C@H]([C@@H](O1)C)O)N)OC1=CC=C(C=C1)[C@H]([C@H](C(=O)N[C@H](C(=O)N6)C1=CC=C(C=C1)O)NC(=O)[C@@H](C1=CC=C(C=C1)O[C@H]1[C@@H]([C@@H]([C@H]([C@@H](O1)C)O)O)O)NC)O)O)C(=O)O)N)O",
+  "Title": "Avoparcin"
+ },
+ "16132360": {
+  "CID": 16132360,
+  "InChIKey": "PFEBYWJUETVBLJ-UHFFFAOYSA-N",
+  "MolecularFormula": "C90H101ClN8O40",
+  "MolecularWeight": "1970.2",
+  "SMILES": "CC1C(C(CC(O1)OC2C3C(=O)NC(C4=C(C(=CC(=C4)O)OC5C(C(C(C(O5)CO)O)O)O)C6=C(C=CC(=C6)C(C(=O)N3)NC(=O)C7C8=CC(=C(C(=C8)OC9=C(C=C2C=C9)Cl)OC1C(C(C(C(O1)COC1C(C(C(C(O1)CO)O)O)O)O)O)O)OC1=CC=C(CC2C(=O)NC(C3=CC(=C(C(=C3)OC3C(C(C(C(O3)CO)O)O)O)C)OC3=C(C=CC(=C3)C(C(=O)N2)N)O)C(=O)N7)C=C1)O)C(=O)OC)N)O",
+  "Title": "Actaplanin"
+ },
+ "16158103": {
+  "CID": 16158103,
+  "InChIKey": "WMEMLXDTLKSUOD-OGCOPIPOSA-N",
+  "MolecularFormula": "C72H102N22O18S2",
+  "MolecularWeight": "1627.9",
+  "SMILES": "CC[C@H](C)[C@@H](C(=O)N[C@H]1CSSC[C@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)CNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC1=O)C(C)C)CC2=CN(C3=CC=CC=C32)C)CCC(=O)N)CC(=O)O)CC4=CNC5=CC=CC=C54)C)CC6=CNC=N6)CCCNC(=N)N)C(=O)N[C@@H]([C@@H](C)O)C(=O)N)NC(=O)C",
+  "Title": "Unii-T3B2aiz4BF"
+ },
+ "162623755": {
+  "CID": 162623755,
+  "InChIKey": "IGFSJMMNMFFRJD-ZCQBSICASA-K",
+  "MolecularFormula": "C32H55LuN8O8S",
+  "MolecularWeight": "888.8",
+  "SMILES": "C1CN(CCN(CCN(CCN1CC(=O)NCCCCCCNCCCCC[C@H]2[C@@H]3[C@H](CS2)NC(=O)N3)CC(=O)[O-])CC(=O)[O-])CC(=O)[O-].[177Lu+3]",
+  "Title": "Cabiotraxetan lutetium lu-177"
+ },
+ "163203601": {
+  "CID": 163203601,
+  "InChIKey": "KLWPNIRYLYZAHQ-OQGSPRNHSA-N",
+  "MolecularFormula": "C82H124N24O27S2",
+  "MolecularWeight": "1942.1",
+  "SMILES": "CC(C)C[C@H]1C(=O)N[C@@H](CSSC[C@@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N1)C(C)C)CO)CO)CO)CC(=O)N)CC(=O)O)CC2=CC=C(C=C2)O)CC3=CC=C(C=C3)O)N)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CC4=CC=C(C=C4)O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CO)C(=O)O",
+  "Title": "Unii-616BV6U9G8"
+ },
+ "163408889": {
+  "CID": 163408889,
+  "InChIKey": "UHKLVUPDBJFFBB-ZCDGVBLYSA-N",
+  "MolecularFormula": "C67H99N13O18S3",
+  "MolecularWeight": "1470.8",
+  "SMILES": "CCCCCC(=O)N[C@H]1CSCC2=CC(=CC(=C2)CSCCNC(=O)CN3CCN(CCN(CCN(CC3)CC(=O)O)CC(=O)O)CC(=O)O)CSC[C@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H]4CCCN4C(=O)[C@@H]5CCCN5C1=O)[C@@H](C)O)CCC(=O)N)CC6=CC=CC=C6)C(=O)O",
+  "Title": "(5R,11S,17S,20S,23S,26S,29R)-23-(3-amino-3-oxopropyl)-26-benzyl-5-(hexanoylamino)-20-[(1R)-1-hydroxyethyl]-6,12,18,21,24,27-hexaoxo-35-[2-[[2-[4,7,10-tris(carboxymethyl)-1,4,7,10-tetrazacyclododec-1-yl]acetyl]amino]ethylsulfanylmethyl]-3,31-dithia-7,13,19,22,25,28-hexazatetracyclo[31.3.1.07,11.013,17]heptatriaconta-1(37),33,35-triene-29-carboxylic acid"
+ },
+ "164886680": {
+  "CID": 164886680,
+  "InChIKey": "YPHPUVJQSYACEN-HUVRVWIJSA-N",
+  "MolecularFormula": "C37H60N14O14S2",
+  "MolecularWeight": "989.1",
+  "SMILES": "CC(=O)N[C@H]1CSSC[C@H](NC(=O)[C@@H](NC(=O)[C@@H]2CCCN2C(=O)CNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)CNC(=O)[C@@H](NC1=O)CCCN=C(N)N)CC(=O)O)CCCCN)CC(=O)O)C(=O)N",
+  "Title": "Certepetide"
+ },
+ "166109779": {
+  "CID": 166109779,
+  "InChIKey": "ODEJISZUKJGCOB-JGYPXCJKSA-N",
+  "MolecularFormula": "C78H110F6N12O14",
+  "MolecularWeight": "1553.8",
+  "SMILES": "CCC[C@H]1C(=O)N[C@H](C(=O)N2CCC[C@H]2C(=O)N([C@H]3C/C=C\\CCN(C3=O)[C@H](C(=O)N(CC(=O)N[C@H](C(=O)N4C[C@@H](C[C@H]4C(=O)N(C5(CCC5)C(=O)N([C@H](C(=O)N([C@@H](CC(=O)N1C)C(=O)N(C)C)C)C6CCCC6)C)C)OCC)CCC7=CC(=C(C=C7)C(F)(F)F)OC)C)CC8=CC=C(C=C8)C(F)(F)F)C)[C@@H](C)CC",
+  "Title": "Schembl30064123"
+ },
+ "167713252": {
+  "CID": 167713252,
+  "InChIKey": "UWBFTPBTBRCKLM-DNBILXJJSA-K",
+  "MolecularFormula": "C67H96GaN13O18S3",
+  "MolecularWeight": "1535.7",
+  "SMILES": "[H+].CCCCCC(=O)N[C@H]1CSCC2=CC(=CC(=C2)CSCCNC(=O)CN3CCN(CCN(CCN(CC3)CC(=O)[O-])CC(=O)[O-])CC(=O)[O-])CSC[C@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H]4CCCN4C(=O)[C@@H]5CCCN5C1=O)[C@@H](C)O)CCC(=O)N)CC6=CC=CC=C6)C(=O)[O-].[68Ga+3]",
+  "Title": "gallium (68Ga) rofapitide tetraxetan"
+ },
+ "167713319": {
+  "CID": 167713319,
+  "InChIKey": "FFEZUEIKRUQWTE-MYFKLRRKSA-N",
+  "MolecularFormula": "C73H92N14O15S2",
+  "MolecularWeight": "1469.7",
+  "SMILES": "CC1(C(=[N+](C2=C1C3=CC=CC=C3C=C2)CCC(=O)[O-])C=CC=CC=CC=C4C(C5=C(N4CCC(=O)N[C@@H]6CSSC[C@H](NC(=O)[C@@H]7CCCN7C(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)CNC6=O)CCCN=C(N)N)CC(=O)O)CO)C(=O)N[C@@H](CCCCN)C(=O)O)C=CC8=CC=CC=C85)(C)C)C",
+  "Title": "Cronexitide Lanocianine"
+ },
+ "168201327": {
+  "CID": 168201327,
+  "InChIKey": "VKNNQJWNUPSOEK-VCAAAJMFSA-N",
+  "MolecularFormula": "C63H88F3N11O7",
+  "MolecularWeight": "1168.4",
+  "SMILES": "C[C@@H](C1=C(C=C(C=N1)N2CCN(CC2)C3CC3)C4=C5CC(COC(=O)[C@@H]6CCCN(N6)C(=O)[C@H](C[C@H]7CN(CCO7)C8=CC5=C(N4CC(F)(F)F)C=C8)NC(=O)[C@H](C9CCCC9)N1CC[C@@]2(C1)CCN(C2)C(=O)[C@H]1[C@H](N1C)C1CC1)(C)C)OC",
+  "Title": "Zoldonrasib"
+ },
+ "168429478": {
+  "CID": 168429478,
+  "InChIKey": "SPYWMRXLJVOTHY-RZLLKRBWSA-N",
+  "MolecularFormula": "C86H140N22O18",
+  "MolecularWeight": "1770.2",
+  "SMILES": "C[C@@H](C(=O)N[C@@H](C(C)C)C(=O)NCC(=O)N[C@@H](CC1=CN=CN1)C(=O)N[C@@H](CC(C)C)[C@H](CC(=O)N[C@@H](CC(C)C)C(=O)N)O)NC(=O)[C@H](CC2=CNC3=CC=CC=C32)NC(=O)[C@H](CCC(=O)N)NC(=O)[C@@H](CC4=CC=CC=C4)NC(=O)CCOCCOCCOCCOCCNC(=O)CCCC(=O)NC56CNCCNCC(CNCCNC5)(CNCCNC6)C",
+  "Title": "Talogreptide Mesaroxetan"
+ },
+ "168510686": {
+  "CID": 168510686,
+  "InChIKey": "LTTOZAFALSJSEY-GEIPQBTESA-N",
+  "MolecularFormula": "C76H106N20O18S3",
+  "MolecularWeight": "1684.0",
+  "SMILES": "C[C@H]1CN[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CSCC2=CC3=CC(=C2)CSC[C@@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N4CC[C@H]4C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CSC3)C(=O)N1)CCCCNC(=N)N)CC5=CC=C(C=C5)O)CC6=CC=CC=C6)CO)NC(=O)C)C(=O)N)CC(C)C)CC(=O)O)CCC(=O)N)CC7=CN=CN7",
+  "Title": "Irucalantide"
+ },
+ "171390017": {
+  "CID": 171390017,
+  "InChIKey": "MBDALAXLRYJVAO-AXWWBJHISA-N",
+  "MolecularFormula": "C63H87N15O11",
+  "MolecularWeight": "1230.5",
+  "SMILES": "CCCC[C@@H](C(=O)N[C@H]1CC(=O)NCCCC[C@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](NC(=O)[C@@H]2CCCN2C1=O)CC3=CC4=CC=CC=C4C=C3)CCCN=C(N)N)CC5=CNC6=CC=CC=C65)C(=O)N[C@H](C(C)C)C(=O)N7CCC[C@@H]7C(=O)N)NC(=O)C",
+  "Title": "Mifomelatide"
+ },
+ "171390144": {
+  "CID": 171390144,
+  "InChIKey": "STAKYPNDGKNQLT-OCCSEFAOSA-N",
+  "MolecularFormula": "C63H73N9O12",
+  "MolecularWeight": "1148.3",
+  "SMILES": "COC1=CC=CC2=CC(=C(C=C21)C[C@@H]3C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N4C[C@@H](C[C@H]4C(=O)N[C@H](C(=O)N3)CC5=CC=C(C=C5)O)OC(=O)NCCN)CC6=CC=CC=C6)CC7=CC=C(C=C7)OCC8=CC=CC=C8)CCCCN)OC",
+  "Title": "Stakypndgknqlt-occsefaosa-N"
+ },
+ "171390207": {
+  "CID": 171390207,
+  "InChIKey": "MPFVJMBPNXKNDA-QEQXBMPJSA-L",
+  "MolecularFormula": "C76H107CuN17O22",
+  "MolecularWeight": "1674.7",
+  "SMILES": "CC(C)C[C@@H](C(=O)N[C@@H](CC1=CNC2=CC=CC=C21)C(=O)N[C@@H](CO)C(=O)O)NC(=O)[C@H](CC3=CC=C(C=C3)O)NC(=O)[C@@H](CCCN=C(N)N)NC(=O)[C@@H](CO)NC(=O)[C@H](CC4=CC=CC=C4)NC(=O)[C@H](CC5CCCCC5)NC(=O)[C@H](CC(=O)O)NC(=O)CN6CCN(CCN(CCN(CC6)CC(=O)[O-])CC(=O)O)CC(=O)[O-].[64Cu+2]",
+  "Title": "QM8Hmm6rjp"
+ },
+ "172543417": {
+  "CID": 172543417,
+  "InChIKey": "LSUMJDILBCWSIG-ZFLRSTEBSA-N",
+  "MolecularFormula": "C47H63ClF6N8O6",
+  "MolecularWeight": "985.5",
+  "SMILES": "CC(C)C[C@H]1C(=O)N([C@H](C(=O)N(CCCCCCC[C@@H](C(=O)N1)N(C)C(=O)[C@H](C2CC2)NC(=O)[C@@H]3C[C@H](CN3C(=O)C4(CC(C4)(F)F)C(F)(F)F)F)C)CC5=C(C=CC(=C5)Cl)C6=CN(N=C6)C)C",
+  "Title": "(2S,4R)-N-[(1S)-2-[[(3S,6S,9S)-3-[[5-chloro-2-(1-methylpyrazol-4-yl)phenyl]methyl]-1,4-dimethyl-6-(2-methylpropyl)-2,5,8-trioxo-1,4,7-triazacyclohexadec-9-yl]-methylamino]-1-cyclopropyl-2-oxoethyl]-1-[3,3-difluoro-1-(trifluoromethyl)cyclobutanecarbonyl]-4-fluoropyrrolidine-2-carboxamide"
+ },
+ "172866299": {
+  "CID": 172866299,
+  "InChIKey": "REHVOBCVCVEVSO-TZTLFQJDSA-L",
+  "MolecularFormula": "C79H117N25O18Pb",
+  "MolecularWeight": "1916.9",
+  "SMILES": "CCCC[C@@H](C(=O)N[C@H]1CC2=CN(CCCC[C@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](NC(=O)[C@@H](NC1=O)CC3=CN=CN3)CC4=CC=CC=C4)CCCNC(=N)N)CC5=CNC6=CC=CC=C65)C(=O)N[C@@H](CCCCNC(=O)COCCOCCNC(=O)CN7CCN(CCN(CCN(CC7)CC(=O)[O-])CC(=O)N)CC(=O)[O-])C(=O)N)N=N2)NC(=O)C.[212Pb+2]",
+  "Title": "Gje2VT7wlr"
+ },
+ "172866335": {
+  "CID": 172866335,
+  "InChIKey": "QGVGTCHMAGOYCL-BYUNHRDPSA-L",
+  "MolecularFormula": "C72H104N16O20PbS2",
+  "MolecularWeight": "1789.8",
+  "SMILES": "C[C@H]([C@H]1C(=O)N[C@@H](CSSC[C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)N1)CCCCN)CC2=CNC3=CC=CC=C32)CC4=CC=C(C=C4)O)NC(=O)[C@@H](CC5=CC=CC=C5)NC(=O)CCOCCOCCNC(=O)CN6CCN(CCN(CCN(CC6)CC(=O)[O-])CC(=O)N)CC(=O)[O-])C(=O)N[C@H](CO)[C@@H](C)O)O.[212Pb+2]",
+  "Title": "Lead Bamzireotide Navoxetan Pb-212"
+ },
+ "175679038": {
+  "CID": 175679038,
+  "InChIKey": "JFORVBRBJPBOTP-QUYDRMBBSA-N",
+  "MolecularFormula": "C57H75N9O9S",
+  "MolecularWeight": "1062.3",
+  "SMILES": "C[C@H]1CO[C@@H]1C(=O)N[C@H]2[C@@H](C3=NC(=CS3)C4=CC5=C(C=C4)N(C(=C5CC(COC(=O)[C@@H]6C7CC(C7)N(C2=O)N6)(C)C)C8=C(N=CC(=C8)N9CCN(CC9)C1CC1)[C@H](C)OC)CCOC1CCOCC1)N1CC2(C1)COC2",
+  "Title": "(2S,3S)-N-((64S,3S,4S)-12-(5-(4-Cyclopropylpiperazin-1-yl)-2-((S)-1-methoxyethyl)pyridin-3-yl)-10,10-dimethyl-5,7-dioxo-3-(2-oxa-6-azaspiro[3.3]heptan-6-yl)-11-(2-((tetrahydro-2H-pyran-4-yl)oxy)ethyl)-11H-8-oxa-62,63-diaza-2(4,2)-thiazola-1(5,3)-indola-6(2,4)-bicyclo[3.1.1]heptanacycloundecaphane-4-yl)-3-methyloxetane-2-carboxamide"
+ },
+ "176507621": {
+  "CID": 176507621,
+  "InChIKey": "XRXBRIQKVLXFMJ-BCLXPCSMSA-N",
+  "MolecularFormula": "C48H80Cl2N16O13",
+  "MolecularWeight": "1160.2",
+  "SMILES": "CC[C@H]1C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)NCC[C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N1)CC(C)C)CCN)NC(=O)[C@H](CN)NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](CCN)NC(=O)C2=C(C=C(C=C2)Cl)Cl)[C@@H](C)O)CCN)CCN",
+  "Title": "Soralimixin"
+ },
+ "3084037": {
+  "CID": 3084037,
+  "InChIKey": "QCXJFISCRQIYID-IAEPZHFASA-N",
+  "MolecularFormula": "C63H88N12O16",
+  "MolecularWeight": "1269.4",
+  "SMILES": "CC[C@H](C)[C@H]1C(=O)N2CCC[C@H]2C(=O)N(CC(=O)N([C@H](C(=O)O[C@@H]([C@@H](C(=O)N1)NC(=O)C3=C(C(=O)C(=C4C3=NC5=C(C=CC(=C5O4)C)C(=O)N[C@H]6[C@H](OC(=O)[C@@H](N(C(=O)CN(C(=O)[C@@H]7CCCN7C(=O)[C@@H](NC6=O)C(C)C)C)C)C(C)C)C)C)N)C)C(C)C)C)C",
+  "Title": "Actinomycin C"
+ },
+ "3084089": {
+  "CID": 3084089,
+  "InChIKey": "NVJUPMZQNWDHTL-BGZDCYLNSA-N",
+  "MolecularFormula": "C58H84N2O19",
+  "MolecularWeight": "1113.3",
+  "SMILES": "C[C@H]1[C@@H]([C@H]([C@H]([C@H](O1)OC2CC3C(C(CC(O3)(CC(CC(CC(CC(CC(=O)CC(CC(=O)OC(C(C=CC=CC=CC=CC=CC=CC=C2)C)C(C)CCC(CC(=O)C4=CC=C(C=C4)N)O)O)O)O)O)O)O)O)C(=O)O)O)N)O",
+  "Title": "Partricin"
+ },
+ "3086679": {
+  "CID": 3086679,
+  "InChIKey": "BURNGCVAUVZERJ-MNIPIRDOSA-N",
+  "MolecularFormula": "C73H89ClN10O26",
+  "MolecularWeight": "1558.0",
+  "SMILES": "C[C@H]1[C@H]([C@@](C[C@@H](O1)O[C@@H]2[C@H]([C@@H]([C@H](O[C@H]2OC3=C4C=C5C=C3OC6=C(C=C(C=C6)[C@H]([C@H]7C(=O)N[C@@H](C8=C(C(=CC(=C8)O)O)C9=C(C=CC(=C9)[C@H](C(=O)N7)NC(=O)[C@@H]5NC(=O)[C@@H](NC(=O)[C@@H]([C@@H](C1=CC=C(O4)C=C1)O)NC(=O)[C@@H](CC(C)C)NC)CC(=O)N)O)C(=O)O)O[C@H]1C[C@]([C@H]([C@@H](O1)C)O)(C)N)Cl)CO)O)O)(C)N)O",
+  "Title": "Orientiparcin"
+ },
+ "44129692": {
+  "CID": 44129692,
+  "InChIKey": "CFVGCGXJRNVTFP-LYXINOJLSA-N",
+  "MolecularFormula": "C35H40N6O5",
+  "MolecularWeight": "624.7",
+  "SMILES": "C1CCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](C1)NC(=O)[C@H](CC2=CC=C(C=C2)O)N)CC3=CNC4=CC=CC=C43)CC5=CC=CC=C5",
+  "Title": "Cyt-1010"
+ },
+ "49800004": {
+  "CID": 49800004,
+  "InChIKey": "WQVJHHACXVLGBL-BPJDFBQWSA-N",
+  "MolecularFormula": "C56H98N16O13",
+  "MolecularWeight": "1203.5",
+  "SMILES": "CCC(C)CCCCC(=O)N[C@@H](CCN)C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](CCN)C(=O)N[C@H]1CCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](NC(=O)[C@H](NC1=O)CCN)CC2=CC=CC=C2)CC(C)C)CCN)CCN)[C@@H](C)O",
+  "Title": "Polymyxin B"
+ },
+ "54575322": {
+  "CID": 54575322,
+  "InChIKey": "OSUJVKAXNLHVRB-HUMWUIFSSA-N",
+  "MolecularFormula": "C60H80N14O14",
+  "MolecularWeight": "1221.4",
+  "SMILES": "CN1[C@@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)NCC(=O)N[C@@H](C1=O)CC2=CC=C(C=C2)O)CC3=CC4=CC=CC=C4C=C3)CCCN=C(N)N)CCCNC(=O)C5=CC=C(C=C5)CNC(=O)CN6CCN(CCN(CCN(CC6)CC(=O)O)CC(=O)O)CC(=O)O",
+  "Title": "Boclatixafortide"
+ },
+ "5459319": {
+  "CID": 5459319,
+  "InChIKey": "DAIKHDNSXMZDCU-FQTGFAPKSA-N",
+  "MolecularFormula": "C28H35N3O7",
+  "MolecularWeight": "525.6",
+  "SMILES": "C[C@@H]1/C=C/C(=O)NC/C=C/C(=C/[C@H](CC(=O)CC2=NC(=CO2)C(=O)N3CCC=C3C(=O)O[C@@H]1C(C)C)O)/C",
+  "Title": "Virginiamycin M1"
+ },
+ "56842071": {
+  "CID": 56842071,
+  "InChIKey": "ZHRODENVJFUAFN-PNKCYDOPSA-N",
+  "MolecularFormula": "C68H60Cl4N8O26",
+  "MolecularWeight": "1547.0",
+  "SMILES": "CCC(=O)N[C@@H]1[C@H]([C@@H]([C@H](OC1O)C(=O)O)O)O.CNC1C2=CC(=C(C=C2)O)OC3=CC(=C(C(=C3)O)Cl)C4C(=O)NC5C6=CC(=C(C(=C6)OC7=C(C=C(C=C7Cl)C(C8C(=O)NC(C9=C(C(=CC(=C9)O)O)C2=C(C=CC(=C2)C(C(=O)N8)NC5=O)O)C(=O)O)O)Cl)O)OC2=C(C=C(C=C2)C(C(C(=O)N4)NC1=O)O)Cl",
+  "Title": "Ardacin"
+ },
+ "6450198": {
+  "CID": 6450198,
+  "InChIKey": "QPQMKHKBRKAVRZ-FWIVLUFVSA-N",
+  "MolecularFormula": "C59H86N2O17",
+  "MolecularWeight": "1095.3",
+  "SMILES": "C[C@@H]1[C@H]([C@@H]([C@@H](C(O1)OC/2CC(C(C(CC(=O)CC(=O)CC(CC(CC(CC(CC(CC(=O)O/C(=C(\\C=C\\C=C\\C=C\\C=C\\C=C\\C=C\\C=C2)/C)/C(C)CCC(CC(=O)C3=CC=C(C=C3)NC)O)O)O)O)O)O)O)C)O)O)O)N",
+  "Title": "Fungimycin"
+ },
+ "71532754": {
+  "CID": 71532754,
+  "InChIKey": "JMWYNUHGKFJVIB-QGFXQWJDSA-N",
+  "MolecularFormula": "C71H111N15O19",
+  "MolecularWeight": "1478.7",
+  "SMILES": "CCCCCCCC[C@H]1C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N2CCC[C@H]2C(=O)N3CCC[C@H]3C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N4CCC[C@@H]4C(=O)N5CCC[C@H]5C(=O)N1)CC6=CC=C(C=C6)O)CCCCN)CCC(=O)N)[C@@H](C)CC)CO)C)[C@@H](C)O)CCC(=O)O",
+  "Title": "Lonodelestat"
+ },
+ "72128": {
+  "CID": 72128,
+  "InChIKey": "CNLWNYCFDMAZCB-HUVROIHYSA-N",
+  "MolecularFormula": "C63H87N13O19S2",
+  "MolecularWeight": "1394.6",
+  "SMILES": "C[C@H]([C@H]1C(=O)N[C@@H](CSSC[C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)N1)CCCCN)CC2=CNC3=CC=CC=C32)CC4=CC=CC=C4)NC(=O)[C@@H](CC5=CC=CC=C5)NC(=O)CN(CCN(CCN(CC(=O)O)CC(=O)O)CC(=O)O)CC(=O)O)C(=O)N[C@H](CO)[C@@H](C)O)O",
+  "Title": "Pentetreotide"
+ },
+ "72722205": {
+  "CID": 72722205,
+  "InChIKey": "HPQFXKMKTOABLV-OACIABJLSA-K",
+  "MolecularFormula": "C78H115GaN20O19",
+  "MolecularWeight": "1704.8",
+  "SMILES": "C[C@@H](C(=O)N[C@@H](C(C)C)C(=O)NCC(=O)N[C@@H](CC1=CN=CN1)C(=O)N[C@@H](CC(C)C)[C@H](CC(=O)N[C@@H](CC(C)C)C(=O)N)O)NC(=O)[C@H](CC2=CNC3=CC=CC=C32)NC(=O)[C@H](CCC(=O)N)NC(=O)[C@@H](CC4=CC=CC=C4)NC(=O)CN5CCC(CC5)NC(=O)CN6CCN(CCN(CCN(CC6)CC(=O)[O-])CC(=O)[O-])CC(=O)[O-].[68Ga+3]",
+  "Title": "Rm-2 ga-68"
+ },
+ "73438549": {
+  "CID": 73438549,
+  "InChIKey": "LDDCOMQLHFUMLP-IGEKPEAISA-N",
+  "MolecularFormula": "C77H110N18O18",
+  "MolecularWeight": "1575.8",
+  "SMILES": "C[C@@H](C(=O)N[C@@H](C(C)C)C(=O)NCC(=O)N[C@@H](CC1=CN=CN1)C(=O)NC(CC(C)C)CC(C)C)NC(=O)[C@H](CC2=CNC3=CC=CC=C32)NC(=O)[C@H](CCC(=O)N)NC(=O)[C@@H](CC4=CC=CC=C4)NC(=O)COCC(=O)NC5=CC=C(C=C5)CNC(=O)CN6CCN(CCN(CCN(CC6)CC(=O)O)CC(=O)O)CC(=O)O",
+  "Title": "NeoBOMB1"
+ },
+ "76073634": {
+  "CID": 76073634,
+  "InChIKey": "PVVHQWISMVJHFK-NIFJBHDKSA-N",
+  "MolecularFormula": "C48H68FN11O12S",
+  "MolecularWeight": "1042.2",
+  "SMILES": "CC[C@H](C)[C@H]1C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CSCCCC(=O)N[C@H](C(=O)N1)CC2=CC=C(C=C2)O)C(=O)N(CC3=CC=C(C=C3)F)CC(=O)N[C@@H](CC(C)C)C(=O)NCC(=O)N)CC(=O)N)CCC(=O)N",
+  "Title": "Merotocin"
+ },
+ "91864495": {
+  "CID": 91864495,
+  "InChIKey": "LKVFMOMQYXIFRK-KSVAIKAXSA-N",
+  "MolecularFormula": "C82H119N23O27S2",
+  "MolecularWeight": "1923.1",
+  "SMILES": "C[C@H]1C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N2CCC[C@H]2C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CSSC[C@@H](C(=O)NCC(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N3CCC[C@H]3C(=O)N[C@H](C(=O)NCC(=O)N1)CCC(=O)O)[C@@H](C)O)CCC(=O)O)CCCNC(=N)N)CCC(=O)N)N)C(=O)O)CC4=CC=C(C=C4)O)CC5=CNC6=CC=CC=C65)CCCCN)C)CCC(=O)O",
+  "Title": "Solnatide"
+ },
+ "91864505": {
+  "CID": 91864505,
+  "InChIKey": "SDQRGILXNZSUMD-HCFCWICBSA-N",
+  "MolecularFormula": "C41H60FN13O13",
+  "MolecularWeight": "962.0",
+  "SMILES": "C1C(=O)N[C@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N1)CCCN=C(N)N)CCCCNC(=O)[C@@H]2[C@@H]([C@@H]([C@H]([C@@H](O2)CNC(=O)CN3C=C(N=N3)CCCF)O)O)O)CC4=CC=CC=C4)CC(=O)O",
+  "Title": "Flotegatide"
+ },
+ "92135969": {
+  "CID": 92135969,
+  "InChIKey": "YOIQWBAHJZGRFW-WVRLKXNASA-N",
+  "MolecularFormula": "C31H45N3O6",
+  "MolecularWeight": "555.7",
+  "SMILES": "C[C@H]1/C=C/[C@@H]([C@](CC[C@H](CC(=O)O[C@@H]1/C(=C/C=C/[C@@H](C)C2=CC=CC=N2)/C)O)(C)O)OC(=O)N3CCN(CC3)C",
+  "Title": "H3b-8800"
+ },
+ "92432": {
+  "CID": 92432,
+  "InChIKey": "JDKLPDJLXHXHNV-MFVUMRCOSA-N",
+  "MolecularFormula": "C50H69N15O9",
+  "MolecularWeight": "1024.2",
+  "SMILES": "CCCC[C@@H](C(=O)N[C@H]1CC(=O)NCCCC[C@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](NC(=O)[C@@H](NC1=O)CC2=CN=CN2)CC3=CC=CC=C3)CCCN=C(N)N)CC4=CNC5=CC=CC=C54)C(=O)N)NC(=O)C",
+  "Title": "melanotan-II"
+ },
+ "9812576": {
+  "CID": 9812576,
+  "InChIKey": "MEMKXPGBFFKUER-NDDSAYQWSA-N",
+  "MolecularFormula": "C51H77N17O19S5",
+  "MolecularWeight": "1392.6",
+  "SMILES": "CC(=O)NCSC[C@@H](C(=O)NCC(=O)N[C@@H](CSCNC(=O)C)C(=O)NCC(=O)NCC(=O)N[C@@H](CS)C(=O)N)NC(=O)CNC(=O)CNC(=O)[C@@H]1CSCC(=O)N[C@@H](C(=O)N[C@H](C(=O)NCC(=O)N[C@H](C(=O)N1)CC(=O)O)CSCCCN)CC2=CC=C(C=C2)O",
+  "Title": "Apcitide"
+ },
+ "9855343": {
+  "CID": 9855343,
+  "InChIKey": "ZNVCPJPCKSJWDH-UCTDCHLSSA-N",
+  "MolecularFormula": "C75H124N14O16",
+  "MolecularWeight": "1477.9",
+  "SMILES": "CC[C@H](C)CCC(=O)N[C@H](C(C)C)C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](C(C)C)C(=O)N[C@H](C(C)C)C(=O)N1CCC[C@@H]1C(=O)N[C@@H](CCCN)C(=O)N[C@H]([C@@H](C)CC)C(=O)N[C@@H]2[C@H](OC(=O)[C@@H](NC(=O)/C(=C/C)/NC(=O)[C@@H](NC(=O)[C@H](NC(=O)[C@H](NC2=O)[C@@H](C)CC)C(C)C)CC3=CC=CC=C3)C(C)C)C",
+  "Title": "Elisidepsin"
+ },
+ "9919429": {
+  "CID": 9919429,
+  "InChIKey": "NVGNYGXBILPHOS-VXNAYKIUSA-N",
+  "MolecularFormula": "C50H63N9O10",
+  "MolecularWeight": "950.1",
+  "SMILES": "CC[C@@H]1C(=O)N2CCC[C@H]2C(=O)N([C@H](C(=O)N3CC(=CC[C@H]3C(=O)N[C@H](C(=O)O[C@@H]([C@@H](C(=O)N1)NC(=O)C4=C(C=CC=N4)O)C)C5=CC=CC=C5)CN6CCOCC6)CC7=CC=C(C=C7)N(C)C)C",
+  "Title": "Linopristin"
+ }
+}

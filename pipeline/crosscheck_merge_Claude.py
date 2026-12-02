@@ -9,13 +9,14 @@ Inputs
   pipeline/nmpa_fix/nmpa_rescued_Claude.csv        -> "NM"  China records rescued via Chinese names
   pipeline/anvisa/anvisa_rows_Claude.csv           -> "BR"  ANVISA (Brazil)
   pipeline/eu_national/eu_national_rows_Claude.csv -> "EU"  EU national authorisations
+  pipeline/macrocycle_rescue/mc_rescue_rows_Claude.csv -> "MC"  macrocycles ChEMBL does not type "Small molecule"
   pipeline/curation/verified_additions_Claude.csv  -> "VA"  web-verified additions (win over agents)
   pipeline/curation/verified_overrides_Claude.csv  manual, web-verified cell corrections
   pipeline/curation/name_aliases_Claude.csv        same drug under different names
   data/dc_approvals.csv                            DrugCentral, only to fill molecules no agent had
 
 Outputs
-  [BEST]final_small_molecule_drugs_Claude.csv       Name,SMILES,FDA,EMA,EU_National,NMPA,PMDA,ANVISA
+  [TOP]final_small_molecule_drugs_Claude.csv        Name,SMILES,FDA,EMA,EU_National,NMPA,PMDA,ANVISA
   results/final_small_molecule_drugs_detailed_Claude.csv  + InChIKey, each source's raw value, evidence
   results/crosscheck_conflicts_Claude.csv           every cell where the three agents disagree
 
@@ -60,9 +61,13 @@ EXTRA = {
     # EU national / MRP / DCP authorisations: France ANSM + Spain AEMPS dates, EMA Article 57 presence
     # (built by crosscheck/eu_national/build_eu_national.py); only the EU_National column is filled.
     "EU": PIPE / "eu_national" / "eu_national_rows_Claude.csv",
+    # Macrocycle rescue: macrocycles <= 2,000 Da that ChEMBL types "Protein" / "Unknown" / "Oligosaccharide"
+    # (e.g. paluratide = LUNA18, polymyxin B, somatostatin), all six columns from the same sources and rules
+    # (built by pipeline/macrocycle_rescue/build_mc_rescue.py). Last in every tie-break.
+    "MC": PIPE / "macrocycle_rescue" / "mc_rescue_rows_Claude.csv",
 }
-BEST = ROOT / "[BEST]final_small_molecule_drugs_Claude.csv"
-SRC_RANK = {"CL": 0, "GE": 1, "VA": 2, "BR": 3, "EU": 4, "DS": 5, "NM": 6}
+BEST = ROOT / "[TOP]final_small_molecule_drugs_Claude.csv"
+SRC_RANK = {"CL": 0, "GE": 1, "VA": 2, "BR": 3, "EU": 4, "DS": 5, "NM": 6, "MC": 7}
 FILES = {
     "CL": "claude/small_molecule_drugs_by_agency_detailed_Claude.csv",
     "GE": "gemini/small_molecule_drugs_Gemini.csv",
@@ -128,13 +133,14 @@ def phase_label(x):
 
 # Per-agency preference when the agents give different years and there is no majority.
 # Derived from the web-verified sample (see crosscheck/verification_log_Claude.csv).
+# "MC" (macrocycle rescue) comes last everywhere: it fills gaps but never replaces another source's year.
 YEAR_PRIORITY = {
-    "FDA": ["CL", "GE", "DS"],
-    "EMA": ["CL", "DS", "GE"],
-    "PMDA": ["CL", "DS", "GE"],
-    "NMPA": ["CL", "GE", "DS"],
-    "ANVISA": ["BR"],
-    "EU_National": ["EU"],
+    "FDA": ["CL", "GE", "DS", "MC"],
+    "EMA": ["CL", "DS", "GE", "MC"],
+    "PMDA": ["CL", "DS", "GE", "MC"],
+    "NMPA": ["CL", "GE", "DS", "MC"],
+    "ANVISA": ["BR", "MC"],
+    "EU_National": ["EU", "MC"],
 }
 
 
@@ -162,11 +168,13 @@ def decide(agency, vals):
         appr = set()
 
     # PMDA: Claude's KEGG-based years were right in 15/17 verified conflicts; Gemini/DeepSeek
-    # usually give the year of a later product or formulation.
-    if agency == "PMDA" and "CL" in appr:
-        if "CL" in years:
-            return str(years["CL"]), f"year-CL-KEGG|appr:{''.join(sorted(appr))}"
-        other = [y for s, y in years.items() if s != "CL"]
+    # usually give the year of a later product or formulation. The macrocycle rescue ("MC") reads the same
+    # KEGG tables with the same code, so it takes Claude's place for molecules Claude's table did not have.
+    kegg = "CL" if "CL" in appr else ("MC" if "MC" in appr and p.get("CL", ("M",))[0] == "M" else None)
+    if agency == "PMDA" and kegg:
+        if kegg in years:
+            return str(years[kegg]), f"year-{kegg}-KEGG|appr:{''.join(sorted(appr))}"
+        other = [y for s, y in years.items() if s != kegg]
         if len(other) >= 2 and len(set(other)) == 1:
             return str(other[0]), f"year-GE+DS-agree|appr:{''.join(sorted(appr))}"
         return "Approved", f"approved-no-year|appr:{''.join(sorted(appr))}"
@@ -181,10 +189,14 @@ def decide(agency, vals):
             else:
                 src = next((s for s in YEAR_PRIORITY[agency] if s in years), sorted(years)[0])
                 y, tag = years[src], f"year-conflict->{src}"
-            if agency == "NMPA" and set(years) <= {"DS", "NM"}:
+            if agency == "NMPA" and set(years) <= {"DS", "NM", "MC"}:
                 # DeepSeek's NMPA years come from a database snapshot whose dates cluster in the
                 # 1998-2003 nationwide re-registration (979 of 1,563 years; 527 in 2002 alone) and
                 # were wrong in 5 of 7 verified cases -> keep the approval, drop the year.
+                # The macrocycle rescue reads the same snapshot: a later MC year never hides an earlier
+                # (re-registration) record from DS / NM.
+                if "MC" in years:
+                    y = min(years.values())
                 if y <= 2003:
                     return "Approved", "nmpa-db-reregistration-year|appr:" + "".join(sorted(appr))
                 tag += "|nmpa-db-year"

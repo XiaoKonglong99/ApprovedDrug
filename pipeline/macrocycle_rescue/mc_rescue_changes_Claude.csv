@@ -1,0 +1,164 @@
+Name,Change,Column,Before,After,Evidence
+Epoetin alfa,row removed,,,,verified_overrides_Claude.csv DROP
+ADU-S100,row added,,,FDA Stage 2; EMA Stage 1; EU_National Stage 1; NMPA NA; PMDA Stage 1; ANVISA NA,macrocycle rescue
+AL-78898A,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+AUBE00,row added,,,FDA Stage 1; EMA NA; EU_National NA; NMPA NA; PMDA Stage 1; ANVISA NA,macrocycle rescue
+Adh-1,row added,,,FDA Stage 2; EMA Stage 1/2; EU_National Stage 1/2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Alfadex,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Alisporivir,row added,,,FDA Stage 3; EMA Stage 3; EU_National Stage 3; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Amy-101,row added,,,FDA Stage 1/2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Apcitide,row added,,,FDA 1998; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+BMS-986189,row added,,,FDA Stage 1; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+BMX-010,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Balixafortide,row added,,,FDA Stage 3; EMA Stage 3; EU_National Stage 3; NMPA NA; PMDA NA; ANVISA Stage 3,macrocycle rescue
+Bamzireotide navoxetan,row added,,,FDA Stage 1/2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Barusiban,row added,,,FDA NA; EMA Stage 2; EU_National Stage 2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Boclatixafortide,row added,,,FDA Stage 2; EMA Stage 3; EU_National Stage 3; NMPA Stage 1/2; PMDA NA; ANVISA NA,macrocycle rescue
+Bq-123,row added,,,FDA Stage 2; EMA Stage 3; EU_National Stage 3; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+CID-078,row added,,,FDA Stage 1; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+CYT-1010,row added,,,FDA Stage 1/2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Cabiotraxetan,row added,,,FDA Stage 1; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Cefilavancin,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Certepetide,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA Stage 2; PMDA NA; ANVISA NA,macrocycle rescue
+Cilengitide,row added,,,FDA Stage 3; EMA Stage 3; EU_National Stage 3; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Demoxytocin,row added,,,FDA NA; EMA NA; EU_National Approved; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Dolcanatide,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Dotamtate,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Elironrasib,row added,,,FDA Stage 1/2; EMA Stage 1/2; EU_National Stage 1/2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Elisidepsin,row added,,,FDA Stage 1; EMA Stage 1; EU_National Stage 1; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Enviomycin,row added,,,FDA NA; EMA NA; EU_National NA; NMPA NA; PMDA 1975; ANVISA NA,verified addition
+Epofolate,row added,,,FDA Stage 1/2; EMA Stage 1/2; EU_National Stage 1/2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+FAPI-46,row added,,,FDA Stage 2; EMA Stage 2; EU_National Stage 2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Felypressin,row added,,,FDA NA; EMA NA; EU_National 1980; NMPA NA; PMDA 1975; ANVISA Approved,macrocycle rescue
+Fimaporfin,row added,,,FDA Stage 2; EMA Stage 2; EU_National Stage 2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Flotegatide,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Fluciclatide,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Gamma-Cyclodextrin,row added,,,FDA NA; EMA Stage 1; EU_National Stage 1; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+H3B-8800,row added,,,FDA Stage 1; EMA Stage 1; EU_National Stage 1; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Hynic-TOC,row added,,,FDA NA; EMA NA; EU_National 2016; NMPA NA; PMDA NA; ANVISA NA,verified addition
+ITF2984,row added,,,FDA NA; EMA Stage 2; EU_National Stage 2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Iseganan,row added,,,FDA Stage 3; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+LS301,row added,,,FDA Stage 1/2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+LY2510924,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Lapemelanotide zapixetan,row added,,,FDA Stage 1/2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Livoletide,row added,,,FDA Stage 2/3; EMA Stage 2/3; EU_National Stage 2/3; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Lonodelestat,row added,,,FDA NA; EMA Stage 1/2; EU_National Stage 1/2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Maraciclatide,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Melanotan II,row added,,,FDA NA; EMA NA; EU_National NA; NMPA Stage 2; PMDA NA; ANVISA NA,macrocycle rescue
+Mepartricin,row added,,,FDA NA; EMA NA; EU_National Approved; NMPA NA; PMDA NA; ANVISA 2000,macrocycle rescue
+Merotocin,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Murepavadin,row added,,,FDA Stage 3; EMA Stage 3; EU_National Stage 3; NMPA NA; PMDA NA; ANVISA Stage 3,macrocycle rescue
+NXL103 component: Flopristin,row added,,,FDA Stage 2; EMA Stage 2; EU_National Stage 2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+NXL103 component: Linopristin,row added,,,FDA Stage 2; EMA Stage 2; EU_National Stage 2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Nendratareotide Uzatansine,row added,,,FDA Stage 1/2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+NeoB,row added,,,FDA Stage 2; EMA Stage 2; EU_National Stage 2; NMPA Stage 1/2; PMDA NA; ANVISA NA,macrocycle rescue
+Nepadutant,row added,,,FDA Stage 2; EMA Stage 2; EU_National Stage 2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Nim811,row added,,,FDA Stage 2; EMA Stage 2; EU_National Stage 2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Onzigolide,row added,,,FDA Stage 2; EMA Stage 2; EU_National Stage 2; NMPA NA; PMDA NA; ANVISA Stage 2,macrocycle rescue
+Paluratide,row added,,,FDA Stage 1; EMA NA; EU_National NA; NMPA NA; PMDA Stage 1; ANVISA NA,macrocycle rescue
+Pentetreotide,row added,,,FDA 1994; EMA NA; EU_National 1995; NMPA NA; PMDA Approved; ANVISA 2015,macrocycle rescue
+Pl-3994,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Pl-8177,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Polymyxin B,row added,,,FDA 1954; EMA Stage 4; EU_National 1953; NMPA Approved; PMDA Approved; ANVISA 2000,macrocycle rescue
+Pristinamycin component: Pristinamycin IA,row added,,,FDA NA; EMA Stage 4; EU_National 1983; NMPA NA; PMDA NA; ANVISA Approved,macrocycle rescue
+Pristinamycin component: Pristinamycin IIA,row added,,,FDA NA; EMA Stage 4; EU_National 1983; NMPA NA; PMDA NA; ANVISA Approved,macrocycle rescue
+QPX9003,row added,,,FDA Stage 1; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+RM2,row added,,,FDA Stage 2/3; EMA Stage 2; EU_National Stage 2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+RMC-5127,row added,,,FDA Stage 1; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Recanaclotide,row added,,,FDA Stage 2; EMA Stage 2; EU_National Stage 2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Rmc-5552,row added,,,FDA Stage 1; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Rofapitide tetraxetan,row added,,,FDA Stage 1/2; EMA Stage 1/2; EU_National Stage 1/2; NMPA Stage 1; PMDA NA; ANVISA NA,macrocycle rescue
+Satoreotide Tetraxetan,row added,,,FDA Stage 1/2; EMA Stage 1/2; EU_National Stage 1/2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Satoreotide Trizoxetan,row added,,,FDA Stage 1/2; EMA Stage 2; EU_National Stage 2; NMPA Stage 0/1; PMDA NA; ANVISA NA,macrocycle rescue
+Scy 635,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Selepressin,row added,,,FDA Stage 2/3; EMA Stage 2/3; EU_National Stage 2/3; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Solnatide,row added,,,FDA NA; EMA Stage 2; EU_National Stage 2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Somatostatin,row added,,,FDA Stage 2/3; EMA Stage 3; EU_National 1993; NMPA Approved; PMDA NA; ANVISA 1988,macrocycle rescue
+Sulanemadlin,row added,,,FDA Stage 1/2; EMA Stage 1; EU_National Stage 1; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Surotomycin,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+THR-184,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Talogreptide mesaroxetan,row added,,,FDA Stage 2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Tavilermide,row added,,,FDA Stage 3; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Tt-232,row added,,,FDA Stage 2; EMA Stage 2; EU_National Stage 2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Tyrothricin component: Tyrocidine A,row added,,,FDA NA; EMA NA; EU_National 1964; NMPA NA; PMDA NA; ANVISA 1960,macrocycle rescue
+Tzp-102,row added,,,FDA Stage 2; EMA Stage 2; EU_National Stage 2; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Ucasareotide dasaroxetan,row added,,,FDA Stage 1/2; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Valspodar,row added,,,FDA Stage 3; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Vapreotide,row added,,,FDA Stage 3; EMA NA; EU_National NA; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Zadavotide guraxetan,row added,,,FDA Stage 3; EMA Stage 3; EU_National Stage 3; NMPA Stage 2; PMDA NA; ANVISA NA,macrocycle rescue
+Zoldonrasib,row added,,,FDA Stage 3; EMA Stage 3; EU_National Stage 3; NMPA NA; PMDA NA; ANVISA NA,macrocycle rescue
+Adrabetadex,cell changed,EMA,Stage 2/3,Stage 3,trial-only | MC: Stage 3
+Adrabetadex,cell changed,EU_National,Stage 2/3,Stage 3,trial-only | MC: Stage 3
+Adrabetadex,cell changed,ANVISA,NA,Stage 3,trial-only | MC: Stage 3
+Atosiban,cell changed,FDA,NA,Stage 3,trial-only | MC: Stage 3
+Atosiban,cell changed,EU_National,NA,2013,year-single|appr:MC | MC: 2013
+Atosiban,cell changed,PMDA,NA,Stage 3,trial-only | MC: Stage 3
+Bacitracin,cell changed,EU_National,NA,1956,year-single|appr:MC | MC: 1956
+Bacitracin,cell changed,ANVISA,NA,Approved,anvisa-early-record-1983 | MC: 1983
+Candicidin,cell changed,EMA,NA,Stage 3,trial-only | MC: Stage 3
+Candicidin,cell changed,EU_National,NA,Stage 3,trial-only | MC: Stage 3
+Carbetocin,cell changed,EMA,Stage 3,Stage 4,trial-only | MC: Stage 4
+Carbetocin,cell changed,EU_National,Stage 3,2006,year-single|appr:MC | MC: 2006
+Cobamamide,cell changed,FDA,NA,Stage 2,trial-only | MC: Stage 2
+Cobamamide,cell changed,EU_National,NA,Approved,approved-no-year|appr:MC | MC: Approved
+Cobamamide,cell changed,NMPA,NA,Approved,approved-no-year|appr:MC | MC: Approved
+Cobamamide,cell changed,PMDA,NA,Approved,approved-no-year|appr:MC | MC: Approved
+Colistimethate sodium,cell changed,EU_National,NA,1982,year-single|appr:MC | MC: 1982
+Colistimethate sodium,cell changed,NMPA,NA,Stage 3,trial-only | MC: Stage 3
+Colistimethate sodium,cell changed,PMDA,NA,Approved,approved-no-year|appr:MC | MC: Approved
+Colistimethate sodium,cell changed,ANVISA,NA,2002,year-single|appr:MC | MC: 2002
+Colistin,cell changed,EMA,Stage 2,Stage 4,trial-only | MC: Stage 4
+Colistin,cell changed,EU_National,Stage 2,Approved,approved-no-year|appr:MC | MC: Approved
+Colistin,cell changed,ANVISA,NA,Stage 3,trial-only | MC: Stage 3
+Copper dotatate Cu-64,cell changed,EMA,NA,Stage 2,trial-only | MC: Stage 2
+Copper dotatate Cu-64,cell changed,EU_National,NA,Approved,approved-no-year|appr:MC | MC: Approved
+Cyclosporine,cell changed,EU_National,NA,1983,year-single|appr:MC | MC: 1983
+Cyclosporine,cell changed,PMDA,2020,Approved,approved-no-year|appr:DSMC | MC: Approved
+Dactinomycin,cell changed,EU_National,Stage 3,2003,year-single|appr:MC | MC: 2003
+Dactinomycin,cell changed,PMDA,Stage 3,Approved,approved-no-year|appr:MC | MC: Approved
+Dalbavancin,cell changed,EU_National,NA,2024,year-single|appr:MC | MC: 2024
+Dalbavancin,cell changed,ANVISA,NA,Stage 3,trial-only | MC: Stage 3
+Desmopressin,cell changed,EU_National,Stage 4,1981,year-single|appr:MC | MC: 1981
+Desmopressin,cell changed,PMDA,2019,Approved,approved-no-year|appr:DSMC | MC: Approved
+Enlicitide decanoate,cell changed,ANVISA,NA,Stage 3,trial-only | MC: Stage 3
+Eptifibatide,cell changed,EU_National,NA,Approved,approved-no-year|appr:MC | MC: Approved
+Ivermectin,cell changed,EMA,NA,Stage 4,trial-only | MC: Stage 4
+Ivermectin,cell changed,EU_National,NA,1999,year-single|appr:MC | MC: 1999
+Ivermectin,cell changed,PMDA,NA,Approved,approved-no-year|appr:MC | MC: Approved
+Lanreotide,cell changed,EMA,Stage 3,Stage 4,trial-only | MC: Stage 4
+Lanreotide,cell changed,EU_National,Stage 3,1994,year-single|appr:MC | MC: 1994
+Lanreotide,cell changed,PMDA,2020,2012,year-MC-KEGG|appr:DSMC | MC: 2012
+Linaclotide,cell changed,EU_National,NA,Approved,approved-no-year|appr:MC | MC: Approved
+Lutetium (177Lu) oxodotreotide,cell changed,EU_National,NA,Approved,approved-no-year|appr:MC | MC: Approved
+Lutetium (177Lu) oxodotreotide,cell changed,NMPA,NA,Stage 3,trial-only | MC: Stage 3
+Lutetium (177Lu) vipivotide tetraxetan,cell changed,EU_National,NA,Approved,approved-no-year|appr:MC | MC: Approved
+Lutetium (177Lu) vipivotide tetraxetan,cell changed,NMPA,NA,Stage 4,trial-only | MC: Stage 4
+Lutetium (177Lu) vipivotide tetraxetan,cell changed,PMDA,NA,2025,year-MC-KEGG|appr:MC | MC: 2025
+Lutetium (177Lu) vipivotide tetraxetan,cell changed,ANVISA,NA,Stage 3,trial-only | MC: Stage 3
+Nystatin,cell changed,EU_National,Stage 4,1957,year-single|appr:MC | MC: 1957
+Nystatin,cell changed,ANVISA,NA,Approved,anvisa-early-record-1980 | MC: 1980
+Octreotide,cell changed,EU_National,NA,1989,year-single|appr:MC | MC: 1989
+Octreotide,cell changed,PMDA,2020,Approved,approved-no-year|appr:DSMC | MC: Approved
+Oxytocin,cell changed,EU_National,Stage 4,1963,year-single|appr:MC | MC: 1963
+Oxytocin,cell changed,PMDA,NA,Approved,approved-no-year|appr:MC | MC: Approved
+Oxytocin,cell changed,ANVISA,1982,Approved,anvisa-early-record-1982 | MC: 1996
+Pasireotide,cell changed,EU_National,NA,Approved,approved-no-year|appr:MC | MC: Approved
+Pasireotide,cell changed,PMDA,Stage 2,Approved,approved-no-year|appr:MC | MC: Approved
+Romidepsin,cell changed,ANVISA,NA,Stage 3,trial-only | MC: Stage 3
+Setmelanotide,cell changed,EU_National,NA,Approved,approved-no-year|appr:MC | MC: Approved
+Setmelanotide,cell changed,PMDA,Stage 3,2026,year-MC-KEGG|appr:MC | MC: 2026
+Teicoplanin,cell changed,FDA,NA,Stage 2,trial-only | MC: Stage 2
+Teicoplanin,cell changed,EMA,Stage 2,Stage 4,trial-only | MC: Stage 4
+Teicoplanin,cell changed,EU_National,Stage 2,1988,year-single|appr:MC | MC: 1988
+Teicoplanin,cell changed,PMDA,NA,1998,verified:Targocid (タゴシッド) launched in Japan 1998-07-01 (PMDA 780069_6119401D1035); approval no. 21800AMX10418 is a 2006 re-approval; KEGG br08301 gives only presence | MC: Approved
+Terlipressin,cell changed,EMA,Stage 3,Stage 4,trial-only | MC: Stage 4
+Terlipressin,cell changed,EU_National,Stage 3,1987,year-single|appr:MC | MC: 1987
+Terlipressin,cell changed,PMDA,NA,Stage 1/2,trial-only | MC: Stage 1/2
+Terlipressin,cell changed,ANVISA,1999,Approved,anvisa-early-record-1999 | MC: 1999
+Vasopressin,cell changed,FDA,Approved,2014,year-single|appr:DSMC | MC: 2014
+Vasopressin,cell changed,NMPA,NA,Stage 4,trial-only | MC: Stage 4
+Vasopressin,cell changed,PMDA,NA,Approved,approved-no-year|appr:MC | MC: Approved
+Vasopressin,cell changed,ANVISA,NA,Stage 4,trial-only | MC: Stage 4
+Voclosporin,cell changed,EU_National,NA,Approved,approved-no-year|appr:MC | MC: Approved
+Voclosporin,cell changed,PMDA,Stage 3,2024,year-MC-KEGG|appr:MC | MC: 2024
+Voclosporin,cell changed,ANVISA,NA,Stage 3,trial-only | MC: Stage 3

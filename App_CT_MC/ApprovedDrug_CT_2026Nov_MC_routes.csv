@@ -1,62 +1,89 @@
-Name,Route_Class,Routes,Route_Source,FDA_routes,EU_A57_routes,France_routes,China_routes,Trial_studies_with_route,Trial_studies_oral,Trial_studies_injection,Trial_studies_other,ChEMBL_oral,ChEMBL_parenteral,ChEMBL_topical,ChEMBL_ID,Approved_somewhere
+﻿Name,Route_Class,Routes,Route_Source,FDA_routes,EU_A57_routes,France_routes,China_routes,Trial_studies_with_route,Trial_studies_oral,Trial_studies_injection,Trial_studies_other,ChEMBL_oral,ChEMBL_parenteral,ChEMBL_topical,ChEMBL_ID,Approved_somewhere
 Abbv-467,Injection,intravenous,clinical trials (NCT04178902),,,,,1,0,1,0,False,False,False,CHEMBL6033457,False
 Acetylkitasamycin,Oral,oral,marketed products: China,,,,oral,,,,,False,False,False,CHEMBL2106399,True
 Acetylspiramycin,Oral,oral,marketed products: China,,,,oral,,,,,,,,,True
-Adrabetadex,Injection,injection,marketed products: FDA,injection,,,,,,,,,,,,True
+Adh-1,Injection,intravenous,"clinical trials (NCT01825603, NCT00421811)",,,,,2,0,2,0,False,False,False,CHEMBL3818130,False
+Adrabetadex,Injection,injection,marketed products: FDA,injection,,,,,,,,False,False,False,CHEMBL577294,True
+ADU-S100,Oral + Injection,oral; intravenous,"clinical trials (NCT03937141, NCT02675439)",,,,,2,1,2,0,False,False,False,CHEMBL4297688,False
+AL-78898A,Injection,intravitreal,"clinical trials (NCT01603043, NCT01157065)",,,,,2,0,2,0,False,False,False,CHEMBL4594457,False
+Alfadex,Oral,oral,clinical trials (NCT02999620),,,,,1,1,0,0,False,False,False,CHEMBL1230813,False
+Alisporivir,Oral,oral; topical,"clinical trials (NCT00854802, NCT01970904, NCT01446250)",,,,,11,11,0,8,False,False,False,CHEMBL1651956,False
 Alvespimycin,Injection,intravenous,"clinical trials (NCT01126502, NCT00089271, NCT00803556)",,,,,5,0,5,0,False,False,False,CHEMBL383824,False
 Amcipatricin,Injection,intravenous,verified: med: PMC4928195 human pilot (IV); inhaled form in development,,,,,,0,0,0,False,False,False,CHEMBL1616008,False
 Amphotericin B,Oral + Injection,oral; intravenous; topical,verified: med-high: DailyMed IV forms; oral suspension/lozenges in some countries,oral; injection; topical,intravenous,oral; intravenous,oral; other mucosal,,,,,True,True,True,CHEMBL267345,True
+Amy-101,Injection,intravenous,clinical trials (NCT03316521),,,,,1,0,1,0,False,False,False,CHEMBL4297260,False
 Anidulafungin,Injection,intravenous; injection,"marketed products: FDA, EU-A57, France",intravenous; injection,intravenous,intravenous,,,,,,False,True,False,CHEMBL264241,True
-Atosiban,Injection,intravenous,marketed products: EU-A57,,intravenous,,,,,,,,,,,True
+Apcitide,Injection,injection,marketed products: FDA,injection,,,,,,,,False,True,False,CHEMBL1201524,True
+Atosiban,Injection,intravenous,"marketed products: EU-A57, France",,intravenous,intravenous,,,,,,False,True,False,CHEMBL382301,True
+AUBE00,Oral,oral,clinical trials (NCT07030959),,,,,1,1,0,0,,,,MC:AUBE00,False
 Azd-5991,Injection,intravenous,verified: high: NCT03218683 (IV only),,,,,2,1,2,0,False,False,False,CHEMBL4297482,False
 Azithromycin,Oral + Injection,oral; intravenous; injection; ophthalmic,"marketed products: FDA, EU-A57, France, China",oral; injection; ophthalmic,oral; intravenous,oral; ophthalmic,oral; injection,,,,,True,True,True,CHEMBL529,True
 Azitromycin,Oral,oral,marketed products: China,,,,oral,,,,,,,,,True
-Bacitracin,Injection,injection; topical; ophthalmic,"marketed products: FDA, EU-A57",injection; topical; ophthalmic,topical,,,,,,,,,,,True
-Berbamine,Oral,oral,verified: med: 盐酸小檗胺片 (tablets); not confirmed online,,,,,,0,0,0,,,,,True
+Bacitracin,Injection,injection; topical; ophthalmic,"marketed products: FDA, EU-A57, France",injection; topical; ophthalmic,topical,topical,,,,,,False,True,True,CHEMBL1200558,True
+Balixafortide,Injection,intravenous,"clinical trials (NCT04826016, NCT06981806)",,,,,2,0,2,0,False,False,False,CHEMBL4802129,False
+Bamzireotide navoxetan,Injection,intravenous,"clinical trials (NCT06479811, NCT06427798)",,,,,2,0,2,0,False,False,False,CHEMBL6068769,False
+Barusiban,Injection,intravenous; subcutaneous,"clinical trials (NCT01043120, NCT01723982, NCT00587327)",,,,,3,0,3,0,False,False,False,CHEMBL2218898,False
+Berbamine,Oral,oral,verified: med: 小檗胺 (tablets),,,,,,0,0,0,,,,,True
+BMS-986189,Unknown,,no route evidence found,,,,,,0,0,0,,,,MC:BMS-986189,False
+BMX-010,Non-oral (other),topical,"clinical trials (NCT05491447, NCT03752242, NCT03381625)",,,,,4,0,0,4,False,False,False,CHEMBL4297709,False
+Boclatixafortide,Injection,intravenous,"clinical trials (NCT06834412, NCT05188872, NCT06086327)",,,,,12,0,12,0,,,,MC:Boclatixafortide,False
 Bocodepsin,Oral,oral,verified: high: NCT03931681,,,,,,0,0,0,False,False,False,CHEMBL5314581,False
-Bremelanotide,Injection,subcutaneous,marketed products: FDA,subcutaneous,,,,,,,,,,,,True
+Bq-123,Injection,intravenous,"clinical trials (NCT01119417, NCT04907838, NCT00722215)",,,,,10,1,8,1,False,False,False,CHEMBL314691,False
+Bremelanotide,Injection,subcutaneous,marketed products: FDA,subcutaneous,,,,,,,,False,True,False,CHEMBL2070241,True
 Bryostatin 1,Injection,intravenous,"clinical trials (NCT00022555, NCT02221947, NCT00058305)",,,,,17,0,17,0,False,False,False,CHEMBL449158,False
-Candicidin,Non-oral (other),other mucosal,marketed products: FDA,other mucosal,,,,,,,,,,,,True
-Capreomycin,Injection,injection,"marketed products: FDA, China",injection,,,injection,,,,,,,,,True
-Carbetocin,Injection,intravenous; intramuscular; injection,"marketed products: EU-A57, China",,intravenous; intramuscular,,injection,,,,,,,,,True
+Cabiotraxetan,Injection,intravenous,clinical trials (NCT03188328),,,,,1,0,1,0,False,False,False,CHEMBL4297854,False
+Candicidin,Non-oral (other),other mucosal,marketed products: FDA,other mucosal,,,,,,,,False,False,True,CHEMBL6067990,True
+Capreomycin,Injection,injection,"marketed products: FDA, China",injection,,,injection,,,,,False,True,False,CHEMBL2221250,True
+Carbetocin,Injection,intravenous; intramuscular; injection,"marketed products: EU-A57, France, China",,intravenous; intramuscular,intravenous; intramuscular,injection,,,,,False,True,False,CHEMBL3301668,True
 Carrimycin component: Isovalerylspiramycin I,Oral,oral,marketed products: China,,,,oral,,,,,,,,,True
 Carrimycin component: Isovalerylspiramycin II,Oral,oral,marketed products: China,,,,oral,,,,,,,,,True
 Carrimycin component: Isovalerylspiramycin III,Oral,oral,marketed products: China,,,,oral,,,,,,,,,True
 Caspofungin,Injection,intravenous,verified: high: DailyMed Cancidas label (IV only),intravenous,intravenous,intravenous,,,,,,False,True,False,CHEMBL1630575,True
+Cefilavancin,Injection,intravenous,clinical trials (NCT00442832),,,,,1,0,1,0,False,False,False,CHEMBL4297645,False
 Cepharanthine,Oral + Injection,oral; intravenous; subcutaneous,"verified: med: PMDA/Kaken Cepharanthin tablets, powder and injection",,,,,1,1,0,0,False,False,False,CHEMBL449782,True
+Certepetide,Injection,intravenous,"clinical trials (NCT06261359, NCT06592664, NCT05121038)",,,,,6,0,6,0,False,False,False,CHEMBL5315026,False
 Cethromycin,Oral,oral,"clinical trials (NCT00336544, NCT00336505)",,,,,2,2,0,0,False,False,False,CHEMBL3989904,False
 Chlorophyllin copper,Oral,oral,marketed products: China,,,,oral,,,,,,,,,True
 Ciaftalan,Injection,intravenous,verified: med: CGP 55847 liposomal IV photosensitizer,,,,,,0,0,0,False,False,False,CHEMBL262101,False
+CID-078,Oral,oral,verified: med: Circle Pharma oral macrocycle; NCT06577987 oral monotherapy,,,,,,0,0,0,,,,MC:CID-078,False
+Cilengitide,Injection,intravenous,"clinical trials (NCT00112866, NCT01118676, NCT01517776)",,,,,26,0,26,0,False,False,False,CHEMBL429876,False
 Clarithromycin,Oral + Injection,oral; intravenous,"marketed products: FDA, EU-A57, France, China",oral,oral; intravenous,oral; intravenous,oral,,,,,True,False,False,CHEMBL1741,True
-Cobamamide,Oral + Injection,oral; intramuscular; subcutaneous; injection,"marketed products: EU-A57, China",,oral; intramuscular; subcutaneous,,injection,,,,,,,,,True
-Colistimethate sodium,Injection,intravenous; intramuscular; inhaled/nasal,verified: high: DailyMed Coly-Mycin M; Promixin SmPC (oral colistin is the sulfate salt),injection,intravenous; other injection; inhaled/nasal,,,,,,,,,,,True
-Colistin,Oral + Injection,oral; intravenous; intramuscular; inhaled/nasal; other mucosal,"marketed products: FDA, EU-A57",oral; other mucosal,oral; intravenous; intramuscular; inhaled/nasal,,,,,,,,,,,True
-Copper dotatate Cu-64,Injection,intravenous,verified: high: DailyMed Detectnet,,,,,,0,0,0,,,,,True
+Cobamamide,Oral + Injection,oral; intramuscular; subcutaneous; injection,"marketed products: EU-A57, China",,oral; intramuscular; subcutaneous,,injection,,,,,False,False,False,CHEMBL3833359,True
+Colistimethate sodium,Injection,intravenous; intramuscular; inhaled/nasal,verified: high: DailyMed Coly-Mycin M; Promixin SmPC (oral colistin is the sulfate salt),injection,intravenous; other injection; inhaled/nasal,intravenous; inhaled/nasal,,,,,,False,True,False,CHEMBL6067483,True
+Colistin,Oral + Injection,oral; intravenous; intramuscular; inhaled/nasal; other mucosal,"marketed products: FDA, EU-A57",oral; other mucosal,oral; intravenous; intramuscular; inhaled/nasal,,,,,,,True,False,True,CHEMBL6067481,True
+Copper dotatate Cu-64,Injection,intravenous,verified: high: DailyMed Detectnet,intravenous,intravenous,,,,,,,False,True,False,CHEMBL4302413,True
 Ct-1578,Oral,oral,"verified: med: SB1578 oral JAK2/FLT3 inhibitor, NCT01329991",,,,,,0,0,0,False,False,False,CHEMBL2035185,False
 Cyanocobalamin,Oral + Injection,oral; intravenous; intramuscular; injection; inhaled/nasal,"marketed products: FDA, EU-A57",oral; intravenous; injection; inhaled/nasal,oral; intravenous; intramuscular,,,,,,,,,,,True
-Cyclosporine,Oral + Injection,oral; intravenous; injection; ophthalmic,"marketed products: FDA, EU-A57, China",oral; injection; ophthalmic,oral; intravenous; ophthalmic,,oral; injection; ophthalmic,,,,,,,,,True
-Dactinomycin,Injection,intravenous; injection,"marketed products: FDA, EU-A57, China",injection,intravenous,,injection,,,,,,,,,True
-Dalbavancin,Injection,intravenous,"marketed products: FDA, EU-A57",intravenous,intravenous,,,,,,,,,,,True
+Cyclosporine,Oral + Injection,oral; intravenous; injection; ophthalmic,"marketed products: FDA, EU-A57, France, China",oral; injection; ophthalmic,oral; intravenous; ophthalmic,oral; intravenous; ophthalmic,oral; injection; ophthalmic,,,,,True,True,True,CHEMBL160,True
+CYT-1010,Injection,intravenous,clinical trials (NCT07905105),,,,,1,0,1,0,,,,MC:CYT-1010,False
+Dactinomycin,Injection,intravenous; injection,"marketed products: FDA, EU-A57, France, China",injection,intravenous,intravenous,injection,,,,,False,True,False,CHEMBL1554,True
+Dalbavancin,Injection,intravenous,"marketed products: FDA, EU-A57, France",intravenous,intravenous,intravenous,,,,,,False,True,False,CHEMBL3301669,True
 Dalfopristin,Injection,intravenous; injection,marketed products: FDA,intravenous; injection,,,,,,,,False,True,False,CHEMBL1200937,True
 Danoprevir,Oral,oral,marketed products: China,,,,oral,,,,,False,False,False,CHEMBL258734,True
 Daptomycin,Injection,intravenous,"marketed products: FDA, EU-A57, France",intravenous,intravenous,intravenous,,,,,,False,True,False,CHEMBL387675,True
 Daraxonrasib,Oral,oral,marketed products: FDA,oral,,,,,,,,,,,,True
 Dazostinag,Injection,intravenous,clinical trials (NCT04420884),,,,,1,0,1,0,False,False,False,CHEMBL6067966,False
-Depreotide,Injection,intravenous,verified: high: FDA NeoTect label,,,,,,0,0,0,,,,,True
-Desmopressin,Oral + Injection,oral; injection; inhaled/nasal; other mucosal,"marketed products: FDA, EU-A57, China",oral; injection; inhaled/nasal; other mucosal,oral; inhaled/nasal; other mucosal,,injection,,,,,,,,,True
+Demoxytocin,Oral,oral,marketed products: EU-A57,,oral,,,,,,,False,False,False,CHEMBL435716,True
+Depreotide,Injection,intravenous,verified: high: FDA NeoTect label,,,,,,0,0,0,False,False,False,CHEMBL1908335,True
+Desmopressin,Oral + Injection,oral; intravenous; intramuscular; subcutaneous; injection; inhaled/nasal; other mucosal,"marketed products: FDA, EU-A57, France, China",oral; injection; inhaled/nasal; other mucosal,oral; inhaled/nasal; other mucosal,oral; intravenous; intramuscular; subcutaneous; inhaled/nasal; other mucosal,injection,,,,,True,True,True,CHEMBL1429,True
 Dirithromycin,Oral,oral,marketed products: FDA,oral,,,,,,,,True,False,False,CHEMBL1237072,True
+Dolcanatide,Oral,oral,"clinical trials (NCT01983306, NCT01705938)",,,,,2,2,0,0,False,False,False,CHEMBL3545122,False
 Dota-Noc,Injection,intravenous,verified: high: Ga-68 DOTANOC IV PET agent (EANM guideline),,,,,,0,0,0,False,False,False,CHEMBL4297373,False
+Dotamtate,Injection,intravenous,verified: med: Pb-212 radioligand therapy given as IV infusion,,,,,,0,0,0,False,False,False,CHEMBL4300858,False
 E-6201,Injection,intravenous; topical,"clinical trials (NCT00539929, NCT02418000, NCT01268527)",,,,,6,1,4,2,False,False,False,CHEMBL1097999,False
 E-7130,Injection,intravenous,clinical trials (NCT03444701),,,,,1,0,1,0,False,False,False,CHEMBL4802148,False
 E-7766,Injection,other injection,"verified: high: intratumoral injection, NCT04144140",,,,,2,1,1,0,False,False,False,CHEMBL5095233,False
 E7107,Injection,intravenous,"clinical trials (NCT00459823, NCT00499499)",,,,,2,0,2,0,False,False,False,CHEMBL4297278,False
 Edotreotide,Injection,intravenous,"marketed products: EU-A57, France",,intravenous,intravenous,,,,,,False,False,False,CHEMBL408350,True
+Elironrasib,Oral,oral,"clinical trials (NCT07397338, NCT06128551)",,,,,2,2,0,0,,,,MC:Elironrasib,False
+Elisidepsin,Injection,intravenous,"clinical trials (NCT00404521, NCT00884845)",,,,,2,0,2,0,,,,MC:Elisidepsin,False
 Elzovantinib,Oral,oral,clinical trials (NCT03993873),,,,,1,1,0,0,False,False,False,CHEMBL5095061,False
 Emodepside,Oral,oral,"clinical trials (NCT06800248, NCT03383523, NCT06373835)",,,,,6,6,0,0,False,False,False,CHEMBL2104404,False
 Enbezotinib,Oral,oral,verified: high: NCT04161391,,,,,,0,0,0,False,False,False,CHEMBL5095062,False
-Enlicitide decanoate,Oral,oral,marketed products: FDA,oral,,,,,,,,,,,,True
-Epoetin alfa,Injection,intravenous; subcutaneous; topical,marketed products: EU-A57,,intravenous; subcutaneous; topical,,,,,,,,,,,True
-Eptifibatide,Injection,intravenous; injection,"marketed products: FDA, EU-A57",injection,intravenous,,,,,,,,,,,True
+Enlicitide decanoate,Oral,oral,marketed products: FDA,oral,,,,,,,,False,False,False,CHEMBL6068773,True
+Enviomycin,Injection,intramuscular,verified: med: Tuberactin (ツベラクチン) intramuscular injection (PMDA interview form),,,,,,0,0,0,,,,,True
+Epofolate,Injection,intravenous,"clinical trials (NCT00550017, NCT00546247)",,,,,2,0,2,0,False,False,False,CHEMBL4297749,False
+Eptifibatide,Injection,intravenous; injection,"marketed products: FDA, EU-A57, France",injection,intravenous,intravenous,,,,,,False,True,False,CHEMBL1174,True
 Eribulin,Injection,intravenous; injection,"marketed products: FDA, EU-A57, France, China",intravenous,intravenous,intravenous,injection,,,,,False,True,False,CHEMBL1683590,True
 Erythromycin,Oral + Injection,oral; intravenous; injection; topical; ophthalmic,"marketed products: FDA, EU-A57, France, China",oral; injection; topical; ophthalmic,oral; intravenous; topical,oral; intravenous; topical,oral; ophthalmic,,,,,True,True,True,CHEMBL532,True
 Erythromycin cyclocarbonate,Oral,oral; topical,"marketed products: EU-A57, China",,oral; topical,,oral,,,,,,,,,True
@@ -64,44 +91,63 @@ Erythromycin Ethylsuccinate,Oral,oral,"marketed products: FDA, EU-A57, China",or
 Erythromycin Propionate,Oral,oral,"marketed products: FDA, EU-A57, China",oral,oral,,oral,,,,,True,False,False,CHEMBL2220427,True
 Everolimus,Oral,oral,"marketed products: FDA, EU-A57, France, China",oral,oral,oral,oral,,,,,True,False,False,CHEMBL1908360,True
 Exeporfinium,Non-oral (other),topical; inhaled/nasal,clinical trials (NCT03915470),,,,,1,0,0,1,False,False,False,CHEMBL3824393,False
+FAPI-46,Injection,intravenous,"clinical trials (NCT04941872, NCT04457232, NCT05931302)",,,,,28,1,25,2,False,False,False,CHEMBL5095334,False
+Felypressin,Injection,other injection; other mucosal,marketed products: EU-A57,,other injection; other mucosal,,,,,,,False,False,False,CHEMBL3185126,True
 Fidaxomicin,Oral,oral,"marketed products: FDA, EU-A57, France",oral,oral,oral,,,,,,True,False,False,CHEMBL1255800,True
+Fimaporfin,Injection,intravenous; other injection; injection,"clinical trials (NCT02947854, NCT01900158, NCT04099888)",,,,,3,0,3,0,False,False,False,CHEMBL4297882,False
+Flotegatide,Injection,intravenous,clinical trials (NCT02325349),,,,,1,0,1,0,,,,MC:Flotegatide,False
 Flotufolastat,Injection,intravenous,"clinical trials (NCT04186845, NCT07164027, NCT05779943)",,,,,20,0,19,1,False,False,False,CHEMBL5316155,True
 Flotufolastat F 18,Injection,intravenous,marketed products: FDA,intravenous,,,,,,,,False,False,False,CHEMBL5314558,True
+Fluciclatide,Injection,injection,"clinical trials (NCT01492192, NCT00565721, NCT01961583)",,,,,4,0,4,0,False,False,False,CHEMBL3990277,False
 Furaprevir,Oral,oral,clinical trials (NCT03610867),,,,,1,1,0,0,False,False,False,CHEMBL4297647,False
-Fusafungine,Non-oral (other),inhaled/nasal; other mucosal,verified: high: EMA 2016 Art.31 referral (nasal/oromucosal spray),,,,,,0,0,0,,,,,True
+Fusafungine,Non-oral (other),inhaled/nasal; other mucosal,verified: high: EMA 2016 Art.31 referral (nasal/oromucosal spray),,,,,,0,0,0,False,False,False,CHEMBL2109188,True
 Gadobutrol,Injection,intravenous; injection,"marketed products: FDA, EU-A57, China",intravenous,intravenous,,injection,,,,,,,,,True
 Gadopiclenol,Injection,intravenous,"marketed products: FDA, EU-A57",intravenous,intravenous,,,,,,,,,,,True
 Gadoquatrane,Injection,intravenous,marketed products: FDA,intravenous,,,,,,,,,,,,True
 Gadoteridol,Injection,intravenous; injection,"marketed products: FDA, EU-A57, China",injection,intravenous,,injection,,,,,False,False,False,CHEMBL1615776,True
 Gamitrinib,Injection,intravenous,verified: high: NCT04827810,,,,,,0,0,0,False,False,False,CHEMBL4646511,False
+Gamma-Cyclodextrin,Unknown,,no route evidence found,,,,,,0,0,0,False,False,False,CHEMBL3182126,False
 Geldanamycin,Oral,oral,clinical trials (NCT01193491),,,,,1,1,0,0,False,False,False,CHEMBL278315,False
 Glasmacinal,Oral,oral,verified: high: EpiEndo EP395 trials,,,,,,0,0,0,False,False,False,CHEMBL6068055,False
 Glecaprevir,Oral,oral,"marketed products: FDA, EU-A57, France",oral,oral,oral,,,,,,True,False,False,CHEMBL3545363,True
 Grazoprevir,Oral,oral,"marketed products: FDA, EU-A57, France",oral,oral,oral,,,,,,True,False,False,CHEMBL2063090,True
 Gs-9256,Oral,oral,clinical trials (NCT01225380),,,,,1,1,0,0,False,False,False,CHEMBL1956820,False
+H3B-8800,Oral,oral,clinical trials (NCT02841540),,,,,1,1,0,0,False,False,False,CHEMBL4802174,False
 Hemoporfin,Injection,injection,marketed products: China,,,,injection,,,,,False,False,False,CHEMBL403729,True
 Hpph,Injection,intravenous,"clinical trials (NCT01140178, NCT00470496, NCT03757754)",,,,,13,0,13,0,False,False,False,CHEMBL500853,False
 Hydroxocobalamin,Injection,intravenous; intramuscular; subcutaneous; injection,"marketed products: FDA, EU-A57, China",injection,intravenous; intramuscular; subcutaneous,,injection,,,,,,,,,True
 Hydroxocobalamin acetate,Oral + Injection,oral; intravenous; intramuscular; subcutaneous; injection,"marketed products: FDA, EU-A57",injection,oral; intravenous; intramuscular; subcutaneous,,,,,,,,,,,True
+Hynic-TOC,Injection,intravenous,"verified: med: Tektrotyd kit for radiopharmaceutical preparation, IV after Tc-99m labelling",,,,,,0,0,0,,,,,True
 Icotinib,Oral,oral,"clinical trials (NCT02215356, NCT04206072, NCT01040780)",,,,,65,57,9,5,False,False,False,CHEMBL2087361,True
 Icotrokinra,Oral,oral,"marketed products: FDA, EU-A57",oral,oral,,,,,,,,,,,True
+Iseganan,Oral,oral,clinical trials (NCT00022373),,,,,1,1,0,0,False,False,False,CHEMBL2110753,False
 Isotetrandrine,Oral,oral,marketed products: China,,,,oral,,,,,False,False,False,CHEMBL504757,False
-Ivermectin,Oral,oral; topical,"marketed products: FDA, EU-A57, China",oral; topical,oral; topical,,oral,,,,,,,,,True
+ITF2984,Injection,subcutaneous,"clinical trials (NCT01897844, NCT01871844, NCT02111044)",,,,,3,0,3,0,,,,MC:ITF2984,False
+Ivermectin,Oral,oral; topical,"marketed products: FDA, EU-A57, France, China",oral; topical,oral; topical,oral; topical,oral,,,,,True,False,True,CHEMBL6067487,True
 Ixabepilone,Injection,intravenous,marketed products: FDA,intravenous,,,,,,,,False,True,False,CHEMBL1201752,True
 Josamycin,Oral,oral; other mucosal,"marketed products: EU-A57, France, China",,oral; other mucosal,oral,oral,,,,,False,False,False,CHEMBL224436,True
 Kitasamycine,Oral,oral,marketed products: China,,,,oral,,,,,False,False,False,CHEMBL2106399,True
 Kos-1584,Injection,intravenous,clinical trials (NCT00651508),,,,,1,0,1,0,False,False,False,CHEMBL4297296,False
 Kosn-1724,Injection,intravenous,"verified: med: iso-fludelone (epothilone), NCT01379287",,,,,,0,0,0,False,False,False,CHEMBL4297393,False
-Lanreotide,Injection,subcutaneous; injection,"marketed products: FDA, EU-A57, China",subcutaneous,subcutaneous,,injection,,,,,,,,,True
+Lanreotide,Injection,intramuscular; subcutaneous; injection,"marketed products: FDA, EU-A57, France, China",subcutaneous,subcutaneous,intramuscular; subcutaneous,injection,,,,,False,True,False,CHEMBL1201185,True
+Lapemelanotide zapixetan,Injection,intravenous,clinical trials (NCT05655312),,,,,1,0,1,0,False,False,False,CHEMBL6068770,False
 Lemuteporfin,Injection,injection; topical,"clinical trials (NCT01490736, NCT00116571)",,,,,2,0,1,1,False,False,False,CHEMBL2107756,False
 Lff-571,Oral,oral,verified: high: NCT01232595,,,,,,0,0,0,False,False,False,CHEMBL2063705,False
-Linaclotide,Oral,oral,"marketed products: FDA, EU-A57, China",oral,oral,,oral,,,,,,,,,True
+Linaclotide,Oral,oral,"marketed products: FDA, EU-A57, China",oral,oral,,oral,,,,,True,False,False,CHEMBL3301675,True
+Livoletide,Injection,subcutaneous,clinical trials (NCT03790865),,,,,1,0,1,0,False,False,False,CHEMBL2029605,False
+Lonodelestat,Oral,oral,clinical trials (NCT03748199),,,,,1,1,0,0,,,,MC:Lonodelestat,False
 Lorlatinib,Oral,oral,"marketed products: FDA, EU-A57, France",oral,oral,oral,,,,,,True,False,False,CHEMBL3286830,True
-Lutetium (177Lu) oxodotreotide,Injection,intravenous,marketed products: EU-A57,,intravenous,,,,,,,,,,,True
-Lutetium (177Lu) vipivotide tetraxetan,Injection,intravenous,marketed products: EU-A57,,intravenous,,,,,,,,,,,True
+LS301,Injection,intravenous,"clinical trials (NCT06713564, NCT04105062, NCT05900986)",,,,,3,0,3,0,,,,MC:LS301,False
+Lutetium (177Lu) oxodotreotide,Injection,intravenous,"marketed products: FDA, EU-A57, France",intravenous,intravenous,intravenous,,,,,,False,True,False,CHEMBL4302409,True
+Lutetium (177Lu) vipivotide tetraxetan,Injection,intravenous,"marketed products: FDA, EU-A57",intravenous,intravenous,,,,,,,False,True,False,CHEMBL4594730,True
+LY2510924,Injection,subcutaneous,"clinical trials (NCT02652871, NCT02737072, NCT01391130)",,,,,4,0,4,0,,,,MC:LY2510924,False
 Lypressin,Non-oral (other),inhaled/nasal,marketed products: FDA,inhaled/nasal,,,,,,,,,,,,True
 Mannatide,Oral + Injection,oral; intramuscular; intravenous,verified: high: NMPA 甘露聚糖肽 tablets/capsules/oral solution and injection,,,,injection,,,,,,,,,True
+Maraciclatide,Injection,injection,clinical trials (NCT01440517),,,,,1,0,1,0,False,False,False,CHEMBL3989765,False
 Mecobalamin,Oral + Injection,oral; intramuscular; intravenous,verified: high: PMDA Methycobal tablets and injection,,,,oral,,,,,,,,,True
+Melanotan II,Unknown,,no route evidence found,,,,,,0,0,0,,,,MC:Melanotan II,False
+Mepartricin,Oral,oral; other mucosal,marketed products: EU-A57,,oral; other mucosal,,,,,,,False,False,False,CHEMBL3989893,True
+Merotocin,Non-oral (other),inhaled/nasal,clinical trials (NCT02545127),,,,,1,0,0,1,False,False,False,CHEMBL3545167,False
 Metocurine,Injection,injection,marketed products: FDA,injection,,,,,,,,False,True,False,CHEMBL1259,True
 Micafungin,Injection,intravenous,verified: high: DailyMed Mycamine label (IV only),intravenous; injection,intravenous,intravenous,injection,,,,,False,True,False,CHEMBL457547,True
 Midecamycin,Oral,oral,marketed products: China,,,,oral,,,,,False,False,False,CHEMBL444963,True
@@ -111,30 +157,47 @@ Mitemcinal,Oral,oral,verified: high: gastroparesis trials (PubMed),,,,,,0,0,0,Fa
 Modithromycin,Oral,oral,verified: high: Enanta/Shionogi EDP-420,,,,,,0,0,0,False,False,False,CHEMBL263886,False
 Motexafin,Injection,intravenous,"clinical trials (NCT00004262, NCT00005067, NCT00087191)",,,,,16,0,16,0,False,False,False,CHEMBL2104414,False
 Moxidectin,Oral,oral,marketed products: FDA,oral,,,,,,,,True,False,False,CHEMBL2104415,True
+Murepavadin,Injection,intravenous; other mucosal,"clinical trials (NCT03409679, NCT03582007)",,,,,2,0,1,2,False,False,False,CHEMBL3946483,False
 Murizatoclax,Oral,oral,"verified: med: AMG 397, NCT03465540",,,,,,0,0,0,False,False,False,CHEMBL4650225,False
 Nafithromycin,Oral,oral,verified: high: Miqnaf oral tablets (India 2025),,,,,3,2,2,0,False,False,False,CHEMBL4297519,False
 Natamycin,Non-oral (other),topical; ophthalmic; other mucosal,"marketed products: FDA, EU-A57, China",ophthalmic,topical; other mucosal,,ophthalmic,,,,,False,False,True,CHEMBL1200656,True
 Neladalkib,Oral,oral,marketed products: FDA,oral,,,,,,,,False,False,False,CHEMBL6068023,True
+Nendratareotide Uzatansine,Injection,intravenous,clinical trials (NCT02936323),,,,,1,0,1,0,False,False,False,CHEMBL4650335,False
+NeoB,Injection,intravenous,"clinical trials (NCT06379217, NCT05739942, NCT05889728)",,,,,4,0,4,0,,,,MC:NeoB,False
+Nepadutant,Oral,oral,"clinical trials (NCT01258153, NCT00655083, NCT01532518)",,,,,4,4,0,0,False,False,False,CHEMBL1908318,False
+Nim811,Oral,oral,verified: med: NIM811 oral capsules in HCV Phase 2 (Novartis),,,,,,0,0,0,False,False,False,CHEMBL1688529,False
 Norvancomycin,Injection,injection,marketed products: China,,,,injection,,,,,,,,,True
-Nystatin,Oral,oral; topical; other mucosal,"marketed products: FDA, EU-A57, China",oral; topical; other mucosal,oral; topical; other mucosal,,oral,,,,,,,,,True
+NXL103 component: Flopristin,Oral,oral,"verified: med: NXL103 is an oral streptogramin (Phase 2 NCT00949130, NCT00653172)",,,,,,0,0,0,,,,MC:NXL103 component: Flopristin,False
+NXL103 component: Linopristin,Oral,oral,"verified: med: NXL103 is an oral streptogramin (Phase 2 NCT00949130, NCT00653172)",,,,,,0,0,0,,,,MC:NXL103 component: Linopristin,False
+Nystatin,Oral,oral; topical; other mucosal,"marketed products: FDA, EU-A57, France, China",oral; topical; other mucosal,oral; topical; other mucosal,oral; other mucosal,oral,,,,,True,False,True,CHEMBL5465559,True
 Obp-801,Injection,intravenous,clinical trials (NCT02414516),,,,,1,0,1,0,False,False,False,CHEMBL3126832,False
-Octreotide,Oral + Injection,oral; intravenous; intramuscular; subcutaneous; injection,"marketed products: FDA, EU-A57, China",oral; subcutaneous; injection,intravenous; intramuscular; subcutaneous,,injection,,,,,,,,,True
+Octreotide,Oral + Injection,oral; intravenous; intramuscular; subcutaneous; injection,"marketed products: FDA, EU-A57, France, China",oral; subcutaneous; injection,intravenous; intramuscular; subcutaneous,intravenous; intramuscular; subcutaneous,injection,,,,,True,True,False,CHEMBL1680,True
 Odalasvir,Oral,oral,"clinical trials (NCT02765490, NCT02961660, NCT02569710)",,,,,8,8,0,0,False,False,False,CHEMBL3544977,False
-Oleandomycin,Oral + Injection,oral; intravenous; intramuscular,"verified: med: Martindale; historic Matromycin oral, phosphate IV/IM; no current human products",,other mucosal,,,,,,,False,False,False,CHEMBL606258,True
+Oleandomycin,Oral + Injection,oral; intravenous; intramuscular,"verified: med: Martindale; historic Matromycin oral, phosphate IV/IM; no current human products，approved in France and US before",,other mucosal,,,,,,,False,False,False,CHEMBL606258,True
+Onzigolide,Injection,subcutaneous,"clinical trials (NCT01018953, NCT00994214)",,,,,2,0,2,0,False,False,False,CHEMBL4650342,False
 Oritavancin,Injection,intravenous,"marketed products: FDA, EU-A57, France",intravenous,intravenous,intravenous,,,,,,False,True,False,CHEMBL1688530,True
 Otx-008,Injection,subcutaneous,clinical trials (NCT01724320),,,,,1,0,1,0,False,False,False,CHEMBL221186,False
-Oxytocin,Injection,intravenous; intramuscular; injection; inhaled/nasal,"marketed products: FDA, EU-A57, China",injection; inhaled/nasal,intravenous; intramuscular,,injection,,,,,,,,,True
+Oxytocin,Injection,intravenous; intramuscular; injection; inhaled/nasal,"marketed products: FDA, EU-A57, France, China",injection; inhaled/nasal,intravenous; intramuscular,intravenous; intramuscular,injection,,,,,False,True,True,CHEMBL395429,True
 Pacritinib,Oral,oral,marketed products: FDA,oral,,,,,,,,True,False,False,CHEMBL2035187,True
 Padeliporfin,Injection,intravenous,marketed products: EU-A57,,intravenous,,,,,,,,,,,True
+Paluratide,Oral,oral,clinical trials (NCT05012618),,,,,1,1,0,0,False,False,False,CHEMBL6068161,False
 Paritaprevir,Oral,oral,marketed products: FDA,oral,,,,,,,,True,False,False,CHEMBL3391662,True
-Pasireotide,Injection,intramuscular; subcutaneous; injection,"marketed products: FDA, EU-A57, China",intramuscular; subcutaneous,intramuscular; subcutaneous,,injection,,,,,,,,,True
+Pasireotide,Injection,intramuscular; subcutaneous; injection,"marketed products: FDA, EU-A57, France, China",intramuscular; subcutaneous,intramuscular; subcutaneous,intramuscular; subcutaneous,injection,,,,,False,True,False,CHEMBL3349607,True
 Patupilone,Injection,intravenous,"clinical trials (NCT00273312, NCT00496600, NCT00450866)",,,,,6,1,6,0,False,False,False,CHEMBL94657,False
+Pentetreotide,Injection,intravenous; injection,"marketed products: FDA, EU-A57, France",injection,intravenous,intravenous,,,,,,False,False,False,CHEMBL2108757,True
 Pimecrolimus,Non-oral (other),topical,"marketed products: FDA, EU-A57, China",topical,topical,,topical,,,,,False,False,True,CHEMBL1200686,True
-Plecanatide,Oral,oral,marketed products: FDA,oral,,,,,,,,,,,,True
+Pl-3994,Injection,intravenous; subcutaneous,"clinical trials (NCT01304628, NCT04318145)",,,,,2,0,2,0,False,False,False,CHEMBL4297320,False
+Pl-8177,Oral,oral,clinical trials (NCT05466890),,,,,1,1,0,0,False,False,False,CHEMBL3977876,False
+Plecanatide,Oral,oral,marketed products: FDA,oral,,,,,,,,True,False,False,CHEMBL2103867,True
 Plerixafor,Injection,intravenous; subcutaneous; injection,"marketed products: FDA, EU-A57, France, China",subcutaneous,intravenous; subcutaneous,subcutaneous,injection,,,,,False,True,False,CHEMBL18442,True
 Plitidepsin,Injection,intravenous,"clinical trials (NCT00229203, NCT00788099, NCT00884286)",,,,,14,4,14,0,False,False,False,CHEMBL451930,False
-Primycin,Non-oral (other),topical,marketed products: EU-A57,,topical,,,,,,,False,False,False,CHEMBL2104433,True
+Polymyxin B,Oral + Injection,oral; injection; topical; ophthalmic; other mucosal,"marketed products: FDA, EU-A57, France",injection; topical; ophthalmic; other mucosal,topical; ophthalmic; other mucosal,oral; ophthalmic; other mucosal,,,,,,False,True,True,CHEMBL5314354,True
+Primycin,Non-oral (other),topical,"verified: marketed products: EU-A57, approved in Hungary (user note)",,topical,,,,,,,False,False,False,CHEMBL2104433,True
+Pristinamycin component: Pristinamycin IA,Oral,oral,verified: med: Pyostacine 500 mg film-coated tablets (ANSM); no parenteral pristinamycin,,,,,,0,0,0,,,,MC:Pristinamycin component: Pristinamycin IA,True
+Pristinamycin component: Pristinamycin IIA,Oral,oral,verified: med: Pyostacine 500 mg film-coated tablets (ANSM); no parenteral pristinamycin,,,,,,0,0,0,False,False,False,CHEMBL1236670,True
+QPX9003,Injection,intravenous; other mucosal,clinical trials (NCT04808414),,,,,1,0,1,1,,,,MC:QPX9003,False
 Quinupristin,Injection,intravenous; injection,marketed products: FDA,intravenous; injection,,,,,,,,False,True,False,CHEMBL1200649,True
+Recanaclotide,Oral,oral,clinical trials (NCT01712412),,,,,1,1,0,0,False,False,False,CHEMBL3707244,False
 Rencofilstat,Oral,oral; topical,"clinical trials (NCT05402371, NCT05461105, NCT05737433)",,,,,3,3,0,2,False,False,False,CHEMBL4297487,False
 Repotrectinib,Oral,oral,"marketed products: FDA, EU-A57",oral,oral,,,,,,,True,False,False,CHEMBL4298138,True
 Retaspimycin,Injection,intravenous,clinical trials (NCT00688766),,,,,1,0,1,0,False,False,False,CHEMBL1184904,False
@@ -152,44 +215,67 @@ Rifapentine,Oral,oral,"marketed products: FDA, China",oral,,,oral,,,,,True,False
 Rifaquizinone,Oral,oral,"clinical trials (NCT06889701, NCT06337604, NCT06190340)",,,,,7,4,3,0,False,False,False,CHEMBL4594404,False
 Rifasutenizol,Oral,oral,"clinical trials (NCT06081712, NCT05857163, NCT06076694)",,,,,5,5,0,0,False,False,False,CHEMBL5172403,False
 Rifaximin,Oral,oral,"marketed products: FDA, EU-A57, France, China",oral,oral,oral,oral,,,,,True,False,False,CHEMBL1617,True
-Romidepsin,Injection,intravenous,marketed products: FDA,intravenous,,,,,,,,,,,,True
+RM2,Injection,intravenous,"clinical trials (NCT02483884, NCT03113617, NCT03831711)",,,,,13,0,13,0,False,False,False,CHEMBL4301788,False
+RMC-5127,Oral,oral,clinical trials (NCT07349537),,,,,1,1,0,0,,,,MC:RMC-5127,False
+Rmc-5552,Injection,intravenous,"clinical trials (NCT05557292, NCT04774952)",,,,,2,0,2,0,False,False,False,CHEMBL5314926,False
+Rofapitide tetraxetan,Injection,intravenous,clinical trials (NCT04621435),,,,,1,0,1,0,False,False,False,CHEMBL5316152,False
+Romidepsin,Injection,intravenous,marketed products: FDA,intravenous,,,,,,,,False,True,False,CHEMBL343448,True
 Roxithromycin,Oral,oral,"marketed products: EU-A57, France, China",,oral,oral,oral,,,,,False,False,False,CHEMBL1214185,True
 Ruboxistaurin,Oral,oral,"clinical trials (NCT02769611, NCT00552227, NCT00266695)",,,,,6,6,0,0,False,False,False,CHEMBL91829,False
 Sagopilone,Injection,intravenous,"clinical trials (NCT00313248, NCT00598507, NCT00350051)",,,,,10,0,10,0,False,False,False,CHEMBL2304041,False
+Satoreotide Tetraxetan,Injection,intravenous,clinical trials (NCT03773133),,,,,1,0,1,0,False,False,False,CHEMBL4297531,False
+Satoreotide Trizoxetan,Injection,intravenous,"clinical trials (NCT03220217, NCT03697551, NCT03773133)",,,,,3,0,3,0,False,False,False,CHEMBL4297532,False
+Scy 635,Oral,oral,clinical trials (NCT01290965),,,,,1,1,0,0,False,False,False,CHEMBL1269597,False
+Selepressin,Injection,intravenous,clinical trials (NCT01000649),,,,,1,0,1,0,False,False,False,CHEMBL1817709,False
 Selitrectinib,Oral,oral,"clinical trials (NCT04275960, NCT03206931, NCT04771390)",,,,,4,4,0,0,False,False,False,CHEMBL4297627,False
-Setmelanotide,Injection,subcutaneous,"marketed products: FDA, EU-A57",subcutaneous,subcutaneous,,,,,,,,,,,True
+Setmelanotide,Injection,subcutaneous,"marketed products: FDA, EU-A57, France",subcutaneous,subcutaneous,subcutaneous,,,,,,False,True,False,CHEMBL3301624,True
 Simeprevir,Oral,oral,marketed products: FDA,oral,,,,,,,,True,False,False,CHEMBL501849,True
 Sirolimus,Oral + Injection,oral; intravenous; topical,"marketed products: FDA, EU-A57, France, China",oral; intravenous; topical,oral; topical,oral,oral,,,,,True,True,True,CHEMBL413,True
 Solithromycin,Oral + Injection,oral; intravenous,"clinical trials (NCT01756339, NCT02210325, NCT01591447)",,,,,7,7,5,1,False,False,False,CHEMBL1232510,False
+Solnatide,Non-oral (other),inhaled/nasal,clinical trials (NCT03567577),,,,,1,0,0,1,False,False,False,CHEMBL4297885,False
+Somatostatin,Injection,intravenous; injection,"marketed products: EU-A57, France, China",,intravenous,intravenous,injection,,,,,False,False,False,CHEMBL1823872,True
 Spinosad,Non-oral (other),topical,marketed products: FDA,topical,,,,,,,,False,False,True,CHEMBL4297065,True
 Spiramycin,Oral + Injection,oral; intravenous,verified: med: ANSM BDPM Rovamycine tablets and IV 1.5 MUI,,oral,,,,,,,,,,,True
+Sulanemadlin,Injection,intravenous,"clinical trials (NCT02909972, NCT02264613, NCT05622058)",,,,,6,0,6,0,False,False,False,CHEMBL5095209,False
+Surotomycin,Oral,oral,"clinical trials (NCT01598311, NCT01597505, NCT02835105)",,,,,4,4,0,0,False,False,False,CHEMBL2375161,False
 Tacrolimus,Oral + Injection,oral; intravenous; injection; topical,"marketed products: FDA, EU-A57, France, China",oral; injection; topical,oral; intravenous; topical,oral; intravenous; topical,oral,,,,,True,True,True,CHEMBL269732,True
 Talaporfin,Injection,intravenous,"clinical trials (NCT00709488, NCT02326454, NCT00440310)",,,,,6,0,6,0,False,False,False,CHEMBL2111186,True
+Talogreptide mesaroxetan,Injection,intravenous,"verified: med: Cu-64 SAR-bombesin PET tracer, IV",,,,,,0,0,0,False,False,False,CHEMBL5316161,False
 Tanespimycin,Injection,intravenous,"clinical trials (NCT00121264, NCT00118092, NCT00354185)",,,,,24,0,24,0,False,False,False,CHEMBL109480,False
 Tapotoclax,Injection,intravenous,"verified: high: AMG 176, NCT02675452",,,,,,0,0,0,False,False,False,CHEMBL4446378,False
-Teicoplanin,Oral + Injection,oral; intravenous; intramuscular,verified: high: Targocid SmPC (oral for C. difficile),,oral; intravenous; intramuscular,,injection,,,,,,,,,True
-Telavancin,Injection,intravenous; injection,marketed products: FDA,intravenous; injection,,,,,,,,,,,,True
+Tavilermide,Non-oral (other),ophthalmic,"clinical trials (NCT01960010, NCT05848128, NCT02665234)",,,,,5,0,0,5,False,False,False,CHEMBL3544981,False
+Teicoplanin,Oral + Injection,oral; intravenous; intramuscular,verified: high: Targocid SmPC (oral for C. difficile),,oral; intravenous; intramuscular,oral; intravenous; intramuscular,injection,,,,,False,False,False,CHEMBL4297166,True
+Telavancin,Injection,intravenous; injection,marketed products: FDA,intravenous; injection,,,,,,,,False,True,False,CHEMBL507870,True
 Telithromycin,Oral,oral,marketed products: FDA,oral,,,,,,,,True,False,False,CHEMBL1136,True
 Temoporfin,Injection,intravenous,marketed products: EU-A57,,intravenous,,,,,,,False,False,False,CHEMBL500576,True
 Temsirolimus,Injection,intravenous,"marketed products: FDA, EU-A57, France",intravenous,intravenous,intravenous,,,,,,False,True,False,CHEMBL1201182,True
-Terlipressin,Injection,intravenous,"marketed products: FDA, EU-A57",intravenous,intravenous,,,,,,,,,,,True
+Terlipressin,Injection,intravenous,"marketed products: FDA, EU-A57, France",intravenous,intravenous,intravenous,,,,,,False,True,False,CHEMBL2135460,True
 Tetrandrine,Oral,oral,marketed products: China,,,,oral,,,,,False,False,False,CHEMBL504757,True
 Tetraxetan,Injection,intravenous; other injection; injection,"marketed products: FDA, EU-A57, France, China",intravenous,intravenous; other injection,intravenous,injection,,,,,False,False,False,CHEMBL1721515,True
+THR-184,Injection,intravenous,clinical trials (NCT01830920),,,,,1,0,1,0,False,False,False,CHEMBL5095295,False
 Tmc-647055,Oral,oral,"clinical trials (NCT02064842, NCT01202825, NCT01852604)",,,,,6,6,0,0,False,False,False,CHEMBL2043025,False
 Troleandomycin,Oral,oral,marketed products: FDA,oral,,,,,,,,True,False,False,CHEMBL564085,True
+Tt-232,Injection,intravenous,"clinical trials (NCT00422786, NCT00735332)",,,,,2,0,2,0,False,False,False,CHEMBL539934,False
 Tubocurarine,Injection,injection,marketed products: FDA,injection,,,,,,,,False,True,False,CHEMBL339427,True
+Tyrothricin component: Tyrocidine A,Oral,oral; topical; other mucosal,marketed products: EU-A57,,oral; topical; other mucosal,,,,,,,False,False,False,CHEMBL577736,True
+Tzp-102,Oral,oral,"clinical trials (NCT00889486, NCT01664637, NCT01452815)",,,,,3,3,0,0,False,False,False,CHEMBL4594424,False
+Ucasareotide dasaroxetan,Injection,intravenous,"clinical trials (NCT03936426, NCT04023331, NCT04440956)",,,,,4,0,4,0,False,False,False,CHEMBL5314889,False
 Ulevostinag,Injection,injection,"clinical trials (NCT03010176, NCT04220866)",,,,,2,0,2,0,False,False,False,CHEMBL5095200,False
 Ulimorelin,Injection,intravenous,"clinical trials (NCT01285570, NCT01405612, NCT01296620)",,,,,4,0,4,0,False,False,False,CHEMBL1963249,False
-Utidelone,Injection,intravenous,verified: high: approved product 优替德隆注射液 (NMPA 2021); oral capsule only investigational,,,,,29,14,21,1,False,False,False,CHEMBL96172,True
+Utidelone,Injection,intravenous,verified: high: approved product 優替德隆(NMPA 2021); oral capsule only investigational,,,,,29,14,21,1,False,False,False,CHEMBL96172,True
+Valspodar,Injection,intravenous,"clinical trials (NCT00004217, NCT00003207, NCT00006363)",,,,,5,0,5,0,False,False,False,CHEMBL1086218,False
 Vancomycin,Oral + Injection,oral; intravenous; injection,"marketed products: FDA, EU-A57, France, China",oral; intravenous; injection,oral; intravenous,oral; intravenous,injection,,,,,True,True,False,CHEMBL262777,True
 Vaniprevir,Oral,oral,"clinical trials (NCT00943761, NCT00895882, NCT01405937)",,,,,9,9,0,1,False,False,False,CHEMBL4525964,True
 Vanzacaftor,Oral,oral,"marketed products: FDA, EU-A57",oral,oral,,,,,,,True,False,False,CHEMBL5314934,True
-Vasopressin,Injection,intravenous; injection,marketed products: FDA,intravenous; injection,,,,,,,,,,,,True
+Vapreotide,Injection,intravenous; subcutaneous,"verified: med: IV infusion in variceal-bleeding Phase 3, SC in other trials",,,,,,0,0,0,False,False,False,CHEMBL3349523,False
+Vasopressin,Injection,intravenous; injection,marketed products: FDA,intravenous; injection,,,,,,,,False,True,False,CHEMBL373742,True
 Viomycin,Injection,injection,marketed products: FDA,injection,,,,,,,,,,,,True
-Voclosporin,Oral,oral,"marketed products: FDA, EU-A57",oral,oral,,,,,,,,,,,True
+Voclosporin,Oral,oral,"marketed products: FDA, EU-A57",oral,oral,,,,,,,True,False,False,CHEMBL5314379,True
 Voxilaprevir,Oral,oral,"marketed products: FDA, EU-A57, France",oral,oral,oral,,,,,,True,False,False,CHEMBL3707372,True
+Zadavotide guraxetan,Injection,intravenous,clinical trials (NCT07611110),,,,,1,0,1,0,,,,MC:Zadavotide guraxetan,False
 Zamzetoclax,Oral,oral,clinical trials (NCT05006794),,,,,1,1,0,0,False,False,False,CHEMBL6068037,False
 Zidesamtinib,Oral,oral,marketed products: FDA,oral,,,,,,,,False,False,False,CHEMBL5314497,True
+Zoldonrasib,Oral,oral,"clinical trials (NCT07621718, NCT07777822, NCT07397338)",,,,,4,4,0,0,,,,MC:Zoldonrasib,False
 Zosurabalpin,Injection,intravenous,verified: high: Roche phase 1 (Nature 2024),,,,,,0,0,0,False,False,False,CHEMBL5314563,False
 Zotiraciclib,Oral,oral,clinical trials (NCT05588141),,,,,1,1,0,0,False,False,False,CHEMBL1944698,False
 Zotizalkib,Oral,oral,"verified: high: TPX-0131 FORGE-1, NCT04849273",,,,,,0,0,0,False,False,False,CHEMBL5314412,False

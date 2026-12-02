@@ -1071,7 +1071,6 @@ Benzethonium,FDA,NA,Approved (Year N/A),Approved,Approved,approved-no-year|appr:
 Benzethonium,PMDA,Approved,NA,NA,Approved,approved-no-year|appr:CL
 Dasabuvir,EMA,(absent),2015,2014,2014,year-conflict->DS|appr:DSGE
 Dasabuvir,NMPA,Phase 2/3,Stage 3,2018,2018,year-single|nmpa-db-year|appr:DS
-Quinupristin,PMDA,Approved,NA,NA,Approved,approved-no-year|appr:CL
 Adefovir Dipivoxil,NMPA,Phase 4,Approved (Year N/A),2005,2005,year-single|nmpa-db-year|appr:DS
 Adefovir Dipivoxil,PMDA,2004,2008,NA,2004,year-CL-KEGG|appr:CLGE
 Sevabertinib,PMDA,2026,Stage 3,Phase 3,2026,year-CL-KEGG|appr:CL
@@ -3680,3 +3679,4 @@ Bortezomib,NMPA,Phase 4,Approved (Year N/A),2017,2017,year-single|nmpa-db-year|a
 Bortezomib,PMDA,2006,2011,2019,2006,year-CL-KEGG|appr:CLDSGE
 Nalmefene,NMPA,Phase 4,Approved (Year N/A),2008,2008,year-single|nmpa-db-year|appr:DS
 Theobromine,NMPA,NA,(absent),2002,Approved,nmpa-db-reregistration-year|appr:DS
+Quinupristin,PMDA,Approved,NA,NA,Approved,approved-no-year|appr:CL
