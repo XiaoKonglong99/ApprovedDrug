@@ -1,6 +1,6 @@
 # Approved & clinical small-molecule drugs: a three-agent build, cross-check and merge
 
-A table of **6,342 small-molecule drugs** with their **SMILES** and their status at six regulators:
+A table of **6,346 small-molecule drugs** with their **SMILES** and their status at six regulators:
 **FDA** (US), **EMA** (EU centralised), **EU national** authorities, **NMPA** (China), **PMDA** (Japan) and **ANVISA** (Brazil).
 It also records how the table was made. Three AI coding agents were given the same task, each built its own
 table, each then cross-checked all three, and the results were merged, checked online and extended.
@@ -17,6 +17,9 @@ Rivoceranib,N#CC1(c2ccc(NC(=O)c3cccnc3NCc3ccncc3)cc2)CCCC1,Stage 3,Stage 3,Stage
 Dexketoprofen,C[C@H](C(=O)O)c1cccc(C(=O)c2ccccc2)c1,NA,Stage 4,1996,Approved,NA,NA
 ```
 
+## Acknowledgement 
+
+**We are grateful to Xingyuan Zhang (张兴源, Undergraduate Student at the West China School of Pharmacy, Sichuan University) for his assistance in manually proofreading the dataset of approved and clinical-trial macrocycles.**
 ---
 
 ## 中文摘要（不严谨测评：让 AI Agents 爬取已批准药物的分子结构）
@@ -33,6 +36,11 @@ Dexketoprofen,C[C@H](C(=O)O)c1cccc(C(=O)c2ccccc2)c1,NA,Stage 4,1996,Approved,NA,
   - 新增 87 个 ≤2,000 Da 的大环分子，补全 30 个已有大环分子的 75 个单元格，删除 1 个错误行（Epoetin alfa：蛋白，却带着一个大环内酯的结构）。大环分子由 195 个增至 281 个。
   - 超过 2,000 Da 的按大分子处理，不收录（如 sugammadex 2,002.2、motixafortide 2,159.6、rusfertide 2,442）。
   - 本轮未重算 MolDs / Onion（`ApprovedDrug_CT_2026Nov_MC_MolDs_Onion.csv` 仍是 11 月 26 日的 195 个分子）。
+- **第五轮（人工 PubChem 校阅，2026-12-10）**：对照人工校阅结果 [`已订正_ApprovedMC_New.csv`](%E5%B7%B2%E8%AE%A2%E6%AD%A3_ApprovedMC_New.csv) 更新了全库及大环子集：
+  - 订正 **35** 个大环分子的 SMILES 结构（含金属配合物/放射性配体的金属离子、立体化学及错误骨架修复），并为全部大环分子补全了人工核对的 `InChIKey`。
+  - 删除 **1** 个非小分子大环条目（`Mannatide`，甘露聚糖肽，属多糖-肽复合物）。
+  - 将 **4** 个多组分混合物药物按不同活性分子分开列出：`Capreomycin`（拆分为 `Capreomycin IA`、`IB`）、`Pristinamycin`（补全 `Pristinamycin I`，并更新 `Pristinamycin IIA`）、`Spinosad`（拆分为 `Spinosad A`、`D`）、`Spiramycin`（拆分为 `Spiramycin I`、`II`、`III`）。
+  - 总表由 6,342 增至 **6,346** 行，大环分子表由 281 增至 **285** 行（`ApprovedDrug_CT_2026Nov_MC_MolDs_Onion.csv` 需在含 MacrocycleWizard 的环境中重跑 `calc_mc_molds_onion.py` 更新）。
 
 ### 总结
 
@@ -281,16 +289,16 @@ with MW, MRS and the reason it was kept or dropped, is in
 
 | Column | Year | Approved (no year) | Trial stage only | NA |
 |---|---|---|---|---|
-| FDA | 2,027 | 131 | 2,723 | 1,461 |
-| EMA (centralised) | 729 | 0 | 2,488 | 3,125 |
-| EU_National | 1,262 | 856 | 1,840 | 2,384 |
-| NMPA | 717 | 1,001 | 725 | 3,899 |
-| PMDA | 545 | 945 | 568 | 4,284 |
-| ANVISA | 1,180 | 373 | 493 | 4,296 |
+| FDA | 2,029 | 131 | 2,723 | 1,463 |
+| EMA (centralised) | 729 | 0 | 2,490 | 3,127 |
+| EU_National | 1,263 | 856 | 1,841 | 2,386 |
+| NMPA | 717 | 1,003 | 725 | 3,901 |
+| PMDA | 547 | 945 | 569 | 4,285 |
+| ANVISA | 1,182 | 374 | 493 | 4,297 |
 
-- **6,342** molecules: 3,586 approved by at least one regulator, 2,756 in clinical trials only, 234 approved by all six.
+- **6,346** molecules: 3,590 approved by at least one regulator, 2,756 in clinical trials only, 234 approved by all six.
 - **Scope**: small molecules up to 2,000 Da. Salts and hydrates are folded into the parent, and the SMILES is the parent structure. Proteins, antibodies, oligonucleotides, cells and gene therapies are excluded. ChEMBL classes cyclic peptides such as ciclosporin as proteins; since round 4, macrocyclic peptides ≤2,000 Da are included all the same (linear peptides: see Limitations). Esters and prodrugs that are separate drugs stay separate rows (e.g. tenofovir alafenamide).
-- **Mixtures** are listed one row per active component when the components are chemically distinct (Carrimycin, pristinamycin IA + IIA, NXL103, the cyclic tyrocidine part of tyrothricin). Mixtures of close homologues are listed as their principal component (colistin, polymyxin B1, teicoplanin).
+- **Mixtures** are listed one row per active component when the components are chemically distinct (Capreomycin IA + IB, Carrimycin, Pristinamycin I + IA + IIA, NXL103, Spinosad A + D, Spiramycin I + II + III, the cyclic tyrocidine part of tyrothricin). Mixtures of close homologues are listed as their principal component (colistin, polymyxin B1, teicoplanin).
 
 ### How each cell is decided (`pipeline/crosscheck_merge_Claude.py`)
 
@@ -315,9 +323,9 @@ Uses the MacrocycleWizard package (not included here; it has its own repository)
 |---|---|
 | `[BEST]ApprovedDrug_CT_2026Nov.csv` | copy of the final table |
 | `[BEST]ApprovedDrug_CT_2026Nov_isMC.csv` | + `MRS` (macrocycle ring size: bonds in the largest ring after stripping substituents) and `is_MC` (MRS ≥ 12) |
-| `ApprovedDrug_CT_2026Nov_MC_only.csv` | the **281** macrocycles (MRS 12–53; e.g. the three Carrimycin components and utidelone, MRS 16; sirolimus, MRS 29; paluratide, MRS 34); 87 of them added in round 4 |
-| `ApprovedDrug_CT_2026Nov_MC_MolDs_Onion.csv` | all **151 MolDs** (groups A–K) and the **Macrocycle Onion** layer SMILES (ring, peripheral, substituent, …) for the **195 macrocycles of 26 Nov 2026**; 0 failures. Not recalculated in round 4: the 87 added macrocycles are missing, and it still lists Epoetin alfa (dropped) |
-| `ApprovedDrug_CT_2026Nov_MC_routes.csv` | **route of administration** per macrocycle with the evidence from each source; the class (`Route_Class`: Oral 106 / Injection 134 / Oral + Injection 26 / Non-oral (other) 12 / Unknown 3), `Routes` and `Route_Source` are also added to `ApprovedDrug_CT_2026Nov_MC_only.csv` (and to the MolDs file when it lists the same molecules) |
+| `ApprovedDrug_CT_2026Nov_MC_only.csv` | the **285** macrocycles (MRS 12–53; e.g. the three Carrimycin components and utidelone, MRS 16; sirolimus, MRS 29; paluratide, MRS 34), with manually proofread PubChem `SMILES` and `InChIKey` |
+| `ApprovedDrug_CT_2026Nov_MC_MolDs_Onion.csv` | all **151 MolDs** (groups A–K) and the **Macrocycle Onion** layer SMILES (ring, peripheral, substituent, …) for the **195 macrocycles of 26 Nov 2026**; 0 failures. Not recalculated in rounds 4–5: re-run `calc_mc_molds_onion.py` with MacrocycleWizard to update for all 285 macrocycles |
+| `ApprovedDrug_CT_2026Nov_MC_routes.csv` | **route of administration** per macrocycle with the evidence from each source; the class (`Route_Class`: Oral 107 / Injection 135 / Oral + Injection 27 / Non-oral (other) 13 / Unknown 3), `Routes` and `Route_Source` are also added to `ApprovedDrug_CT_2026Nov_MC_only.csv` (and to the MolDs file when it lists the same molecules) |
 
 `add_route_info.py` decides the route from marketed products for approved drugs (Drugs@FDA, EMA Article 57, France ANSM, Chinese product dosage forms), from ClinicalTrials.gov intervention descriptions for trial-only compounds (for round-4 compounds also under their code names, e.g. LUNA18), and from ChEMBL route flags as a last resort; 38 doubtful cases were checked online, and 11 round-4 compounds and the hand-written notes (e.g. Primycin) were added (`route_overrides_Claude.csv`). The macrocycle CSVs are written as UTF-8 with BOM so that Excel shows the Chinese product names correctly.
 

@@ -11,18 +11,19 @@ cp ApprovedDrug_CT_2026Nov_MC_only.csv "../[TOP]ApprovedDrug_CT_2026Nov_MC_only.
 ```
 
 - `MRS` = MacrocycleWizard's macrocycle ring size (bonds in the largest SSSR ring after stripping substituents);
-  `is_MC` = MRS >= 12. 281 of 6,342 molecules are macrocycles (195 until round 4, which added 87 cyclic peptides,
-  radioligands, cyclodextrins and other macrocycles that ChEMBL does not type as small molecules, and dropped
-  Epoetin alfa, a protein that carried a wrong macrolide structure; see the main README).
+  `is_MC` = MRS >= 12. 285 of 6,346 molecules are macrocycles (195 until round 4 -> 281 after round 4 -> 285 after
+  round 5 manual PubChem proofreading of `已订正_ApprovedMC_New.csv`: 35 SMILES updated, `InChIKey` added, `Mannatide`
+  dropped, and 4 mixtures split into separate component rows: Capreomycin IA/IB, Pristinamycin I/IA/IIA, Spinosad A/D,
+  Spiramycin I/II/III).
 - The MolDs file has all 151 descriptors (groups A–K) plus the Macrocycle Onion layer SMILES, 0 failures, for the
-  195 macrocycles of 26 Nov 2026. It was not recalculated in round 4, so the 87 added macrocycles are missing and
-  Epoetin alfa is still in it; `add_route_info.py` leaves it unchanged while it lists other molecules than
-  `ApprovedDrug_CT_2026Nov_MC_only.csv`. Run `calc_mc_molds_onion.py` to bring it up to date.
+  195 macrocycles of 26 Nov 2026. It was not recalculated in rounds 4–5; `add_route_info.py` leaves it unchanged while
+  it lists other molecules than `ApprovedDrug_CT_2026Nov_MC_only.csv`. Run `calc_mc_molds_onion.py` to bring it up to
+  date for all 285 macrocycles.
 - **Route of administration** (macrocycles only), columns inserted after `ANVISA` in
   `ApprovedDrug_CT_2026Nov_MC_only.csv` and `ApprovedDrug_CT_2026Nov_MC_MolDs_Onion.csv`:
-  - `Route_Class`: `Oral` (106), `Injection` (134), `Oral + Injection` (26), `Non-oral (other)` (12: only topical,
-    ophthalmic, nasal, vaginal… products, e.g. pimecrolimus, natamycin, lypressin), `Unknown` (3: BMS-986189,
-    gamma-cyclodextrin, melanotan II).
+  - `Route_Class`: `Oral` (107), `Injection` (135), `Oral + Injection` (27), `Non-oral (other)` (13: only topical,
+    ophthalmic, nasal, vaginal… products, e.g. pimecrolimus, natamycin, lypressin, spinosad A/D), `Unknown` (3:
+    BMS-986189, gamma-cyclodextrin, melanotan II).
   - `Routes`: routes found, e.g. `oral; intravenous`. `Route_Source`: the evidence that decided it.
   - Approved drugs: routes of marketed products from Drugs@FDA, EMA Article 57 (a route counts only if
     >= 10% of the substance's EU products report it, because the database has coding errors), France ANSM,

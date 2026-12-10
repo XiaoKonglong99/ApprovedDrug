@@ -5,9 +5,10 @@ Colistimethate sodium,Injection,intravenous; intramuscular; inhaled/nasal,high: 
 Utidelone,Injection,intravenous,high: approved product 優替德隆(NMPA 2021); oral capsule only investigational
 Mecobalamin,Oral + Injection,oral; intramuscular; intravenous,high: PMDA Methycobal tablets and injection
 Cepharanthine,Oral + Injection,oral; intravenous; subcutaneous,"med: PMDA/Kaken Cepharanthin tablets, powder and injection"
-Mannatide,Oral + Injection,oral; intramuscular; intravenous,high: NMPA 甘露聚糖肽 tablets/capsules/oral solution and injection
 Oleandomycin,Oral + Injection,oral; intravenous; intramuscular,"med: Martindale; historic Matromycin oral, phosphate IV/IM; no current human products，approved in France and US before"
-Spiramycin,Oral + Injection,oral; intravenous,med: ANSM BDPM Rovamycine tablets and IV 1.5 MUI
+Spiramycin component: Spiramycin I,Oral + Injection,oral; intravenous,med: ANSM BDPM Rovamycine tablets and IV 1.5 MUI
+Spiramycin component: Spiramycin II,Oral + Injection,oral; intravenous,med: ANSM BDPM Rovamycine tablets and IV 1.5 MUI
+Spiramycin component: Spiramycin III,Oral + Injection,oral; intravenous,med: ANSM BDPM Rovamycine tablets and IV 1.5 MUI
 Berbamine,Oral,oral,med: 小檗胺 (tablets)
 Depreotide,Injection,intravenous,high: FDA NeoTect label
 Copper dotatate Cu-64,Injection,intravenous,high: DailyMed Detectnet
@@ -38,14 +39,15 @@ Ridaforolimus,Oral + Injection,oral; intravenous,"high: IV in early trials, oral
 Teicoplanin,Oral + Injection,oral; intravenous; intramuscular,high: Targocid SmPC (oral for C. difficile)
 Amphotericin B,Oral + Injection,oral; intravenous; topical,med-high: DailyMed IV forms; oral suspension/lozenges in some countries
 Primycin,Non-oral (other),topical,"marketed products: EU-A57, approved in Hungary (user note)"
-Pristinamycin component: Pristinamycin IA,Oral,oral,"med: Pyostacine 500 mg film-coated tablets (ANSM); no parenteral pristinamycin"
-Pristinamycin component: Pristinamycin IIA,Oral,oral,"med: Pyostacine 500 mg film-coated tablets (ANSM); no parenteral pristinamycin"
-Enviomycin,Injection,intramuscular,"med: Tuberactin (ツベラクチン) intramuscular injection (PMDA interview form)"
+Pristinamycin component: Pristinamycin IA,Oral,oral,med: Pyostacine 500 mg film-coated tablets (ANSM); no parenteral pristinamycin
+Pristinamycin component: Pristinamycin I,Oral,oral,med: Pyostacine 500 mg film-coated tablets (ANSM); no parenteral pristinamycin
+Pristinamycin component: Pristinamycin IIA,Oral,oral,med: Pyostacine 500 mg film-coated tablets (ANSM); no parenteral pristinamycin
+Enviomycin,Injection,intramuscular,med: Tuberactin (ツベラクチン) intramuscular injection (PMDA interview form)
 Hynic-TOC,Injection,intravenous,"med: Tektrotyd kit for radiopharmaceutical preparation, IV after Tc-99m labelling"
 NXL103 component: Linopristin,Oral,oral,"med: NXL103 is an oral streptogramin (Phase 2 NCT00949130, NCT00653172)"
 NXL103 component: Flopristin,Oral,oral,"med: NXL103 is an oral streptogramin (Phase 2 NCT00949130, NCT00653172)"
-Nim811,Oral,oral,"med: NIM811 oral capsules in HCV Phase 2 (Novartis)"
+Nim811,Oral,oral,med: NIM811 oral capsules in HCV Phase 2 (Novartis)
 Vapreotide,Injection,intravenous; subcutaneous,"med: IV infusion in variceal-bleeding Phase 3, SC in other trials"
-Dotamtate,Injection,intravenous,"med: Pb-212 radioligand therapy given as IV infusion"
+Dotamtate,Injection,intravenous,med: Pb-212 radioligand therapy given as IV infusion
 Talogreptide mesaroxetan,Injection,intravenous,"med: Cu-64 SAR-bombesin PET tracer, IV"
-CID-078,Oral,oral,"med: Circle Pharma oral macrocycle; NCT06577987 oral monotherapy"
+CID-078,Oral,oral,med: Circle Pharma oral macrocycle; NCT06577987 oral monotherapy

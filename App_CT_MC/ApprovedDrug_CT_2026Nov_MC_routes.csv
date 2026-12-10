@@ -33,7 +33,8 @@ Bremelanotide,Injection,subcutaneous,marketed products: FDA,subcutaneous,,,,,,,,
 Bryostatin 1,Injection,intravenous,"clinical trials (NCT00022555, NCT02221947, NCT00058305)",,,,,17,0,17,0,False,False,False,CHEMBL449158,False
 Cabiotraxetan,Injection,intravenous,clinical trials (NCT03188328),,,,,1,0,1,0,False,False,False,CHEMBL4297854,False
 Candicidin,Non-oral (other),other mucosal,marketed products: FDA,other mucosal,,,,,,,,False,False,True,CHEMBL6067990,True
-Capreomycin,Injection,injection,"marketed products: FDA, China",injection,,,injection,,,,,False,True,False,CHEMBL2221250,True
+Capreomycin component: Capreomycin IA,Injection,injection,"marketed products: FDA, China",injection,,,injection,,,,,False,True,False,CHEMBL2221250,True
+Capreomycin component: Capreomycin IB,Injection,injection,"marketed products: FDA, China",injection,,,injection,,,,,False,True,False,CHEMBL2221250,True
 Carbetocin,Injection,intravenous; intramuscular; injection,"marketed products: EU-A57, France, China",,intravenous; intramuscular,intravenous; intramuscular,injection,,,,,False,True,False,CHEMBL3301668,True
 Carrimycin component: Isovalerylspiramycin I,Oral,oral,marketed products: China,,,,oral,,,,,,,,,True
 Carrimycin component: Isovalerylspiramycin II,Oral,oral,marketed products: China,,,,oral,,,,,,,,,True
@@ -142,7 +143,6 @@ Lutetium (177Lu) oxodotreotide,Injection,intravenous,"marketed products: FDA, EU
 Lutetium (177Lu) vipivotide tetraxetan,Injection,intravenous,"marketed products: FDA, EU-A57",intravenous,intravenous,,,,,,,False,True,False,CHEMBL4594730,True
 LY2510924,Injection,subcutaneous,"clinical trials (NCT02652871, NCT02737072, NCT01391130)",,,,,4,0,4,0,,,,MC:LY2510924,False
 Lypressin,Non-oral (other),inhaled/nasal,marketed products: FDA,inhaled/nasal,,,,,,,,,,,,True
-Mannatide,Oral + Injection,oral; intramuscular; intravenous,verified: high: NMPA 甘露聚糖肽 tablets/capsules/oral solution and injection,,,,injection,,,,,,,,,True
 Maraciclatide,Injection,injection,clinical trials (NCT01440517),,,,,1,0,1,0,False,False,False,CHEMBL3989765,False
 Mecobalamin,Oral + Injection,oral; intramuscular; intravenous,verified: high: PMDA Methycobal tablets and injection,,,,oral,,,,,,,,,True
 Melanotan II,Unknown,,no route evidence found,,,,,,0,0,0,,,,MC:Melanotan II,False
@@ -193,6 +193,7 @@ Plerixafor,Injection,intravenous; subcutaneous; injection,"marketed products: FD
 Plitidepsin,Injection,intravenous,"clinical trials (NCT00229203, NCT00788099, NCT00884286)",,,,,14,4,14,0,False,False,False,CHEMBL451930,False
 Polymyxin B,Oral + Injection,oral; injection; topical; ophthalmic; other mucosal,"marketed products: FDA, EU-A57, France",injection; topical; ophthalmic; other mucosal,topical; ophthalmic; other mucosal,oral; ophthalmic; other mucosal,,,,,,False,True,True,CHEMBL5314354,True
 Primycin,Non-oral (other),topical,"verified: marketed products: EU-A57, approved in Hungary (user note)",,topical,,,,,,,False,False,False,CHEMBL2104433,True
+Pristinamycin component: Pristinamycin I,Oral,oral,verified: med: Pyostacine 500 mg film-coated tablets (ANSM); no parenteral pristinamycin,,,,,,0,0,0,,,,MC:Pristinamycin component: Pristinamycin IA,True
 Pristinamycin component: Pristinamycin IA,Oral,oral,verified: med: Pyostacine 500 mg film-coated tablets (ANSM); no parenteral pristinamycin,,,,,,0,0,0,,,,MC:Pristinamycin component: Pristinamycin IA,True
 Pristinamycin component: Pristinamycin IIA,Oral,oral,verified: med: Pyostacine 500 mg film-coated tablets (ANSM); no parenteral pristinamycin,,,,,,0,0,0,False,False,False,CHEMBL1236670,True
 QPX9003,Injection,intravenous; other mucosal,clinical trials (NCT04808414),,,,,1,0,1,1,,,,MC:QPX9003,False
@@ -234,8 +235,11 @@ Sirolimus,Oral + Injection,oral; intravenous; topical,"marketed products: FDA, E
 Solithromycin,Oral + Injection,oral; intravenous,"clinical trials (NCT01756339, NCT02210325, NCT01591447)",,,,,7,7,5,1,False,False,False,CHEMBL1232510,False
 Solnatide,Non-oral (other),inhaled/nasal,clinical trials (NCT03567577),,,,,1,0,0,1,False,False,False,CHEMBL4297885,False
 Somatostatin,Injection,intravenous; injection,"marketed products: EU-A57, France, China",,intravenous,intravenous,injection,,,,,False,False,False,CHEMBL1823872,True
-Spinosad,Non-oral (other),topical,marketed products: FDA,topical,,,,,,,,False,False,True,CHEMBL4297065,True
-Spiramycin,Oral + Injection,oral; intravenous,verified: med: ANSM BDPM Rovamycine tablets and IV 1.5 MUI,,oral,,,,,,,,,,,True
+Spinosad component: Spinosad A,Non-oral (other),topical,marketed products: FDA,topical,,,,,,,,False,False,True,CHEMBL4297065,True
+Spinosad component: Spinosad D,Non-oral (other),topical,marketed products: FDA,topical,,,,,,,,False,False,True,CHEMBL4297065,True
+Spiramycin component: Spiramycin I,Oral + Injection,oral; intravenous,verified: med: ANSM BDPM Rovamycine tablets and IV 1.5 MUI,,oral,,,,,,,,,,,True
+Spiramycin component: Spiramycin II,Oral + Injection,oral; intravenous,verified: med: ANSM BDPM Rovamycine tablets and IV 1.5 MUI,,oral,,,,,,,,,,,True
+Spiramycin component: Spiramycin III,Oral + Injection,oral; intravenous,verified: med: ANSM BDPM Rovamycine tablets and IV 1.5 MUI,,oral,,,,,,,,,,,True
 Sulanemadlin,Injection,intravenous,"clinical trials (NCT02909972, NCT02264613, NCT05622058)",,,,,6,0,6,0,False,False,False,CHEMBL5095209,False
 Surotomycin,Oral,oral,"clinical trials (NCT01598311, NCT01597505, NCT02835105)",,,,,4,4,0,0,False,False,False,CHEMBL2375161,False
 Tacrolimus,Oral + Injection,oral; intravenous; injection; topical,"marketed products: FDA, EU-A57, France, China",oral; injection; topical,oral; intravenous; topical,oral; intravenous; topical,oral,,,,,True,True,True,CHEMBL269732,True
