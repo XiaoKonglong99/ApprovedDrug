@@ -110,3 +110,6 @@ Temsirolimus,SMILES,C[C@@H]1CC[C@H]2C[C@@H](/C(=C/C=C/C=C/[C@H](C[C@H](C(=O)[C@@
 Ulevostinag,SMILES,C1[C@@H]2[C@H]([C@@H]([C@@H](O2)N3C=NC4=C(N=CN=C43)N)F)OP(=S)(OC[C@@H]5[C@H]([C@H]([C@@H](O5)N6C=NC7=C6N=C(NC7=O)N)OP(=O)(O1)S)F)O,"Manual PubChem proofreading (已订正_ApprovedMC_New.csv, 2026-12-10)"
 Viomycin,SMILES,C1[C@@H](N=C(N[C@H]1O)N)[C@H]2C(=O)NC[C@@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N/C(=C\NC(=O)N)/C(=O)N2)CO)CO)NC(=O)C[C@H](CCCN)N,"Manual PubChem proofreading (已订正_ApprovedMC_New.csv, 2026-12-10)"
 Zamzetoclax,SMILES,C[C@H]1C/C=C\[C@@H]([C@@H]2CC[C@H]2CN3C[C@@]4(CCCC5=C4C=CC(=C5)Cl)COC6=C3C=C(C=C6)C(=O)N=S(=O)(C1)NC(=O)C7=CN(N=C7OC)C)OC,"Manual PubChem proofreading (已订正_ApprovedMC_New.csv, 2026-12-10)"
+Azitromycin,DROP,,"Manual deduplication (2026-12-10): misspelling of Azithromycin with mis-drawn achiral structure (PubChem CID 18714863, lactone O replaced by CH2)"
+Rifandin,DROP,,"Manual deduplication (2026-12-10): duplicate of Rifamdin (利福定, R-76-1) with wrong structure lacking CH=N hydrazone linker (PubChem CID 6438469)"
+Rifandine,DROP,,"Manual deduplication (2026-12-10): duplicate of Rifamdin (利福定, R-76-1) with wrong structure lacking CH=N hydrazone linker (PubChem CID 124086)"

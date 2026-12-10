@@ -18,7 +18,6 @@ Atosiban,Injection,intravenous,"marketed products: EU-A57, France",,intravenous,
 AUBE00,Oral,oral,clinical trials (NCT07030959),,,,,1,1,0,0,,,,MC:AUBE00,False
 Azd-5991,Injection,intravenous,verified: high: NCT03218683 (IV only),,,,,2,1,2,0,False,False,False,CHEMBL4297482,False
 Azithromycin,Oral + Injection,oral; intravenous; injection; ophthalmic,"marketed products: FDA, EU-A57, France, China",oral; injection; ophthalmic,oral; intravenous,oral; ophthalmic,oral; injection,,,,,True,True,True,CHEMBL529,True
-Azitromycin,Oral,oral,marketed products: China,,,,oral,,,,,,,,,True
 Bacitracin,Injection,injection; topical; ophthalmic,"marketed products: FDA, EU-A57, France",injection; topical; ophthalmic,topical,topical,,,,,,False,True,True,CHEMBL1200558,True
 Balixafortide,Injection,intravenous,"clinical trials (NCT04826016, NCT06981806)",,,,,2,0,2,0,False,False,False,CHEMBL4802129,False
 Bamzireotide navoxetan,Injection,intravenous,"clinical trials (NCT06479811, NCT06427798)",,,,,2,0,2,0,False,False,False,CHEMBL6068769,False
@@ -193,7 +192,6 @@ Plerixafor,Injection,intravenous; subcutaneous; injection,"marketed products: FD
 Plitidepsin,Injection,intravenous,"clinical trials (NCT00229203, NCT00788099, NCT00884286)",,,,,14,4,14,0,False,False,False,CHEMBL451930,False
 Polymyxin B,Oral + Injection,oral; injection; topical; ophthalmic; other mucosal,"marketed products: FDA, EU-A57, France",injection; topical; ophthalmic; other mucosal,topical; ophthalmic; other mucosal,oral; ophthalmic; other mucosal,,,,,,False,True,True,CHEMBL5314354,True
 Primycin,Non-oral (other),topical,"verified: marketed products: EU-A57, approved in Hungary (user note)",,topical,,,,,,,False,False,False,CHEMBL2104433,True
-Pristinamycin component: Pristinamycin I,Oral,oral,verified: med: Pyostacine 500 mg film-coated tablets (ANSM); no parenteral pristinamycin,,,,,,0,0,0,,,,MC:Pristinamycin component: Pristinamycin IA,True
 Pristinamycin component: Pristinamycin IA,Oral,oral,verified: med: Pyostacine 500 mg film-coated tablets (ANSM); no parenteral pristinamycin,,,,,,0,0,0,,,,MC:Pristinamycin component: Pristinamycin IA,True
 Pristinamycin component: Pristinamycin IIA,Oral,oral,verified: med: Pyostacine 500 mg film-coated tablets (ANSM); no parenteral pristinamycin,,,,,,0,0,0,False,False,False,CHEMBL1236670,True
 QPX9003,Injection,intravenous; other mucosal,clinical trials (NCT04808414),,,,,1,0,1,1,,,,MC:QPX9003,False
@@ -210,8 +208,6 @@ Rifamdin,Oral,oral,marketed products: China,,,,oral,,,,,,,,,True
 Rifamide,Injection,intramuscular; intravenous,verified: med: Martindale / Merck Index (Rifocin-M),,,,,,0,0,0,False,False,False,CHEMBL3989415,True
 Rifampin,Oral + Injection,oral; intravenous; injection; ophthalmic,"marketed products: FDA, EU-A57, France, China",oral; injection,oral; intravenous,oral; intravenous,oral; ophthalmic,,,,,True,True,False,CHEMBL374478,True
 Rifamycin,Oral + Injection,oral; intravenous; intramuscular; injection; ophthalmic,"marketed products: FDA, EU-A57, France, China",oral,oral; intravenous; intramuscular,ophthalmic,injection,,,,,True,False,False,CHEMBL437765,True
-Rifandin,Oral,oral,marketed products: China,,,,oral,,,,,,,,,True
-Rifandine,Oral,oral,marketed products: China,,,,oral,,,,,,,,,True
 Rifapentine,Oral,oral,"marketed products: FDA, China",oral,,,oral,,,,,True,False,False,CHEMBL1660,True
 Rifaquizinone,Oral,oral,"clinical trials (NCT06889701, NCT06337604, NCT06190340)",,,,,7,4,3,0,False,False,False,CHEMBL4594404,False
 Rifasutenizol,Oral,oral,"clinical trials (NCT06081712, NCT05857163, NCT06076694)",,,,,5,5,0,0,False,False,False,CHEMBL5172403,False
