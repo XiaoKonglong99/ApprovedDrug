@@ -19,7 +19,7 @@ Dexketoprofen,C[C@H](C(=O)O)c1cccc(C(=O)c2ccccc2)c1,NA,Stage 4,1996,Approved,NA,
 
 ## Acknowledgement 
 
-**We are grateful to Xingyuan Zhang (张兴源, Undergraduate Student at the West China School of Pharmacy, Sichuan University) for his assistance in manually proofreading the dataset of approved and clinical-trial macrocycles.**
+We are grateful to **Xingyuan Zhang (张兴源, Undergraduate Student at the West China School of Pharmacy, Sichuan University)** for his assistance in manually proofreading the dataset of approved and clinical-trial macrocycles.
 ---
 
 ## 中文摘要（不严谨测评：让 AI Agents 爬取已批准药物的分子结构）
